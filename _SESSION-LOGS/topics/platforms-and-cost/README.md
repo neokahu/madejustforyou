@@ -27,3 +27,5 @@
 - `research/reference/RESEARCH-REPORT-2026-10-ad-production.md` §4a, §4c, §4e
 - Kie.ai MCP repo: `~/Desktop/projects/kie-ai-mcp` (sessions/2026-08-06)
 - Sessions: [2026-09-25](../../sessions/2026-09-25-topview-evaluated-seedance-method.md) · [2026-09-26](../../sessions/2026-09-26-testing-complete-both-products.md) · [2026-10-08](../../sessions/2026-10-08-research-consolidated-handoff.md)
+
+- **2026-11-27:** 5-route test. Unifically Seedance Mini $0.038/s (8/10, AI faces OK, landscape bug); H3 kie $0.04 / AtlasCloud $0.08; Nano Banana Pro on kie $0.09. Own kie MCP replaced by the official kie-models CLI. Full detail: [session](../../sessions/2026-11-27-video-cost-platform-tests.md).

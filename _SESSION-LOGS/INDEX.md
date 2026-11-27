@@ -14,9 +14,9 @@ _SESSION-LOGS/
 
 _Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
 
-1. **MJ4U-133 ornament C0** (`marketing/facebook-ads/MJ4U-133-C0/`): **all 12 rough cuts (25 s) built, with hand fixes**, in `products/.../MJ4U-133-C0/ROUGH-CUTS/` (restored from Drive 2026-11-27 after a power loss). **Captions re-timed and rendered 2026-11-27**: each caption changes on its cut, words unchanged, every body card ≥3.5 s except K02 'The kids didn't listen.' (2.9 s, footage limit).
-   **NEXT:** (K02 2.9 s card + B5a ring accepted by owner 2026-11-27) → final QA → 4:5 Feed → music licence → Gate D → upload ≈ Nov 30. Open: K01 H76 outline vs render, K01 B3 nail. AtlasCloud ≈ $22 left.
-Full detail: `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md` (RESUME HERE); earlier `sessions/2026-11-25-mj4u-133-c0-gates-a-b.md`, `sessions/2026-11-23-mj4u-133-c0-shopify-ids.md`. Deep-plan background: `sessions/2026-11-19-video-team-ads-db.md`.
+1. **Video/image cost (2026-11-27):** 5 routes tested on the same 10 shots. Proposed default (owner to confirm): **Unifically Seedance 2.0 Mini $0.038/s** + H3 on kie.ai $0.04/s (group/hanging shots); images on kie.ai Nano Banana Pro $0.09. About $7.70 vs $18.50 per concept. **FIRST: fix prompt-guard coverage for kie CLI + Unifically** (currently unguarded).
+2. **MJ4U-133 ornament C0:** final QA done + $0 fixes rebuilt (K01/K02/K04). NEXT: QA re-check K01/K02/K04 → 4:5 Feed → ElevenLabs music licence (upload blocker) → Gate D → upload ≈ Nov 30.
+Full detail: `sessions/2026-11-27-video-cost-platform-tests.md` (RESUME HERE); earlier `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md`.
 
 ## Current state by area
 
@@ -25,7 +25,7 @@ Full detail: `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md` (RESUME
 | Suncatcher "Alex" | ✅ 6 plan ads built + gated; awaiting review + upload |
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
-| Platforms | ⚠️ **kie.ai out of credits** (2026-10-08) → images via AtlasCloud `google/nano-banana-pro/edit` ($0.14). Video AtlasCloud. TopView dropped. AtlasCloud ~$41 |
+| Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |
 | Prompt method | Seedance 2.0 two-shot recipe settled; prompt-guard hook enforces it |
 | Testing plan page | Live, approval pending; blanket row fix not redeployed |
 | Ad-testing method | Deep plan (C0→H1+C1→C2+H2→B) built into the system 2026-11-23; first run = MJ4U-133 C0 (12 rough cuts built, captions on cuts) |
@@ -67,6 +67,7 @@ Full detail: `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md` (RESUME
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-11-27 | [video-cost-platform-tests](sessions/2026-11-27-video-cost-platform-tests.md) | platforms, ad-testing-framework |
 | 2026-11-26 | [mj4u-133-c0-rough-cuts-power-loss](sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md) | ad-testing-framework |
 | 2026-11-25 | [mj4u-133-c0-gates-a-b](sessions/2026-11-25-mj4u-133-c0-gates-a-b.md) | ad-testing-framework, video-prompting, platforms |
 | 2026-10-08 | [suncatcher-ads-built](sessions/2026-10-08b-suncatcher-ads-built.md) | suncatcher, character-refs, script-method |
