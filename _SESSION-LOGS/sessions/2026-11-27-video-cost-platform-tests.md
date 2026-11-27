@@ -46,3 +46,8 @@
 3. Add the Unifically results to the general deck.
 4. Optional: Seedance 1.0/1.5 filler-shot test (~$0.40).
 5. MJ4U-133: QA re-check of K01/K02/K04 → 4:5 → music licence → Gate D → upload.
+
+## Owner decision (end of session)
+- **Model order:** H3 → Seedance 2.0 Mini → Seedance 2.0 Fast.
+- **Platform order:** kie.ai → Unifically → AtlasCloud (final backup).
+- **Old kie-ai MCP:** local source deleted; the repo remains on GitHub (neokahu/kie-ai-mcp).

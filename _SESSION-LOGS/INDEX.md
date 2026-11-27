@@ -14,7 +14,7 @@ _SESSION-LOGS/
 
 _Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
 
-1. **Video/image cost (2026-11-27):** 5 routes tested on the same 10 shots. Proposed default (owner to confirm): **Unifically Seedance 2.0 Mini $0.038/s** + H3 on kie.ai $0.04/s (group/hanging shots); images on kie.ai Nano Banana Pro $0.09. About $7.70 vs $18.50 per concept. **FIRST: fix prompt-guard coverage for kie CLI + Unifically** (currently unguarded).
+1. **Video/image cost (2026-11-27):** 5 routes tested on the same 10 shots. **OWNER DECISION:** models **H3 → Seedance 2.0 Mini → Seedance Fast**; platforms **kie.ai → Unifically → AtlasCloud (final backup)**; images kie.ai Nano Banana Pro $0.09. About $7.70 vs $18.50 per concept. **FIRST: fix prompt-guard coverage for kie CLI + Unifically** (currently unguarded).
 2. **MJ4U-133 ornament C0:** final QA done + $0 fixes rebuilt (K01/K02/K04). NEXT: QA re-check K01/K02/K04 → 4:5 Feed → ElevenLabs music licence (upload blocker) → Gate D → upload ≈ Nov 30.
 Full detail: `sessions/2026-11-27-video-cost-platform-tests.md` (RESUME HERE); earlier `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md`.
 
