@@ -15,6 +15,10 @@
   "platforms-a",
   "platforms-b",
   "clip",
+  "test-setup",
+  "test-results",
+  "test-visual",
+  "test-verdict",
   "choose"
  ],
  "faces": {
