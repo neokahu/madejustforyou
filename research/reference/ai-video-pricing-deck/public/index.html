@@ -103,6 +103,35 @@ html,body{margin:0;height:100%;background:#0d141b;overflow:hidden}
 #nav button{background:#22303d;color:#f3f1ec;border:0;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}
 </style></head><body><div id="stage">
 <section id="cover" class="dark" style="justify-content:flex-end"><p class="eyebrow rise" style="--i:0">Market research · November 2026</p><h1 class="rise" style="--i:1;max-width:1600px">AI video generation: models, platforms and prices</h1><p class="lede rise" style="--i:2;max-width:1400px">How the leading image-to-video models compare on quality and cost, where to buy them, and what each platform is good and bad at.</p></section>
+<section id="keypoints" class="alt">
+<div class="head">
+<p class="eyebrow">Key points</p>
+<h2>H3 first, on kie.ai: about $3 per video</h2>
+</div>
+<div class="split">
+<div class="panel rise" style="--i:0">
+<h3>Model order</h3>
+<p><b>1. MiniMax H3</b> ($0.040/s). Default for every shot.</p>
+<p><b>2. Seedance 2.0 Mini</b> ($0.041/s). Shots H3 can't do: big camera moves, product in motion.</p>
+<p><b>3. Seedance 2.0 Fast</b> ($0.124/s). Last resort only.</p>
+<h3 style="margin-top:12px">Platform order</h3>
+<p><b>kie.ai</b>, then <b>Unifically</b>, then <b>AtlasCloud</b> as the final backup.</p>
+<p>Stills: Nano Banana Pro on kie.ai, $0.09 each (AtlasCloud $0.14).</p>
+</div>
+<div class="panel rise" style="--i:1">
+<h3>Cost per finished video, 35% waste</h3>
+<table class="data">
+<tr><th>Length</th><th>Video</th><th>Stills</th><th>Total</th></tr>
+<tr><td>20 s</td><td>$1.07</td><td>$1.47</td><td><b>$2.54</b></td></tr>
+<tr><td>25 s</td><td>$1.34</td><td>$1.84</td><td><b>$3.18</b></td></tr>
+<tr><td>30 s</td><td>$1.61</td><td>$2.21</td><td><b>$3.82</b></td></tr>
+</table>
+<p class="lede"><b>Average about $3.20 per video</b>, against about $9.25 today for 25 s (Fast on AtlasCloud, 56% waste).</p>
+</div>
+</div>
+<p class="source">Assumes 35% of generated takes are thrown away and a shot mix of 60% H3, 30% Mini, 10% Fast. Video seconds and still counts come from the MJ4U-133 batch. H3 price is billed; Mini and Fast are kie.ai list prices (Mini billed $0.038/s on Unifically).</p>
+
+</section>
 <section id="basics"><div class="head"><p class="eyebrow">How video is priced</p><h2>You pay per second of output, scaled by resolution</h2></div><p class="formula rise" style="--i:0">tokens = width × height × seconds × 24 ÷ 1,024</p><div class="stats"><div class="stat rise" style="--i:1"><p class="num">21,600</p><p class="label">tokens per second at 720p, so $1 per million tokens ≈ $0.022 per second</p></div><div class="stat rise" style="--i:2"><p class="num">2–2.5×</p><p class="label">the price of 720p when you render at 1080p; 480p costs about half</p></div><div class="stat rise" style="--i:3"><p class="num">$0</p><p class="label">for failed or moderated jobs on most platforms (check: some charge refusals)</p></div></div><p class="source">ByteDance prices Seedance in video tokens; most resellers publish a flat per-second price. With a reference video, input seconds are usually billed too.</p></section>
 <section id="leaderboard" class=""><div class="head"><p class="eyebrow">Models</p><h2>Seedance leads image-to-video; MiniMax H3 is close behind</h2></div><table class="data"><tr><th style="width:9%">Rank</th><th style="width:28%">Model</th><th style="width:11%">Score</th><th style="width:22%">Official price, 720p</th><th style="width:30%">Best at</th></tr><tr><td>1</td><td>Seedance 2.5</td><td>1161</td><td>$0.231/s</td><td>Long multi-shot clips (30 s)</td></tr><tr><td>3</td><td><b>Seedance 2.0</b></td><td>1141</td><td>$0.076–0.151/s</td><td>Quality per dollar; 9 refs</td></tr><tr><td>4</td><td><b>MiniMax H3</b></td><td>1134</td><td>$0.08/s (768p)</td><td>Near-Seedance at half price</td></tr><tr><td>5</td><td>SkyReels V4</td><td>1125</td><td>n/a</td><td>Open contender</td></tr><tr><td>~11</td><td>Wan 3.0</td><td>1109</td><td>~$0.083–0.10/s</td><td>Text-to-video (#1 there)</td></tr><tr><td>14</td><td>Gemini Omni 1.2 Flash</td><td>1085</td><td>~$0.07/s</td><td>Legible on-screen text</td></tr><tr><td>~20</td><td>Vidu Q4 preview</td><td>1032</td><td>$0.095/s</td><td>Cheap multi-reference</td></tr><tr><td>22–24</td><td>Kling 3.0</td><td>~1000</td><td>$0.084/s</td><td>Motion control</td></tr><tr><td>28–29</td><td>Veo 3.1 Fast</td><td>935</td><td>$0.10/s</td><td>Being withdrawn</td></tr></table><p class="source">Score: Artificial Analysis image-to-video arena (blind-vote Elo), November 2026. Kling 4.0 not ranked yet. Prices are each vendor’s list price.</p></section>
 <section id="models-a" class="alt" style="gap:32px"><div class="head"><p class="eyebrow">Models · pros and cons (1 of 2)</p><h2>The top tier</h2></div><div class="grid2"><div class="card rise" style="--i:0"><h3>Seedance 2.0 (std · Fast · Mini)</h3><p class="price">$0.151 · $0.121 · $0.076 /s official</p><p class="pro"><b>Pros:</b> strong quality; up to 9 image refs; three price tiers; native audio.</p><p class="con"><b>Cons:</b> blocks realistic faces as references; hands still need retakes.</p></div><div class="card rise" style="--i:1"><h3>Seedance 2.5 / 2.5 Flash</h3><p class="price">$0.231 /s · Flash ~$0.15 /s</p><p class="pro"><b>Pros:</b> #1 ranked; 30 s clips; up to 30 image refs.</p><p class="con"><b>Cons:</b> most expensive; 2.5 stops at 1080p; same face policy.</p></div><div class="card rise" style="--i:2"><h3>MiniMax H3 (Hailuo 03)</h3><p class="price">$0.08 /s at 768p · Lite $0.04</p><p class="pro"><b>Pros:</b> 7 points behind Seedance 2.0; 9 refs; no charge on failed moderation.</p><p class="con"><b>Cons:</b> hand and identity drift reported; open weights exclude US use.</p></div><div class="card rise" style="--i:3"><h3>Gemini Omni 1.2 Flash</h3><p class="price">~$0.07 /s at 720p</p><p class="pro"><b>Pros:</b> renders legible text; cheap 360p drafts ($0.023/s).</p><p class="con"><b>Cons:</b> max 2 characters, 3 refs each; reshapes refs; charges refusals.</p></div></div></section>

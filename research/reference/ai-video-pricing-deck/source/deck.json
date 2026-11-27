@@ -4,6 +4,7 @@
  "cover": "cover",
  "order": [
   "cover",
+  "keypoints",
   "basics",
   "leaderboard",
   "models-a",
