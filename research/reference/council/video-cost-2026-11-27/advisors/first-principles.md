@@ -1,0 +1,9 @@
+You're optimizing the wrong number. The business doesn't need cheap videos. It needs cheap answers: which concept and hook sells this ornament. Video generation is one input to that, and probably a small one.
+
+Do the math the report skips. Moving from $9.25 to $3.30 saves about $6 per ad, or about $71 per 12-ad round. Each round then spends hundreds of dollars on Meta to test those 12 ads. If the cheaper routes cut thumb-stop or hold rate by even 5-10%, through the "timid camera", the softer H3 Lite output, kie's re-encoded files, Mini's 60 fps look or the landscape takes, the extra CPM waste wipes out the $71 before day two. Nobody has measured that, because "usable 8/10" is one operator's eye on one sample per shot. A take you'd accept is not the same as an ad that performs. The report has no line connecting route to CTR or ATC. Without it, the $3.30 is a precise figure for a cost that doesn't decide anything.
+
+Second hidden assumption: the costs it leaves out don't count. The real unit cost is generation plus operator and agent hours on retries, re-prompting, format fixes (landscape, forced audio, 60 fps, 768P settings), reviewing three platforms' quirks and handling platform failures. With three resellers in a fallback chain, that work goes up, not down. One operator's time is the scarcest resource here, and the report prices it at zero.
+
+Third: the deck now says stills are the bigger cost. So why does a 25 s ad need about 27 stills? That's a production-method question, not a pricing one, and it is the largest cost in the claim.
+
+The right question for the supervisor is cost per validated winner, and whether switching routes changes the win rate. Test that directly. Next round, run matched pairs, the same script on the old route and on the new route, and compare hook rate on settled days. Until then, present $3.30 as the generation cost only, not the cost of an ad that works.

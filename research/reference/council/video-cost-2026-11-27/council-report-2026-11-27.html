@@ -1,0 +1,160 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Council: AI video cost grey areas</title>
+<style>
+body{margin:0;background:#fff;color:#1d2433;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px} h2{font-size:20px;margin:36px 0 12px} h3{font-size:17px;margin:22px 0 8px;color:#a85a12}
+.q{background:#f6f3ee;border:1px solid #e6dfd3;border-radius:10px;padding:14px 16px}
+.verdict{border:2px solid #1d2433;border-radius:12px;padding:6px 20px 16px}
+.muted{color:#5a6273;font-size:14px}
+ul,ol{padding-left:22px} li{margin:4px 0}
+.grid{border-collapse:collapse;width:100%;font-size:14px} .grid th,.grid td{border-bottom:1px solid #e6e6e6;padding:8px 6px;text-align:center} .grid td:first-child,.grid th:first-child{text-align:left}
+.grid td.y{color:#1d2433;font-size:18px} .grid td.n{color:#c9c9c9}
+.wrap{overflow-x:auto}
+details{border:1px solid #e6e6e6;border-radius:8px;padding:10px 14px;margin:10px 0;background:#fcfcfc} summary{cursor:pointer;font-weight:600}
+footer{margin-top:40px;color:#5a6273;font-size:13px;border-top:1px solid #e6e6e6;padding-top:12px}
+</style></head><body><main>
+<h1>Council: what the AI video cost report has not covered</h1>
+<div class="q"><b>Question:</b> What grey areas, risks, unknowns or wrong assumptions does the cost report (and the H3 → Mini → Fast, kie.ai → Unifically → AtlasCloud decision and the $3.30 per video claim) not cover yet, or cover too thinly?</div>
+<h2>Chairman's verdict</h2>
+<div class="verdict"><h3>Where the Council Agrees</h3>
+<ul>
+<li><b>The $3.30 is a generation cost, not a business number.</b> Four of five advisors say it. It saves about $71 per 12-ad round ($111 down to about $40). That only matters if the cheaper footage sells as well as the old footage, and no test measured that. &quot;Usable 8/10&quot; is one person&#x27;s eye on one take per shot.</li>
+<li><b>The inputs are guesses.</b> Waste today is 56%, but the claim assumes 35% with nothing to explain the drop. The 60/30/10 shot mix is invented. H3 is on a 50% promo and kie calls its pricing &quot;beta&quot;. At 56% waste and full prices, the figure moves well above $4.50.</li>
+<li><b>Stills are the biggest cost and the least tested.</b> 27 stills per ad came from one batch, and today&#x27;s kie image A/B (5 images at $0.09) has not been judged.</li>
+<li><b>Operator time is missing.</b> Three resellers, each with its own quirks (2K default, 18% landscape takes, forced audio, 60 fps), mean more re-rolls and more fixes by one person.</li>
+</ul>
+<h3>Where the Council Clashes</h3>
+<ul>
+<li><b>Risk vs upside.</b> The Expansionist says cheap ads mean three times the tests per round, and that volume in peak season beats fine-tuning. All five reviewers called this the biggest blind spot, because it treats $3.30 as proven. Verdict: the Expansionist is right about the goal (cost per learning, reused scene banks) and wrong about the order. Prove the number first.</li>
+<li><b>Which risk comes first.</b> The Contrarian puts the policy workaround on top. First Principles puts performance on top. The Executor puts production breakage on top. Reviewers split between the Contrarian and First Principles. All three are real, and they have different owners and fixes.</li>
+</ul>
+<h3>Blind Spots the Council Caught</h3>
+<p>The report&#x27;s risk table already lists licence, AI labels, content filters and privacy. The gaps are what that table never resolves:</p>
+<ol>
+<li><b>The face workaround.</b> BytePlus officially blocks realistic face references. The resellers accept them. That is not just &quot;content filter risk&quot;: the whole face workflow and the rights chain depend on resellers not enforcing upstream rules.</li>
+<li><b>Test confounding.</b> If arms of one test come from different models, the result measures the model, not the hook. Different routes may also carry different C2PA metadata, so Meta&#x27;s AI label could show on some arms only.</li>
+<li><b>Mixed formats inside one ad.</b> 24 fps H3 next to 60 fps Mini with forced audio. No normalize step exists yet.</li>
+<li><b>Bad timing.</b> The switch is happening in Black Friday week, with no tested rollback and unknown reseller queue times under peak load.</li>
+<li><b>One product, one sample.</b> Flat prints or mugs with text may need Fast far more than 10% of the time. Nobody compared clips after Meta&#x27;s own re-encode.</li>
+</ol>
+<h3>The Recommendation</h3>
+<p>Adopt the cheap stack for production now, but do not present $3.30 as fact. Rank of grey areas that matter most here:</p>
+<ol>
+<li><b>Ad performance by route.</b> Unmeasured, and it decides whether the $71 saving is real or a loss.</li>
+<li><b>One route per test cell.</b> Without this, the 12-ad round cannot tell you which hook won. This is free to fix.</li>
+<li><b>The face-reference rights chain.</b> Read the kie and Unifically ToS this week, before more prepaid credit goes in. Top up in $20 steps.</li>
+<li><b>Peak-season continuity.</b> Keep AtlasCloud tested and funded as a live fallback, not a &quot;final backup&quot;.</li>
+<li><b>Stills.</b> Judge the A/B, then ask why an ad needs 27 stills and whether a reusable scene bank cuts that.</li>
+<li><b>Format normalize plus defect triggers.</b> One script, two takes per route at most, a written rule for when to move to the next model.</li>
+<li><b>Honest numbers for the supervisor.</b> Show a range: per round, not per video, at 35% and 56% waste, with the post-promo price, next to the Meta spend for that round.</li>
+</ol>
+<h3>The One Thing to Do First</h3>
+<p>Before the next round launches, lock each of the 12 ads to one route and pair 2-3 of them with the same script on the old Seedance Fast route. Compare hook rate and CPA on settled days. That single test tells you whether $3.30 is a real saving or an expensive one. Everything else can run alongside it.</p></div>
+<h2>Who raised what</h2>
+<div class="wrap"><table class='grid'><tr><th>Grey area</th><th style='color:#b4532a'>Contrarian</th><th style='color:#2c64a8'>First Principles</th><th style='color:#2f8a57'>Expansionist</th><th style='color:#7a4fa8'>Outsider</th><th style='color:#a8781a'>Executor</th></tr><tr><td>Ad performance by route is unmeasured</td><td class='y'>●</td><td class='y'>●</td><td class='n'>–</td><td class='y'>●</td><td class='n'>–</td></tr><tr><td>Inputs are guesses (35% waste, 60/30/10 mix, promo prices)</td><td class='y'>●</td><td class='n'>–</td><td class='n'>–</td><td class='y'>●</td><td class='y'>●</td></tr><tr><td>Stills are the biggest and least-tested cost</td><td class='y'>●</td><td class='y'>●</td><td class='y'>●</td><td class='y'>●</td><td class='y'>●</td></tr><tr><td>Operator time is not counted</td><td class='y'>●</td><td class='y'>●</td><td class='n'>–</td><td class='y'>●</td><td class='y'>●</td></tr><tr><td>Face-reference workaround and rights chain</td><td class='y'>●</td><td class='n'>–</td><td class='n'>–</td><td class='n'>–</td><td class='n'>–</td></tr><tr><td>Mixed formats inside one ad (fps, audio, landscape)</td><td class='y'>●</td><td class='n'>–</td><td class='n'>–</td><td class='n'>–</td><td class='y'>●</td></tr><tr><td>Upside: 3x the tests for the same budget</td><td class='n'>–</td><td class='n'>–</td><td class='y'>●</td><td class='n'>–</td><td class='n'>–</td></tr></table></div>
+<h2>Advisor responses</h2><details style='border-left:4px solid #b4532a'><summary>Contrarian</summary><p><b>1. The cheap stack rests on a policy workaround, and the report treats it as a footnote.</b> The official BytePlus Seedance route blocks realistic faces in reference images. AtlasCloud and the other resellers accept them. That is not a price risk, it is a policy gap: one enforcement sweep and the face-reference workflow dies, possibly with prepaid credit still on the account. It also breaks the rights chain. If a reseller&#x27;s resale breaks its upstream terms, your commercial licence comes from a party that had no right to grant it. Nobody has read the ToS. Do that before moving the pipeline, not after.</p>
+<p><b>2. You are optimising the wrong cost.</b> $9.25 vs $3.30 saves about $71 per 12-ad round. Footage that is &quot;timid&quot;, &quot;softest&quot; or &quot;re-encoded at lower quality&quot; only has to cut hook rate or raise CPA by a few percent to lose more than that in ad spend. No test measured ad performance. Every test measured whether a clip looked usable.</p>
+<p><b>3. The evidence is too thin for the claim.</b> One sample per shot per route, so 8/10 vs 7/10 is noise. The 35% waste figure is a hope: today&#x27;s waste is 56%, and cheaper models usually push it up, not down. The 60/30/10 shot mix is a guess. Operator time spent re-rolling across three platforms is not costed at all.</p>
+<p><b>4. The fallback chain creates mismatch inside one ad.</b> H3 at 24 fps sits next to Mini at 60 fps with forced audio and random landscape takes, and the two models grade differently. The edit gets harder, and the shots may read as stitched together.</p>
+<p><b>5. The biggest line item is the least tested.</b> Stills are now most of the cost, and the stills A/B has not been reviewed.</p>
+<p><b>6. The $3.30 has an expiry date.</b> H3 is on a 50% promo and kie calls its pricing &quot;beta&quot;. Show the supervisor the post-promo number, or the budget breaks in a month.</p></details><details style='border-left:4px solid #2c64a8'><summary>First Principles</summary><p>You&#x27;re optimizing the wrong number. The business doesn&#x27;t need cheap videos. It needs cheap answers: which concept and hook sells this ornament. Video generation is one input to that, and probably a small one.</p>
+<p>Do the math the report skips. Moving from $9.25 to $3.30 saves about $6 per ad, or about $71 per 12-ad round. Each round then spends hundreds of dollars on Meta to test those 12 ads. If the cheaper routes cut thumb-stop or hold rate by even 5-10%, through the &quot;timid camera&quot;, the softer H3 Lite output, kie&#x27;s re-encoded files, Mini&#x27;s 60 fps look or the landscape takes, the extra CPM waste wipes out the $71 before day two. Nobody has measured that, because &quot;usable 8/10&quot; is one operator&#x27;s eye on one sample per shot. A take you&#x27;d accept is not the same as an ad that performs. The report has no line connecting route to CTR or ATC. Without it, the $3.30 is a precise figure for a cost that doesn&#x27;t decide anything.</p>
+<p>Second hidden assumption: the costs it leaves out don&#x27;t count. The real unit cost is generation plus operator and agent hours on retries, re-prompting, format fixes (landscape, forced audio, 60 fps, 768P settings), reviewing three platforms&#x27; quirks and handling platform failures. With three resellers in a fallback chain, that work goes up, not down. One operator&#x27;s time is the scarcest resource here, and the report prices it at zero.</p>
+<p>Third: the deck now says stills are the bigger cost. So why does a 25 s ad need about 27 stills? That&#x27;s a production-method question, not a pricing one, and it is the largest cost in the claim.</p>
+<p>The right question for the supervisor is cost per validated winner, and whether switching routes changes the win rate. Test that directly. Next round, run matched pairs, the same script on the old route and on the new route, and compare hook rate on settled days. Until then, present $3.30 as the generation cost only, not the cost of an ad that works.</p></details><details style='border-left:4px solid #2f8a57'><summary>Expansionist</summary><p>The report answers &quot;how do we make each ad cheaper?&quot; It never asks &quot;what can we do now that ads are cheap?&quot; That is the biggest gap, and it is upside, not risk.</p>
+<ol>
+<li><b>Cost per learning, not cost per ad.</b> At ~$3.30 instead of $9.25, the same $111 batch buys about 33 ads instead of 12. The real win is test throughput: more hook arms per concept, more concepts per round, and faster kills. The video team already builds a control cut and derives each variant by swapping only the tested segment. A hook-only swap costs maybe 3-5 s of generation, well under $1. Pitch it to the supervisor as &quot;3x the tests for the same budget&quot;, not as &quot;we saved $6&quot;.</li>
+</ol>
+<ol>
+<li><b>Stills are now the bigger cost, and they can be reused across products.</b> The report prices about 27 stills per ad as if every ad started from zero. A locked scene bank (cast sheets, grandma&#x27;s kitchen, Christmas morning, the family sofa) can be reused across MJ4U products. Then only the product shots and the payoff shot are new. That probably halves the $1.60-2.40 stills line, and nobody has modelled it.</li>
+</ol>
+<ol>
+<li><b>Audience-matched variants become affordable.</b> Same story, different family: Nana vs Grandma, Black, Latino or Asian families, a single dad, grandparents raising kids. Personalised gifts sell on &quot;that&#x27;s MY family&quot;. Cheap generation makes this a real targeting lever instead of a luxury.</li>
+</ol>
+<ol>
+<li><b>Channels beyond Meta ads.</b> Product-page video, retargeting cuts, TikTok and Pinterest Idea Pins, email GIFs. The cost of each extra channel is now close to zero, and none of these are in the report.</li>
+</ol>
+<ol>
+<li><b>Video as a product feature.</b> A short clip showing the customer&#x27;s own names on the ornament, as a post-purchase or cart-recovery preview. At a few cents per second this could lift conversion or drive an upsell. No competitor at this price point does it.</li>
+</ol>
+<ol>
+<li><b>Timing.</b> It is Black Friday week, and ornament demand peaks in the next 3-4 weeks. Volume now is worth more than fine-tuning between resellers.</li>
+</ol></details><details style='border-left:4px solid #7a4fa8'><summary>Outsider</summary><p>As an outsider reading this cold, the $3.30 number does not hold up. Here is what a supervisor will trip on, most important first.</p>
+<ol>
+<li><b>&quot;Cost per video&quot; is the wrong unit.</b> The business does not buy videos, it buys a test round of 12 ads that hopefully finds a winner. Last batch: $111 / 12 = $9.25. New claim: $3.30 x 12 = about $40. Show it as &quot;$111 becomes about $40 per round.&quot; Then ask the question nobody has asked: is $70 saved per round meaningful next to the ad spend that round tests? If a round runs $500+ of Meta spend, the saving is a rounding error, and swapping to unknown resellers carries real risk. The report never puts generation cost beside media spend, so a supervisor cannot judge whether any of this matters.</li>
+</ol>
+<ol>
+<li><b>The 35% waste is a hope, not a measurement.</b> Today&#x27;s waste is 56%. The cheaper routes scored 7-8/10 on one sample per shot, roughly the same keep rate as today. So where does the drop from 56% to 35% come from? Nothing given explains it. At 56% waste the figure climbs toward $4.50+. Show both numbers.</li>
+</ol>
+<ol>
+<li><b>Half the cost is stills, and stills were barely examined.</b> The doc says stills are now the bigger cost ($1.60-2.40), yet &quot;27 stills per ad&quot; is taken from one batch and the image A/B has not been reviewed. Asked cold: why 27 stills for one 25 s ad?</li>
+</ol>
+<ol>
+<li><b>Labour is missing.</b> Cheaper models with &quot;timid camera,&quot; wrong aspect ratio 18% of the time, forced audio and re-encoded quality all mean more operator review and re-rolls. Operator time is the scarce resource, and it appears nowhere.</li>
+</ol>
+<ol>
+<li><b>Jargon.</b> &quot;H3,&quot; &quot;Mini,&quot; &quot;kie,&quot; &quot;768P,&quot; &quot;keep rate&quot; mean nothing to a supervisor. Give one plain line per route: price, quality, the catch.</li>
+</ol>
+<ol>
+<li><b>Promo prices are being treated as fixed.</b> A 50% promo plus &quot;beta&quot; pricing means the headline should be a range with a &quot;promo ends&quot; case, not one figure.</li>
+</ol>
+<p>Lead with the round-level number next to ad spend, show the 56% case, and label promo prices.</p></details><details style='border-left:4px solid #a8781a'><summary>Executor</summary><p>Three routes, three different output formats. That will break the edit before any quality question comes up. Mini on Unifically gives 720x1280 at 60 fps and 16-25 Mbps. H3 gives 768x1344 at 24 fps and 1-4 Mbps. All of them add an audio track you can&#x27;t turn off. Cutting a 60/30/10 mix into one 25 s ad means conforming every clip first. Nobody has built that step or costed its time. Fix for Monday: one normalize script in edit-kit that runs on every downloaded take. It sets 720x1280, 24 or 30 fps, no audio, a fixed CRF, and fails loudly if the clip is landscape. Then ffprobe gates the scene ledger. A clip that hasn&#x27;t passed it doesn&#x27;t count as usable.</p>
+<p>Ranked by what breaks production:</p>
+<ol>
+<li><b>Silent defaults.</b> kie defaults to 2K. Unifically returns 18% landscape when aspect_ratio is sent in frame mode. Audio comes back even when it&#x27;s turned off. Each of these is one forgotten field on one shot. Fix: a thin wrapper for each route that locks the parameters, plus an extension of the existing prompt guard so it blocks any raw call without them.</li>
+</ol>
+<ol>
+<li><b>The fallback chain can&#x27;t be acted on yet.</b> &quot;H3, then Mini, then Fast&quot; has no trigger. What exact defect sends a shot to the next model? Who decides, and after how many retakes? Without that, the operator burns 3 to 4 H3 takes before switching, and the 35% waste figure dies. Fix: one line per defect in CRITERIA.md (timid camera, product needs to move: go straight to Mini). Cap it at two takes per route.</li>
+</ol>
+<ol>
+<li><b>Money stuck at a reseller.</b> kie charges at submit and its refund behaviour is untested. Fix: deliberately submit one invalid job this week and watch the balance. Top up in $20 steps, never in bulk.</li>
+</ol>
+<ol>
+<li><b>The cost figure isn&#x27;t tracked.</b> The 60/30/10 split is a guess. Fix: tag every ledger row with model and route, then recompute $/finished-ad after the first real batch. Show the supervisor a range, not $3.30.</li>
+</ol>
+<ol>
+<li><b>Images.</b> Stills cost more than video now, and the NBP kie A/B is still unreviewed. Review it before you switch.</li>
+</ol></details>
+<h2>Peer review</h2><p class='muted'>Reviewers saw anonymized letters: A = Executor, B = Contrarian, C = Expansionist, D = Outsider, E = First Principles. Strongest picks: Contrarian 2, First Principles 2, Outsider 1. All five named the Expansionist as the biggest blind spot.</p><details><summary>Review 1</summary><p><b>1. Strongest: B.</b> It&#x27;s the only response that surfaces a true risk, not just a measurement gap: the realistic-face workaround sits outside BytePlus&#x27;s official policy, which means both an enforcement risk (prepaid credit stranded) and a rights-chain problem (a reseller can&#x27;t license what it doesn&#x27;t have rights to resell). It also correctly orders everything else (thin evidence, format mismatch, promo expiry, untested stills) under that lead risk rather than treating them as equals.</p>
+<p><b>2. Biggest blind spot: C.</b> It answers a different question. The council was asked what&#x27;s missing or wrong in the risk/grey-area analysis; C pivots entirely to upside (&quot;more tests per dollar,&quot; new channels, timing) and never engages the ToS, rights, evidence-quality, or format-mismatch problems the other four responses raise. It&#x27;s a useful pitch, but as a risk review it&#x27;s non-responsive.</p>
+<p><b>3. What all five missed:</b> none flagged the sequencing risk of swapping core production infrastructure onto two unvetted resellers (fallback chain still untested under real load) during Black Friday week itself — the highest-stakes, least-forgiving window to discover a reseller outage, ToS enforcement, or quality regression. No response proposed a rollback plan (keep AtlasCloud warm and validated, not just &quot;final backup&quot;) if the cheap routes fail mid-batch during peak demand.</p></details><details><summary>Review 2</summary><ol>
+<li>Strongest: D. It reframes the unit of analysis correctly (cost-per-round vs Meta spend, not cost-per-video), catches the internal contradiction in the waste claim (56% today vs 35% assumed, with nothing explaining the drop), and translates the deck for its actual reader (a supervisor who doesn&#x27;t know what H3/kie/768P mean). Most directly usable for the stated ask.</li>
+</ol>
+<ol>
+<li>Biggest blind spot: C. It pivots to &quot;what can we do now that ads are cheap&quot; (reuse, audience variants, new channels) without first establishing that $3.30 is real. It never questions the 35% waste figure, the untested reseller risk, or the rights/ToS issue B raises — it builds a growth pitch on a number the other four responses show is shaky.</li>
+</ol>
+<ol>
+<li>All five missed: none connect the decision to the original report&#x27;s own risk table items on AI-content labeling and data/privacy. Sending real family face references to unvetted overseas resellers (kie, Unifically) for commercial ads raises both a Meta AI-disclosure exposure and a privacy question (whose faces, stored where, under whose terms) that nobody flagged, even though B gets close via rights/ToS. Also missing: a kill-rule for the migration itself — no one proposes when to abandon the cheap-stack experiment if quality or reliability fails.</li>
+</ol></details><details><summary>Review 3</summary><ol>
+<li>Strongest: E. It is the only one that changes the decision unit to cost per validated winner and gives a test that settles it: matched pairs, same script on old vs new route, hook rate on settled days. It also folds in operator labour and the stills question. B comes a close second. Its point 1 is unique and serious: resellers accept realistic face references that the official BytePlus route blocks, so one enforcement sweep can kill the workflow and break the licence chain.</li>
+</ol>
+<ol>
+<li>Biggest blind spot: C. It treats $3.30 as proven and builds &quot;3x the tests&quot; on it, but the 35% waste, the 60/30/10 mix and the promo prices are all unverified. It ignores quality, policy, rights and reseller risk entirely. Points 4 and 5 (new channels, personalised preview video) are off-question.</li>
+</ol>
+<ol>
+<li>What all five missed is test confounding. If arms or hook swaps are generated on different routes (H3 vs Mini vs Fast), the A/B result measures the model, not the hook. Routes also differ in provenance metadata and watermarks (C2PA and similar), so Meta&#x27;s &quot;AI info&quot; label may show on some arms and not others. That skews results, and the per-route normalize step A proposes may strip or keep that metadata unevenly. Fix: one route per test round, and labels checked per arm.</li>
+</ol></details><details><summary>Review 4</summary><ol>
+<li>Strongest: E. It makes the point that changes the decision. Saving about $71 per round counts for nothing if weaker footage lifts CPA by a few percent, and no test measured ad performance. It also prices operator time and asks the &quot;why 27 stills&quot; question. Unlike B and D, it gives a concrete fix: matched pairs, same script, old route vs new route, compared on settled days. B comes a close second and is the only one to flag the face-reference policy workaround and the broken rights chain.</li>
+</ol>
+<ol>
+<li>Biggest blind spot: C. It is all upside and takes the $3.30 as a given. Thin evidence, promo pricing, the 56% waste rate today, reseller and rights risk: C ignores all of it. &quot;3x the tests&quot; fails if the cheap footage underperforms or the platform disappears with prepaid credit.</li>
+</ol>
+<ol>
+<li>What all five missed:</li>
+</ol>
+<ul>
+<li><b>Test integrity.</b> The fallback chain means arms of one test can come from different models. Then the model, not the hook, may explain the result. Lock one route per test cell.</li>
+<li><b>Generalisation.</b> Every result comes from 10 shots of one product. Other products, like flat prints or mugs with text, may need Fast far more than 10% of the time.</li>
+<li><b>Meta re-encodes every upload.</b> The kie quality loss may vanish after Meta&#x27;s compression, or get worse. Nobody compared clips after upload.</li>
+<li><b>Peak-season throughput.</b> Nobody checked queue times or rate limits on the resellers during Black Friday week.</li>
+</ul></details><details><summary>Review 5</summary><p><b>1. Strongest response: B</b></p>
+<p>B surfaces the most material risks the report missed: the policy workaround (BytePlus blocks faces, resellers don&#x27;t—policy sweep could kill the workflow), broken commercial licensing chain, zero ad performance testing, and ticking promo expiry. These aren&#x27;t presentation fixes; they&#x27;re downside risks that change the decision. E and D identify ad performance gaps, but B connects it to licensing and policy, making the case that optimizing generation cost misses the real question entirely.</p>
+<p><b>2. Biggest blind spot: C</b></p>
+<p>C assumes $3.30 is real and achievable, then pivots entirely to upside: test throughput, scene reuse, audience variants, channels. It ignores downside validation—no mention of operator time, platform dependency, ad performance testing, or promo expiry. It&#x27;s bullish on a strategy that B and E raise serious doubts about. That imbalance is dangerous.</p>
+<p><b>3. What all five missed:</b></p>
+<ul>
+<li><b>Vendor lock-in depth:</b> A touches it (kie money stuck), but none explore systemic risk if kie/Unifically changes pricing, policy, or shuts down. AtlasCloud is backup but not viable as primary.</li>
+<li><b>Meta AI label impact:</b> Cheaper routes will look more obviously AI-made. Meta&#x27;s mandatory AI label is coming. If that triggers label-bias from audiences or Meta&#x27;s algorithm, it could wipe out the $71 savings. Nobody costed it.</li>
+</ul></details>
+<footer>LLM Council run 2026-11-27 on research/reference/video-gen-cost-alternatives-2026-11.md and the deck at ai-video-pricing.namvu47.workers.dev (slide 2). Full transcript: council-transcript-2026-11-27.md.</footer>
+</main></body></html>
