@@ -15,11 +15,28 @@ hook does, because it blocks the call before it runs.
 ## How it works
 
 `PreToolUse` fires before a generation tool executes. Claude Code pipes the tool name and arguments to
-`~/.claude/hooks/generation-prompt-guard.py` on stdin. The script validates the prompt and returns a
+`research/scripts/generation-prompt-guard.py` on stdin (`~/.claude/hooks/` holds an unregistered mirror copy). The script validates the prompt and returns a
 decision. On `deny` **the call never executes** and the reason is returned naming the rule and the fix.
 
 Registered in `.claude/settings.json`, matching TopView / Seedance / Kling / Veo / Wan / Hailuo / Sora /
-AtlasCloud generation tools. Source mirrored at `research/scripts/generation-prompt-guard.py`.
+AtlasCloud generation tools, the four Unifically generation tools, and **every Bash call** (to catch the
+kie CLI; non-kie commands exit at once).
+
+### kie CLI and Unifically (added 2026-11-27)
+
+These were the owner's first and second platforms but went out unchecked: the matcher only knew MCP tool
+names, and the kie route moved to the official CLI run through Bash.
+
+- **Unifically:** `generate_video`, `generate_image`, `edit_video`, `extend_video` (chat, audio, music
+  are not guarded). `generate_image` with no `model` is treated as Nano Banana Pro (its default).
+  `edit_video` / `extend_video` / `motion-control` skip the shot rules (they change an existing clip);
+  `CONSTRAINT` still applies.
+- **kie CLI:** `node kie-cli.mjs run <model> --input '<json>'`, `--input "$(cat file.json)"`,
+  `--prompt "..."`, or `curl .../api/v1/jobs/createTask -d '<json>' | -d @file.json`. Image vs video is read
+  from the model id (`minimax-h3/image-to-video`, `bytedance/seedance-2-mini`, `nano-banana-pro`); music,
+  speech and chat models pass through.
+- **`UNREADABLE` (blocks):** a kie generation call whose prompt is built from a variable, heredoc or loop.
+  Fix: one call per prompt with a readable `--input`. Override `ACK-UNREADABLE`.
 
 ## What it blocks
 
@@ -38,6 +55,9 @@ Warnings (non-blocking): `RES` (4K on a likely first pass — draft first), `RED
 ## Override
 
 Add `ACK-<RULE>` to `commandId` — e.g. `beat3-ACK-OPENMOVE` for a mid-film beat not measured by `hook3`.
+For the kie CLI, put it anywhere in the Bash command (e.g. a trailing `# ACK-OPENMOVE mid-film beat`).
+Unifically has no free-text field, so write the token to `.claude/guard-ack` (gitignored); it is deleted
+after the next generation call that goes through.
 An exception must be a conscious act and explained to the user, not a silent bypass.
 
 ## Verified

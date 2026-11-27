@@ -14,9 +14,9 @@ _SESSION-LOGS/
 
 _Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
 
-1. **Video/image cost (2026-11-27):** 5 routes tested on the same 10 shots. **OWNER DECISION:** models **H3 → Seedance 2.0 Mini → Seedance Fast**; platforms **kie.ai → Unifically → AtlasCloud (final backup)**; images kie.ai Nano Banana Pro $0.09. About $7.70 vs $18.50 per concept. **FIRST: fix prompt-guard coverage for kie CLI + Unifically** (currently unguarded).
+1. **Video/image cost (2026-11-27):** 5 routes tested on the same 10 shots. **OWNER DECISION:** models **H3 → Seedance 2.0 Mini → Seedance Fast**; platforms **kie.ai → Unifically → AtlasCloud (final backup)**; images kie.ai Nano Banana Pro $0.09. About $7.70 vs $18.50 per concept. ✅ Prompt-guard now covers kie CLI + Unifically (2026-11-27b). NEXT: image A/B on kie NBP (~$0.40).
 2. **MJ4U-133 ornament C0:** final QA done + $0 fixes rebuilt (K01/K02/K04). NEXT: QA re-check K01/K02/K04 → 4:5 Feed → ElevenLabs music licence (upload blocker) → Gate D → upload ≈ Nov 30.
-Full detail: `sessions/2026-11-27-video-cost-platform-tests.md` (RESUME HERE); earlier `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md`.
+Full detail: `sessions/2026-11-27-video-cost-platform-tests.md` (RESUME HERE), guard fix `sessions/2026-11-27b-prompt-guard-kie-unifically.md`; earlier `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md`.
 
 ## Current state by area
 
@@ -26,7 +26,7 @@ Full detail: `sessions/2026-11-27-video-cost-platform-tests.md` (RESUME HERE); e
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
 | Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |
-| Prompt method | Seedance 2.0 two-shot recipe settled; prompt-guard hook enforces it |
+| Prompt method | Seedance 2.0 two-shot recipe settled; prompt-guard enforces it on all routes incl. kie CLI + Unifically |
 | Testing plan page | Live, approval pending; blanket row fix not redeployed |
 | Ad-testing method | Deep plan (C0→H1+C1→C2+H2→B) built into the system 2026-11-23; first run = MJ4U-133 C0 (12 rough cuts built, captions on cuts) |
 | Shopify catalog | All 43 products tagged MJ4U-NNN (2026-11-23); apps mj4u-catalog + mj4u-orders |
@@ -67,6 +67,7 @@ Full detail: `sessions/2026-11-27-video-cost-platform-tests.md` (RESUME HERE); e
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-11-27 | [prompt-guard-kie-unifically](sessions/2026-11-27b-prompt-guard-kie-unifically.md) | prompt-guard |
 | 2026-11-27 | [video-cost-platform-tests](sessions/2026-11-27-video-cost-platform-tests.md) | platforms, ad-testing-framework |
 | 2026-11-26 | [mj4u-133-c0-rough-cuts-power-loss](sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md) | ad-testing-framework |
 | 2026-11-25 | [mj4u-133-c0-gates-a-b](sessions/2026-11-25-mj4u-133-c0-gates-a-b.md) | ad-testing-framework, video-prompting, platforms |

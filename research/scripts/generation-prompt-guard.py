@@ -11,9 +11,16 @@ Docs enforced:
   research/reference/seedance-prompt-method.md          (named shots, one move, constraints)
   research/reference/ai-film-studio.md                  (scale anchor, best-of-N, draft first)
 
-Deliberate override: put ACK-<RULE> anywhere in commandId, e.g. ACK-LENGTH.
+Routes covered: TopView, AtlasCloud and Unifically MCP tools, plus kie.ai through
+Bash (the official kie-cli.mjs `run`, or curl to /api/v1/jobs/createTask). The kie
+and Unifically routes were unguarded until 2026-11-27.
+
+Deliberate override, ACK-<RULE> (e.g. ACK-LENGTH) in any of:
+  - commandId (TopView), or anywhere in a Bash command (e.g. a trailing comment);
+  - a one-shot file .claude/guard-ack (Unifically has no free-text field). It is
+    deleted after the next generation call that goes through.
 """
-import json, sys, re
+import json, os, re, shlex, sys
 
 GEN_TOOLS = (
     "submit_topview_canvas_generation_task",
@@ -30,7 +37,84 @@ GEN_TOOLS = (
     # model id as a parameter, so the tool name alone cannot tell us which model.
     # MODEL_OF() below reads the model/param fields to recover it.
     "atlas_generate", "atlas_quick_generate",
+    # Unifically MCP (added 2026-11-27). Its chat/audio/music tools are not guarded.
+    "mcp__unifically__generate_video", "mcp__unifically__generate_image",
+    "mcp__unifically__edit_video", "mcp__unifically__extend_video",
 )
+
+# kie.ai model ids, e.g. minimax-h3/image-to-video, bytedance/seedance-2-mini,
+# nano-banana-pro. Music, speech and chat models are not guarded.
+KIE_VIDEO = r"video|seedance|kling|veo|hailuo|sora|wan|runway|v2v|i2v|t2v|r2v"
+KIE_IMAGE = r"image|banana|seedream|imagen|flux|ideogram|recraft|qwen|4o"
+
+def kie_kind(model):
+    m = (model or "").lower()
+    if "video" in m:
+        return "video"
+    if re.search(KIE_IMAGE, m):
+        return "image"
+    if re.search(KIE_VIDEO, m):
+        return "video"
+    return None
+
+def _read_json_arg(val, cwd):
+    """An --input / -d value: inline JSON, @file, or "$(cat file)". None if unreadable."""
+    val = val.strip()
+    m = re.fullmatch(r"\$\(\s*cat\s+['\"]?([^'\"$`()]+?)['\"]?\s*\)", val)
+    path = m.group(1) if m else (val[1:] if val.startswith("@") else None)
+    try:
+        if path:
+            with open(os.path.join(cwd, os.path.expanduser(path))) as f:
+                return json.load(f)
+        if "$" in val or "`" in val:
+            return None
+        return json.loads(val)
+    except Exception:
+        return None
+
+def kie_from_bash(cmd, cwd):
+    """Find a kie generation call in a Bash command.
+    Returns None (not a kie generation call), "UNREADABLE", or (model, input dict)."""
+    is_run = re.search(r"kie-cli\.mjs\S*\s+run\b", cmd)
+    is_curl = "jobs/createTask" in cmd and re.search(r"\bcurl\b", cmd)
+    if not (is_run or is_curl):
+        return None
+    try:
+        toks = shlex.split(cmd, posix=True)
+    except ValueError:
+        return "UNREADABLE"
+    if is_run:
+        for i, t in enumerate(toks):
+            if t.endswith("kie-cli.mjs") and i + 2 < len(toks) and toks[i + 1] == "run":
+                model = toks[i + 2]
+                if not kie_kind(model):
+                    return None
+                flags = {}
+                rest = toks[i + 3:]
+                for j, a in enumerate(rest):
+                    if a.startswith("--"):
+                        k, _, v = a[2:].partition("=")
+                        if not v and j + 1 < len(rest):
+                            v = rest[j + 1]
+                        flags.setdefault(k, v)
+                if "input" in flags:
+                    inp = _read_json_arg(flags["input"], cwd)
+                    return (model, inp) if isinstance(inp, dict) else "UNREADABLE"
+                if "prompt" in flags and "$" not in flags["prompt"]:
+                    return (model, {"prompt": flags["prompt"]})
+                return "UNREADABLE"
+        return None  # kie-cli list/price/doc/status/balance
+    # curl ... /api/v1/jobs/createTask -d '{"model": ..., "input": {...}}'
+    for i, t in enumerate(toks):
+        if t in ("-d", "--data", "--data-raw", "--data-binary") and i + 1 < len(toks):
+            body = _read_json_arg(toks[i + 1], cwd)
+            if not isinstance(body, dict):
+                return "UNREADABLE"
+            model = body.get("model", "")
+            if not kie_kind(model):
+                return None
+            return (model, body.get("input") or {})
+    return None
 
 # The three image models we have documented methods for.
 GPT, NANO, SEED = "gpt-image", "nano-banana", "seedream"
@@ -42,6 +126,9 @@ def model_of(tool, ti):
     blob = " ".join(str(x) for x in (
         tool, ti.get("model", ""), ti.get("modelId", ""),
         (ti.get("parameters") or {}).get("model", ""))).lower()
+    # Unifically generate_image defaults to Nano Banana Pro when no model is given.
+    if tool.endswith("unifically__generate_image") and not ti.get("model"):
+        return NANO
     if "nano_banana" in blob or "nano-banana" in blob:
         return NANO
     if "gpt-image" in blob or "gpt_image" in blob or "4o_image" in blob:
@@ -56,6 +143,13 @@ CAMERA = r"\b(push[- ]?in|pull[- ]?back|dolly|track(?:ing)?|pan(?:ning)?|tilt(?:
 def fail(rule, msg, fix):
     return f"[{rule}] {msg}\n    FIX: {fix}"
 
+def deny(reason):
+    print(json.dumps({"hookSpecificOutput": {
+        "hookEventName": "PreToolUse",
+        "permissionDecision": "deny",
+        "permissionDecisionReason": reason}}))
+    sys.exit(0)
+
 def main():
     try:
         data = json.load(sys.stdin)
@@ -63,27 +157,63 @@ def main():
         sys.exit(0)
 
     tool = data.get("tool_name", "") or ""
-    if not any(t in tool for t in GEN_TOOLS):
+    ti = data.get("tool_input", {}) or {}
+    proj = os.environ.get("CLAUDE_PROJECT_DIR") or data.get("cwd") or os.getcwd()
+    ack_file = os.path.join(proj, ".claude", "guard-ack")
+    kind = None  # "video"/"image" when the route tells us directly
+
+    if tool == "Bash":
+        cmd = ti.get("command") or ""
+        found = kie_from_bash(cmd, data.get("cwd") or proj)
+        if found is None:
+            sys.exit(0)
+        ack_text = cmd
+        if found == "UNREADABLE":
+            if "ACK-UNREADABLE" in cmd.upper():
+                sys.exit(0)
+            deny("BLOCKED: a kie.ai generation call whose prompt the guard cannot read.\n"
+                 "[UNREADABLE] the prompt is built from a shell variable, a heredoc or a loop, so it "
+                 "would go out unchecked.\n"
+                 "    FIX: one call per prompt, with --input as inline JSON, --input \"$(cat file.json)\" "
+                 "or curl -d @file.json. A deliberate exception: ACK-UNREADABLE in the command, "
+                 "and say why to the user.")
+        model, inp = found
+        kind = kie_kind(model)
+        # Flatten to the MCP-style shape the rules below read.
+        ti = dict(inp, model=model)
+        tool = "kie-cli:" + model
+    elif any(t in tool for t in GEN_TOOLS):
+        ack_text = ti.get("commandId") or ""
+    else:
         sys.exit(0)
 
-    ti = data.get("tool_input", {}) or {}
+    try:
+        with open(ack_file) as f:
+            ack_text += " " + f.read()
+        ack_from_file = True
+    except OSError:
+        ack_from_file = False
+
     # AtlasCloud nests the prompt inside "params" (found 2026-11-26: every Atlas call bypassed the guard).
     prompt = (ti.get("prompt") or (ti.get("params") or {}).get("prompt") or "").strip()
     if not prompt:
         sys.exit(0)
 
-    cmd_id   = (ti.get("commandId") or "")
     task     = (ti.get("taskType") or "")
     media    = (ti.get("mediaType") or "")
     params   = ti.get("parameters") or {}
     res      = str(params.get("resolution", ti.get("resolution", "")))
-    is_video = media == "video" or "video" in task or "video" in tool
+    umodel   = str(ti.get("model") or "").lower()
+    is_video = kind == "video" or (kind is None and (media == "video" or "video" in task or "video" in tool))
     # motion_control takes its motion from a reference VIDEO, not from prose shot
     # structure. Shot/camera rules do not apply; identity constraints still do.
-    is_motion_control = "motion_control" in task
+    # Unifically edit/extend calls change or continue an EXISTING clip, so the
+    # same exemption applies to them.
+    is_motion_control = ("motion_control" in task or "motion-control" in umodel
+                         or tool.endswith(("__edit_video", "__extend_video")))
 
     def acked(rule):
-        return f"ACK-{rule}" in cmd_id.upper()
+        return f"ACK-{rule}" in ack_text.upper()
 
     problems, warnings = [], []
     words = len(prompt.split())
@@ -144,6 +274,7 @@ def main():
                 "add where it is and what it touches."))
         mdl = model_of(tool, ti)
         has_ref = bool(ti.get("image_input") or ti.get("image_urls") or ti.get("inputs")
+                       or ti.get("image_url") or ti.get("input_urls") or ti.get("reference_image_urls")
                        or re.search(r"@?\bImage\s*\d|reference image", prompt, re.I))
         is_edit = "edit" in (task or "").lower() or "edit" in tool.lower() or has_ref
 
@@ -217,6 +348,12 @@ def main():
             f"generating at {res} on what may be a first pass.",
             "doc: 'Draft 720p/2K to find the shot cheap, re-run the keeper at full res.'"))
 
+    if not problems and ack_from_file:
+        try:
+            os.remove(ack_file)  # one-shot: spent on the call it let through
+        except OSError:
+            pass
+
     if not problems and not warnings:
         sys.exit(0)
 
@@ -229,14 +366,12 @@ def main():
         lines += warnings
     lines.append(f"\nDocs: {DOCS}")
     lines.append("READ the relevant doc, rewrite the prompt, resubmit.")
-    lines.append("Deliberate exception: add ACK-<RULE> to commandId and say why in your message to the user.")
+    lines.append("Deliberate exception: add ACK-<RULE> to commandId (TopView) or the Bash command, "
+                 "or write it to .claude/guard-ack (Unifically, one-shot), and say why in your message to the user.")
     reason = "\n".join(lines)
 
     if problems:
-        print(json.dumps({"hookSpecificOutput": {
-            "hookEventName": "PreToolUse",
-            "permissionDecision": "deny",
-            "permissionDecisionReason": reason}}))
+        deny(reason)
     else:
         print(json.dumps({"hookSpecificOutput": {
             "hookEventName": "PreToolUse",

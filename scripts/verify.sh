@@ -45,6 +45,15 @@ bad='{"tool_name":"mcp__kie-ai__seedance_2_video","tool_input":{"prompt":"a woma
 echo "$bad" | python3 "$guard" | grep -q '"permissionDecision": "deny"' || fail "guard did not block a prompt with no named shots and no constraint"
 other='{"tool_name":"Read","tool_input":{"file_path":"x"}}'
 [[ -z "$(echo "$other" | python3 "$guard")" ]] || fail "guard reacted to a non-generation tool"
-echo "ok: blocks the bad prompt, ignores other tools"
+# Routes added 2026-11-27 (were unguarded): Unifically MCP and the kie CLI via Bash.
+unif='{"tool_name":"mcp__unifically__generate_video","tool_input":{"prompt":"a woman holds the gift and smiles and turns and the camera zooms"}}'
+echo "$unif" | python3 "$guard" | grep -q '"permissionDecision": "deny"' || fail "guard did not block a bad Unifically video prompt"
+kie='{"tool_name":"Bash","tool_input":{"command":"node kie-cli.mjs run minimax-h3/image-to-video --input '"'"'{\"prompt\":\"a woman holds the gift and smiles and turns\"}'"'"'"}}'
+echo "$kie" | python3 "$guard" | grep -q '"permissionDecision": "deny"' || fail "guard did not block a bad kie CLI video prompt"
+kievar='{"tool_name":"Bash","tool_input":{"command":"node kie-cli.mjs run bytedance/seedance-2-mini --input \"$J\""}}'
+echo "$kievar" | python3 "$guard" | grep -q 'UNREADABLE' || fail "guard let an unreadable kie CLI prompt through"
+plain='{"tool_name":"Bash","tool_input":{"command":"git status && node kie-cli.mjs list --q h3"}}'
+[[ -z "$(echo "$plain" | python3 "$guard")" ]] || fail "guard reacted to a non-generation Bash command"
+echo "ok: blocks bad prompts on TopView/Atlas/kie MCP, Unifically and the kie CLI; ignores other tools"
 
 printf '\nVERIFY PASSED\n'
