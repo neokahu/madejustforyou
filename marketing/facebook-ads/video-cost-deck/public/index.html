@@ -1,0 +1,374 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>AI Video Cost Options</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap">
+<style>:root {
+  --ink: #172033;
+  --body: #4A5263;
+  --light: #F5F2EC;
+  --light2: #EAE4D8;
+  --card: #FBF9F5;
+  --accent: #A85A12;
+  --accent-on-dark: #F0A04B;
+  --good: #2C64A8;
+  --dark-body: #C9D1DE;
+}
+section {
+  padding: 128px;
+  box-sizing: border-box;
+  background: var(--light);
+  color: var(--ink);
+  font-family: 'Inter', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+section.alt { background: var(--light2); }
+section.dark { background: var(--ink); color: var(--light); }
+h1, h2, h3 { font-family: 'Space Grotesk', Arial, sans-serif; margin: 0; }
+h1 { font-size: 120px; font-weight: 700; line-height: 1.0; }
+h2 { font-size: 72px; font-weight: 600; line-height: 1.05; }
+h3 { font-size: 36px; font-weight: 600; line-height: 1.15; }
+p { margin: 0; font-size: 28px; line-height: 1.35; color: var(--body); }
+.dark p { color: var(--dark-body); }
+.eyebrow { font-size: 26px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); }
+.dark .eyebrow { color: var(--accent-on-dark); }
+.lede { font-size: 36px; line-height: 1.3; }
+.head { display: flex; flex-direction: column; gap: 16px; }
+.source { font-size: 24px; color: var(--body); margin-top: auto; }
+.dark .source { color: var(--dark-body); }
+
+/* big numbers */
+.stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; }
+.stat { background: var(--card); border-radius: 20px; padding: 40px; display: flex; flex-direction: column; gap: 12px; }
+.stat .num { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 96px; font-weight: 700; line-height: 1; color: var(--ink); }
+.stat .label { font-size: 28px; color: var(--body); }
+
+/* cards */
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.card { background: var(--card); border-radius: 20px; padding: 28px 36px; display: flex; flex-direction: column; gap: 10px; }
+.card .price { font-size: 26px; font-weight: 600; color: var(--accent); }
+.card .pro { font-size: 25px; line-height: 1.3; color: var(--ink); }
+.card .con { font-size: 25px; line-height: 1.3; color: var(--body); }
+.card .pro b { color: var(--good); }
+.card .con b { color: var(--accent); }
+
+/* tables */
+table.data { font-size: 28px; color: var(--ink); width: 100%; border-collapse: collapse; }
+table.data th { font-weight: 600; text-align: left; padding: 14px 20px; background: var(--light2); color: var(--ink); }
+table.data td { text-align: left; padding: 13px 20px; border-bottom: 1px solid #D8D1C2; }
+table.data tr:first-child td { border-top: 0; }
+
+/* two-column explainer */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.panel { background: var(--card); border-radius: 20px; padding: 40px; display: flex; flex-direction: column; gap: 16px; }
+.dark .panel { background: #22304A; }
+.panel h3 { font-size: 40px; }
+.tag { font-size: 26px; font-weight: 600; }
+.tag.good { color: var(--good); }
+.tag.bad { color: var(--accent); }
+.dark .tag.good { color: #8DB8EE; }
+.dark .tag.bad { color: var(--accent-on-dark); }
+
+/* bar chart */
+.bars { display: flex; flex-direction: column; gap: 22px; }
+.bar-row { display: flex; align-items: center; gap: 24px; }
+.bar-label { width: 520px; font-size: 26px; color: var(--ink); }
+.bar { height: 52px; border-radius: 8px; background: #9AA6B8; }
+.bar.now { background: var(--ink); }
+.bar.safe { background: var(--good); }
+.bar.risky { background: #E0A15A; }
+.bar-val { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 32px; font-weight: 600; color: var(--ink); }
+
+/* numbered steps */
+.steps { display: flex; flex-direction: column; gap: 28px; }
+.step { display: flex; gap: 28px; align-items: flex-start; }
+.step .n { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 56px; font-weight: 700; color: var(--accent-on-dark); width: 72px; line-height: 1; }
+.step .t { display: flex; flex-direction: column; gap: 6px; }
+.step h3 { color: var(--light); font-size: 38px; }
+
+/* arrivals */
+.rise { animation: rise 600ms cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 120ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+.grow { animation: grow 700ms cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 120ms); }
+@keyframes grow { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: translateX(0); } }
+
+html,body{margin:0;height:100%;background:#0d141b;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center}
+#stage>section{position:absolute;inset:0;width:1920px;height:1080px;display:none}
+#stage>section.cur{display:flex}
+#nav{position:fixed;bottom:14px;right:18px;font:14px Inter,sans-serif;color:#c9c4b8;display:flex;gap:10px;align-items:center}
+#nav button{background:#22303d;color:#f3f1ec;border:0;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}
+</style></head><body><div id="stage">
+<section id="cover" class="dark" style="justify-content:flex-end">
+<p class="eyebrow rise" style="--i:0">MadeJustForYou · Research, 27 Nov 2026</p>
+<h1 class="rise" style="--i:1; font-size:120px; max-width:1500px">Cutting our AI video cost</h1>
+<p class="lede rise" style="--i:2; max-width:1400px">Which video models and which platforms could make our ads cheaper, what each one is good and bad at, and what to do next.</p>
+
+</section>
+<section id="baseline">
+<div class="head">
+<p class="eyebrow">Where we are today</p>
+<h2>Video is two-thirds of our ad production cost</h2>
+</div>
+<div class="stats">
+<div class="stat rise" style="--i:0"><p class="num">$0.156</p><p class="label">per second of video: Seedance 2.0 Fast on AtlasCloud, 720p</p></div>
+<div class="stat rise" style="--i:1"><p class="num">$111</p><p class="label">for the last batch of 12 ads, of which $76.69 was video (103 clips)</p></div>
+<div class="stat rise" style="--i:2"><p class="num">56%</p><p class="label">of video spend went on takes we rejected: hands, product size, duplicated people, text drift</p></div>
+</div>
+<p class="lede">Two levers: <b>pay less per second</b> (model and platform) and <b>throw away fewer takes</b> (method).</p>
+<p class="source">Source: our media cost ledger, MJ4U-133 batch, Nov 2026. About 45 of 103 clips were used.</p>
+
+</section>
+<section id="faces" class="dark">
+<div class="head">
+<p class="eyebrow">The rule that limits our options</p>
+<h2>ByteDance blocks realistic faces as reference images</h2>
+</div>
+<p class="lede" style="max-width:1560px">Our ads keep each character the same across shots by sending their face sheet as a reference. Seedance’s standard route refuses any image that looks like a real person, and it cannot tell AI faces from real ones.</p>
+<div class="split">
+<div class="panel rise" style="--i:0">
+<p class="tag bad">Standard route: cheaper</p>
+<h3>Faces blocked</h3>
+<p>BytePlus official, OpenRouter and most cheap resellers. Fine for product, hands and scenery shots. Our character shots fail.</p>
+</div>
+<div class="panel rise" style="--i:1">
+<p class="tag good">Portrait route: about 1.3× the price</p>
+<h3>Faces allowed</h3>
+<p>AtlasCloud (what we use, proven), PiAPI “less-restriction” (after a review step), APIMODELS real-person line, MuAPI.</p>
+</div>
+</div>
+<p class="source">Sources: BytePlus portrait-asset guide (28 Sep 2026); APIMODELS and CellCog disagree on whether AI-generated faces pass, so only a test settles it.</p>
+
+</section>
+<section id="models">
+<div class="head">
+<p class="eyebrow">Models</p>
+<h2>Seedance still leads; MiniMax H3 is the close second</h2>
+</div>
+<table class="data">
+<tr><th style="width:9%">Rank</th><th style="width:27%">Model</th><th style="width:12%">Score</th><th style="width:18%">Price, 720p</th><th style="width:34%">Fit for our ads</th></tr>
+<tr><td>3</td><td><b>Seedance 2.0</b> (Fast, Mini)</td><td>1141</td><td>$0.04–0.16/s</td><td>Our current model; proven</td></tr>
+<tr><td>4</td><td><b>MiniMax H3</b></td><td>1134</td><td>$0.04–0.08/s</td><td>Best alternative; test it</td></tr>
+<tr><td>~11</td><td>Wan 3.0</td><td>1109</td><td>~$0.08/s</td><td>Weaker on people</td></tr>
+<tr><td>14</td><td>Gemini Omni 1.2 Flash</td><td>1085</td><td>~$0.07/s</td><td>Max 2 characters</td></tr>
+<tr><td>~20</td><td>Vidu Q3 / Q4</td><td>1032</td><td>$0.025–0.10/s</td><td>Cheapest; quality unproven</td></tr>
+<tr><td>22–24</td><td>Kling 3.0</td><td>~1000</td><td>$0.084/s</td><td>Clearly weaker</td></tr>
+<tr><td>28–29</td><td>Veo 3.1 Fast</td><td>935</td><td>$0.10/s</td><td>Being shut down</td></tr>
+</table>
+<p class="source">Score: Artificial Analysis image-to-video blind-vote leaderboard (Elo), Nov 2026. Sora 2’s API was shut down on 24 Sep 2026. Kling 4.0 is not ranked yet.</p>
+
+</section>
+<section id="models-a" class="alt" style="gap:32px">
+<div class="head">
+<p class="eyebrow">Models · pros and cons (1 of 2)</p>
+<h2>The four worth considering</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0">
+<h3>Seedance 2.0 Fast</h3>
+<p class="price">$0.156/s on AtlasCloud · our default today</p>
+<p class="pro"><b>Pros:</b> proven on our shots; up to 9 references; our prompt method is tuned for it.</p>
+<p class="con"><b>Cons:</b> the most expensive option we use; hands and product size still need retakes.</p>
+</div>
+<div class="card rise" style="--i:1">
+<h3>Seedance 2.0 Mini</h3>
+<p class="price">~$0.097/s on AtlasCloud · 38% cheaper</p>
+<p class="pro"><b>Pros:</b> same features and references; a one-line switch, same platform.</p>
+<p class="con"><b>Cons:</b> new (June 2026); if it needs 1.6× more retakes, the saving is gone.</p>
+</div>
+<div class="card rise" style="--i:2">
+<h3>MiniMax H3 (Hailuo 03)</h3>
+<p class="price">$0.08/s official · $0.04/s on kie.ai</p>
+<p class="pro"><b>Pros:</b> ranks just behind Seedance; up to 9 references; free on failed moderation.</p>
+<p class="con"><b>Cons:</b> untested by us; hand and identity drift reported; face policy unknown.</p>
+</div>
+<div class="card rise" style="--i:3">
+<h3>Gemini Omni 1.2 Flash</h3>
+<p class="price">~$0.07/s (Google)</p>
+<p class="pro"><b>Pros:</b> writes legible text, which could help ornament names.</p>
+<p class="con"><b>Cons:</b> max 2 characters; reshapes references; charges for refusals.</p>
+</div>
+</div>
+
+</section>
+<section id="models-b" class="alt" style="gap:32px">
+<div class="head">
+<p class="eyebrow">Models · pros and cons (2 of 2)</p>
+<h2>Cheaper or weaker, or gone</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0">
+<h3>Vidu Q3</h3>
+<p class="price">$0.05–0.06/s · half price off-peak</p>
+<p class="pro"><b>Pros:</b> cheapest multi-reference model (up to 7); off-peak fits overnight batches.</p>
+<p class="con"><b>Cons:</b> ranks ~20th; quality on people unproven; story shots only.</p>
+</div>
+<div class="card rise" style="--i:1">
+<h3>Wan 3.0</h3>
+<p class="price">~$0.083/s (US regions)</p>
+<p class="pro"><b>Pros:</b> #1 for text-to-video; clips up to 30 s; references supported.</p>
+<p class="con"><b>Cons:</b> ranks ~11th from a first frame; weaker on people and hands.</p>
+</div>
+<div class="card rise" style="--i:2">
+<h3>Kling 3.0 / 4.0</h3>
+<p class="price">3.0: $0.084/s · 4.0: $0.157/s</p>
+<p class="pro"><b>Pros:</b> strong motion control; up to 10 references on 4.0.</p>
+<p class="con"><b>Cons:</b> 3.0 ranks far below Seedance; 4.0 costs what we pay now. No saving.</p>
+</div>
+<div class="card rise" style="--i:3">
+<h3>Veo 3.1 · Sora 2</h3>
+<p class="price">Veo $0.10/s · Sora: no API</p>
+<p class="pro"><b>Pros:</b> none for us right now.</p>
+<p class="con"><b>Cons:</b> Sora’s API shut down 24 Sep; Veo is leaving the Gemini API and Flow. Drop both.</p>
+</div>
+</div>
+
+</section>
+<section id="platforms">
+<div class="head">
+<p class="eyebrow">Platforms</p>
+<h2>Same Seedance, prices differ 4×</h2>
+</div>
+<table class="data">
+<tr><th style="width:26%">Platform</th><th style="width:13%">Fast</th><th style="width:13%">Mini</th><th style="width:22%">Our AI faces</th><th style="width:26%">Trust</th></tr>
+<tr><td><b>AtlasCloud</b> (now)</td><td>$0.156</td><td>$0.097</td><td>Yes, proven</td><td>Low risk</td></tr>
+<tr><td>Unifically</td><td>$0.092</td><td>$0.038</td><td>Unknown, test</td><td>Moderate</td></tr>
+<tr><td>PiAPI (less-restriction)</td><td>$0.106</td><td>$0.092</td><td>Yes, after review</td><td>Moderate</td></tr>
+<tr><td>kie.ai</td><td>$0.124</td><td>not published</td><td>Unknown</td><td>Risky: 2.1★</td></tr>
+<tr><td>BytePlus (official)</td><td>$0.121</td><td>$0.076</td><td>Blocked</td><td>Official</td></tr>
+<tr><td>APIMart</td><td>$0.086</td><td>$0.039</td><td>Unknown</td><td>High risk</td></tr>
+<tr><td>APIMaster</td><td>from $0.042</td><td>from $0.023</td><td>Unclear</td><td>Avoid</td></tr>
+<tr><td>fal · WaveSpeed · Runway</td><td>$0.18–0.24</td><td>$0.12–0.15</td><td>Mixed</td><td>Pricier</td></tr>
+</table>
+<p class="source">Price per second at 720p, from each platform’s page, 27 Nov 2026. Several are aggregators that publish their own “cheapest” comparisons; confirm on the live model page.</p>
+
+</section>
+<section id="platforms-a" class="alt" style="gap:32px">
+<div class="head">
+<p class="eyebrow">Platforms · pros and cons (1 of 2)</p>
+<h2>The ones we could actually use</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0">
+<h3>AtlasCloud (current)</h3>
+<p class="price">Fast $0.156 · Mini $0.097 · New York</p>
+<p class="pro"><b>Pros:</b> accepts our AI faces; reliable for us; MCP built in; 3.7★.</p>
+<p class="con"><b>Cons:</b> 1.3× official price; its 20% discount has no end date.</p>
+</div>
+<div class="card rise" style="--i:1">
+<h3>Unifically</h3>
+<p class="price">Fast $0.092 · Mini $0.038 · US</p>
+<p class="pro"><b>Pros:</b> 41–61% cheaper; replies to complaints within a day; 3.5★.</p>
+<p class="con"><b>Cons:</b> face references unknown; small company; untested by us.</p>
+</div>
+<div class="card rise" style="--i:2">
+<h3>PiAPI</h3>
+<p class="price">Fast $0.106 · Mini $0.092 (face line)</p>
+<p class="pro"><b>Pros:</b> explicitly allows faces after review; around since 2024.</p>
+<p class="con"><b>Cons:</b> each face must be uploaded and approved; saves only 5–30%.</p>
+</div>
+<div class="card rise" style="--i:3">
+<h3>kie.ai</h3>
+<p class="price">Fast $0.124 · H3 $0.04 · Denver, US</p>
+<p class="pro"><b>Pros:</b> cheapest H3; refund policy; credits never expire; used before.</p>
+<p class="con"><b>Cons:</b> 2.1★; jobs stuck at 99%; one report of references ignored.</p>
+</div>
+</div>
+
+</section>
+<section id="platforms-b" class="alt" style="gap:32px">
+<div class="head">
+<p class="eyebrow">Platforms · pros and cons (2 of 2)</p>
+<h2>Cheapest on paper, riskiest in practice</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0">
+<h3>BytePlus (ByteDance official)</h3>
+<p class="price">Fast $0.121 · Mini $0.076</p>
+<p class="pro"><b>Pros:</b> the official source; failed jobs are free.</p>
+<p class="con"><b>Cons:</b> blocks our faces; $30 non-refundable activation; 3 jobs at a time.</p>
+</div>
+<div class="card rise" style="--i:1">
+<h3>APIMart</h3>
+<p class="price">Fast $0.086 · Mini $0.039 · Anguilla</p>
+<p class="pro"><b>Pros:</b> among the lowest listed prices; many models in one account.</p>
+<p class="con"><b>Cons:</b> 2 of 3 reviews say “scam, nothing works”; prices change at will.</p>
+</div>
+<div class="card rise" style="--i:2">
+<h3>APIMaster</h3>
+<p class="price">Mini from $0.023</p>
+<p class="pro"><b>Pros:</b> the cheapest Seedance price found anywhere.</p>
+<p class="con"><b>Cons:</b> crypto payment only; sells “90%-off” keys; no clear company. Avoid.</p>
+</div>
+<div class="card rise" style="--i:3">
+<h3>fal · WaveSpeed · Runway</h3>
+<p class="price">Fast $0.18–0.24 · Mini $0.12–0.15</p>
+<p class="pro"><b>Pros:</b> large, established companies with good tooling.</p>
+<p class="con"><b>Cons:</b> more expensive than AtlasCloud; fal users report AI-face rejections.</p>
+</div>
+</div>
+
+</section>
+<section id="savings">
+<div class="head">
+<p class="eyebrow">What it would save</p>
+<h2>Last batch’s $76.69 of video, re-priced</h2>
+</div>
+<div class="bars">
+<div class="bar-row grow" style="--i:0"><p class="bar-label">Today: Fast on AtlasCloud</p><div class="bar now" style="width:1000px"></div><p class="bar-val">$76.69</p></div>
+<div class="bar-row grow" style="--i:1"><p class="bar-label">Fewer retakes (56% → 35% waste)</p><div class="bar safe" style="width:670px"></div><p class="bar-val">$51.40</p></div>
+<div class="bar-row grow" style="--i:2"><p class="bar-label">Mini on AtlasCloud</p><div class="bar safe" style="width:621px"></div><p class="bar-val">$47.60</p></div>
+<div class="bar-row grow" style="--i:3"><p class="bar-label">Fast on Unifically, if faces pass</p><div class="bar risky" style="width:589px"></div><p class="bar-val">$45.20</p></div>
+<div class="bar-row grow" style="--i:4"><p class="bar-label">Mini on AtlasCloud + fewer retakes</p><div class="bar safe" style="width:417px"></div><p class="bar-val">$32.00</p></div>
+<div class="bar-row grow" style="--i:5"><p class="bar-label">Mini on Unifically, if faces pass</p><div class="bar risky" style="width:244px"></div><p class="bar-val">$18.70</p></div>
+</div>
+<p style="font-size:26px"><b style="color:#2C64A8">Blue: safe, same platform.</b> <b style="color:#A85A12">Orange: only if a face test passes.</b> Dark: today.</p>
+
+</section>
+<section id="methods" class="alt">
+<div class="head">
+<p class="eyebrow">Method savings</p>
+<h2>Throwing away fewer takes saves as much as a cheaper model</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0">
+<h3>Works</h3>
+<p class="pro"><b>Check the still first:</b> approve the first frame before paying for video.</p>
+<p class="pro"><b>Scale guide and one role per reference:</b> fixes oversized product and drifting faces.</p>
+<p class="pro"><b>Pilot 2–3 shots before a batch;</b> 4 s clips by default.</p>
+<p class="pro"><b>Tier shots:</b> cheap model for wide story shots, premium for product close-ups.</p>
+</div>
+<div class="card rise" style="--i:1">
+<h3>Doesn’t work</h3>
+<p class="con"><b>480p draft, then 720p:</b> the 720p render is a new take, not an upgrade.</p>
+<p class="con"><b>480p plus upscaling:</b> fine for scenery; cannot restore ornament names.</p>
+<p class="con"><b>Monthly “unlimited” plans:</b> web-only, so they can’t be automated within their terms.</p>
+<p class="con"><b>Renting GPUs:</b> costs more per clip and gives weaker people.</p>
+</div>
+</div>
+
+</section>
+<section id="plan" class="dark">
+<div class="head">
+<p class="eyebrow">Recommendation</p>
+<h2>Cut cost in three steps, risk-free first</h2>
+</div>
+<div class="steps">
+<div class="step rise" style="--i:0"><p class="n">1</p><div class="t"><h3>Switch the default to Seedance 2.0 Mini on AtlasCloud</h3><p>Compare 10–15 shots against Fast first (about $10–15). Keep Fast for product close-ups. Saves about 38%.</p></div></div>
+<div class="step rise" style="--i:1"><p class="n">2</p><div class="t"><h3>Cut retakes from 56% to about 35%</h3><p>Still-first checks, scale guides, one role per reference, a pilot before each batch. Free, saves about a third.</p></div></div>
+<div class="step rise" style="--i:2"><p class="n">3</p><div class="t"><h3>Test one cheaper route, small</h3><p>Unifically face test ($5–10 top-up), and MiniMax H3 on 10 shots without the product. Keep AtlasCloud as the fallback.</p></div></div>
+</div>
+<p class="lede" style="color:#F0A04B">Steps 1 and 2 together: last batch’s video from $76.69 to about $32.</p>
+
+</section>
+</div>
+<div id="nav"><button id="prev" aria-label="Previous slide">◀</button><span id="pos"></span><button id="next" aria-label="Next slide">▶</button></div>
+<script>
+const S=[...document.querySelectorAll('#stage>section')];let i=Math.max(0,Math.min(S.length-1,(parseInt(location.hash.slice(1))||1)-1));
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('cur',k===i));document.getElementById('pos').textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1));}
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${k})`;}
+addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);if(['ArrowLeft','PageUp'].includes(e.key))show(i-1);});
+document.getElementById('next').onclick=()=>show(i+1);document.getElementById('prev').onclick=()=>show(i-1);
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{if(x0==null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)show(i+(d<0?1:-1));x0=null;});
+fit();show(i);
+</script></body></html>

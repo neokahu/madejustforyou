@@ -1,0 +1,8 @@
+{
+  // AI video cost research deck (static). Source slides in ./source; public/index.html is built by build.py.
+  "name": "mj4u-video-cost",
+  "compatibility_date": "2026-11-27",
+  "assets": { "directory": "./public" },
+  "workers_dev": true,
+  "preview_urls": false
+}
