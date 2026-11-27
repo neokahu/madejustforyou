@@ -1,0 +1,62 @@
+{
+ "She matched it / to last year's photo.": {
+  "bbox": [
+   116,
+   281,
+   959,
+   496
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Grandma in red. / Grandpa's glasses.": {
+  "bbox": [
+   130,
+   281,
+   948,
+   496
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Even Rosie / got a spot.": {
+  "bbox": [
+   289,
+   282,
+   793,
+   496
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Olivia put herself / on it too.": {
+  "bbox": [
+   173,
+   281,
+   913,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "He found his glasses / before his name.": {
+  "bbox": [
+   165,
+   294,
+   917,
+   466
+  ],
+  "size": 70,
+  "inside_safe": true
+ },
+ "Different decade. / Same round glasses.": {
+  "bbox": [
+   93,
+   281,
+   985,
+   496
+  ],
+  "size": 84,
+  "inside_safe": true
+ }
+}

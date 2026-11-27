@@ -1,0 +1,255 @@
+{
+ "arms": {
+  "A": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K01X1-H76_E0_916_rough.mp4",
+   "bytes": 54407559,
+   "sha256": "c3540d2da504bda9fcb6a8e58abfef2c687756051d5dde4f4b08c96263aaeadf",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "7372800/307463",
+    "frames": 600,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 25.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191961,
+    "duration_s": 25.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.1,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    49,
+    107,
+    156,
+    246,
+    353,
+    431,
+    541
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    48,
+    106,
+    155,
+    245,
+    352,
+    430,
+    540
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  },
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K01X1-H79_E0_916_rough.mp4",
+   "bytes": 56701646,
+   "sha256": "b549eaa4aa2ab10a42799d3ed8a02073f9d0462ef9f185918eb041fce065d577",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "7372800/307463",
+    "frames": 600,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 25.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191961,
+    "duration_s": 25.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.1,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    49,
+    107,
+    156,
+    246,
+    353,
+    431,
+    541
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    48,
+    106,
+    155,
+    245,
+    352,
+    430,
+    540
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  }
+ },
+ "captions_vs_script": {
+  "Seven of them. / One small box.": {
+   "verbatim_in_script": true,
+   "on_s": 0.0,
+   "off_s": 3.2083333333333335,
+   "words": 6,
+   "w_per_s": 1.87,
+   "hook": true,
+   "pace_ok": true
+  },
+  "Cooper the dog / is on it too.": {
+   "verbatim_in_script": true,
+   "on_s": 3.2083333333333335,
+   "off_s": 6.708333333333333,
+   "words": 7,
+   "w_per_s": 2.0,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Grandma took / a closer look.": {
+   "verbatim_in_script": true,
+   "on_s": 6.708333333333333,
+   "off_s": 10.208333333333334,
+   "words": 5,
+   "w_per_s": 1.43,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Seven faces, / seven names.": {
+   "verbatim_in_script": true,
+   "on_s": 11.416666666666666,
+   "off_s": 14.916666666666666,
+   "words": 4,
+   "w_per_s": 1.14,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Everyone found / their spot.": {
+   "verbatim_in_script": true,
+   "on_s": 14.916666666666666,
+   "off_s": 18.416666666666668,
+   "words": 4,
+   "w_per_s": 1.14,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Grandpa helped her / hang it.": {
+   "verbatim_in_script": true,
+   "on_s": 18.416666666666668,
+   "off_s": 22.0,
+   "words": 5,
+   "w_per_s": 1.4,
+   "hook": false,
+   "pace_ok": true
+  },
+  "She counted every face. / Even the dog's.": {
+   "verbatim_in_script": true,
+   "on_s": 0.0,
+   "off_s": 3.2083333333333335,
+   "words": 7,
+   "w_per_s": 2.18,
+   "hook": true,
+   "pace_ok": true
+  }
+ },
+ "planned_cuts": {},
+ "framediff_A_vs_B": {
+  "differing_frames": 77,
+  "first": 0,
+  "last": 76,
+  "last_s": 3.2083333333333335,
+  "hook_window_s": 3.2
+ },
+ "caption_layout": {
+  "Seven of them. / One small box.": {
+   "bbox": [
+    214,
+    281,
+    863,
+    479
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Cooper the dog / is on it too.": {
+   "bbox": [
+    204,
+    281,
+    874,
+    479
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Grandma took / a closer look.": {
+   "bbox": [
+    229,
+    281,
+    853,
+    479
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Seven faces, / seven names.": {
+   "bbox": [
+    236,
+    281,
+    841,
+    479
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Everyone found / their spot.": {
+   "bbox": [
+    199,
+    281,
+    882,
+    495
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Grandpa helped her / hang it.": {
+   "bbox": [
+    118,
+    281,
+    967,
+    496
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "She counted every face. / Even the dog's.": {
+   "bbox": [
+    67,
+    285,
+    1011,
+    489
+   ],
+   "size": 78,
+   "inside_safe": true
+  }
+ }
+}

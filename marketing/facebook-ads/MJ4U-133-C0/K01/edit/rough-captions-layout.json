@@ -1,0 +1,72 @@
+{
+ "Seven of them. / One small box.": {
+  "bbox": [
+   214,
+   281,
+   863,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Cooper the dog / is on it too.": {
+  "bbox": [
+   204,
+   281,
+   874,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Grandma took / a closer look.": {
+  "bbox": [
+   229,
+   281,
+   853,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Seven faces, / seven names.": {
+  "bbox": [
+   236,
+   281,
+   841,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Everyone found / their spot.": {
+  "bbox": [
+   199,
+   281,
+   882,
+   495
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Grandpa helped her / hang it.": {
+  "bbox": [
+   118,
+   281,
+   967,
+   496
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "She counted every face. / Even the dog's.": {
+  "bbox": [
+   67,
+   285,
+   1011,
+   489
+  ],
+  "size": 78,
+  "inside_safe": true
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "arms": {
+  "A": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K02X1-H61_E0_916_rough.mp4",
+   "bytes": 48512370,
+   "sha256": "c5d720554d152a06d5b7c1926005d1883ddd9bc56bc617b5eecef2f10dc4511e",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "7372800/307463",
+    "frames": 600,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 25.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191961,
+    "duration_s": 25.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.1,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    49,
+    127,
+    241,
+    343,
+    421,
+    491,
+    541
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    48,
+    126,
+    240,
+    342,
+    420,
+    490,
+    540
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  },
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K02X1-H63_E0_916_rough.mp4",
+   "bytes": 47112139,
+   "sha256": "b0df020c736d2f1e65ed4bc31fd84aa71e6164d2c068c305abc80acd68ec3473",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "7372800/307463",
+    "frames": 600,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 25.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191961,
+    "duration_s": 25.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.1,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    49,
+    127,
+    241,
+    343,
+    421,
+    491,
+    541
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    48,
+    126,
+    240,
+    342,
+    420,
+    490,
+    540
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  }
+ },
+ "captions_vs_script": {
+  "He asked for nothing / this Christmas.": {
+   "verbatim_in_script": true,
+   "on_s": 0.0,
+   "off_s": 3.2083333333333335,
+   "words": 6,
+   "w_per_s": 1.87,
+   "hook": true,
+   "pace_ok": true
+  },
+  "The kids didn't listen.": {
+   "verbatim_in_script": true,
+   "on_s": 3.2083333333333335,
+   "off_s": 6.708333333333333,
+   "words": 4,
+   "w_per_s": 1.14,
+   "hook": false,
+   "pace_ok": true
+  },
+  "He tried to look / unimpressed.": {
+   "verbatim_in_script": true,
+   "on_s": 6.708333333333333,
+   "off_s": 10.208333333333334,
+   "words": 5,
+   "w_per_s": 1.43,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Every one of them. / Even Bailey and Luna.": {
+   "verbatim_in_script": true,
+   "on_s": 10.208333333333334,
+   "off_s": 14.5,
+   "words": 8,
+   "w_per_s": 1.86,
+   "hook": false,
+   "pace_ok": true
+  },
+  "He pulled them in.": {
+   "verbatim_in_script": true,
+   "on_s": 14.5,
+   "off_s": 18.0,
+   "words": 4,
+   "w_per_s": 1.14,
+   "hook": false,
+   "pace_ok": true
+  },
+  "He hung it / dead center.": {
+   "verbatim_in_script": true,
+   "on_s": 18.0,
+   "off_s": 22.0,
+   "words": 5,
+   "w_per_s": 1.25,
+   "hook": false,
+   "pace_ok": true
+  },
+  "He wrote one thing / on his list.": {
+   "verbatim_in_script": true,
+   "on_s": 0.2916666666666667,
+   "off_s": 3.2083333333333335,
+   "words": 7,
+   "w_per_s": 2.4,
+   "hook": true,
+   "pace_ok": true
+  }
+ },
+ "planned_cuts": {},
+ "framediff_A_vs_B": {
+  "differing_frames": 77,
+  "first": 0,
+  "last": 76,
+  "last_s": 3.2083333333333335,
+  "hook_window_s": 3.2
+ },
+ "caption_layout": {
+  "He asked for nothing / this Christmas.": {
+   "bbox": [
+    99,
+    271,
+    982,
+    469
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "The kids didn't listen.": {
+   "bbox": [
+    85,
+    322,
+    991,
+    419
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "He tried to look / unimpressed.": {
+   "bbox": [
+    211,
+    272,
+    874,
+    485
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Every one of them. / Even Bailey and Luna.": {
+   "bbox": [
+    71,
+    271,
+    1010,
+    486
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "He pulled them in.": {
+   "bbox": [
+    155,
+    322,
+    925,
+    435
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "He hung it / dead center.": {
+   "bbox": [
+    266,
+    272,
+    813,
+    469
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "He wrote one thing / on his list.": {
+   "bbox": [
+    139,
+    272,
+    942,
+    469
+   ],
+   "size": 84,
+   "inside_safe": true
+  }
+ }
+}

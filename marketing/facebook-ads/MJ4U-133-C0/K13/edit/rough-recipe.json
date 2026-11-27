@@ -1,0 +1,405 @@
+{
+ "concept": "K13",
+ "version": "rough",
+ "duration_s": 25.0,
+ "script": "marketing/facebook-ads/MJ4U-133-C0/K13/script-25s.md",
+ "shotlist": "marketing/facebook-ads/MJ4U-133-C0/K13/shotlist.md",
+ "band_center_y": 380,
+ "hook_window_s": 3.2,
+ "notes": [
+  "25.0 s per K13/script-25s.md (owner approval 2026-11-26 'yes to all'). 9:16 only, 24 fps. Hook 0-2.0 s (cards to 3.2 s), body 2.0-22.5 s, end card 22.5-25.0 s (K13 render, kit). K13's own ornament hangs over the bed with the collar under it in B6 to 22.5 s (ending kept).",
+  "OWNER RULING 2026-11-26: no render overlays and no patches on generated clips (1A, 1Ba, 1Bb, B2, B3, B4, B5, B6). Generated ornaments used as generated. The real render appears only in the end card (B4 is no longer a render pan: it is the generated i2v names track).",
+  "Captions: boxed, top band (centre y 380), kit default. H17 card auto-shrunk to 75 px (77 requested; box hit the 6 % side margin). H17 3.12 w/s = owner waiver (hook card).",
+  "OWNER RULING 2026-11-26 'no still images except the end card': 1Ba (still), 1Bb (still) and B4 (render-on-blurred-plate still) are replaced by the 05 i2v clips (K13/clips/CLIPS.md 'Stills -> clips'). No still segment remains except the kit end card.",
+  "1Ba: K13-1Ba-i2v-v1 (defocused in prep) 0.00-0.38 s at 1.0x, kit reframe zoom 1.25 anchored top (src x 340 -> out x 540): the figures, names and the whole bed/collar sit below the hook card box; only the cord and the top of the hanger tab are under it (no crop at any zoom both clears the ornament and keeps the collar in frame). 1Bb: K13-1Bb-i2v-v1 0.00-1.54 s at 1.0x, in-clip push-in, no post move.",
+  "PREP (k13_prep.py, run before build; outputs in ROUGH-CUTS/_K13/): (1) 1Ba defocus_clip = vertical-ramp Gaussian blur r=4 src px (720-wide clip) above y 450-540 on every frame (tree + generated ornament soft, bed + collar sharp), per the plan; lossless FFV1; nothing pasted. (2) B3 reframe = keyframed 1.25x crop (unchanged). The old 1Ba still defocus and the B4 blurred background are no longer used.",
+  "BISCUIT on the collar tag (owner ruling: composited text, not generated): added ONLY in 1Ba (round tag ~74 src px = ~139 px at 1080 after the 1.25 reframe, near-static in the 0.4 s used), Arial Bold, dark brown 215 alpha, 54 src px wide, reads as engraving. Skipped where the tag is small, moving or cut: 1A, B2 (v3: tag ~60 px, moving), B3, B5, B6 (as before).",
+  "B2 (coordinator 2026-11-26): K13-B2-r2v-v3 0.00-2.92 s at 1.0x, no post move (replaces B2-v2 at 0.88x and its 1.25x reframe). No ornament anywhere in the shot; Lily holds only the collar. The box sits over Mom's hair/upper forehead (lower ~30-40 px of the band): accepted under the owner's caption-over-face ruling (BRIEF.md), no band change. BISCUIT not added: tag ~60 px at 1080, moving in Lily's hands.",
+  "B3 reframe (judgement call, flag to owner/07): the in-camera push-in carries Mom's face up through the top caption band. Early frames (4.95-6.0 s) her face sits under the band; from ~7.0 s the crop holds her face above the band (eyes visible, forehead cropped at the top edge, i.e. in the top-14 % UI zone) with the ornament whole and large below. The crossing cannot be avoided without a >2x crop: for ~0.7 s (f150-f168, 6.25-7.0 s, across the 6.70 caption change) the caption box covers Mom's face. During that fast part of the tilt the 0.80x frame blend shows a light double image.",
+  "B4: K13-B4-i2v-v1 0.00-4.67 s at 1.0x, generated lateral track Mom -> Noah -> Lily -> Biscuit (first/last frames are crops of the accepted 1Bb still, names exact). Biscuit's figure + name enter at ~2.4 s src (12.35 s) and settle ~3.2 s src (13.15 s) under 'Biscuit's on it, / right at the end.' No post move.",
+  "B5: in 0.30 s at 0.80x (script value; 0.94x let Mom's face drift under the caption box at the end). Post move zoom 1.0 -> 1.2 anchored top-left so Mom stays right of the caption box at the end of the in-camera pull-back; cost: Noah leaves frame right in the last ~0.6 s (his hand is on the ornament at the start; both kids' red sleeves at 14.65 s).",
+  "B6: K13-B6-r2v-v3 0.30-4.63 s at 1.0x (natural speed; the window allowed 0.05-4.95), hug from ~3.5 s source, ornament over the bed with the collar under it to 22.5 s.",
+  "Slow motion: B3 0.80x, B5 0.80x (frame repeat, kit default since 2026-11-26). 1A, 1Ba, 1Bb, B2, B4, B6 at 1.0x.",
+  "No PLACEHOLDER tags: every shot has a passed or 05-kept source. 07 shot mode is still owed on the 2026-11-26 keepers (B3-v2, B5-v2, B6-v3, and the i2v clips 1Ba, 1Bb, B4, B2-r2v-v3).",
+  "Music: 25 s bed A (kit). Loudness -16.1 LUFS / -1.5 dBTP measured on the encoded files.",
+  "Sources are 720x1280 i2v clips cover-fitted to 1080x1920 (1.5x upscale) for 1Ba, 1Bb, B4: rough cut only.",
+  "Previous rough cuts (stills version) kept in ROUGH-CUTS/_superseded-2026-11-26-stills/.",
+  "REBUILD 2026-11-26 (hand fixes): B3 = new keeper K13-B3-r2v-v6 0.00-4.00 s at 0.80x (frame repeat; fills the 5.0 s slot), cupped palms, ornament tilted back, in-camera push-in. The thin silver ring on Mom's left ring finger (frame right, under the ornament, ~10-15 px at 720 wide) is cloned out in prep (k13_prep.py clone: OpenCV Telea inpaint inside a 12x8 px ellipse, -25 deg, tracked by a quadratic fit to a bright/low-saturation detector, keys in prep.clone); owner rule Mom bare-handed in K13. Nothing pasted. The v2 keyframed 1.25x reframe (prep.reframe) is removed: v6 is used full-frame with no post move. Caption over Mom's hair/forehead accepted (owner ruling). The earlier B3 notes about v2's reframe and its face crossing are superseded.",
+  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged."
+ ],
+ "prep": {
+  "defocus_clip": [
+   {
+    "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K13/clips/K13-1Ba-i2v-v1.mp4",
+    "out": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/_K13/K13-1Ba-i2v-v1_defocus.mkv",
+    "radius": 4,
+    "y_full": 450,
+    "y_sharp": 540
+   }
+  ],
+  "clone": [
+   {
+    "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K13/clips/K13-B3-r2v-v6.mp4",
+    "out": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/_K13/K13-B3-r2v-v6_clean.mkv",
+    "keys": [
+     {
+      "f": 0,
+      "x": 412.5,
+      "y": 989.2
+     },
+     {
+      "f": 8,
+      "x": 406.8,
+      "y": 991.5
+     },
+     {
+      "f": 16,
+      "x": 400.9,
+      "y": 993.7
+     },
+     {
+      "f": 24,
+      "x": 395.0,
+      "y": 996.0
+     },
+     {
+      "f": 32,
+      "x": 388.9,
+      "y": 998.1
+     },
+     {
+      "f": 40,
+      "x": 382.8,
+      "y": 1000.2
+     },
+     {
+      "f": 48,
+      "x": 376.5,
+      "y": 1002.3
+     },
+     {
+      "f": 56,
+      "x": 370.2,
+      "y": 1004.3
+     },
+     {
+      "f": 64,
+      "x": 363.8,
+      "y": 1006.2
+     },
+     {
+      "f": 72,
+      "x": 357.3,
+      "y": 1008.1
+     },
+     {
+      "f": 80,
+      "x": 350.7,
+      "y": 1009.9
+     },
+     {
+      "f": 88,
+      "x": 344.0,
+      "y": 1011.7
+     },
+     {
+      "f": 96,
+      "x": 337.2,
+      "y": 1013.4
+     }
+    ],
+    "axes": [
+     12,
+     8
+    ],
+    "angle": -25,
+    "offset": [
+     4,
+     -3
+    ],
+    "radius": 5
+   }
+  ]
+ },
+ "segments": {
+  "1A": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K13/01_1A-v1.mp4",
+   "in_s": 0.0,
+   "out_s": 2.0
+  },
+  "1Ba": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/_K13/K13-1Ba-i2v-v1_defocus.mkv",
+   "in_s": 0.0,
+   "out_s": 4.04,
+   "speed": 1.0,
+   "move": {
+    "zoom": [
+     1.25,
+     1.25
+    ],
+    "src": [
+     340,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   },
+   "overlays": [
+    {
+     "text": {
+      "s": "BISCUIT",
+      "px": 60,
+      "font": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+      "index": 0,
+      "rgba": [
+       92,
+       60,
+       26,
+       215
+      ]
+     },
+     "keys": [
+      {
+       "t": 0,
+       "cx": 367,
+       "cy": 760,
+       "w": 54
+      },
+      {
+       "t": 0.4,
+       "cx": 366,
+       "cy": 761,
+       "w": 54
+      }
+     ]
+    }
+   ]
+  },
+  "1Bb": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K13/clips/K13-1Bb-i2v-v1.mp4",
+   "in_s": 0.0,
+   "out_s": 4.04,
+   "speed": 1.0
+  },
+  "B2": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K13/clips/K13-B2-r2v-v3.mp4",
+   "in_s": 0.0,
+   "out_s": 5.04,
+   "speed": 1.0
+  },
+  "B3": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/_K13/K13-B3-r2v-v6_clean.mkv",
+   "in_s": 0.0,
+   "out_s": 4.04,
+   "speed": 0.8
+  },
+  "B4": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K13/clips/K13-B4-i2v-v1.mp4",
+   "in_s": 0.0,
+   "out_s": 5.04,
+   "speed": 1.0
+  },
+  "B5": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K13/clips/K13-B5-r2v-v2.mp4",
+   "in_s": 0.3,
+   "out_s": 3.6,
+   "speed": 0.8,
+   "move": {
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "src": [
+     0,
+     0
+    ],
+    "out": [
+     0,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B6": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K13/clips/K13-B6-r2v-v3.mp4",
+   "in_s": 0.3,
+   "out_s": 4.95,
+   "speed": 1.0
+  },
+  "B7": {
+   "type": "endcard"
+  }
+ },
+ "arms": [
+  {
+   "id": "A",
+   "ad_key": "MJ4U-133_C0_K13X1-H16_E0",
+   "hook": "H16",
+   "timeline": [
+    {
+     "seg": "1A",
+     "start_s": 0.0,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "First Christmas",
+      "without Biscuit."
+     ],
+     "start_s": 0.0,
+     "end_s": 3.2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "ad_key": "MJ4U-133_C0_K13X1-H17_E0",
+   "hook": "H17",
+   "timeline": [
+    {
+     "seg": "1Ba",
+     "start_s": 0.0,
+     "end_s": 0.4
+    },
+    {
+     "seg": "1Bb",
+     "start_s": 0.4,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "His bed is empty.",
+      "His spot on the tree isn't."
+     ],
+     "start_s": 0.0,
+     "end_s": 3.2,
+     "size": 77
+    }
+   ]
+  }
+ ],
+ "body_timeline": [
+  {
+   "seg": "B2",
+   "start_s": 2.0,
+   "end_s": 4.95
+  },
+  {
+   "seg": "B3",
+   "start_s": 4.95,
+   "end_s": 9.95
+  },
+  {
+   "seg": "B4",
+   "start_s": 9.95,
+   "end_s": 14.65
+  },
+  {
+   "seg": "B5",
+   "start_s": 14.65,
+   "end_s": 18.15
+  },
+  {
+   "seg": "B6",
+   "start_s": 18.15,
+   "end_s": 22.5
+  },
+  {
+   "seg": "B7",
+   "start_s": 22.5,
+   "end_s": 25.0
+  }
+ ],
+ "body_captions": [
+  {
+   "lines": [
+    "Lily wouldn't put",
+    "his collar down."
+   ],
+   "start_s": 3.2,
+   "end_s": 4.95
+  },
+  {
+   "lines": [
+    "Mom had this year's",
+    "ornament made."
+   ],
+   "start_s": 4.95,
+   "end_s": 9.95
+  },
+  {
+   "lines": [
+    "Biscuit's on it,",
+    "right at the end."
+   ],
+   "start_s": 9.95,
+   "end_s": 14.65
+  },
+  {
+   "lines": [
+    "The kids hung it",
+    "together."
+   ],
+   "start_s": 14.65,
+   "end_s": 18.15
+  },
+  {
+   "lines": [
+    "His collar stays",
+    "under his spot."
+   ],
+   "start_s": 18.15,
+   "end_s": 22.5
+  }
+ ],
+ "endcard": {
+  "render": "products/MJ4U-133-family-wood-ornament/ads/renders/MJ4U-133-K13-render.png"
+ },
+ "manual_checks_md": [
+  "## Manual checks (06 by eye on the contact sheets and 1080-wide preview grabs, 2026-11-26)",
+  "",
+  "| check | result |",
+  "|---|---|",
+  "| No still segment except the end card | PASS: 1Ba, 1Bb, B4 now i2v clips; only B7 = kit end card. |",
+  "| New clips vs caption box | 1Ba: figures/names/collar below the H17 box (only cord + tab top under it). 1Bb: whole ornament below the box. B4: printed hats/faces/names below the box (tab top under it). |",
+  "| BISCUIT tag (1Ba) | Composited on the blank tag, tracks the tag across the 10 frames used, reads at 1080 w. Not added on B4 (printed name already reads) or elsewhere. |",
+  "| No pasted layer on any generated ornament | Pass: no overlays on any generated ornament; only the BISCUIT text on the collar tag. Real render only in the end card. |",
+  "| Motion | Every shot is a moving clip to its last frame. |",
+  "| Captions vs script-25s.md word for word | 7 cards verbatim (automated check above). |",
+  "| Pronouns vs who is on screen | 'his/he' = Biscuit (printed figure + collar only, no live dog, E49); 'Lily' over Lily with the collar (B2); 'Mom had...' over Mom holding the ornament (B3); 'The kids hung it' over the kids' hands at the ornament (B5). No conflict. |",
+  "| Captions never over a face | B3 (v6, rebuild 2026-11-26): Mom's face sits below the band in every checked frame (4.95-9.95 s), box over the tree/wall only. B2 (v3) Lily's face clear, Mom's hair/upper forehead under the box bottom (accepted, owner ruling); B4 (i2v) faces and names below the band; B5 Mom right of the box after the zoom; B6 faces at y>=690. |",
+  "| Captions never over printed names / payoff | Clear: B4 names at y~1230-1265; B3 2026 and figures below the band in every sampled frame. |",
+  "| Whole ornament inside the frame in close-ups | Pass: 1Bb, B3 (end), B5 (start ECU), B4 is a deliberate names pan (render edges leave frame by design), end card. |",
+  "| Arms differ only in the hook window | 77 differing frames, f0-f76 (last 3.21 s); 0 after. |",
+  "| Safe zones 9:16 | All caption boxes x 66-1013, y 281-496 (inside 65-1015 / >=269). End card text/logo from the kit. |",
+  "",
+  "## Ornament scale (5 in = 12.7 cm; adult head ~15 cm, adult palm ~8.5 cm)",
+  "",
+  "| shot | source | reference | implied size | verdict |",
+  "|---|---|---|---|---|",
+  "| 1A | 1A-v1 | Lily's head (05: 243/225 px) | ~5.0 in | OK |",
+  "| 1Ba | 1Ba-i2v-v1 (= 1Ba-r2-s2) | gold bauble 1.84x (05) | ~5.6-5.8 in (+12-16 %) | OK, high side; soft by plan |",
+  "| 1Bb | 1Bb-i2v-v1 (= 1Bb-r2-s1) | needles (crop of the 5 in guide) | ~5 in | OK |",
+  "| B2 | B2-r2v-v3 | no ornament in shot | n/a | n/a |",
+  "| B3 | B3-r2v-v6 (ring cloned out) | ornament across Mom's cupped palms, about hand width | ~5 in | OK |",
+  "| B4 | B4-i2v-v1 (crops of 1Bb still) | = 1Bb | ~5 in | OK |",
+  "| B5 | B5-r2v-v2 | kids' hands at the start (~2x a child's palm), Lily's face at the end | ~5.5-5.9 in | borderline high (05) |",
+  "| B6 | B6-r2v-v3 | Lily's head 0.9-1.06x, Mom's head 1.0-1.2x | ~5 in | OK |",
+  "| End card | K13 render 520 px | spruce needles | ~5 in | OK (kit) |"
+ ]
+}

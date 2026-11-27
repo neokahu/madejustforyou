@@ -1,0 +1,62 @@
+{
+ "First Christmas / as four.": {
+  "bbox": [
+   207,
+   281,
+   874,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Big sister Sofia. / Mom. Dad.": {
+  "bbox": [
+   199,
+   281,
+   882,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "All four, / on one ornament.": {
+  "bbox": [
+   161,
+   281,
+   916,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Mateo got / the end spot.": {
+  "bbox": [
+   250,
+   282,
+   825,
+   495
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Sofia showed Mateo / where he sits.": {
+  "bbox": [
+   110,
+   281,
+   971,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "The newest one / on the ledge.": {
+  "bbox": [
+   196,
+   282,
+   881,
+   496
+  ],
+  "size": 84,
+  "inside_safe": true
+ }
+}

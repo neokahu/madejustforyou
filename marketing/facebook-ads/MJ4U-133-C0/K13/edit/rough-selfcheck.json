@@ -1,0 +1,253 @@
+{
+ "arms": {
+  "A": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K13X1-H16_E0_916_rough.mp4",
+   "bytes": 53179493,
+   "sha256": "04a35d504e486d2c2e41158eabf780ba37d24f15fadeac5c365a8c551db7bfaf",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "7372800/307463",
+    "frames": 600,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 25.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191961,
+    "duration_s": 25.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.1,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    49,
+    120,
+    240,
+    353,
+    437,
+    541
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    48,
+    119,
+    239,
+    352,
+    436,
+    540
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  },
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K13X1-H17_E0_916_rough.mp4",
+   "bytes": 51224536,
+   "sha256": "9247bfa6558775e5bd5a7978c473d0b7ef6cbb7bfee42dd43744c6200c8ead77",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "7372800/307463",
+    "frames": 600,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 25.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191961,
+    "duration_s": 25.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.1,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    11,
+    49,
+    120,
+    240,
+    353,
+    437,
+    541
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    10,
+    48,
+    119,
+    239,
+    352,
+    436,
+    540
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  }
+ },
+ "captions_vs_script": {
+  "First Christmas / without Biscuit.": {
+   "verbatim_in_script": true,
+   "on_s": 0.0,
+   "off_s": 3.2083333333333335,
+   "words": 4,
+   "w_per_s": 1.25,
+   "hook": true,
+   "pace_ok": true
+  },
+  "Lily wouldn't put / his collar down.": {
+   "verbatim_in_script": true,
+   "on_s": 3.2083333333333335,
+   "off_s": 6.708333333333333,
+   "words": 6,
+   "w_per_s": 1.71,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Mom had this year's / ornament made.": {
+   "verbatim_in_script": true,
+   "on_s": 6.708333333333333,
+   "off_s": 10.208333333333334,
+   "words": 6,
+   "w_per_s": 1.71,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Biscuit's on it, / right at the end.": {
+   "verbatim_in_script": true,
+   "on_s": 10.208333333333334,
+   "off_s": 14.416666666666666,
+   "words": 7,
+   "w_per_s": 1.66,
+   "hook": false,
+   "pace_ok": true
+  },
+  "The kids hung it / together.": {
+   "verbatim_in_script": true,
+   "on_s": 14.916666666666666,
+   "off_s": 18.416666666666668,
+   "words": 5,
+   "w_per_s": 1.43,
+   "hook": false,
+   "pace_ok": true
+  },
+  "His collar stays / under his spot.": {
+   "verbatim_in_script": true,
+   "on_s": 18.416666666666668,
+   "off_s": 22.0,
+   "words": 6,
+   "w_per_s": 1.67,
+   "hook": false,
+   "pace_ok": true
+  },
+  "His bed is empty. / His spot on the tree isn't.": {
+   "verbatim_in_script": true,
+   "on_s": 0.0,
+   "off_s": 3.2083333333333335,
+   "words": 10,
+   "w_per_s": 3.12,
+   "hook": true,
+   "pace_ok": true
+  }
+ },
+ "planned_cuts": {},
+ "framediff_A_vs_B": {
+  "differing_frames": 77,
+  "first": 0,
+  "last": 76,
+  "last_s": 3.2083333333333335,
+  "hook_window_s": 3.2
+ },
+ "caption_layout": {
+  "First Christmas / without Biscuit.": {
+   "bbox": [
+    198,
+    281,
+    876,
+    479
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Lily wouldn't put / his collar down.": {
+   "bbox": [
+    186,
+    282,
+    899,
+    479
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Mom had this year's / ornament made.": {
+   "bbox": [
+    114,
+    282,
+    968,
+    479
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Biscuit's on it, / right at the end.": {
+   "bbox": [
+    201,
+    282,
+    879,
+    496
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "The kids hung it / together.": {
+   "bbox": [
+    190,
+    282,
+    889,
+    496
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "His collar stays / under his spot.": {
+   "bbox": [
+    207,
+    282,
+    874,
+    495
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "His bed is empty. / His spot on the tree isn't.": {
+   "bbox": [
+    66,
+    289,
+    1013,
+    484
+   ],
+   "size": 75,
+   "inside_safe": true
+  }
+ }
+}

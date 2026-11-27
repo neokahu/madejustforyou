@@ -1,0 +1,143 @@
+{
+  "_doc": "Round-wide settings for MJ4U-133-C0 rough cuts. Shared by all 12 ads. Change here only with a round-wide decision (end card and music must stay identical in every ad, CRITERIA E6/E9).",
+  "fps": 24,
+  "size": [
+    1080,
+    1920
+  ],
+  "duration_s": 25.0,
+  "out_dir": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS",
+  "kit_dir": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/_kit",
+  "encode": {
+    "qp": 18,
+    "preset": "slow",
+    "gop": 24,
+    "audio_bitrate": "192k",
+    "audio_rate": 48000
+  },
+  "music": {
+    "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/music/bed-A-piano-celesta.mp3",
+    "licence": "ElevenLabs Music v2.5 via AtlasCloud (paid API account), generated 2026-11-26, charged $0.059, prediction e78dc6b0295b45d1bc0096dd514835d9 (media-cost-ledger). Terms: https://elevenlabs.io/terms-of-use (commercial-use confirmation for API output still owed before upload, BRIEF.md \u00a7 Music bed).",
+    "target_I": -16.0,
+    "target_TP": -1.5,
+    "target_LRA": 11,
+    "fade_out_s": 0.04,
+    "extend": {
+      "25": {
+        "lead_trim_s": 1.24,
+        "loop_from_s": 15.2,
+        "loop_to_s": 9.0,
+        "xfade_s": 0.12,
+        "_doc": "phrase-aligned loop found by spectral match: 6.20 s (~9 beats at ~87 bpm, 3 bars of 3/4) repeated by jumping 15.20 -> 9.00 s with a 120 ms equal-power crossfade; 1.24 s of the 1.66 s silent lead-in dropped so the first note lands at ~0.42 s and the original resolve still ends at 25.0 s."
+      }
+    }
+  },
+  "caption": {
+    "font": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "size": 84,
+    "outline_px": 10,
+    "line_height": 1.2,
+    "shadow": {
+      "dx": 0,
+      "dy": 5,
+      "blur": 9,
+      "opacity": 0.55
+    },
+    "safe_x": [
+      65,
+      1015
+    ],
+    "safe_y": [
+      269,
+      1248
+    ],
+    "box": {
+      "opacity": 0.5,
+      "radius": 22,
+      "pad_x": 30,
+      "pad_y": 18,
+      "outline_px": 0,
+      "_ruling": "owner 2026-11-26: box for all 12 ads"
+    }
+  },
+  "tag": {
+    "font": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+    "size": 26,
+    "x": 24,
+    "y": 24
+  },
+  "endcard": {
+    "plate": "products/MJ4U-133-family-wood-ornament/ads/source-images/hero-family-2026-tree.png",
+    "text": "Personalize yours",
+    "text_size": 84,
+    "text_center_y": 322,
+    "logo": "library/brand/logo/lockup-horizontal.png",
+    "logo_w": 560,
+    "logo_center_y": 438,
+    "logo_pill": {
+      "pad_x": 28,
+      "pad_y": 16,
+      "rgba": [
+        46,
+        40,
+        34,
+        150
+      ],
+      "radius": 22
+    },
+    "_doc": "2026-11-26: end card is PER CONCEPT. The recipe sets endcard.render; the kit removes the hero plate's own ornament (mask = K02 render aligned to the hero, inpainted, blurred to bokeh) and hangs the concept render sharp on a gold cord with a slow push-in. Text, logo, timing identical in every ad.",
+    "hero_clean": {
+      "mask_render": "products/MJ4U-133-family-wood-ornament/ads/renders/MJ4U-133-K02-render.png",
+      "mask_x": 344,
+      "mask_y": 388,
+      "mask_w": 1366,
+      "mask_grow": 44,
+      "mask_rects": [
+        [
+          940,
+          0,
+          1140,
+          460
+        ]
+      ],
+      "work_px": 512,
+      "blur": 12,
+      "dim": 0.12
+    },
+    "hang": {
+      "render_w": 860,
+      "tab_top_y": 560,
+      "anchor_out": [
+        540,
+        860
+      ],
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "hole_frac": [
+        0.495,
+        0.035
+      ],
+      "sway_amp": 0.8,
+      "sway_period": 2.4,
+      "shadow": {
+        "dx": 14,
+        "dy": 20,
+        "blur": 18,
+        "opacity": 0.38
+      },
+      "cord_rgb": [
+        196,
+        156,
+        66
+      ],
+      "cord_w": 4,
+      "_doc": "2026-11-26 owner: end-card ornament BIGGER (product hero, not true scale): render_w 860 (was 520 = 5 in true scale).",
+      "cord_top_y": 500
+    },
+    "dur_s": 2.5,
+    "_timing_doc": "end card = the last dur_s seconds of the ad (22.5-25.0 s at 25 s)"
+  },
+  "_duration_doc": "2026-11-26: ad length comes from each recipe's duration_s (default 25.0). This key is informational only."
+}

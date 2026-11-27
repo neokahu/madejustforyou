@@ -102,3 +102,38 @@ Owner picks one; it is used in all 12 ads (E6).
 - **K01 H76:** owner says "AI changed original design". Next session: check whether the OUTLINE/shape differs from the K01 render (→ re-take or still+move; the printed face alone is a placeholder covered by the tracked real render). Do not ship H76 until resolved.
 - **K01 B3:** v1–v4 are four takes; none is clean (fingernail touches the print). Fix = 06 roto of the nail on the best take, or a still + move of the B3 frame without the finger. Owner to see the fixed version.
 - **Folders (2026-11-26):** accepted takes copied to `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/<K>/NN_<file>` (shot order); every other take moved to `<K>/clips/_attempts/` (paths in CLIPS.md/ledger refer to the old `clips/` location). Keep this split for all future rounds.
+
+## Owner ruling 2026-11-26 — rough-cut review (K10)
+- **Same design through the whole video, like the MJ4U-111 lamp:** no flat render is pasted over a generated ornament. Shots with a generated ornament run as generated; the real render is used only in the dedicated names close-up and the end card. This replaces the "always composite the real artwork" half of E37 for the edit. Why: overlays made a visible second layer of design in every rough cut.
+- **End card = each ad's own concept render** (supersedes the 2026-11-24 shared hero end card and council answer 2). Built in post from the hero tree photo with its ornament removed, so no generation is needed.
+
+## Owner ruling 2026-11-26 — caption position per format
+- **9:16 (Reels/Stories): captions in the top band** (below the top 14 %, as built). **4:5 (Feed): captions in the lower third**, ≈10 % above the bottom edge.
+- Both files go in the same ad via placement asset customization (one ad, one result set).
+- The position is fixed per format and identical across all 12 ads, so it isn't a test variable. E57/E60 still apply: the 4:5 re-frame leaves room under the action, so the caption never covers a face, the ornament, names or year.
+- **Caption box (owner pick 2026-11-26, after the K10 side-by-side):** white Arial Bold on a rounded black box at 50 % opacity (radius 22, padding 30/18), no outline or shadow, in all 12 ads and both formats. Supersedes E4's outline treatment. A card whose box would cross the 6 % side margin shrinks (2 px steps, min 70 px); the kit does this automatically (`edit-kit/shared.json` caption.box).
+
+## Owner ruling 2026-11-26 — length and caption pacing (option A)
+- **Length 25 s in all 12 ads** (supersedes the FIXED 20 s; the end card moves to the last 2.5 s, 22.5–25.0 s, with each ad's own ornament shown just before it).
+- **Captions are full, meaningful sentences.** The story is never cut to fragments; the screenwriter may only merge two thin lines into one fuller line.
+- **Pacing:** each caption ≥3.5 s on screen at ≤2.0 words/s; the hook card keeps E5/E12; shots are held longer, with no cut faster than ~2.0 s unless the script says why. Supersedes E55's ≤2.5 w/s / ≥2.0 s.
+- Why: in the K10 rough cut the captions changed every 2.5–3.2 s, on the same frames as the cuts, and were hard to follow.
+- Re-timing is done by the screenwriter (04) per concept and approved by the owner before 06 rebuilds. The music bed is extended to 25 s in the edit (or a 25 s re-generation, ≈$0.06, if the extension is audible).
+
+## Owner approval 2026-11-26 — 25 s scripts ("yes to all")
+- `<K>/script-25s.md` for all six concepts approved as written (`SCRIPTS-25s-REVIEW.md`). They replace `script.md` timing for the edit; caption words are unchanged except the two items below.
+- Hook cards keep their current length (0–3.2 s, both arms) even where they read faster than 2.0 w/s.
+- K01 H79 card: **"She counted every face. / Even the dog's."** (two lines).
+- K02 B5b card: **"He hung it / dead center."** replaces "Front and center. / His idea." (the keeper shows Mary pointing at the ornament).
+- All 17 scale re-takes have keepers (spend $19.58; `SCALE-AUDIT-2026-11-26.md`, `<K>/clips/CLIPS.md`). 07 shot mode is still owed on them; 06 rough cuts next.
+
+## Owner ruling 2026-11-26 — motion and end-card size
+- **No still images in any ad except the end card.** Every shot is a real video clip (Ref-to-Video, the re-take method). All 19 still+move shots across the six concepts are being re-made as clips (≈$1/shot, ≈$26 cap). This supersedes the role-06 "name beats on rigid products = still + slow move" default and the earlier still+move fallbacks. Why: the owner saw K01 as "a slide not a video".
+- **End-card ornament bigger:** rendered at 860 px wide (was 520 = true 5 in). The end card is a product hero, not a scale shot (`edit-kit/shared.json` endcard.hang).
+
+## Owner ruling 2026-11-26 — rough-cut review (all 12)
+- **Caption over faces is accepted** for the known cases: K06 5a (15.5–18.4 s, Dad's face / Mom's forehead), K13 B3 (≈6.3–7.0 s, Mom's face), K01 B5 (≈11.4–11.8 s, printed Emma). No re-takes for these. A waiver of E60 for these shots only; not a precedent.
+- **K13 B2 re-take approved:** the generated ornament floats unheld in front of Lily (2.0–4.95 s). Re-take with Lily holding only the collar, no ornament in the shot (≈$0.80).
+- **Accepted as is (owner 2026-11-26):** K01 B4, the thin ring on Grandma's finger (≈8–10 s); K04 B2, the hand sliding along the phone instead of tapping the glasses tile. No re-takes.
+- **Hand fixes approved (owner "do it", 2026-11-26):** re-take K13 B3 (ornament resting tilted back in Mom's cupped palms, true 5 in) and K04 B5b (Grandpa holds it by the cord/tab or on cupped palms; no ornament floating above a flat palm), ≈$1.75 total. Free fixes in the same rebuild: the kit's frame blending on slowed clips is turned off (it ghosted moving hands; frame repeat instead), and the K04 H33 hook starts later so the hand no longer covers printed Olivia. Source: `HAND-AUDIT-2026-11-26.md`.
+- **Caption timing (owner 2026-11-26, "the caption seems to move slower than the scene change"):** each caption changes ON the cut to the shot it describes (same frame), not 0.2–0.5 s after it. This supersedes the 25 s script's "captions change 0.2–0.5 s after a cut". A caption that spans two shots stays one card. The ≥3.5 s / ≤2.0 w/s pacing still applies; any card that would fall under 3.5 s is reported.

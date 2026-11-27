@@ -1,0 +1,232 @@
+{
+ "arms": {
+  "A": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K04X1-H33_E0_916_rough.mp4",
+   "bytes": 43712499,
+   "sha256": "31d072ce5c83f6a3c3a079ae1886318da73c955e21af34788bc4af7f13c0648f",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "7372800/307463",
+    "frames": 600,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 25.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191961,
+    "duration_s": 25.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.1,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    49,
+    169,
+    279,
+    399,
+    456,
+    541
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    48,
+    168,
+    278,
+    398,
+    455,
+    540
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  },
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K04X1-H35_E0_916_rough.mp4",
+   "bytes": 42241739,
+   "sha256": "ec8a614d5a6aff3a2c8f0c98449ef0dbcfd9380a9244ed8a3295b1aeb4d5b3c4",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "7372800/307463",
+    "frames": 600,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 25.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191961,
+    "duration_s": 25.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.1,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    49,
+    169,
+    279,
+    399,
+    456,
+    541
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    48,
+    168,
+    278,
+    398,
+    455,
+    540
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  }
+ },
+ "captions_vs_script": {
+  "She matched it / to last year's photo.": {
+   "verbatim_in_script": true,
+   "on_s": 0.0,
+   "off_s": 3.2083333333333335,
+   "words": 7,
+   "w_per_s": 2.18,
+   "hook": true,
+   "pace_ok": true
+  },
+  "Grandma in red. / Grandpa's glasses.": {
+   "verbatim_in_script": true,
+   "on_s": 3.2083333333333335,
+   "off_s": 7.291666666666667,
+   "words": 5,
+   "w_per_s": 1.22,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Even Rosie / got a spot.": {
+   "verbatim_in_script": true,
+   "on_s": 7.291666666666667,
+   "off_s": 11.916666666666666,
+   "words": 5,
+   "w_per_s": 1.08,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Olivia put herself / on it too.": {
+   "verbatim_in_script": true,
+   "on_s": 11.916666666666666,
+   "off_s": 16.333333333333332,
+   "words": 6,
+   "w_per_s": 1.36,
+   "hook": false,
+   "pace_ok": true
+  },
+  "He found his glasses / before his name.": {
+   "verbatim_in_script": true,
+   "on_s": 16.833333333333332,
+   "off_s": 22.0,
+   "words": 7,
+   "w_per_s": 1.35,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Different decade. / Same round glasses.": {
+   "verbatim_in_script": true,
+   "on_s": 0.0,
+   "off_s": 3.2083333333333335,
+   "words": 5,
+   "w_per_s": 1.56,
+   "hook": true,
+   "pace_ok": true
+  }
+ },
+ "planned_cuts": {},
+ "framediff_A_vs_B": {
+  "differing_frames": 77,
+  "first": 0,
+  "last": 76,
+  "last_s": 3.2083333333333335,
+  "hook_window_s": 3.2
+ },
+ "caption_layout": {
+  "She matched it / to last year's photo.": {
+   "bbox": [
+    116,
+    281,
+    959,
+    496
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Grandma in red. / Grandpa's glasses.": {
+   "bbox": [
+    130,
+    281,
+    948,
+    496
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Even Rosie / got a spot.": {
+   "bbox": [
+    289,
+    282,
+    793,
+    496
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "Olivia put herself / on it too.": {
+   "bbox": [
+    173,
+    281,
+    913,
+    479
+   ],
+   "size": 84,
+   "inside_safe": true
+  },
+  "He found his glasses / before his name.": {
+   "bbox": [
+    165,
+    294,
+    917,
+    466
+   ],
+   "size": 70,
+   "inside_safe": true
+  },
+  "Different decade. / Same round glasses.": {
+   "bbox": [
+    93,
+    281,
+    985,
+    496
+   ],
+   "size": 84,
+   "inside_safe": true
+  }
+ }
+}

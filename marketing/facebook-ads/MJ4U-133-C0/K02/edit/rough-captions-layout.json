@@ -1,0 +1,72 @@
+{
+ "He asked for nothing / this Christmas.": {
+  "bbox": [
+   99,
+   271,
+   982,
+   469
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "The kids didn't listen.": {
+  "bbox": [
+   85,
+   322,
+   991,
+   419
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "He tried to look / unimpressed.": {
+  "bbox": [
+   211,
+   272,
+   874,
+   485
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Every one of them. / Even Bailey and Luna.": {
+  "bbox": [
+   71,
+   271,
+   1010,
+   486
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "He pulled them in.": {
+  "bbox": [
+   155,
+   322,
+   925,
+   435
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "He hung it / dead center.": {
+  "bbox": [
+   266,
+   272,
+   813,
+   469
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "He wrote one thing / on his list.": {
+  "bbox": [
+   139,
+   272,
+   942,
+   469
+  ],
+  "size": 84,
+  "inside_safe": true
+ }
+}

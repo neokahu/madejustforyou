@@ -1,0 +1,72 @@
+{
+ "He hid one ornament / in her decorations box.": {
+  "bbox": [
+   85,
+   286,
+   995,
+   473
+  ],
+  "size": 78,
+  "inside_safe": true
+ },
+ "Every ornament inside / was only hers.": {
+  "bbox": [
+   74,
+   283,
+   1008,
+   493
+  ],
+  "size": 82,
+  "inside_safe": true
+ },
+ "She found the box. / He watched.": {
+  "bbox": [
+   136,
+   281,
+   941,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Daniel, Grace / and Mochi. 2026.": {
+  "bbox": [
+   177,
+   281,
+   900,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "She hung theirs first.": {
+  "bbox": [
+   94,
+   331,
+   984,
+   446
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "First Christmas as two. / Plus Mochi.": {
+  "bbox": [
+   74,
+   283,
+   1006,
+   475
+  ],
+  "size": 80,
+  "inside_safe": true
+ },
+ "Her childhood ornaments / finally have company.": {
+  "bbox": [
+   67,
+   291,
+   1015,
+   484
+  ],
+  "size": 74,
+  "inside_safe": true
+ }
+}

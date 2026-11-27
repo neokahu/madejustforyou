@@ -1,0 +1,324 @@
+{
+ "concept": "K10",
+ "version": "rough",
+ "script": "marketing/facebook-ads/MJ4U-133-C0/K10/script-25s.md",
+ "shotlist": "marketing/facebook-ads/MJ4U-133-C0/K10/shotlist.md",
+ "band_center_y": 380,
+ "hook_window_s": 3.2,
+ "notes": [
+  "25.0 s re-time per K10/script-25s.md (owner approval 2026-11-26 'yes to all'; BRIEF § length and caption pacing option A). 9:16 only, 24 fps. Hook 0-2.0 s (cards to 3.2 s, unchanged), body 2.0-22.5 s, end card 22.5-25.0 s; K10's own ornament on the tree in B7 to 22.5 s.",
+  "OWNER RULING 2026-11-26: no render overlays and no patches on generated clips/plates (B1A, B1B, B2, B4, B6, B7). The generated ornament is used as generated (it already carries the K10 design); shots cut at the 07 windows.",
+  "Caption band: K10 upper band y 285-475 (shotlist §0.4), centre y 380, fixed for every card.",
+  "Caption sheet = locked script O1 caption column + BRIEF 2026-11-25 hook-width ruling (H15 card at 76 px). No separate caption-sheet file exists.",
+  "H01 caption on at 0.0 s (script C2, not vetoed); H15 caption 0.2-3.2 s as on its card.",
+  "Arm A = H01 (shot B1A), arm B = H15 (shot B1B). Body B2-B8 is one render path, streamed to both encoders.",
+  "Kept (judgement call, flag to owner): the DECORATIONS marker lettering on the static far flap in B1A and B2. It is lettering on cardboard, not ornament design, and the script requires DECORATIONS legible to pay H01. Remove the two text overlays if the owner wants zero composites on generated shots.",
+  "End card is per concept (2026-11-26): hero tree plate with its own ornament removed (soft fill) + K10 render hanging on a drawn gold cord, slow push-in, same text and logo.",
+  "Omitted in this rough pass: B4 rack focus box -> Daniel; B3 soft Santa-hat crop; B2 hat crop (dropped by 07).",
+  "2026-11-26 true-scale sources (Ref-to-Video, no pasted layers): B6 = K10-B6-r2v-v2 0.40-3.00 (no post move), B7 = K10-B7-r2v-v1 1.75-4.45 (in-camera lateral track, carries K10's own ornament on the tree to 17.5 s), B1B = still K10-B1B-ff-s2 with a slow push-in anchored on the ornament (no rack focus), B5 = still K10-B5-ff-s1 (real hand-hold, generated ornament, NO render overlay) with a gentle push-in 1.06 -> 1.18 output px per still px so the names stay >=75 px (78 -> 87 px) and below the caption band; the thumb sits off-frame left, behind the ornament edge.",
+  "Slow motion (script-25s): B2 0.81x, B3 0.80x (script says 0.81x; 0.81 needs 1 frame past the 07 out point 2.10 s, so 0.80x), B4 0.80x, B6 0.80x, B7 0.80x; frame repeat (kit default since 2026-11-26; blending ghosted moving hands).",
+  "B7 window extended to 1.25-4.45 s (script flag): frames 1.25-1.75 checked one by one: same scale, no morph, both on model, his arm already round her waist; the full hug closes by ~2.0 s (as in the old 1.75 in-point, where it was not on yet either). Fallback not used.",
+  "Music: 25 s bed = bed A with a phrase-aligned 6.20 s loop (15.20 -> 9.00 s, 120 ms equal-power crossfade) and 1.24 s of its silent lead-in removed (first note now ~0.42 s instead of 1.66 s); the original resolve ends at 25.0 s.",
+  "B5 re-framed (coordinator fix 2026-11-26): whole ornament inside the frame for the whole shot. Ornament ≈290–1310 still px wide (1020); push-in 0.96 -> 1.00 output px per still px keeps both snow-base edges in with ≈50 -> ≈30 px margin. Names on this generated print are small relative to the ornament (Daniel 74.5, Grace 69, Mochi 72 still px), so they read at ≈66–72 px at 10.7 s and ≈69–75 px at 15.25 s: just under the 75 px floor; whole ornament preferred as instructed. Hats stay below the caption band (≥490 px).",
+  "OWNER RULING 2026-11-26 (later): NO still images except the end card. B1B and B5 stills replaced by Ref-to-Video clips (K10/clips/CLIPS.md § Stills -> clips): B1B = K10-B1B-r2v-v1 0.25-2.25 at 1.0x (window 0.05-2.25; the later 2.0 s so Daniel has turned to Grace), in-camera lateral track, no post move. B5 = K10-B5-r2v-v1 2.25-6.80 at 1.0x (window 0.05-6.80; the later part, where the in-camera push-in makes the names largest), whole ornament in frame, no post move. The B1B/B5 still notes above are superseded.",
+  "REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.",
+  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged."
+ ],
+ "segments": {
+  "B1A": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K10/01_K10-B1A-v1.mp4",
+   "in_s": 0.0,
+   "out_s": 2.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     [
+      362,
+      645
+     ],
+     [
+      374,
+      645
+     ]
+    ],
+    "ease": "smooth"
+   },
+   "overlays": [
+    {
+     "text": {
+      "s": "DECORATIONS",
+      "px": 220,
+      "index": 1,
+      "rgba": [
+       34,
+       30,
+       28,
+       225
+      ]
+     },
+     "keys": [
+      {
+       "t": 0,
+       "cx": 360,
+       "cy": 375,
+       "w": 320
+      }
+     ]
+    }
+   ]
+  },
+  "B1B": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B1B-r2v-v1.mp4",
+   "in_s": 0.25,
+   "out_s": 2.25,
+   "speed": 1.0
+  },
+  "B2": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K10/02_K10-B2-t3-v1.mp4",
+   "in_s": 0.75,
+   "out_s": 3.05,
+   "move": {
+    "zoom": [
+     1.04,
+     1.04
+    ],
+    "src": [
+     [
+      346,
+      640
+     ],
+     [
+      374,
+      640
+     ]
+    ],
+    "ease": "smooth"
+   },
+   "overlays": [
+    {
+     "text": {
+      "s": "DECORATIONS",
+      "px": 220,
+      "index": 1,
+      "rgba": [
+       34,
+       30,
+       28,
+       215
+      ]
+     },
+     "keys": [
+      {
+       "t": 0,
+       "cx": 438,
+       "cy": 902,
+       "w": 98
+      }
+     ]
+    }
+   ],
+   "speed": 0.81
+  },
+  "B3": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K10/03_K10-B3-t4-v1.mp4",
+   "in_s": 0.0,
+   "out_s": 2.1,
+   "speed": 0.8
+  },
+  "B4": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K10/04_K10-B4-t4-v1.mp4",
+   "in_s": 1.0,
+   "out_s": 3.6,
+   "speed": 0.8
+  },
+  "B5": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B5-r2v-v1.mp4",
+   "in_s": 2.25,
+   "out_s": 6.8,
+   "speed": 1.0
+  },
+  "B6": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B6-r2v-v2.mp4",
+   "in_s": 0.4,
+   "out_s": 3.0,
+   "speed": 0.8
+  },
+  "B7": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B7-r2v-v1.mp4",
+   "in_s": 1.25,
+   "out_s": 4.45,
+   "speed": 0.8
+  },
+  "B8": {
+   "type": "endcard"
+  }
+ },
+ "arms": [
+  {
+   "id": "A",
+   "ad_key": "MJ4U-133_C0_K10X1-H01_E0",
+   "hook": "H01",
+   "timeline": [
+    {
+     "seg": "B1A",
+     "start_s": 0.0,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "He hid one ornament",
+      "in her decorations box."
+     ],
+     "start_s": 0.0,
+     "end_s": 3.2,
+     "size": 78
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "ad_key": "MJ4U-133_C0_K10X1-H15_E0",
+   "hook": "H15",
+   "timeline": [
+    {
+     "seg": "B1B",
+     "start_s": 0.0,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "Her childhood ornaments",
+      "finally have company."
+     ],
+     "start_s": 0.2,
+     "end_s": 3.2,
+     "size": 76
+    }
+   ]
+  }
+ ],
+ "body_timeline": [
+  {
+   "seg": "B2",
+   "start_s": 2.0,
+   "end_s": 4.85
+  },
+  {
+   "seg": "B3",
+   "start_s": 4.85,
+   "end_s": 7.45
+  },
+  {
+   "seg": "B4",
+   "start_s": 7.45,
+   "end_s": 10.7
+  },
+  {
+   "seg": "B5",
+   "start_s": 10.7,
+   "end_s": 15.25
+  },
+  {
+   "seg": "B6",
+   "start_s": 15.25,
+   "end_s": 18.5
+  },
+  {
+   "seg": "B7",
+   "start_s": 18.5,
+   "end_s": 22.5
+  },
+  {
+   "seg": "B8",
+   "start_s": 22.5,
+   "end_s": 25.0
+  }
+ ],
+ "body_captions": [
+  {
+   "lines": [
+    "Every ornament inside",
+    "was only hers."
+   ],
+   "start_s": 3.2,
+   "end_s": 7.45
+  },
+  {
+   "lines": [
+    "She found the box.",
+    "He watched."
+   ],
+   "start_s": 7.45,
+   "end_s": 10.7
+  },
+  {
+   "lines": [
+    "Daniel, Grace",
+    "and Mochi. 2026."
+   ],
+   "start_s": 10.7,
+   "end_s": 15.25
+  },
+  {
+   "lines": [
+    "She hung theirs first."
+   ],
+   "start_s": 15.25,
+   "end_s": 18.5
+  },
+  {
+   "lines": [
+    "First Christmas as two.",
+    "Plus Mochi."
+   ],
+   "start_s": 18.5,
+   "end_s": 22.5
+  }
+ ],
+ "manual_checks_md": [
+  "## Manual checks (06 by eye on the contact sheets and full-res preview frames, 2026-11-26)",
+  "",
+  "| check | result |",
+  "|---|---|",
+  "| No still segment except the end card | Confirmed: B1B and B5 are now clips (K10-B1B-r2v-v1, K10-B5-r2v-v1); only B8 is the end card. |",
+  "| Pre-flight: captions vs locked script, word for word | 7 cards match the script O1 caption column verbatim (automated check above). The shotlist's B2/B3 wording \"Every ornament in there was only hers.\" is stale; the script (05 follow-up 2026-11-25) wins. |",
+  "| Pronouns vs who is on screen | \"He hid\" over Daniel's green men's cuffs (B1A); \"her decorations box\" pays at B2 on Grace; \"She found the box. / He watched.\" over Grace + Daniel in the doorway (B4); \"She hung theirs first.\" over Grace (B6); \"Plus Mochi\" over the Corgi (B7). No conflict. |",
+  "| Captions never over a face, the printed names/year or payoff | Upper band y≈289–497 (glyph+shadow). B4 Daniel's face starts ≈y 495; B7 Daniel's hair top ≈y 500 after the B7 reframe; B5 hats start ≈y 490 at 9.0 s, names ≈y 1215, 2026 below. Clear in every sampled frame; B4 and B7 are tight (≤10 px). |",
+  "| Safe zones (9:16) | All caption bboxes inside x 65–1015, y ≥269, ≤1248 (table above). End card text y≈280–365, logo pill y≈390–488, inside the safe zone. PLACEHOLDER tag sits in the top-left 14 % on purpose (rough only). |",
+  "| Motion | Every shot is a clip moving to its last frame (B1B in-camera lateral track; B5 in-camera push-in; end card push-in). |",
+  "| Arm A vs B outside the hook window | 0 differing decoded frames after f76 (3.2 s); see framediff above. |",
+  "",
+  "| Name on ≥5 frames (B5) | Generated (true-scale) ornament names Daniel / Grace / Mochi and 2026 read on all 109 frames of B5 (clip 2.25-6.80 s, the in-camera push-in end); whole ornament in frame; 05 measured names 75/69/65 px at 3.6 s and 77/74/69 px at 6.7 s (Grace/Mochi just under the 75 px floor: the design's names are ~7 % of ornament width). Box bottom 479 vs hats >= ~y 560: clear. 07 to confirm spelling on the generated print. |",
+  "",
+  "## Ornament scale (2026-11-26 true-scale sources; 5 in = 12.7 cm; head ≈15 cm, palm ≈8.5 cm)",
+  "",
+  "| shot | ornament (source px) | reference (source px) | ratio | implied size | verdict |",
+  "|---|---|---|---|---|---|",
+  "| B1A | 213 (720 wide) | palm ≈120 | 1.78 × palm | ≈5.9 in | OK (+18 %) |",
+  "| B1B (r2v-v1) | 458–485 (at 1080) | bauble 274 | 1.69 × bauble | ≈5 in | OK |",
+  "| B4 | 145 | box ≈220 / head ≈150 | – | ≈5–6 in (low confidence) | OK |",
+  "| B5 (r2v-v1) | 940–982 (at 1080, 3.6–6.7 s) | palm ≈1.2 widths late in the clip (fingers toward lens) | – | ≈4.1–4.6 in apparent (05; 07 to confirm) | flag |",
+  "| B6 (r2v-v2) | ≈116 (720 wide) | Grace's head ≈120–130 | ≈0.9 × head | ≈13.5 cm ≈ 5.3 in | OK |",
+  "| B7 (r2v-v1) | ≈40–45 on the far tree | tree ≈120 cm tall, ≈560 px | – | ≈4–5 in | OK |",
+  "| End card | 860 output px (owner ruling: product hero, not scale) | – | – | n/a | OK |"
+ ],
+ "endcard": {
+  "render": "products/MJ4U-133-family-wood-ornament/ads/renders/MJ4U-133-K10-render.png"
+ },
+ "duration_s": 25.0
+}

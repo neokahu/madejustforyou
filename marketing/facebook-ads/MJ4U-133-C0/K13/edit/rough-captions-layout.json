@@ -1,0 +1,72 @@
+{
+ "First Christmas / without Biscuit.": {
+  "bbox": [
+   198,
+   281,
+   876,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Lily wouldn't put / his collar down.": {
+  "bbox": [
+   186,
+   282,
+   899,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Mom had this year's / ornament made.": {
+  "bbox": [
+   114,
+   282,
+   968,
+   479
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "Biscuit's on it, / right at the end.": {
+  "bbox": [
+   201,
+   282,
+   879,
+   496
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "The kids hung it / together.": {
+  "bbox": [
+   190,
+   282,
+   889,
+   496
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "His collar stays / under his spot.": {
+  "bbox": [
+   207,
+   282,
+   874,
+   495
+  ],
+  "size": 84,
+  "inside_safe": true
+ },
+ "His bed is empty. / His spot on the tree isn't.": {
+  "bbox": [
+   66,
+   289,
+   1013,
+   484
+  ],
+  "size": 75,
+  "inside_safe": true
+ }
+}

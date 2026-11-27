@@ -1,0 +1,279 @@
+{
+ "concept": "K01",
+ "version": "rough",
+ "script": "marketing/facebook-ads/MJ4U-133-C0/K01/script-25s.md",
+ "shotlist": "marketing/facebook-ads/MJ4U-133-C0/K01/shotlist.md",
+ "band_center_y": 380,
+ "hook_window_s": 3.2,
+ "duration_s": 25.0,
+ "notes": [
+  "25.0 s per K01/script-25s.md (owner approval 2026-11-26 'yes to all'). 9:16 only, 24 fps. Hook 0-2.0 s (cards to 3.2 s), body 2.0-22.5 s, end card 22.5-25.0 s; K01's own (generated) ornament hangs on the tree in B6b to 22.5 s.",
+  "OWNER RULING 2026-11-26: no render overlays and no patches on generated clips. OWNER RULING 2026-11-26 (later): no still images except the end card. Every body shot is now a generated clip, run as generated. The real K01 render appears only in the end card.",
+  "Sources: H76 = K01-H76-r2v-v1 0.80-2.80, H79 = K01-H79-r2v-v2 0.00-2.00, B2 = K01-B2-r2v-v1 0.00-2.40 of the 05 window 0.00-3.30 (a ring appears from 3.4 s), B3 = K01-B3-r2v-v1 0.00-2.05 of 0.00-4.00, B4 = K01-B4-r2v-v2 0.10-3.85 of 0.10-5.95, B5 = K01-B5-r2v-v2 1.50-5.95 (window 0.10-5.95; starts on Grandpa, ends on the Leo read), B6a = REVIEW 03_K01-B6a-v2 0.00-2.60 at 0.80x, B6b = K01-B6b-r2v-v1 0.00-4.00 at 0.87x. B2-B5 at 1.0x (real time; the windows are longer than the holds, so no slow-down is needed).",
+  "B2: the former still (FF-B2-wide-t1) and its Telea inpaint of the invented '2026' disc are gone; the clip shows the generated K01 ornament upright in the box, unpatched.",
+  "B4: K01-B4-r2v-v2 as generated, no patch (the old still and its cord clone are gone). OPEN (owner): a thin silver ring on Grandma's right ring finger from about 1.6 s of the take (~8-10 px at 1080 w), i.e. from ~8.0 s of the ad to the cut at 10.20.",
+  "B5: one clip segment 10.20-14.65 (take 1.50-5.95, 1.0x) replaces B5a/B5b (still + inpaint + render overlay removed). Lateral track along the name row, plus a post move: zoom 1.06->1.12, src [340,158]->[470,158] pinned to out [540,0], ease 'out' (fast start, still moving on the last frame). Vertical offset 158 src px puts the top-row dog's face above the caption box and the lower-row faces below it; the fast early pan moves printed Emma out from under the box by ~11.75 s. At the Leo read (take 4.6-5.95 = ad 13.30-14.65) zoom >=1.11, so 'Leo' is ~78-80 px wide (05: 70 px at 1.0).",
+  "Caption band: K01 upper band (shotlist E58 y 290-500), centre y 380, fixed for every card. Boxed white Arial Bold (shared caption.box), auto-shrink.",
+  "Caption sheet = K01/script-25s.md caption column + BRIEF 2026-11-26 (H79 card 'She counted every face. / Even the dog's.'; B4 'Grandma took / a closer look.'). No separate caption-sheet file exists.",
+  "Music: shared 25 s bed A (kit).",
+  "B6a re-framed in post: fixed 1.06x zoom anchored top-left (no letterbox) so Michael's face (frame-right, soft) sits right of the caption box instead of under its edge; the clip's own in-camera push-in carries the motion.",
+  "REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.",
+  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged."
+ ],
+ "segments": {
+  "H76": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-H76-r2v-v1.mp4",
+   "in_s": 0.8,
+   "out_s": 2.8
+  },
+  "H79": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-H79-r2v-v2.mp4",
+   "in_s": 0.0,
+   "out_s": 2.0
+  },
+  "B2": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B2-r2v-v1.mp4",
+   "in_s": 0.0,
+   "out_s": 3.3,
+   "speed": 1.0
+  },
+  "B3": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B3-r2v-v1.mp4",
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "speed": 1.0
+  },
+  "B4": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B4-r2v-v2.mp4",
+   "in_s": 0.1,
+   "out_s": 5.95,
+   "speed": 1.0
+  },
+  "B5": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B5-r2v-v2.mp4",
+   "in_s": 1.5,
+   "out_s": 5.95,
+   "speed": 1.0,
+   "move": {
+    "zoom": [
+     1.06,
+     1.12
+    ],
+    "src": [
+     [
+      340,
+      158
+     ],
+     [
+      470,
+      158
+     ]
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "out"
+   }
+  },
+  "B6a": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K01/03_K01-B6a-v2.mp4",
+   "in_s": 0.0,
+   "out_s": 2.6,
+   "speed": 0.8,
+   "move": {
+    "zoom": [
+     1.06,
+     1.06
+    ],
+    "src": [
+     0,
+     0
+    ],
+    "out": [
+     0,
+     0
+    ]
+   }
+  },
+  "B6b": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B6b-r2v-v1.mp4",
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "speed": 0.87
+  },
+  "B7": {
+   "type": "endcard"
+  }
+ },
+ "arms": [
+  {
+   "id": "A",
+   "ad_key": "MJ4U-133_C0_K01X1-H76_E0",
+   "hook": "H76",
+   "timeline": [
+    {
+     "seg": "H76",
+     "start_s": 0.0,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "Seven of them.",
+      "One small box."
+     ],
+     "start_s": 0.0,
+     "end_s": 3.2,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "ad_key": "MJ4U-133_C0_K01X1-H79_E0",
+   "hook": "H79",
+   "timeline": [
+    {
+     "seg": "H79",
+     "start_s": 0.0,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "She counted every face.",
+      "Even the dog's."
+     ],
+     "start_s": 0.0,
+     "end_s": 3.2,
+     "size": 84
+    }
+   ]
+  }
+ ],
+ "body_timeline": [
+  {
+   "seg": "B2",
+   "start_s": 2.0,
+   "end_s": 4.4
+  },
+  {
+   "seg": "B3",
+   "start_s": 4.4,
+   "end_s": 6.45
+  },
+  {
+   "seg": "B4",
+   "start_s": 6.45,
+   "end_s": 10.2
+  },
+  {
+   "seg": "B5",
+   "start_s": 10.2,
+   "end_s": 14.65
+  },
+  {
+   "seg": "B6a",
+   "start_s": 14.65,
+   "end_s": 17.9
+  },
+  {
+   "seg": "B6b",
+   "start_s": 17.9,
+   "end_s": 22.5
+  },
+  {
+   "seg": "B7",
+   "start_s": 22.5,
+   "end_s": 25.0
+  }
+ ],
+ "body_captions": [
+  {
+   "lines": [
+    "Cooper the dog",
+    "is on it too."
+   ],
+   "start_s": 3.2,
+   "end_s": 6.45
+  },
+  {
+   "lines": [
+    "Grandma took",
+    "a closer look."
+   ],
+   "start_s": 6.45,
+   "end_s": 10.2
+  },
+  {
+   "lines": [
+    "Seven faces,",
+    "seven names."
+   ],
+   "start_s": 10.2,
+   "end_s": 14.65
+  },
+  {
+   "lines": [
+    "Everyone found",
+    "their spot."
+   ],
+   "start_s": 14.65,
+   "end_s": 17.9
+  },
+  {
+   "lines": [
+    "Grandpa helped her",
+    "hang it."
+   ],
+   "start_s": 17.9,
+   "end_s": 22.5
+  }
+ ],
+ "endcard": {
+  "render": "products/MJ4U-133-family-wood-ornament/ads/renders/MJ4U-133-K01-render.png"
+ },
+ "manual_checks_md": [
+  "## Manual checks (06 by eye on the contact sheets and 1080-wide grabs, 2026-11-26, after the stills -> clips swap)",
+  "",
+  "| check | result |",
+  "|---|---|",
+  "| Pre-flight: captions vs script-25s, word for word | 7 cards verbatim (automated check). H79 card = owner line 'She counted every face. / Even the dog's.'. B4 = 'Grandma took / a closer look.' per BRIEF. |",
+  "| Pronouns vs who is on screen | H79 'She' = Grandma, Emma hugging; 'Cooper the dog' over B2 (the real dog sniffing the box) and B3 (printed Cooper ECU); 'Grandma took / a closer look.' over B4 (Grandma lifts the ornament from the box, looks at it); 'Grandpa helped her / hang it.' over B6b. No conflict. |",
+  "| No still segments | B2, B3, B4, B5 are clips (grep of the recipe: no type 'still'); only the end card is built from a plate. |",
+  "| Captions vs faces (box y 281-496) | B2: Michael's hat under the box, his face below it (clear). B3: printed figures below the box. B4: Michael's chin ~y 250 just above the box, Grandma/Grandpa/kids below; clear. **B5: printed Emma's face (top row, left) is partly under the box ~11.40-11.75 s** (the pan clears her by ~11.8 s; the frame cannot shift further left at that zoom). Dog's face above the box from 11.40; lower-row faces below it. B6a/B6b as before. |",
+  "| Captions vs printed names / year | B5 names y ~1000-1090, B4 held ornament below the box; clear. |",
+  "| Leo read (B5) | zoom >=1.11 over take 4.6-5.95: 'Leo' ~80 px wide at 1080 w (>=75). All 7 names readable in the pan, Grandpa first frame, Leo last ~1.35 s. |",
+  "| No render / patch on generated shots | none. The real render is only in the end card. |",
+  "| Motion | Every shot moves to its last frame (clip action; B5 clip track + post zoom/pan ease 'out'; end-card push-in). |",
+  "| Slow motion | B6a 0.80x, B6b 0.87x (unchanged). B2-B5 1.0x. |",
+  "| Arm A vs B outside the hook window | 0 differing decoded frames after f76 (3.2 s). |",
+  "| Cuts | 7 detected = 7 planned (detector reports +1 frame, as in K10). |",
+  "| OPEN | B4 ring: thin silver ring on Grandma's right ring finger, visible from ~8.0 s to 10.20 s (owner to rule; used as is, no patch). B2 window ends 3.30 (ring from 3.4 s); the cut uses 0.00-2.40. |",
+  "",
+  "## Ornament scale (7 in; 05 measurements on the new takes)",
+  "",
+  "| shot | reading | verdict |",
+  "|---|---|---|",
+  "| H76 | ~6.0 in | OK (low side) |",
+  "| H79 | ~6.5-7.5 in | OK |",
+  "| B2 | ~6.9-7.8 in (vs Grandma's face) | OK |",
+  "| B3 | ECU on printed Cooper, no reference | no size claim |",
+  "| B4 | ~6.8-7.4 in (to 7.9 at the end of the take, not used) | OK |",
+  "| B5 | ECU, ~1.9x frame width, no reference | no size claim |",
+  "| B6a | ~8.0 in | OK (+14 %) |",
+  "| B6b | ~6.1 in | OK |",
+  "| End card | hang render_w 860 (owner: product hero, not true scale) | by ruling |"
+ ]
+}

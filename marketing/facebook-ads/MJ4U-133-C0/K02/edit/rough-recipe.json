@@ -1,0 +1,610 @@
+{
+ "concept": "K02",
+ "version": "rough",
+ "script": "marketing/facebook-ads/MJ4U-133-C0/K02/script-25s.md",
+ "shotlist": "marketing/facebook-ads/MJ4U-133-C0/K02/shotlist.md",
+ "band_center_y": 370,
+ "hook_window_s": 3.2,
+ "duration_s": 25.0,
+ "notes": [
+  "25.0 s per K02/script-25s.md (owner approval 2026-11-26 'yes to all'); B5b card 'He hung it / dead center.' (owner). 9:16 only, 24 fps. Hook 0-2.0 s (cards to 3.2 s), body 2.0-22.5 s, end card 22.5-25.0 s (K02 render, kit endcard).",
+  "OWNER RULING 2026-11-26: no render overlay and no patches on any generated shot. Every ornament in the cut is the generated one (H61, H63, B2, B3, B4, B5a, B5b). The planned B3 corner-pin of the render is cancelled; B3 runs as generated (ornament lies 180 deg to camera, reads right way up to Jacob).",
+  "Arm A = H61 (clip H61-v2 0.90-2.90), arm B = H63 (clip K02-H63-v2 0.30-2.30). Body is one render path streamed to both encoders.",
+  "H63 'DAD'S LIST: / 1. NOTHING' (NOTHING underlined twice) is drawn on the blank generated sheet (script + shotlist require composited lettering; it is not ornament design). Bradley Hand Bold, blue ballpoint rgba, keyframed to the sheet, which the box pushes up 58 px between 0.6 and 1.85 s of the take (measured per frame). It rides the post push-in 100->110 %.",
+  "B4 names pan (OWNER RULING 2026-11-26: no stills except the end card) = clip K02-B4-r2v-v2 1.70-5.95 at 1.0x (05 window 0.10-5.95; 0.10-~2.0 the ornament is still entering from the right, so the cut starts at 1.70 with Bailey in frame and ends on the Luna read). Lateral track right along the six names, generated, no move, no patch. The old still (ROUGH-CUTS/_K02-work/K02-B4-still-from-B5b-r2v-v3-f066.png, a ~3.2x upscale that also showed the ornament already hanging) is no longer used.",
+  "B5b keeper = K02-B5b-r2v-v3, split at its in-clip hard cut (frame 61 = 2.5417 s) into two segments so each gets its own framing: B5bW wide 0.20-2.50 (out 2.50 so frame blending never pulls in the first close-up frame) at 0.80x, 17.50-20.42 s; B5bC close 2.5417-4.175 at 0.80x, 20.42-22.50 s. The kit's cut detector therefore sees the in-clip cut as a planned cut (f490).",
+  "B5b close-up holds the ornament at 83-90 % of frame width, not the script's ~60 % (07 S2 on v3, no other clean take); 2026 and all names read to 22.5 s; the ornament stays fully inside the frame.",
+  "Caption band centre 370 (box y 271-486): 362 put the two-line boxes 7 px above the 14 % safe line; 370 is the lowest that keeps every box inside the safe zone. The band sits over faces in three sources, fixed with top-anchored post zooms: H61 1.11->1.15, B2 1.06->1.10, B3 1.17->1.19 (top anchored so faces move down out of the band). B5bW zoom 1.14->1.16 anchored top-left moves Jacob's head right of the 'He hung it / dead center.' box.",
+  "B5a: in-camera move reads as a slight push-in (05 S3); a post pull-back 1.06->1.00 (centre) counters it.",
+  "Slow motion per script-25s: B2 0.80x, B3 0.88x, B5a 0.80x, B5b 0.80x, frame-blended. No speed below 0.80.",
+  "Music: kit 25 s bed A (phrase-aligned loop), unchanged.",
+  "REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.",
+  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged."
+ ],
+ "segments": {
+  "H61": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/01_H61-v2.mp4",
+   "in_s": 0.9,
+   "out_s": 2.9,
+   "move": {
+    "zoom": [
+     1.11,
+     1.15
+    ],
+    "src": [
+     360,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "H63": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/02_K02-H63-v2.mp4",
+   "in_s": 0.3,
+   "out_s": 2.3,
+   "move": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "src": [
+     360,
+     600
+    ],
+    "out": [
+     540,
+     900
+    ],
+    "ease": "smooth"
+   },
+   "overlays": [
+    {
+     "text": {
+      "s": "DAD'S LIST:",
+      "px": 160,
+      "font": "/System/Library/Fonts/Supplemental/Bradley Hand Bold.ttf",
+      "index": 0,
+      "rgba": [
+       28,
+       48,
+       140,
+       225
+      ]
+     },
+     "keys": [
+      {
+       "t": 0,
+       "cx": 352,
+       "cy": 451,
+       "w": 210,
+       "rot": 1.5
+      },
+      {
+       "t": 0.37,
+       "cx": 352,
+       "cy": 447,
+       "w": 210,
+       "rot": 1.5
+      },
+      {
+       "t": 0.53,
+       "cx": 352,
+       "cy": 439,
+       "w": 210,
+       "rot": 1.5
+      },
+      {
+       "t": 0.7,
+       "cx": 352,
+       "cy": 431,
+       "w": 210,
+       "rot": 1.5
+      },
+      {
+       "t": 1.03,
+       "cx": 352,
+       "cy": 415,
+       "w": 210,
+       "rot": 1.5
+      },
+      {
+       "t": 1.37,
+       "cx": 352,
+       "cy": 398,
+       "w": 210,
+       "rot": 1.5
+      },
+      {
+       "t": 1.53,
+       "cx": 352,
+       "cy": 393,
+       "w": 210,
+       "rot": 1.5
+      },
+      {
+       "t": 2.0,
+       "cx": 352,
+       "cy": 393,
+       "w": 210,
+       "rot": 1.5
+      }
+     ]
+    },
+    {
+     "text": {
+      "s": "1. NOTHING",
+      "px": 160,
+      "font": "/System/Library/Fonts/Supplemental/Bradley Hand Bold.ttf",
+      "index": 0,
+      "rgba": [
+       28,
+       48,
+       140,
+       230
+      ]
+     },
+     "keys": [
+      {
+       "t": 0,
+       "cx": 362,
+       "cy": 531,
+       "w": 220,
+       "rot": 0.5
+      },
+      {
+       "t": 0.37,
+       "cx": 362,
+       "cy": 527,
+       "w": 220,
+       "rot": 0.5
+      },
+      {
+       "t": 0.53,
+       "cx": 362,
+       "cy": 519,
+       "w": 220,
+       "rot": 0.5
+      },
+      {
+       "t": 0.7,
+       "cx": 362,
+       "cy": 511,
+       "w": 220,
+       "rot": 0.5
+      },
+      {
+       "t": 1.03,
+       "cx": 362,
+       "cy": 495,
+       "w": 220,
+       "rot": 0.5
+      },
+      {
+       "t": 1.37,
+       "cx": 362,
+       "cy": 478,
+       "w": 220,
+       "rot": 0.5
+      },
+      {
+       "t": 1.53,
+       "cx": 362,
+       "cy": 473,
+       "w": 220,
+       "rot": 0.5
+      },
+      {
+       "t": 2.0,
+       "cx": 362,
+       "cy": 473,
+       "w": 220,
+       "rot": 0.5
+      }
+     ]
+    },
+    {
+     "text": {
+      "s": "________",
+      "px": 160,
+      "font": "/System/Library/Fonts/Supplemental/Bradley Hand Bold.ttf",
+      "index": 0,
+      "rgba": [
+       28,
+       48,
+       140,
+       220
+      ]
+     },
+     "keys": [
+      {
+       "t": 0,
+       "cx": 395,
+       "cy": 556,
+       "w": 150,
+       "rot": -1.0
+      },
+      {
+       "t": 0.37,
+       "cx": 395,
+       "cy": 552,
+       "w": 150,
+       "rot": -1.0
+      },
+      {
+       "t": 0.53,
+       "cx": 395,
+       "cy": 544,
+       "w": 150,
+       "rot": -1.0
+      },
+      {
+       "t": 0.7,
+       "cx": 395,
+       "cy": 536,
+       "w": 150,
+       "rot": -1.0
+      },
+      {
+       "t": 1.03,
+       "cx": 395,
+       "cy": 520,
+       "w": 150,
+       "rot": -1.0
+      },
+      {
+       "t": 1.37,
+       "cx": 395,
+       "cy": 503,
+       "w": 150,
+       "rot": -1.0
+      },
+      {
+       "t": 1.53,
+       "cx": 395,
+       "cy": 498,
+       "w": 150,
+       "rot": -1.0
+      },
+      {
+       "t": 2.0,
+       "cx": 395,
+       "cy": 498,
+       "w": 150,
+       "rot": -1.0
+      }
+     ]
+    },
+    {
+     "text": {
+      "s": "________",
+      "px": 160,
+      "font": "/System/Library/Fonts/Supplemental/Bradley Hand Bold.ttf",
+      "index": 0,
+      "rgba": [
+       28,
+       48,
+       140,
+       210
+      ]
+     },
+     "keys": [
+      {
+       "t": 0,
+       "cx": 397,
+       "cy": 567,
+       "w": 146,
+       "rot": 0.8
+      },
+      {
+       "t": 0.37,
+       "cx": 397,
+       "cy": 563,
+       "w": 146,
+       "rot": 0.8
+      },
+      {
+       "t": 0.53,
+       "cx": 397,
+       "cy": 555,
+       "w": 146,
+       "rot": 0.8
+      },
+      {
+       "t": 0.7,
+       "cx": 397,
+       "cy": 547,
+       "w": 146,
+       "rot": 0.8
+      },
+      {
+       "t": 1.03,
+       "cx": 397,
+       "cy": 531,
+       "w": 146,
+       "rot": 0.8
+      },
+      {
+       "t": 1.37,
+       "cx": 397,
+       "cy": 514,
+       "w": 146,
+       "rot": 0.8
+      },
+      {
+       "t": 1.53,
+       "cx": 397,
+       "cy": 509,
+       "w": 146,
+       "rot": 0.8
+      },
+      {
+       "t": 2.0,
+       "cx": 397,
+       "cy": 509,
+       "w": 146,
+       "rot": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  "B2": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/03_B2-v1.mp4",
+   "in_s": 0.7,
+   "out_s": 3.3,
+   "speed": 0.8,
+   "move": {
+    "zoom": [
+     1.06,
+     1.1
+    ],
+    "src": [
+     360,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B3": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/04_K02-B3-v4.mp4",
+   "in_s": 1.4,
+   "out_s": 5.6,
+   "speed": 0.88,
+   "move": {
+    "zoom": [
+     1.17,
+     1.19
+    ],
+    "src": [
+     360,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B4": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K02/clips/K02-B4-r2v-v2.mp4",
+   "in_s": 1.7,
+   "out_s": 5.95,
+   "speed": 1.0
+  },
+  "B5a": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/05_K02-B5a-v2.mp4",
+   "in_s": 0.3,
+   "out_s": 2.9,
+   "speed": 0.8,
+   "move": {
+    "zoom": [
+     1.06,
+     1.0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B5bW": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K02/clips/K02-B5b-r2v-v3.mp4",
+   "in_s": 0.2,
+   "out_s": 2.5,
+   "speed": 0.8,
+   "move": {
+    "zoom": [
+     1.14,
+     1.16
+    ],
+    "src": [
+     0,
+     0
+    ],
+    "out": [
+     0,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B5bC": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K02/clips/K02-B5b-r2v-v3.mp4",
+   "in_s": 2.5417,
+   "out_s": 4.2,
+   "speed": 0.8
+  },
+  "B6": {
+   "type": "endcard"
+  }
+ },
+ "arms": [
+  {
+   "id": "A",
+   "ad_key": "MJ4U-133_C0_K02X1-H61_E0",
+   "hook": "H61",
+   "timeline": [
+    {
+     "seg": "H61",
+     "start_s": 0.0,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "He asked for nothing",
+      "this Christmas."
+     ],
+     "start_s": 0.0,
+     "end_s": 3.2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "ad_key": "MJ4U-133_C0_K02X1-H63_E0",
+   "hook": "H63",
+   "timeline": [
+    {
+     "seg": "H63",
+     "start_s": 0.0,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "He wrote one thing",
+      "on his list."
+     ],
+     "start_s": 0.3,
+     "end_s": 3.2
+    }
+   ]
+  }
+ ],
+ "body_timeline": [
+  {
+   "seg": "B2",
+   "start_s": 2.0,
+   "end_s": 5.25
+  },
+  {
+   "seg": "B3",
+   "start_s": 5.25,
+   "end_s": 10.0
+  },
+  {
+   "seg": "B4",
+   "start_s": 10.0,
+   "end_s": 14.25
+  },
+  {
+   "seg": "B5a",
+   "start_s": 14.25,
+   "end_s": 17.5
+  },
+  {
+   "seg": "B5bW",
+   "start_s": 17.5,
+   "end_s": 20.4167
+  },
+  {
+   "seg": "B5bC",
+   "start_s": 20.4167,
+   "end_s": 22.5
+  },
+  {
+   "seg": "B6",
+   "start_s": 22.5,
+   "end_s": 25.0
+  }
+ ],
+ "body_captions": [
+  {
+   "lines": [
+    "The kids didn't listen."
+   ],
+   "start_s": 3.2,
+   "end_s": 5.25
+  },
+  {
+   "lines": [
+    "He tried to look",
+    "unimpressed."
+   ],
+   "start_s": 5.25,
+   "end_s": 10.0
+  },
+  {
+   "lines": [
+    "Every one of them.",
+    "Even Bailey and Luna."
+   ],
+   "start_s": 10.0,
+   "end_s": 14.25
+  },
+  {
+   "lines": [
+    "He pulled them in."
+   ],
+   "start_s": 14.25,
+   "end_s": 17.5
+  },
+  {
+   "lines": [
+    "He hung it",
+    "dead center."
+   ],
+   "start_s": 17.5,
+   "end_s": 22.5
+  }
+ ],
+ "endcard": {
+  "render": "products/MJ4U-133-family-wood-ornament/ads/renders/MJ4U-133-K02-render.png"
+ },
+ "manual_checks_md": [
+  "## Manual checks (06 by eye on both contact sheets and 1080-wide grabs, 2026-11-26; B4 re-checked after the still -> clip swap)",
+  "",
+  "| check | result |",
+  "|---|---|",
+  "| Pre-flight: captions vs script-25s, word for word | 7 cards verbatim (automated check); B5b card is the owner's 'He hung it / dead center.' |",
+  "| Pronouns vs who is on screen | 'He' = Jacob on every card (H61 Jacob refusing; H63 'his list' over DAD'S LIST; B3 Jacob grinning; B5a Jacob pulling the kids in; B5b Jacob at the tree). 'The kids' over Mary, Susan and Kobe (B2). 'Bailey and Luna' over the printed dog and cat (B4). No conflict. |",
+  "| Captions vs faces | Box y 271-486. Clear of faces in B2, B5a, B5b, end card. **H61:** the box's bottom edge grazes the top rim of Jacob's glasses around 0.8-1.7 s (eyes visible) — S3, flagged. **B3:** the box sits on Jacob's forehead/scalp; brows and eyes clear after the 1.17 zoom. |",
+  "| Captions vs printed names / year | B4 (clip K02-B4-r2v-v2): name row y ~1050, Jacob's printed hat top ~y 470 at 1080 w, box bottom 486: hats graze, no printed face or name under the box on f240-f341. B5b close: box over the hanger tab and cord only. |",
+  "| Pasted layers | None on any ornament. The only composite is the H63 handwriting on the blank sheet (no ornament). |",
+  "| Whole ornament in frame (close-ups) | B5bC: fully inside on every frame (83-90 % width). B4 is a lateral track: at 10.00 s the ornament is still entering from the right (Kobe at the edge), Bailey readable from the first frame, Luna readable ~13.1-14.25 s; Bailey leaves the left edge near the end. |",
+  "| Motion | Every shot moves to its last frame (clip action and/or post move; B4 = the clip's own lateral track at 1.0x; end card push-in). No still segment except the end card (grep of the recipe: no type 'still'). |",
+  "| Arm A vs B outside hook window | 77 differing frames, all f0-f76 (to 3.17 s); 0 after. |",
+  "| Product presence | H61: the box drifts off the bottom, ornament visible ~0-1.0 s only (source). B3: the top-anchored zoom that clears the face pushes the boxed ornament to a sliver at the bottom edge after ~7.5 s and off by 10.0 s — trade-off flagged for 07/owner. |",
+  "",
+  "## Ornament scale (5 in = 12.7 cm; values from SCALE-AUDIT-2026-11-26 § K02, re-looked at on the composed frames; post zooms scale person and ornament together)",
+  "",
+  "| shot | implied size | verdict |",
+  "|---|---|---|",
+  "| H61 | ~5.3 in (kid thumb/finger) | OK |",
+  "| H63 | ~5.0 in (BIC pen, A4 sheet) | OK |",
+  "| B2 | ~5.0-5.6 in (Jacob head) | OK (watch) |",
+  "| B3 | ~5.4 in (thumb) | OK |",
+  "| B4 | ECU, no reference in frame (held ornament, no hands) | no size claim |",
+  "| B5a | ~5.0-5.6 in (Jacob head ~0.85x) | OK |",
+  "| B5bW | ~4.7 in (Jacob profile head) | OK |",
+  "| B5bC | ECU, no reference | no size claim |",
+  "| End card | kit layout, needle reference | OK |"
+ ]
+}

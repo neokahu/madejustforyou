@@ -1,0 +1,19 @@
+{
+ "music_src_sha256": "3b5fcedf62bdbe070bcd4374652f18860894cd4fe59d27067157fd855abf28a2",
+ "music_wav_sha256": "8dde2d347d5394d079135c9914aa37cbd74cf7547ffcf0751beaac98030f70be",
+ "music_wav_25s_sha256": "8563220a8cdcbf4344d2e3e414afb62943c865c4e80fa6547a6f72acc09a3638",
+ "endcard_plate_sha256": "692fe7d59fd17cbb0af6549b9dac06025f48c6198198fac8b9031b52b739ff71",
+ "logo_sha256": "c4bef758e30b4d9c3323c53d523d74ae0cb5a4af61c7b46a153c3639804edb94",
+ "loudnorm_first_pass": {
+  "input_i": "-24.81",
+  "input_tp": "-5.99",
+  "input_lra": "16.10",
+  "input_thresh": "-36.56",
+  "output_i": "-17.97",
+  "output_tp": "-1.50",
+  "output_lra": "11.60",
+  "output_thresh": "-28.72",
+  "normalization_type": "dynamic",
+  "target_offset": "1.97"
+ }
+}

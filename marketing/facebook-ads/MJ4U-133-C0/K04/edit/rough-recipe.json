@@ -1,0 +1,313 @@
+{
+ "concept": "K04",
+ "version": "rough",
+ "script": "marketing/facebook-ads/MJ4U-133-C0/K04/script-25s.md",
+ "shotlist": "marketing/facebook-ads/MJ4U-133-C0/K04/shotlist.md",
+ "band_center_y": 380,
+ "hook_window_s": 3.2,
+ "notes": [
+  "25.0 s per the approved K04/script-25s.md (owner 2026-11-26 'yes to all'). 9:16 only, 24 fps. Hook 0-2.0 s (cards to 3.2 s), body 2.0-22.5 s, end card 22.5-25.0 s; K04's own generated ornament in Grandpa's hand in B5b to 22.5 s.",
+  "OWNER RULINGS 2026-11-26: no render pasted over any generated ornament; NO still images except the end card. Every ornament is the generated one as generated; the real render appears only in the end card. The 1B split still, its faded-print overlay and the B2/B3/B4 still+move sources are retired (replaced by Ref-to-Video clips made 2026-11-26, K04/clips/CLIPS.md § Stills -> clips).",
+  "Pre-pass (run before build): $PY marketing/facebook-ads/MJ4U-133-C0/K04/edit/k04_prep.py marketing/facebook-ads/MJ4U-133-C0/K04/edit/rough-recipe.json -> ROUGH-CUTS/_K04-work/K04-B2-r2v-v1-screen-keyed.mkv (lossless RGB). Deterministic.",
+  "1A (arm A) = NEW keeper K04-1A-r2v-v3 1.50-3.50 at 1.0x (true scale, names read). Post push 1.00->1.04 anchored at the frame top so the printed heads move away from the caption band (heads >= y~560, band box bottom 496).",
+  "1B (arm B) = clip K04-1B-r2v-v1 0.05-1.65 (1.60 s, the 05 clean window) at 0.80x (the floor) = 2.00 s, frame-repeated (since 2026-11-26); in-camera lateral track, no post move. Young-Grandpa print left, the generated ornament right (Grandpa, Grandma, tab + cord). The old faded-print ON3 overlay is dropped with the split still.",
+  "B2 = clip K04-B2-r2v-v1 0.05-5.05 at 1.0x with the REAL screen recording keyed onto its flat green phone screen (k04_prep screen_clip): green box tracked per frame and fitted with a straight line per edge (box 405,644,570,1009 -> 406,644,574,1018 source px; slow in-camera push-in), cover fit, soft green key so the finger/notch/rounded corners stay on top, spill clamped. Before = recording 0.0 s (cursor patched from the clean 10.0 s frame); after = 10.0 s (round glasses selected, preview Grandpa wearing them); 2-frame dissolve at source frames 42-43 = 1.70-1.79 s into the shot (3.70-3.79 s), the script's 'tap ~1.5-2 s'. CONFLICT: the take has no discrete tap: the index slides up the screen continuously (tip y 934 -> 690 source px over 0-5.4 s, ~2 px/frame, no pause), so the swap is timed to the script, not to a tap, and the fingertip is over the eye-colour rows (not the glasses row) at the swap.",
+  "B3 = clip K04-B3-r2v-v2 0.05-4.65 at 1.0x (window 0.05-4.95): close on Olivia + Rosie to ~2.5 s, then the in-camera arc to an oblique 3/4 view of the whole ornament. No post move. B4 = clip K04-B4-r2v-v2 0.05-5.05 at 1.0x with a fixed 1.25x punch-in anchored at the top (source crop 576 px wide = 864 px at 1080, centred x 362/720 = 543/1080; rows 0-1024 of 1280) to hide the wrong red sleeve + white knit cuff (cuff top ~y 1053 source) while the whole ornament stays in.",
+  "B5a = 02_K04-B5a-v2 1.00-3.20 at 0.94x, B5b = 03_K04-B5b-v1 0.20-3.50 at 0.93x (superseded 2026-11-26: B5b is now r2v-v2, see REBUILD note). B5a reframed 1.10->1.16 anchored top-left (x 50) so the caption box clears Olivia's face; the 'He found his glasses / before his name.' card is set to 70 px (kit minimum) so its box ends left of her face. Covers only her Santa hat and Grandpa's hair top.",
+  "Captions: boxed, top band centre y 380 (kit default), words verbatim from script-25s. Music: bed A 25 s kit loop, -16 LUFS.",
+  "No PLACEHOLDER tags: every shot has a real source.",
+  "REBUILD 2026-11-26 (hand fixes, HAND-AUDIT-2026-11-26): (1) kit default now frame REPEAT on slowed segments (no blend; B5a 0.94x ghosted Grandpa's gesturing hand). (2) 1A hook window moved to 2.20-4.00 s at 0.90x (2.0 s) so the pinching hand no longer covers printed Olivia's face in the opening frames; same post push. (3) B5b = new keeper K04-B5b-r2v-v2 (REVIEW 03_K04-B5b-r2v-v2.mp4) 1.30-4.85 s used of the 1.30-5.04 window at 1.0x: Grandpa pinches the cord, slow in-camera pull-back; no post move. Supersedes B5b-v1 (ornament floating above a flat palm, S1).",
+  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged."
+ ],
+ "segments": {
+  "1A": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K04/clips/K04-1A-r2v-v3.mp4",
+   "in_s": 2.2,
+   "out_s": 4.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "src": [
+     360,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   },
+   "speed": 0.9
+  },
+  "1B": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K04/clips/K04-1B-r2v-v1.mp4",
+   "in_s": 0.05,
+   "out_s": 1.65,
+   "speed": 0.8
+  },
+  "B2": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/_K04-work/K04-B2-r2v-v1-screen-keyed.mkv",
+   "in_s": 0.05,
+   "out_s": 7.0,
+   "speed": 1.0
+  },
+  "B3": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K04/clips/K04-B3-r2v-v2.mp4",
+   "in_s": 0.05,
+   "out_s": 4.95,
+   "speed": 1.0,
+   "move": {
+    "zoom": [
+     1.2,
+     1.24
+    ],
+    "src": [
+     360,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B4": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K04/clips/K04-B4-r2v-v2.mp4",
+   "in_s": 0.05,
+   "out_s": 6.0,
+   "speed": 1.0,
+   "move": {
+    "zoom": [
+     1.25,
+     1.25
+    ],
+    "src": [
+     362,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B5a": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K04/02_K04-B5a-v2.mp4",
+   "in_s": 1.0,
+   "out_s": 3.2,
+   "speed": 0.94,
+   "move": {
+    "zoom": [
+     1.1,
+     1.16
+    ],
+    "src": [
+     50,
+     0
+    ],
+    "out": [
+     0,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B5b": {
+   "type": "clip",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K04/03_K04-B5b-r2v-v2.mp4",
+   "in_s": 1.3,
+   "out_s": 5.04,
+   "speed": 1.0
+  },
+  "B6": {
+   "type": "endcard"
+  }
+ },
+ "arms": [
+  {
+   "id": "A",
+   "ad_key": "MJ4U-133_C0_K04X1-H33_E0",
+   "hook": "H33",
+   "timeline": [
+    {
+     "seg": "1A",
+     "start_s": 0.0,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "She matched it",
+      "to last year's photo."
+     ],
+     "start_s": 0.0,
+     "end_s": 3.2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "ad_key": "MJ4U-133_C0_K04X1-H35_E0",
+   "hook": "H35",
+   "timeline": [
+    {
+     "seg": "1B",
+     "start_s": 0.0,
+     "end_s": 2.0
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "Different decade.",
+      "Same round glasses."
+     ],
+     "start_s": 0.0,
+     "end_s": 3.2
+    }
+   ]
+  }
+ ],
+ "body_timeline": [
+  {
+   "seg": "B2",
+   "start_s": 2.0,
+   "end_s": 7.0
+  },
+  {
+   "seg": "B3",
+   "start_s": 7.0,
+   "end_s": 11.6
+  },
+  {
+   "seg": "B4",
+   "start_s": 11.6,
+   "end_s": 16.6
+  },
+  {
+   "seg": "B5a",
+   "start_s": 16.6,
+   "end_s": 18.95
+  },
+  {
+   "seg": "B5b",
+   "start_s": 18.95,
+   "end_s": 22.5
+  },
+  {
+   "seg": "B6",
+   "start_s": 22.5,
+   "end_s": 25.0
+  }
+ ],
+ "body_captions": [
+  {
+   "lines": [
+    "Grandma in red.",
+    "Grandpa's glasses."
+   ],
+   "start_s": 3.2,
+   "end_s": 7.0
+  },
+  {
+   "lines": [
+    "Even Rosie",
+    "got a spot."
+   ],
+   "start_s": 7.0,
+   "end_s": 11.6
+  },
+  {
+   "lines": [
+    "Olivia put herself",
+    "on it too."
+   ],
+   "start_s": 11.6,
+   "end_s": 16.6
+  },
+  {
+   "lines": [
+    "He found his glasses",
+    "before his name."
+   ],
+   "start_s": 16.6,
+   "end_s": 22.5,
+   "size": 70
+  }
+ ],
+ "manual_checks_md": [
+  "## Manual checks (06 by eye on both contact sheets and 1080-w grabs, 2026-11-26, stills -> clips rebuild)",
+  "",
+  "| check | result |",
+  "|---|---|",
+  "| No still segment except the end card | Confirmed: every segment is type clip except B6 endcard (1B, B2, B3, B4 now Ref-to-Video clips). |",
+  "| Pre-flight: captions vs script-25s, word for word | 6 cards verbatim (automated check). |",
+  "| Pronouns vs who is on screen | 'She matched it' over Olivia's white red-band cuff (1A); 'Grandma in red. / Grandpa's glasses.' over the photo (Grandma red sweater, Grandpa glasses) + the phone with the real personalizer (B2); 'Even Rosie' over printed Olivia + Rosie (B3); 'Olivia put herself' over the whole ornament with printed Olivia (B4); 'He found his glasses' over Grandpa tapping his glasses (B5a). No conflict. |",
+  "| Captions never over faces / printed names / payoff | 1B box over wall + cord; B2 box bottom 496 vs photo top ~y 485 (photo border/curtain, faces from ~y 550); B3 re-framed 1.20->1.24 anchored top so the box covers only Olivia's/Grandma's hats and hair (eyes >= ~y 600); B4 box on the wall (ornament tab from ~y 820); B5a unchanged (hat/hair top only, card 70 px). B5b (r2v-v2, rebuild 2026-11-26): the 70 px box covers Grandpa's eyes/glasses for ~1.5-2 s at the start of the pull-back (18.95-~20.6 s), then only his hair top; FLAG to owner (not on the 2026-11-26 caption-over-face waiver list). |",
+  "| B2 screen key | Tracked box residual <= 0.8 px; finger, notch, rounded corners on top; 1 px choke + 0.9 px soft edge, small residual stair-step on the finger edge at 1080 (rough-pass grade; refine in final). Swap before->after at 3.70-3.79 s. No discrete tap in the take (see notes): the swap sits on the script time while the finger slides over the skin-tone/eye-colour rows. |",
+  "| B4 cuff | 1.25x top-anchored punch-in: no red sleeve / white cuff visible in any frame; fingers only at the bottom edge. Whole ornament inside. |",
+  "| No pasted layer on any ornament | None. Only composite: B2 phone screen (real UI recording). |",
+  "| End card | 860 px render on the cord below the logo pill, push-in, logo legible at phone size. |",
+  "| Arms differ only in the hook window | 77 differing frames, f0-f76 (to 3.2 s); 0 after. |",
+  "",
+  "## Ornament scale (5 in; head ~15 cm, palm ~8.5 cm)",
+  "",
+  "| shot | measure | implied | verdict |",
+  "|---|---|---|---|",
+  "| 1A (r2v-v3) | 567 px vs finger refs at rest | 5.3 in rest | OK |",
+  "| 1B (r2v-v1) | 05: photo / 'Grandpa' label 3.6-3.7 (guide 4.0), stable | ~5 in vs the print | OK |",
+  "| B2 (r2v-v1) | 05: ornament vs phone 7.15 cm | 4.9-5.0 in | OK |",
+  "| B3 (r2v-v2) | no hand; box only | no size claim | OK |",
+  "| B4 (r2v-v2) | box / ornament 1.35 (plate 1.33) | ~5 in | OK |",
+  "| B5a / B5b | B5a unchanged; B5b r2v-v2 held by the cord, close then pull-back | ~4.5-5 in | OK |",
+  "| End card | 860 px (owner: product hero, not a scale shot) | n/a | OK |"
+ ],
+ "endcard": {
+  "render": "products/MJ4U-133-family-wood-ornament/ads/renders/MJ4U-133-K04-render.png"
+ },
+ "duration_s": 25.0,
+ "k04_prep": [
+  {
+   "id": "B2screen",
+   "kind": "screen_clip",
+   "clip": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K04/clips/K04-B2-r2v-v1.mp4",
+   "search": [
+    350,
+    560,
+    680,
+    1100
+   ],
+   "recording": "products/MJ4U-133-family-wood-ornament/ads/screen-recordings/K04-personalizer-circle-glasses.mov",
+   "before_t": 0.0,
+   "after_t": 10.0,
+   "cursor_patch": [
+    [
+     168,
+     740,
+     233,
+     806
+    ]
+   ],
+   "swap_frame": 42,
+   "swap_frames": 2,
+   "screen_gain": 0.93,
+   "screen_blur": 0.6,
+   "key": [
+    30,
+    80
+   ],
+   "out": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/_K04-work/K04-B2-r2v-v1-screen-keyed.mkv"
+  }
+ ]
+}
