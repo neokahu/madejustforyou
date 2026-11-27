@@ -23,7 +23,7 @@ Each rule comes from a real incident; the detail is in the linked doc or session
 - **WinningHunter: confirm the exact brand before a pull**, and query by landing domain (`searchkeyword=landingurl`), not page name. Why: fuzzy page matching pulled the wrong brand and burned credits.
 - **Product tracker: one writer, two copies.** Update `products/_registry/product-tracker.csv` and re-push the Google Sheet in the same step (method in `products/_registry/README.md`).
 - **Test-plan deck lives on Cloudflare only** (`marketing/facebook-ads/test-plan-deck/`, `npx wrangler@4 deploy`). Never recreate a claude.ai copy.
-- **Media stays out of git.** Never `git add -f` media; back up with `scripts/backup-media.sh` (rclone to Drive). The pre-commit hook blocks files over 5 MB (`git config core.hooksPath .githooks`).
+- **Media stays out of git.** Never `git add -f` media; back up with `scripts/backup-media.sh` (rclone to Drive) **only when the owner asks**: much media is draft and not worth saving. The pre-commit hook blocks files over 5 MB (`git config core.hooksPath .githooks`).
 - **Secrets:** API keys are in `~/.global-keys.env` (check before asking for a key; never print values). `.env` files stay untracked.
 - **Commits:** plain messages, no `Co-Authored-By` or Claude attribution. Another session may share this worktree: commit only your own paths.
 

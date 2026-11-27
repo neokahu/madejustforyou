@@ -147,7 +147,7 @@ Strength labels are copied from each source: script-method STRONG / MODERATE / W
 |---|---|---|---|---|---|
 | E69 | **Build recipe per ad:** every source with its hash and in/out points, per-shot transforms per format, caption-sheet version, music hash + offset + licence, loudness target, render settings, the tool as free text; it re-renders an identical frame hash on a sampled segment | README §3-06 | TEAM | TEAM | 06 · 07 I (recipe check) · S2 |
 | E70 | **Self-check and contact sheet delivered:** frames at every cut ±1 frame, every caption change, first and last frame, both formats; measured self-check values (07 reads them only after measuring) | 06-07 §2 | TEAM | TEAM | 06 · 07 · S2 |
-| E71 | **Media out of git** and backed up to Drive (`scripts/backup-media.sh`); one row per ad × format in `products/_registry/ad-creatives.csv` + Sheet re-pushed, QA status `PENDING` until 07 rules | CLAUDE.md; README §2.9 | house rule | HARD (house) | 06 · 07 I4 · S2 |
+| E71 | **Media out of git**; Drive backup (`scripts/backup-media.sh`) only when the owner asks (2026-11-27); one row per ad × format in `products/_registry/ad-creatives.csv` + Sheet re-pushed, QA status `PENDING` until 07 rules | CLAUDE.md; README §2.9 | house rule | HARD (house) | 06 · 07 I4 · S2 |
 | E72 | **Ad copy:** primary text authored as an array of lines in `products/MJ4U-133-family-wood-ornament/ads/ad-content.json`, line-broken (never a paragraph), passing `engine/upload_draft.py --validate-only`; it carries no offer (E10) and no viewer-attribute line (E62) | CLAUDE.md; memory ad-copy-linebreak-format | house rule | HARD (house) | upload · S2 (S1 if it breaks E10 or E62) |
 
 ---

@@ -180,7 +180,7 @@ Each role's agent is `.claude/agents/vt-0N-*.md`. The full spec (procedure, rubr
 |---|---|
 | Test cell docs | `marketing/facebook-ads/<test-id>/<cell>/` → `hooks/01-candidates.md`, `hooks/02-scores.md`, `hooks/03-selection.md`, `script.md`, `shotlist.md`, `briefs/`, `recipe.md`, `qa/` |
 | Criteria sheet (locked per batch) | `marketing/facebook-ads/<test-id>/CRITERIA.md` |
-| Media (refs, takes, renders) | `products/<product>/ads/<test-id>/…` (gitignored; `scripts/backup-media.sh`) |
+| Media (refs, takes, renders) | `products/<product>/ads/<test-id>/…` (gitignored; Drive backup via `scripts/backup-media.sh` only when the owner asks) |
 | Registries (git, canonical) | `marketing/facebook-ads/_ledgers/`: `codebook.csv`, `concepts.csv`, `executions.csv`, `tests.csv`, `cells.csv` (concept, execution, round type, axis), `hooks.csv` (format/trigger + 9 element tags), `ads-legacy.csv`, `scene-ledger.csv` |
 | Ads database | Supabase `mj4u-ads` (ref `bjplojqovxetmbchzzms`): the CSVs + daily Meta metrics per ad; view `ad_performance` carries every concept, execution and hook code per ad; `ad_dimension_long` groups by any code; `code_cooccurrence` flags codes that always appear together. Sync: `marketing/facebook-ads/engine/db_sync.py` |
 | Scene ledger | `marketing/facebook-ads/_ledgers/scene-ledger.csv`: one row per shipped shot (§3 05) |
