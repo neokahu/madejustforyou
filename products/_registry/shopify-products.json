@@ -839,7 +839,7 @@
       "title": "Cartoon Family Ugly Sweater, Personalized with Names & Pets - Christmas Gift for Family",
       "handle": "family-ugly-christmas-sweater-personalized-names-pets",
       "status": "DRAFT",
-      "product_type": "Sweatshirt",
+      "product_type": "Sweater",
       "created_at": "2026-11-19T17:03:05Z",
       "url": null,
       "tags": [
@@ -850,7 +850,10 @@
         "occasion-christmas",
         "recipient-couple",
         "recipient-family",
-        "recipient-kids"
+        "recipient-kids",
+        "sizechart-ugly-sweater",
+        "sizechart-ugly-sweater-baby",
+        "sizechart-ugly-sweater-kid"
       ]
     }
   ]
