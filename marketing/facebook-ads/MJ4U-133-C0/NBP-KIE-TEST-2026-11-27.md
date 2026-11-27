@@ -8,12 +8,12 @@ Side-by-sides (AtlasCloud left, kie right): `products/MJ4U-133-family-wood-ornam
 
 | Shot | Job | Verdict | Why |
 |---|---|---|---|
-| K02-B5b-close | fix 6 printed names | **kie better** | kie spelled all 6 right; Atlas wrote "Koye" for "Kobe" |
-| K10-B5 | new image, 4 refs: hand + ornament at true scale | **kie better** | ornament size closer to spec, gold band visible on the ring finger, 5 fingers; Atlas made the ornament larger and hid the ring |
+| K02-B5b-close | fix 6 printed names | kie take better | kie spelled all 6 right; Atlas wrote "Koye" for "Kobe" |
+| K10-B5 | new image, 4 refs: hand + ornament at true scale | kie take better | ornament size closer to spec, gold band visible on the ring finger, 5 fingers; Atlas made the ornament larger and hid the ring |
 | K01-B4 | 7-person group, swap pasted ornament for real one | tie | near-identical; all faces, dog, hands and box held |
-| K10-B7 | add a small ornament to the tree | **kie much better** | true small size; Atlas's ornament came out about 3× too big |
-| K04-B2-K4 | move one fingertip | Atlas slightly better | kie put the fingertip near the tab and cord, not just left of the ornament edge; small names garbled on both |
+| K10-B7 | add a small ornament to the tree | **kie take better (owner: better proportion)** | true small size; Atlas's ornament came out about 3× too big |
+| K04-B2-K4 | move one fingertip | Atlas take slightly better | kie put the fingertip near the tab and cord, not just left of the ornament edge; small names garbled on both |
 
-**Result: kie 3 better, 1 tie, 1 worse. No sign of a lower-quality route.** Output size and format match AtlasCloud (1536×2752, same PNG/JPG). One sample per shot, so the wins are within normal take-to-take variation, but there is no quality reason to stay on AtlasCloud at $0.14.
+**Result (owner review, 2026-11-27): no quality difference between the platforms.** It is the same model, and the differences above are normal take-to-take variation, not a route effect. The one clear gap is K10-B7, where the kie take has the better ornament proportion. Output size and format match AtlasCloud (1536×2752, same PNG/JPG). There is no quality reason to pay $0.14 on AtlasCloud.
 
 **Decision supported:** use Nano Banana Pro on kie.ai ($0.09) for stills, 2K set explicitly.
