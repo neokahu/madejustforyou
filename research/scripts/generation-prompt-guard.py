@@ -72,49 +72,60 @@ def _read_json_arg(val, cwd):
     except Exception:
         return None
 
-def kie_from_bash(cmd, cwd):
-    """Find a kie generation call in a Bash command.
-    Returns None (not a kie generation call), "UNREADABLE", or (model, input dict)."""
+def _kie_calls(cmd, cwd):
+    """Every kie generation call in a Bash command, as (model, input) or "UNREADABLE"."""
     is_run = re.search(r"kie-cli\.mjs\S*\s+run\b", cmd)
     is_curl = "jobs/createTask" in cmd and re.search(r"\bcurl\b", cmd)
     if not (is_run or is_curl):
-        return None
+        return []
     try:
         toks = shlex.split(cmd, posix=True)
     except ValueError:
-        return "UNREADABLE"
-    if is_run:
-        for i, t in enumerate(toks):
-            if t.endswith("kie-cli.mjs") and i + 2 < len(toks) and toks[i + 1] == "run":
-                model = toks[i + 2]
-                if not kie_kind(model):
-                    return None
-                flags = {}
-                rest = toks[i + 3:]
-                for j, a in enumerate(rest):
-                    if a.startswith("--"):
-                        k, _, v = a[2:].partition("=")
-                        if not v and j + 1 < len(rest):
-                            v = rest[j + 1]
-                        flags.setdefault(k, v)
-                if "input" in flags:
-                    inp = _read_json_arg(flags["input"], cwd)
-                    return (model, inp) if isinstance(inp, dict) else "UNREADABLE"
-                if "prompt" in flags and "$" not in flags["prompt"]:
-                    return (model, {"prompt": flags["prompt"]})
-                return "UNREADABLE"
-        return None  # kie-cli list/price/doc/status/balance
-    # curl ... /api/v1/jobs/createTask -d '{"model": ..., "input": {...}}'
+        return ["UNREADABLE"]
+    calls = []
     for i, t in enumerate(toks):
-        if t in ("-d", "--data", "--data-raw", "--data-binary") and i + 1 < len(toks):
+        if is_run and t.endswith("kie-cli.mjs") and i + 2 < len(toks) and toks[i + 1] == "run":
+            model = toks[i + 2]
+            if not kie_kind(model):
+                continue
+            flags = {}
+            rest = toks[i + 3:]
+            for j, a in enumerate(rest):
+                if a.endswith("kie-cli.mjs"):
+                    break  # the next call starts here
+                if a.startswith("--"):
+                    k, _, v = a[2:].partition("=")
+                    if not v and j + 1 < len(rest):
+                        v = rest[j + 1]
+                    flags.setdefault(k, v)
+            if "input" in flags:
+                inp = _read_json_arg(flags["input"], cwd)
+                calls.append((model, inp) if isinstance(inp, dict) else "UNREADABLE")
+            elif "prompt" in flags and "$" not in flags["prompt"]:
+                calls.append((model, {"prompt": flags["prompt"]}))
+            else:
+                calls.append("UNREADABLE")
+        # curl ... /api/v1/jobs/createTask -d '{"model": ..., "input": {...}}'
+        elif is_curl and t in ("-d", "--data", "--data-raw", "--data-binary") and i + 1 < len(toks):
             body = _read_json_arg(toks[i + 1], cwd)
             if not isinstance(body, dict):
-                return "UNREADABLE"
-            model = body.get("model", "")
-            if not kie_kind(model):
-                return None
-            return (model, body.get("input") or {})
-    return None
+                calls.append("UNREADABLE")
+            elif kie_kind(body.get("model", "")):
+                calls.append((body["model"], body.get("input") or {}))
+    return calls
+
+def kie_from_bash(cmd, cwd):
+    """Find the kie generation call in a Bash command.
+    Returns None (no kie generation call), "UNREADABLE", "MULTI" (more than one
+    call: only one per command can be checked), or (model, input dict)."""
+    calls = _kie_calls(cmd, cwd)
+    if not calls:
+        return None
+    if "UNREADABLE" in calls:
+        return "UNREADABLE"
+    if len(calls) > 1:
+        return "MULTI"
+    return calls[0]
 
 # The three image models we have documented methods for.
 GPT, NANO, SEED = "gpt-image", "nano-banana", "seedream"
@@ -177,6 +188,13 @@ def main():
                  "    FIX: one call per prompt, with --input as inline JSON, --input \"$(cat file.json)\" "
                  "or curl -d @file.json. A deliberate exception: ACK-UNREADABLE in the command, "
                  "and say why to the user.")
+        if found == "MULTI":
+            if "ACK-MULTI" in cmd.upper():
+                sys.exit(0)
+            deny("BLOCKED: more than one kie.ai generation call in one Bash command.\n"
+                 "[MULTI] the guard checks one prompt per command, so the others would go out unchecked.\n"
+                 "    FIX: one generation call per Bash command (run them as separate background "
+                 "commands for parallel jobs). Override ACK-MULTI only after checking every prompt.")
         model, inp = found
         kind = kie_kind(model)
         # Flatten to the MCP-style shape the rules below read.

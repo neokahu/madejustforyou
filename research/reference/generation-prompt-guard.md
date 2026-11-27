@@ -37,6 +37,8 @@ names, and the kie route moved to the official CLI run through Bash.
   speech and chat models pass through.
 - **`UNREADABLE` (blocks):** a kie generation call whose prompt is built from a variable, heredoc or loop.
   Fix: one call per prompt with a readable `--input`. Override `ACK-UNREADABLE`.
+- **`MULTI` (blocks):** more than one kie generation call in one Bash command (only one could be checked).
+  Run each call as its own (background) command. Override `ACK-MULTI`.
 
 ## What it blocks
 

@@ -9,6 +9,7 @@ kie now runs through the official CLI in Bash and Unifically is a new MCP, so bo
   - Unifically `generate_video` / `generate_image` / `edit_video` / `extend_video` guarded. `generate_image` with no model = Nano Banana Pro (its default), so `NANOREL` applies. Edit/extend skip shot rules, keep `CONSTRAINT`.
   - Bash: reads the prompt from `kie-cli.mjs run <model> --input '<json>'`, `--input "$(cat f.json)"`, `--prompt`, or curl `createTask -d '<json>'|@file`. Video vs image from the model id; music/TTS/chat pass.
   - New blocking rule `UNREADABLE`: a kie generation call whose prompt the guard cannot read (variable, heredoc, loop). Override `ACK-UNREADABLE`.
+  - `MULTI` (added the same day, found while planning a batch): blocks a Bash command with more than one kie generation call, since only one would have been checked. Override `ACK-MULTI`.
   - ACK routes: `commandId`, anywhere in the Bash command, or one-shot `.claude/guard-ack` (gitignored).
 - `.claude/settings.json` matcher: adds `^Bash$` and the four Unifically tools.
 - `scripts/verify.sh`: blocks bad Unifically and kie CLI prompts, catches `UNREADABLE`, ignores plain Bash.

@@ -52,6 +52,8 @@ kie='{"tool_name":"Bash","tool_input":{"command":"node kie-cli.mjs run minimax-h
 echo "$kie" | python3 "$guard" | grep -q '"permissionDecision": "deny"' || fail "guard did not block a bad kie CLI video prompt"
 kievar='{"tool_name":"Bash","tool_input":{"command":"node kie-cli.mjs run bytedance/seedance-2-mini --input \"$J\""}}'
 echo "$kievar" | python3 "$guard" | grep -q 'UNREADABLE' || fail "guard let an unreadable kie CLI prompt through"
+multi='{"tool_name":"Bash","tool_input":{"command":"node kie-cli.mjs run nano-banana-pro --prompt \"Using Image 1 as the style reference, a red barn.\" & node kie-cli.mjs run nano-banana-pro --prompt \"a barn\""}}'
+echo "$multi" | python3 "$guard" | grep -q 'MULTI' || fail "guard let a second kie call in one command through unchecked"
 plain='{"tool_name":"Bash","tool_input":{"command":"git status && node kie-cli.mjs list --q h3"}}'
 [[ -z "$(echo "$plain" | python3 "$guard")" ]] || fail "guard reacted to a non-generation Bash command"
 echo "ok: blocks bad prompts on TopView/Atlas/kie MCP, Unifically and the kie CLI; ignores other tools"
