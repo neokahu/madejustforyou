@@ -18,6 +18,7 @@
   "test-setup",
   "test-results",
   "test-visual",
+  "test-platforms",
   "test-verdict",
   "choose"
  ],
