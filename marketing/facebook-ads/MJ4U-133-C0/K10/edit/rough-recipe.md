@@ -21,6 +21,8 @@
 - B5 re-framed (coordinator fix 2026-11-26): whole ornament inside the frame for the whole shot. Ornament ≈290–1310 still px wide (1020); push-in 0.96 -> 1.00 output px per still px keeps both snow-base edges in with ≈50 -> ≈30 px margin. Names on this generated print are small relative to the ornament (Daniel 74.5, Grace 69, Mochi 72 still px), so they read at ≈66–72 px at 10.7 s and ≈69–75 px at 15.25 s: just under the 75 px floor; whole ornament preferred as instructed. Hats stay below the caption band (≥490 px).
 - OWNER RULING 2026-11-26 (later): NO still images except the end card. B1B and B5 stills replaced by Ref-to-Video clips (K10/clips/CLIPS.md § Stills -> clips): B1B = K10-B1B-r2v-v1 0.25-2.25 at 1.0x (window 0.05-2.25; the later 2.0 s so Daniel has turned to Grace), in-camera lateral track, no post move. B5 = K10-B5-r2v-v1 2.25-6.80 at 1.0x (window 0.05-6.80; the later part, where the in-camera push-in makes the names largest), whole ornament in frame, no post move. The B1B/B5 still notes above are superseded.
 - REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.
+- 2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.
+- 2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean).
 
 ## Sources
 
@@ -30,9 +32,9 @@
 | B1B | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B1B-r2v-v1.mp4` | 01bb9b1553e2 | 0.25 / 2.25 | 1.0 | none (cover fit) |  |  |
 | B2 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K10/02_K10-B2-t3-v1.mp4` | 94a29d46313e | 0.75 / 3.05 | 0.81 | zoom [1.04, 1.04] src [[346, 640], [374, 640]] out centre smooth | text 'DECORATIONS' keys=1 |  |
 | B3 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K10/03_K10-B3-t4-v1.mp4` | 530f29391be5 | 0.0 / 2.1 | 0.8 | none (cover fit) |  |  |
-| B4 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K10/04_K10-B4-t4-v1.mp4` | 74df5a20999e | 1.0 / 3.6 | 0.8 | none (cover fit) |  |  |
+| B4 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K10/04_K10-B4-t4-v1.mp4` | 74df5a20999e | 1.0 / 4.0 | 0.8 | none (cover fit) |  |  |
 | B5 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B5-r2v-v1.mp4` | 4e620b72cf95 | 2.25 / 6.8 | 1.0 | none (cover fit) |  |  |
-| B6 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B6-r2v-v2.mp4` | 43f1f7db8e56 | 0.4 / 3.0 | 0.8 | none (cover fit) |  |  |
+| B6 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B6-r2v-v2.mp4` | 43f1f7db8e56 | 0.4 / 4.0 | 0.8 | none (cover fit) |  |  |
 | B7 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B7-r2v-v1.mp4` | 3a81987c5935 | 1.25 / 4.45 | 0.8 | none (cover fit) |  |  |
 | B8 | endcard | `_kit/endcard (shared)` |  |  /  | 1 | none (cover fit) |  |  |
 
@@ -41,28 +43,28 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 ## Timelines (frames at 24 fps; cut points rounded to the nearest frame)
 
 **Arm A · `MJ4U-133_C0_K10X1-H01_E0_916_rough.mp4`**  
-B1A f0–48 → B2 f48–116 → B3 f116–179 → B4 f179–257 → B5 f257–366 → B6 f366–444 → B7 f444–540 → B8 f540–600
+B1A f0–48 → B2 f48–116 → B3 f116–179 → B4 f179–263 → B5 f263–366 → B6 f366–450 → B7 f450–540 → B8 f540–600
 
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | He hid one ornament / in her decorations box. | 0.000–3.208 | 78 px |
-| Every ornament inside / was only hers. | 3.208–7.708 | 84 px |
-| She found the box. / He watched. | 7.708–11.208 | 84 px |
-| Daniel, Grace / and Mochi. 2026. | 11.208–15.500 | 84 px |
-| She hung theirs first. | 15.500–19.000 | 84 px |
-| First Christmas as two. / Plus Mochi. | 19.000–22.500 | 84 px |
+| Every ornament inside / was only hers. | 3.208–7.458 | 84 px |
+| She found the box. / He watched. | 7.458–10.958 | 84 px |
+| Daniel, Grace / and Mochi. 2026. | 10.958–15.250 | 84 px |
+| She hung theirs first. | 15.250–18.750 | 84 px |
+| First Christmas as two. / Plus Mochi. | 18.750–22.500 | 84 px |
 
 **Arm B · `MJ4U-133_C0_K10X1-H15_E0_916_rough.mp4`**  
-B1B f0–48 → B2 f48–116 → B3 f116–179 → B4 f179–257 → B5 f257–366 → B6 f366–444 → B7 f444–540 → B8 f540–600
+B1B f0–48 → B2 f48–116 → B3 f116–179 → B4 f179–263 → B5 f263–366 → B6 f366–450 → B7 f450–540 → B8 f540–600
 
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | Her childhood ornaments / finally have company. | 0.208–3.208 | 76 px |
-| Every ornament inside / was only hers. | 3.208–7.708 | 84 px |
-| She found the box. / He watched. | 7.708–11.208 | 84 px |
-| Daniel, Grace / and Mochi. 2026. | 11.208–15.500 | 84 px |
-| She hung theirs first. | 15.500–19.000 | 84 px |
-| First Christmas as two. / Plus Mochi. | 19.000–22.500 | 84 px |
+| Every ornament inside / was only hers. | 3.208–7.458 | 84 px |
+| She found the box. / He watched. | 7.458–10.958 | 84 px |
+| Daniel, Grace / and Mochi. 2026. | 10.958–15.250 | 84 px |
+| She hung theirs first. | 15.250–18.750 | 84 px |
+| First Christmas as two. / Plus Mochi. | 18.750–22.500 | 84 px |
 
 ## Shared (round-wide)
 
@@ -76,7 +78,7 @@ B1B f0–48 → B2 f48–116 → B3 f116–179 → B4 f179–257 → B5 f257–3
 | check | arm A | arm B |
 |---|---|---|
 | file | MJ4U-133_C0_K10X1-H01_E0_916_rough.mp4 | MJ4U-133_C0_K10X1-H15_E0_916_rough.mp4 |
-| sha256 (12) | a4978615d81d | 661e16a5d661 |
+| sha256 (12) | 29c9ef8fb944 | 407d7a08d7b8 |
 | video | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive |
 | frames / duration | 600 / 25.021 s (target 600 / 25.000) | 600 / 25.021 s (target 600 / 25.000) |
 | audio | aac 2ch 48000 Hz 191 kb/s, 25.021 s | aac 2ch 48000 Hz 191 kb/s, 25.021 s |
@@ -85,8 +87,8 @@ B1B f0–48 → B2 f48–116 → B3 f116–179 → B4 f179–257 → B5 f257–3
 | true peak | -1.5 dBTP | -1.5 dBTP |
 | black segments | none | none |
 | freeze ≥0.5 s | none | none |
-| planned cuts (frames) | [48, 116, 179, 257, 366, 444, 540] | [48, 116, 179, 257, 366, 444, 540] |
-| detected cuts (scdet 12) | [49, 117, 180, 258, 367, 445, 541] | [49, 117, 180, 258, 367, 445, 541] |
+| planned cuts (frames) | [48, 116, 179, 263, 366, 450, 540] | [48, 116, 179, 263, 366, 450, 540] |
+| detected cuts (scdet 12) | [49, 117, 180, 264, 367, 451, 541] | [49, 117, 180, 264, 367, 451, 541] |
 | cuts missing / extra | [] / [] | [] / [] |
 
 - **framediff_A_vs_B**: 77 differing frames, f0–f76 (ends 3.2083333333333335 s; hook window 3.2 s).
@@ -94,11 +96,11 @@ B1B f0–48 → B2 f48–116 → B3 f116–179 → B4 f179–257 → B5 f257–3
 | caption | verbatim in script | on–off | words | w/s | bbox (x0,y0,x1,y1) | inside safe |
 |---|---|---|---|---|---|---|
 | He hid one ornament / in her decorations box. | True | 0.000–3.208 | 8 | 2.49 | [85, 286, 995, 473] | True |
-| Every ornament inside / was only hers. | True | 3.208–7.708 | 6 | 1.33 | [74, 283, 1008, 493] | True |
-| She found the box. / He watched. | True | 7.708–11.208 | 6 | 1.71 | [136, 281, 941, 479] | True |
-| Daniel, Grace / and Mochi. 2026. | True | 11.208–15.500 | 5 | 1.17 | [177, 281, 900, 479] | True |
-| She hung theirs first. | True | 15.500–19.000 | 4 | 1.14 | [94, 331, 984, 446] | True |
-| First Christmas as two. / Plus Mochi. | True | 19.000–22.500 | 6 | 1.71 | [74, 283, 1006, 475] | True |
+| Every ornament inside / was only hers. | True | 3.208–7.458 | 6 | 1.41 | [74, 283, 1008, 493] | True |
+| She found the box. / He watched. | True | 7.458–10.958 | 6 | 1.71 | [136, 281, 941, 479] | True |
+| Daniel, Grace / and Mochi. 2026. | True | 10.958–15.250 | 5 | 1.17 | [177, 281, 900, 479] | True |
+| She hung theirs first. | True | 15.250–18.750 | 4 | 1.14 | [94, 331, 984, 446] | True |
+| First Christmas as two. / Plus Mochi. | True | 18.750–22.500 | 6 | 1.6 | [74, 283, 1006, 475] | True |
 | Her childhood ornaments / finally have company. | True | 0.208–3.208 | 6 | 2.0 | [67, 291, 1015, 484] | True |
 
 ## Manual checks (06 by eye on the contact sheets and full-res preview frames, 2026-11-26)

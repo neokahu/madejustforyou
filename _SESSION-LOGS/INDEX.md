@@ -14,8 +14,8 @@ _SESSION-LOGS/
 
 _Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
 
-1. **MJ4U-133 ornament C0** (`marketing/facebook-ads/MJ4U-133-C0/`): **all 12 rough cuts (25 s) built, with hand fixes**, in `products/.../MJ4U-133-C0/ROUGH-CUTS/` (restored from Drive 2026-11-27 after a power loss). The **caption re-time** (each caption changes on its cut) is in all six `<K>/edit/rough-recipe.json` but **not yet rendered**.
-   **NEXT:** owner decides on cards under 3.5 s (keep / move cuts / shorten words) → rebuild **one concept at a time** → sync check → backup → final QA → 4:5 Feed → music licence → Gate D → upload ≈ Nov 30. Open: K01 H76 outline vs render, K01 B3 nail. AtlasCloud ≈ $22 left.
+1. **MJ4U-133 ornament C0** (`marketing/facebook-ads/MJ4U-133-C0/`): **all 12 rough cuts (25 s) built, with hand fixes**, in `products/.../MJ4U-133-C0/ROUGH-CUTS/` (restored from Drive 2026-11-27 after a power loss). **Captions re-timed and rendered 2026-11-27**: each caption changes on its cut, words unchanged, every body card ≥3.5 s except K02 'The kids didn't listen.' (2.9 s, footage limit).
+   **NEXT:** owner watches the 12 → K02 B5a ring (owner call) → final QA → 4:5 Feed → music licence → Gate D → upload ≈ Nov 30. Open: K01 H76 outline vs render, K01 B3 nail. AtlasCloud ≈ $22 left.
 Full detail: `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md` (RESUME HERE); earlier `sessions/2026-11-25-mj4u-133-c0-gates-a-b.md`, `sessions/2026-11-23-mj4u-133-c0-shopify-ids.md`. Deep-plan background: `sessions/2026-11-19-video-team-ads-db.md`.
 
 ## Current state by area
@@ -28,13 +28,13 @@ Full detail: `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md` (RESUME
 | Platforms | ⚠️ **kie.ai out of credits** (2026-10-08) → images via AtlasCloud `google/nano-banana-pro/edit` ($0.14). Video AtlasCloud. TopView dropped. AtlasCloud ~$41 |
 | Prompt method | Seedance 2.0 two-shot recipe settled; prompt-guard hook enforces it |
 | Testing plan page | Live, approval pending; blanket row fix not redeployed |
-| Ad-testing method | Deep plan (C0→H1+C1→C2+H2→B) built into the system 2026-11-23; first run = MJ4U-133 C0 (12 rough cuts built; caption re-time pending) |
+| Ad-testing method | Deep plan (C0→H1+C1→C2+H2→B) built into the system 2026-11-23; first run = MJ4U-133 C0 (12 rough cuts built, captions on cuts) |
 | Shopify catalog | All 43 products tagged MJ4U-NNN (2026-11-23); apps mj4u-catalog + mj4u-orders |
 | Teeinblue / pajama | Base PSD done; campaign build + anchors + Route A/B open |
 | Theme | Home rework live; 3 admin items open |
 
 ## Pending user decisions
-- MJ4U-133: captions under 3.5 s (keep / move cuts / shorten words)
+- MJ4U-133: watch 12 rebuilt rough cuts · K02 B5a ring on Jacob's back hand (fix or keep) · K02 first card 2.9 s OK?
 - Suncatcher: watch 6 ads · approve upload
 - Child vs adult granddaughter · Approve testing-plan page
 - Delete stale Workers `testing-plan`, `mj4u-test-protocol`? · Cancel TopView monthly plan?

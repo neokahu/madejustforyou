@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K10X1-H01_E0_916_rough.mp4",
-   "bytes": 41839225,
-   "sha256": "a4978615d81dbb3ca885a6996e2df016821c5c406b278975ad7ff8f0cedae14d",
+   "bytes": 41193823,
+   "sha256": "29c9ef8fb944e14c7f64c5d00165b5908dc7dcaae9773b2224af67a902eca6c2",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -35,9 +35,9 @@
     49,
     117,
     180,
-    258,
+    264,
     367,
-    445,
+    451,
     541
    ],
    "duration_ok": true,
@@ -45,9 +45,9 @@
     48,
     116,
     179,
-    257,
+    263,
     366,
-    444,
+    450,
     540
    ],
    "cuts_missing": [],
@@ -55,8 +55,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K10X1-H15_E0_916_rough.mp4",
-   "bytes": 43657945,
-   "sha256": "661e16a5d661c78f5f3e97b9f1338cc3a5ac9d1033681cfea0cc1eda08d64c7a",
+   "bytes": 43012543,
+   "sha256": "407d7a08d7b87f7a284b4a797630c3bd14b4299eb92350190e4f9c3c3268f9b4",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -88,9 +88,9 @@
     49,
     117,
     180,
-    258,
+    264,
     367,
-    445,
+    451,
     541
    ],
    "duration_ok": true,
@@ -98,9 +98,9 @@
     48,
     116,
     179,
-    257,
+    263,
     366,
-    444,
+    450,
     540
    ],
    "cuts_missing": [],
@@ -120,16 +120,16 @@
   "Every ornament inside / was only hers.": {
    "verbatim_in_script": true,
    "on_s": 3.2083333333333335,
-   "off_s": 7.708333333333333,
+   "off_s": 7.458333333333333,
    "words": 6,
-   "w_per_s": 1.33,
+   "w_per_s": 1.41,
    "hook": false,
    "pace_ok": true
   },
   "She found the box. / He watched.": {
    "verbatim_in_script": true,
-   "on_s": 7.708333333333333,
-   "off_s": 11.208333333333334,
+   "on_s": 7.458333333333333,
+   "off_s": 10.958333333333334,
    "words": 6,
    "w_per_s": 1.71,
    "hook": false,
@@ -137,8 +137,8 @@
   },
   "Daniel, Grace / and Mochi. 2026.": {
    "verbatim_in_script": true,
-   "on_s": 11.208333333333334,
-   "off_s": 15.5,
+   "on_s": 10.958333333333334,
+   "off_s": 15.25,
    "words": 5,
    "w_per_s": 1.17,
    "hook": false,
@@ -146,8 +146,8 @@
   },
   "She hung theirs first.": {
    "verbatim_in_script": true,
-   "on_s": 15.5,
-   "off_s": 19.0,
+   "on_s": 15.25,
+   "off_s": 18.75,
    "words": 4,
    "w_per_s": 1.14,
    "hook": false,
@@ -155,10 +155,10 @@
   },
   "First Christmas as two. / Plus Mochi.": {
    "verbatim_in_script": true,
-   "on_s": 19.0,
+   "on_s": 18.75,
    "off_s": 22.5,
    "words": 6,
-   "w_per_s": 1.71,
+   "w_per_s": 1.6,
    "hook": false,
    "pace_ok": true
   },

@@ -16,6 +16,7 @@
 - Captions: boxed, top band centre y 380 (kit default), words verbatim from script-25s. Music: bed A 25 s kit loop, -16 LUFS.
 - No PLACEHOLDER tags: every shot has a real source.
 - REBUILD 2026-11-26 (hand fixes, HAND-AUDIT-2026-11-26): (1) kit default now frame REPEAT on slowed segments (no blend; B5a 0.94x ghosted Grandpa's gesturing hand). (2) 1A hook window moved to 2.20-4.00 s at 0.90x (2.0 s) so the pinching hand no longer covers printed Olivia's face in the opening frames; same post push. (3) B5b = new keeper K04-B5b-r2v-v2 (REVIEW 03_K04-B5b-r2v-v2.mp4) 1.30-4.85 s used of the 1.30-5.04 window at 1.0x: Grandpa pinches the cord, slow in-camera pull-back; no post move. Supersedes B5b-v1 (ornament floating above a flat palm, S1).
+- 2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.
 
 ## Sources
 
@@ -40,10 +41,10 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | She matched it / to last year's photo. | 0.000–3.208 | 84 px |
-| Grandma in red. / Grandpa's glasses. | 3.208–7.292 | 84 px |
-| Even Rosie / got a spot. | 7.292–11.917 | 84 px |
-| Olivia put herself / on it too. | 11.917–16.333 | 84 px |
-| He found his glasses / before his name. | 16.833–22.000 | 70 px |
+| Grandma in red. / Grandpa's glasses. | 3.208–7.000 | 84 px |
+| Even Rosie / got a spot. | 7.000–11.583 | 84 px |
+| Olivia put herself / on it too. | 11.583–16.583 | 84 px |
+| He found his glasses / before his name. | 16.583–22.500 | 70 px |
 
 **Arm B · `MJ4U-133_C0_K04X1-H35_E0_916_rough.mp4`**  
 1B f0–48 → B2 f48–168 → B3 f168–278 → B4 f278–398 → B5a f398–455 → B5b f455–540 → B6 f540–600
@@ -51,10 +52,10 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | Different decade. / Same round glasses. | 0.000–3.208 | 84 px |
-| Grandma in red. / Grandpa's glasses. | 3.208–7.292 | 84 px |
-| Even Rosie / got a spot. | 7.292–11.917 | 84 px |
-| Olivia put herself / on it too. | 11.917–16.333 | 84 px |
-| He found his glasses / before his name. | 16.833–22.000 | 70 px |
+| Grandma in red. / Grandpa's glasses. | 3.208–7.000 | 84 px |
+| Even Rosie / got a spot. | 7.000–11.583 | 84 px |
+| Olivia put herself / on it too. | 11.583–16.583 | 84 px |
+| He found his glasses / before his name. | 16.583–22.500 | 70 px |
 
 ## Shared (round-wide)
 
@@ -68,7 +69,7 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 | check | arm A | arm B |
 |---|---|---|
 | file | MJ4U-133_C0_K04X1-H33_E0_916_rough.mp4 | MJ4U-133_C0_K04X1-H35_E0_916_rough.mp4 |
-| sha256 (12) | 31d072ce5c83 | ec8a614d5a6a |
+| sha256 (12) | 328e0385e255 | 1f2d2f707cb2 |
 | video | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive |
 | frames / duration | 600 / 25.021 s (target 600 / 25.000) | 600 / 25.021 s (target 600 / 25.000) |
 | audio | aac 2ch 48000 Hz 191 kb/s, 25.021 s | aac 2ch 48000 Hz 191 kb/s, 25.021 s |
@@ -86,10 +87,10 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 | caption | verbatim in script | on–off | words | w/s | bbox (x0,y0,x1,y1) | inside safe |
 |---|---|---|---|---|---|---|
 | She matched it / to last year's photo. | True | 0.000–3.208 | 7 | 2.18 | [116, 281, 959, 496] | True |
-| Grandma in red. / Grandpa's glasses. | True | 3.208–7.292 | 5 | 1.22 | [130, 281, 948, 496] | True |
-| Even Rosie / got a spot. | True | 7.292–11.917 | 5 | 1.08 | [289, 282, 793, 496] | True |
-| Olivia put herself / on it too. | True | 11.917–16.333 | 6 | 1.36 | [173, 281, 913, 479] | True |
-| He found his glasses / before his name. | True | 16.833–22.000 | 7 | 1.35 | [165, 294, 917, 466] | True |
+| Grandma in red. / Grandpa's glasses. | True | 3.208–7.000 | 5 | 1.32 | [130, 281, 948, 496] | True |
+| Even Rosie / got a spot. | True | 7.000–11.583 | 5 | 1.09 | [289, 282, 793, 496] | True |
+| Olivia put herself / on it too. | True | 11.583–16.583 | 6 | 1.2 | [173, 281, 913, 479] | True |
+| He found his glasses / before his name. | True | 16.583–22.500 | 7 | 1.18 | [165, 294, 917, 466] | True |
 | Different decade. / Same round glasses. | True | 0.000–3.208 | 5 | 1.56 | [93, 281, 985, 496] | True |
 
 ## Manual checks (06 by eye on both contact sheets and 1080-w grabs, 2026-11-26, stills -> clips rebuild)

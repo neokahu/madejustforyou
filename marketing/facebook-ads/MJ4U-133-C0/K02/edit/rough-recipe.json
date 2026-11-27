@@ -19,7 +19,8 @@
   "Slow motion per script-25s: B2 0.80x, B3 0.88x, B5a 0.80x, B5b 0.80x, frame-blended. No speed below 0.80.",
   "Music: kit 25 s bed A (phrase-aligned loop), unchanged.",
   "REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.",
-  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged."
+  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.",
+  "2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean)."
  ],
  "segments": {
   "H61": {
@@ -357,7 +358,7 @@
   "B2": {
    "type": "clip",
    "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/03_B2-v1.mp4",
-   "in_s": 0.7,
+   "in_s": 0.0,
    "out_s": 3.3,
    "speed": 0.8,
    "move": {
@@ -409,7 +410,7 @@
    "type": "clip",
    "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/05_K02-B5a-v2.mp4",
    "in_s": 0.3,
-   "out_s": 2.9,
+   "out_s": 3.15,
    "speed": 0.8,
    "move": {
     "zoom": [
@@ -502,26 +503,26 @@
   {
    "seg": "B2",
    "start_s": 2.0,
-   "end_s": 5.25
+   "end_s": 6.1
   },
   {
    "seg": "B3",
-   "start_s": 5.25,
-   "end_s": 10.0
+   "start_s": 6.1,
+   "end_s": 10.2
   },
   {
    "seg": "B4",
-   "start_s": 10.0,
+   "start_s": 10.2,
    "end_s": 14.25
   },
   {
    "seg": "B5a",
    "start_s": 14.25,
-   "end_s": 17.5
+   "end_s": 17.75
   },
   {
    "seg": "B5bW",
-   "start_s": 17.5,
+   "start_s": 17.75,
    "end_s": 20.4167
   },
   {
@@ -541,22 +542,22 @@
     "The kids didn't listen."
    ],
    "start_s": 3.2,
-   "end_s": 5.25
+   "end_s": 6.1
   },
   {
    "lines": [
     "He tried to look",
     "unimpressed."
    ],
-   "start_s": 5.25,
-   "end_s": 10.0
+   "start_s": 6.1,
+   "end_s": 10.2
   },
   {
    "lines": [
     "Every one of them.",
     "Even Bailey and Luna."
    ],
-   "start_s": 10.0,
+   "start_s": 10.2,
    "end_s": 14.25
   },
   {
@@ -564,14 +565,14 @@
     "He pulled them in."
    ],
    "start_s": 14.25,
-   "end_s": 17.5
+   "end_s": 17.75
   },
   {
    "lines": [
     "He hung it",
     "dead center."
    ],
-   "start_s": 17.5,
+   "start_s": 17.75,
    "end_s": 22.5
   }
  ],

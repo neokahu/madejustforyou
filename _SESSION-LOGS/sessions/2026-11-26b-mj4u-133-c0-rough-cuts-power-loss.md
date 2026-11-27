@@ -51,3 +51,15 @@ checked against the files on 2026-11-27.
 - After that: rebuild serially, run a per-cut sync check, back up, then final QA, 4:5 Feed versions,
   music licence check, Gate D, upload (target about Nov 30).
 - Still open from before: K01 H76 outline vs render (owner flag), K01 B3 nail.
+
+## Later on 2026-11-27: caption ruling applied, all 12 rebuilt
+- **Owner ruling:** "caption stays. It needs to be meaningful, not too short and curt." Caption words are unchanged, captions still change on the cut, and each body card should be ≥3.5 s. To get there, cuts were moved (no words shortened).
+- **Accepted windows extended,** but only where I checked the extra frames myself:
+  - K01 B6a to 3.0 (QA had noted "clean to 4.04").
+  - K02 B2 to 0.0–3.3. The start is clean; after 3.3 s the girl on the left duplicates, so it can't go further.
+  - K02 B5a to 3.15.
+  - K10 B4 to 4.0, and K10 B6 to 4.0.
+- **New cuts:** K01 6.7/10.3/14.4; K02 6.1/10.2/14.25/17.75; K10 10.95/18.75; K13 6.7/10.2. K04 and K06 already passed.
+- **Result:** every body card is ≥3.5 s at ≤2.0 words/s, except **K02 "The kids didn't listen." at 2.9 s** (was 2.05). Its footage runs out there. Fixing it would need a B2 re-take or a hook card that ends earlier.
+- **Built one concept at a time:** all 12 are 600 frames, true peak −1.5 dB, captions word-for-word. Caption changes land on the cut frame (K02 contact sheet: f146/245/342/426). Backed up to Drive.
+- **Flag for the owner (not changed):** in K02 B5a, Jacob's hand on the boy's back shows a wedding ring. It's inside the accepted window; QA had only checked the ornament hand.

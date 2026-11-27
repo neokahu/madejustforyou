@@ -16,6 +16,8 @@
 - Music: shared 25 s bed A (kit).
 - B6a re-framed in post: fixed 1.06x zoom anchored top-left (no letterbox) so Michael's face (frame-right, soft) sits right of the caption box instead of under its edge; the clip's own in-camera push-in carries the motion.
 - REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.
+- 2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.
+- 2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean).
 
 ## Sources
 
@@ -27,7 +29,7 @@
 | B3 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B3-r2v-v1.mp4` | 96788dc840dc | 0.0 / 4.0 | 1.0 | none (cover fit) |  |  |
 | B4 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B4-r2v-v2.mp4` | 0510036a4770 | 0.1 / 5.95 | 1.0 | none (cover fit) |  |  |
 | B5 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B5-r2v-v2.mp4` | 62d2daf171f2 | 1.5 / 5.95 | 1.0 | zoom [1.06, 1.12] src [[340, 158], [470, 158]] out [540, 0] out |  |  |
-| B6a | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K01/03_K01-B6a-v2.mp4` | 80a671f6501a | 0.0 / 2.6 | 0.8 | zoom [1.06, 1.06] src [0, 0] out [0, 0] smooth |  |  |
+| B6a | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K01/03_K01-B6a-v2.mp4` | 80a671f6501a | 0.0 / 3.0 | 0.8 | zoom [1.06, 1.06] src [0, 0] out [0, 0] smooth |  |  |
 | B6b | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B6b-r2v-v1.mp4` | bdb3a5b0ed71 | 0.0 / 4.0 | 0.87 | none (cover fit) |  |  |
 | B7 | endcard | `_kit/endcard (shared)` |  |  /  | 1 | none (cover fit) |  |  |
 
@@ -36,28 +38,28 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 ## Timelines (frames at 24 fps; cut points rounded to the nearest frame)
 
 **Arm A · `MJ4U-133_C0_K01X1-H76_E0_916_rough.mp4`**  
-H76 f0–48 → B2 f48–106 → B3 f106–155 → B4 f155–245 → B5 f245–352 → B6a f352–430 → B6b f430–540 → B7 f540–600
+H76 f0–48 → B2 f48–106 → B3 f106–161 → B4 f161–247 → B5 f247–346 → B6a f346–430 → B6b f430–540 → B7 f540–600
 
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | Seven of them. / One small box. | 0.000–3.208 | 84 px |
 | Cooper the dog / is on it too. | 3.208–6.708 | 84 px |
-| Grandma took / a closer look. | 6.708–10.208 | 84 px |
-| Seven faces, / seven names. | 11.417–14.917 | 84 px |
-| Everyone found / their spot. | 14.917–18.417 | 84 px |
-| Grandpa helped her / hang it. | 18.417–22.000 | 84 px |
+| Grandma took / a closer look. | 6.708–10.292 | 84 px |
+| Seven faces, / seven names. | 10.292–14.417 | 84 px |
+| Everyone found / their spot. | 14.417–17.917 | 84 px |
+| Grandpa helped her / hang it. | 17.917–22.500 | 84 px |
 
 **Arm B · `MJ4U-133_C0_K01X1-H79_E0_916_rough.mp4`**  
-H79 f0–48 → B2 f48–106 → B3 f106–155 → B4 f155–245 → B5 f245–352 → B6a f352–430 → B6b f430–540 → B7 f540–600
+H79 f0–48 → B2 f48–106 → B3 f106–161 → B4 f161–247 → B5 f247–346 → B6a f346–430 → B6b f430–540 → B7 f540–600
 
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | She counted every face. / Even the dog's. | 0.000–3.208 | 84 px |
 | Cooper the dog / is on it too. | 3.208–6.708 | 84 px |
-| Grandma took / a closer look. | 6.708–10.208 | 84 px |
-| Seven faces, / seven names. | 11.417–14.917 | 84 px |
-| Everyone found / their spot. | 14.917–18.417 | 84 px |
-| Grandpa helped her / hang it. | 18.417–22.000 | 84 px |
+| Grandma took / a closer look. | 6.708–10.292 | 84 px |
+| Seven faces, / seven names. | 10.292–14.417 | 84 px |
+| Everyone found / their spot. | 14.417–17.917 | 84 px |
+| Grandpa helped her / hang it. | 17.917–22.500 | 84 px |
 
 ## Shared (round-wide)
 
@@ -71,7 +73,7 @@ H79 f0–48 → B2 f48–106 → B3 f106–155 → B4 f155–245 → B5 f245–3
 | check | arm A | arm B |
 |---|---|---|
 | file | MJ4U-133_C0_K01X1-H76_E0_916_rough.mp4 | MJ4U-133_C0_K01X1-H79_E0_916_rough.mp4 |
-| sha256 (12) | c3540d2da504 | b549eaa4aa2a |
+| sha256 (12) | bc8fb316b0b0 | a28ab22169b8 |
 | video | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive |
 | frames / duration | 600 / 25.021 s (target 600 / 25.000) | 600 / 25.021 s (target 600 / 25.000) |
 | audio | aac 2ch 48000 Hz 191 kb/s, 25.021 s | aac 2ch 48000 Hz 191 kb/s, 25.021 s |
@@ -80,8 +82,8 @@ H79 f0–48 → B2 f48–106 → B3 f106–155 → B4 f155–245 → B5 f245–3
 | true peak | -1.5 dBTP | -1.5 dBTP |
 | black segments | none | none |
 | freeze ≥0.5 s | none | none |
-| planned cuts (frames) | [48, 106, 155, 245, 352, 430, 540] | [48, 106, 155, 245, 352, 430, 540] |
-| detected cuts (scdet 12) | [49, 107, 156, 246, 353, 431, 541] | [49, 107, 156, 246, 353, 431, 541] |
+| planned cuts (frames) | [48, 106, 161, 247, 346, 430, 540] | [48, 106, 161, 247, 346, 430, 540] |
+| detected cuts (scdet 12) | [49, 107, 162, 248, 347, 431, 541] | [49, 107, 162, 248, 347, 431, 541] |
 | cuts missing / extra | [] / [] | [] / [] |
 
 - **framediff_A_vs_B**: 77 differing frames, f0–f76 (ends 3.2083333333333335 s; hook window 3.2 s).
@@ -90,10 +92,10 @@ H79 f0–48 → B2 f48–106 → B3 f106–155 → B4 f155–245 → B5 f245–3
 |---|---|---|---|---|---|---|
 | Seven of them. / One small box. | True | 0.000–3.208 | 6 | 1.87 | [214, 281, 863, 479] | True |
 | Cooper the dog / is on it too. | True | 3.208–6.708 | 7 | 2.0 | [204, 281, 874, 479] | True |
-| Grandma took / a closer look. | True | 6.708–10.208 | 5 | 1.43 | [229, 281, 853, 479] | True |
-| Seven faces, / seven names. | True | 11.417–14.917 | 4 | 1.14 | [236, 281, 841, 479] | True |
-| Everyone found / their spot. | True | 14.917–18.417 | 4 | 1.14 | [199, 281, 882, 495] | True |
-| Grandpa helped her / hang it. | True | 18.417–22.000 | 5 | 1.4 | [118, 281, 967, 496] | True |
+| Grandma took / a closer look. | True | 6.708–10.292 | 5 | 1.4 | [229, 281, 853, 479] | True |
+| Seven faces, / seven names. | True | 10.292–14.417 | 4 | 0.97 | [236, 281, 841, 479] | True |
+| Everyone found / their spot. | True | 14.417–17.917 | 4 | 1.14 | [199, 281, 882, 495] | True |
+| Grandpa helped her / hang it. | True | 17.917–22.500 | 5 | 1.09 | [118, 281, 967, 496] | True |
 | She counted every face. / Even the dog's. | True | 0.000–3.208 | 7 | 2.18 | [67, 285, 1011, 489] | True |
 
 ## Manual checks (06 by eye on the contact sheets and 1080-wide grabs, 2026-11-26, after the stills -> clips swap)

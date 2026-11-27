@@ -17,6 +17,8 @@
 - Slow motion per script-25s: B2 0.80x, B3 0.88x, B5a 0.80x, B5b 0.80x, frame-blended. No speed below 0.80.
 - Music: kit 25 s bed A (phrase-aligned loop), unchanged.
 - REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.
+- 2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.
+- 2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean).
 
 ## Sources
 
@@ -24,10 +26,10 @@
 |---|---|---|---|---|---|---|---|---|
 | H61 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/01_H61-v2.mp4` | c9b6dffe38a2 | 0.9 / 2.9 | 1 | zoom [1.11, 1.15] src [360, 0] out [540, 0] smooth |  |  |
 | H63 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/02_K02-H63-v2.mp4` | 418c0a09619e | 0.3 / 2.3 | 1 | zoom [1.0, 1.1] src [360, 600] out [540, 900] smooth | text 'DAD'S LIST:' keys=8; text '1. NOTHING' keys=8; text '________' keys=8; text '________' keys=8 |  |
-| B2 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/03_B2-v1.mp4` | 0b3297207986 | 0.7 / 3.3 | 0.8 | zoom [1.06, 1.1] src [360, 0] out [540, 0] smooth |  |  |
+| B2 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/03_B2-v1.mp4` | 0b3297207986 | 0.0 / 3.3 | 0.8 | zoom [1.06, 1.1] src [360, 0] out [540, 0] smooth |  |  |
 | B3 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/04_K02-B3-v4.mp4` | 6d7e02151c97 | 1.4 / 5.6 | 0.88 | zoom [1.17, 1.19] src [360, 0] out [540, 0] smooth |  |  |
 | B4 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K02/clips/K02-B4-r2v-v2.mp4` | fd572828d125 | 1.7 / 5.95 | 1.0 | none (cover fit) |  |  |
-| B5a | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/05_K02-B5a-v2.mp4` | 091d4a31bdc2 | 0.3 / 2.9 | 0.8 | zoom [1.06, 1.0] src None out centre smooth |  |  |
+| B5a | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/05_K02-B5a-v2.mp4` | 091d4a31bdc2 | 0.3 / 3.15 | 0.8 | zoom [1.06, 1.0] src None out centre smooth |  |  |
 | B5bW | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K02/clips/K02-B5b-r2v-v3.mp4` | f76e0710d837 | 0.2 / 2.5 | 0.8 | zoom [1.14, 1.16] src [0, 0] out [0, 0] smooth |  |  |
 | B5bC | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K02/clips/K02-B5b-r2v-v3.mp4` | f76e0710d837 | 2.5417 / 4.2 | 0.8 | none (cover fit) |  |  |
 | B6 | endcard | `_kit/endcard (shared)` |  |  /  | 1 | none (cover fit) |  |  |
@@ -37,28 +39,28 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 ## Timelines (frames at 24 fps; cut points rounded to the nearest frame)
 
 **Arm A · `MJ4U-133_C0_K02X1-H61_E0_916_rough.mp4`**  
-H61 f0–48 → B2 f48–126 → B3 f126–240 → B4 f240–342 → B5a f342–420 → B5bW f420–490 → B5bC f490–540 → B6 f540–600
+H61 f0–48 → B2 f48–146 → B3 f146–245 → B4 f245–342 → B5a f342–426 → B5bW f426–490 → B5bC f490–540 → B6 f540–600
 
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | He asked for nothing / this Christmas. | 0.000–3.208 | 84 px |
-| The kids didn't listen. | 3.208–6.708 | 84 px |
-| He tried to look / unimpressed. | 6.708–10.208 | 84 px |
-| Every one of them. / Even Bailey and Luna. | 10.208–14.500 | 84 px |
-| He pulled them in. | 14.500–18.000 | 84 px |
-| He hung it / dead center. | 18.000–22.000 | 84 px |
+| The kids didn't listen. | 3.208–6.083 | 84 px |
+| He tried to look / unimpressed. | 6.083–10.208 | 84 px |
+| Every one of them. / Even Bailey and Luna. | 10.208–14.250 | 84 px |
+| He pulled them in. | 14.250–17.750 | 84 px |
+| He hung it / dead center. | 17.750–22.500 | 84 px |
 
 **Arm B · `MJ4U-133_C0_K02X1-H63_E0_916_rough.mp4`**  
-H63 f0–48 → B2 f48–126 → B3 f126–240 → B4 f240–342 → B5a f342–420 → B5bW f420–490 → B5bC f490–540 → B6 f540–600
+H63 f0–48 → B2 f48–146 → B3 f146–245 → B4 f245–342 → B5a f342–426 → B5bW f426–490 → B5bC f490–540 → B6 f540–600
 
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | He wrote one thing / on his list. | 0.292–3.208 | 84 px |
-| The kids didn't listen. | 3.208–6.708 | 84 px |
-| He tried to look / unimpressed. | 6.708–10.208 | 84 px |
-| Every one of them. / Even Bailey and Luna. | 10.208–14.500 | 84 px |
-| He pulled them in. | 14.500–18.000 | 84 px |
-| He hung it / dead center. | 18.000–22.000 | 84 px |
+| The kids didn't listen. | 3.208–6.083 | 84 px |
+| He tried to look / unimpressed. | 6.083–10.208 | 84 px |
+| Every one of them. / Even Bailey and Luna. | 10.208–14.250 | 84 px |
+| He pulled them in. | 14.250–17.750 | 84 px |
+| He hung it / dead center. | 17.750–22.500 | 84 px |
 
 ## Shared (round-wide)
 
@@ -72,7 +74,7 @@ H63 f0–48 → B2 f48–126 → B3 f126–240 → B4 f240–342 → B5a f342–
 | check | arm A | arm B |
 |---|---|---|
 | file | MJ4U-133_C0_K02X1-H61_E0_916_rough.mp4 | MJ4U-133_C0_K02X1-H63_E0_916_rough.mp4 |
-| sha256 (12) | c5d720554d15 | b0df020c736d |
+| sha256 (12) | a2c348e8c51a | 7a674f58e1c5 |
 | video | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive |
 | frames / duration | 600 / 25.021 s (target 600 / 25.000) | 600 / 25.021 s (target 600 / 25.000) |
 | audio | aac 2ch 48000 Hz 191 kb/s, 25.021 s | aac 2ch 48000 Hz 191 kb/s, 25.021 s |
@@ -81,8 +83,8 @@ H63 f0–48 → B2 f48–126 → B3 f126–240 → B4 f240–342 → B5a f342–
 | true peak | -1.5 dBTP | -1.5 dBTP |
 | black segments | none | none |
 | freeze ≥0.5 s | none | none |
-| planned cuts (frames) | [48, 126, 240, 342, 420, 490, 540] | [48, 126, 240, 342, 420, 490, 540] |
-| detected cuts (scdet 12) | [49, 127, 241, 343, 421, 491, 541] | [49, 127, 241, 343, 421, 491, 541] |
+| planned cuts (frames) | [48, 146, 245, 342, 426, 490, 540] | [48, 146, 245, 342, 426, 490, 540] |
+| detected cuts (scdet 12) | [49, 147, 246, 343, 427, 491, 541] | [49, 147, 246, 343, 427, 491, 541] |
 | cuts missing / extra | [] / [] | [] / [] |
 
 - **framediff_A_vs_B**: 77 differing frames, f0–f76 (ends 3.2083333333333335 s; hook window 3.2 s).
@@ -90,11 +92,11 @@ H63 f0–48 → B2 f48–126 → B3 f126–240 → B4 f240–342 → B5a f342–
 | caption | verbatim in script | on–off | words | w/s | bbox (x0,y0,x1,y1) | inside safe |
 |---|---|---|---|---|---|---|
 | He asked for nothing / this Christmas. | True | 0.000–3.208 | 6 | 1.87 | [99, 271, 982, 469] | True |
-| The kids didn't listen. | True | 3.208–6.708 | 4 | 1.14 | [85, 322, 991, 419] | True |
-| He tried to look / unimpressed. | True | 6.708–10.208 | 5 | 1.43 | [211, 272, 874, 485] | True |
-| Every one of them. / Even Bailey and Luna. | True | 10.208–14.500 | 8 | 1.86 | [71, 271, 1010, 486] | True |
-| He pulled them in. | True | 14.500–18.000 | 4 | 1.14 | [155, 322, 925, 435] | True |
-| He hung it / dead center. | True | 18.000–22.000 | 5 | 1.25 | [266, 272, 813, 469] | True |
+| The kids didn't listen. | True | 3.208–6.083 | 4 | 1.39 | [85, 322, 991, 419] | True |
+| He tried to look / unimpressed. | True | 6.083–10.208 | 5 | 1.21 | [211, 272, 874, 485] | True |
+| Every one of them. / Even Bailey and Luna. | True | 10.208–14.250 | 8 | 1.98 | [71, 271, 1010, 486] | True |
+| He pulled them in. | True | 14.250–17.750 | 4 | 1.14 | [155, 322, 925, 435] | True |
+| He hung it / dead center. | True | 17.750–22.500 | 5 | 1.05 | [266, 272, 813, 469] | True |
 | He wrote one thing / on his list. | True | 0.292–3.208 | 7 | 2.4 | [139, 272, 942, 469] | True |
 
 ## Manual checks (06 by eye on both contact sheets and 1080-wide grabs, 2026-11-26; B4 re-checked after the still -> clip swap)

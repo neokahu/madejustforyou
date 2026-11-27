@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K04X1-H33_E0_916_rough.mp4",
-   "bytes": 43712499,
-   "sha256": "31d072ce5c83f6a3c3a079ae1886318da73c955e21af34788bc4af7f13c0648f",
+   "bytes": 42686945,
+   "sha256": "328e0385e255ad535d7b53c47fe8f07468bd0b063ff84a580641193e8f8b1da5",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -53,8 +53,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K04X1-H35_E0_916_rough.mp4",
-   "bytes": 42241739,
-   "sha256": "ec8a614d5a6aff3a2c8f0c98449ef0dbcfd9380a9244ed8a3295b1aeb4d5b3c4",
+   "bytes": 41216185,
+   "sha256": "1f2d2f707cb299dedb1ee42a8925fce05a9d459767d07a4dab0ddc6fc2ea81b1",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -116,36 +116,36 @@
   "Grandma in red. / Grandpa's glasses.": {
    "verbatim_in_script": true,
    "on_s": 3.2083333333333335,
-   "off_s": 7.291666666666667,
+   "off_s": 7.0,
    "words": 5,
-   "w_per_s": 1.22,
+   "w_per_s": 1.32,
    "hook": false,
    "pace_ok": true
   },
   "Even Rosie / got a spot.": {
    "verbatim_in_script": true,
-   "on_s": 7.291666666666667,
-   "off_s": 11.916666666666666,
+   "on_s": 7.0,
+   "off_s": 11.583333333333334,
    "words": 5,
-   "w_per_s": 1.08,
+   "w_per_s": 1.09,
    "hook": false,
    "pace_ok": true
   },
   "Olivia put herself / on it too.": {
    "verbatim_in_script": true,
-   "on_s": 11.916666666666666,
-   "off_s": 16.333333333333332,
+   "on_s": 11.583333333333334,
+   "off_s": 16.583333333333332,
    "words": 6,
-   "w_per_s": 1.36,
+   "w_per_s": 1.2,
    "hook": false,
    "pace_ok": true
   },
   "He found his glasses / before his name.": {
    "verbatim_in_script": true,
-   "on_s": 16.833333333333332,
-   "off_s": 22.0,
+   "on_s": 16.583333333333332,
+   "off_s": 22.5,
    "words": 7,
-   "w_per_s": 1.35,
+   "w_per_s": 1.18,
    "hook": false,
    "pace_ok": true
   },

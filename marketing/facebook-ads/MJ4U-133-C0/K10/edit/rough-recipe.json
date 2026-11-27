@@ -22,7 +22,8 @@
   "B5 re-framed (coordinator fix 2026-11-26): whole ornament inside the frame for the whole shot. Ornament ≈290–1310 still px wide (1020); push-in 0.96 -> 1.00 output px per still px keeps both snow-base edges in with ≈50 -> ≈30 px margin. Names on this generated print are small relative to the ornament (Daniel 74.5, Grace 69, Mochi 72 still px), so they read at ≈66–72 px at 10.7 s and ≈69–75 px at 15.25 s: just under the 75 px floor; whole ornament preferred as instructed. Hats stay below the caption band (≥490 px).",
   "OWNER RULING 2026-11-26 (later): NO still images except the end card. B1B and B5 stills replaced by Ref-to-Video clips (K10/clips/CLIPS.md § Stills -> clips): B1B = K10-B1B-r2v-v1 0.25-2.25 at 1.0x (window 0.05-2.25; the later 2.0 s so Daniel has turned to Grace), in-camera lateral track, no post move. B5 = K10-B5-r2v-v1 2.25-6.80 at 1.0x (window 0.05-6.80; the later part, where the in-camera push-in makes the names largest), whole ornament in frame, no post move. The B1B/B5 still notes above are superseded.",
   "REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.",
-  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged."
+  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.",
+  "2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean)."
  ],
  "segments": {
   "B1A": {
@@ -136,7 +137,7 @@
    "type": "clip",
    "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K10/04_K10-B4-t4-v1.mp4",
    "in_s": 1.0,
-   "out_s": 3.6,
+   "out_s": 4.0,
    "speed": 0.8
   },
   "B5": {
@@ -150,7 +151,7 @@
    "type": "clip",
    "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K10/clips/K10-B6-r2v-v2.mp4",
    "in_s": 0.4,
-   "out_s": 3.0,
+   "out_s": 4.0,
    "speed": 0.8
   },
   "B7": {
@@ -226,21 +227,21 @@
   {
    "seg": "B4",
    "start_s": 7.45,
-   "end_s": 10.7
+   "end_s": 10.95
   },
   {
    "seg": "B5",
-   "start_s": 10.7,
+   "start_s": 10.95,
    "end_s": 15.25
   },
   {
    "seg": "B6",
    "start_s": 15.25,
-   "end_s": 18.5
+   "end_s": 18.75
   },
   {
    "seg": "B7",
-   "start_s": 18.5,
+   "start_s": 18.75,
    "end_s": 22.5
   },
   {
@@ -264,14 +265,14 @@
     "He watched."
    ],
    "start_s": 7.45,
-   "end_s": 10.7
+   "end_s": 10.95
   },
   {
    "lines": [
     "Daniel, Grace",
     "and Mochi. 2026."
    ],
-   "start_s": 10.7,
+   "start_s": 10.95,
    "end_s": 15.25
   },
   {
@@ -279,14 +280,14 @@
     "She hung theirs first."
    ],
    "start_s": 15.25,
-   "end_s": 18.5
+   "end_s": 18.75
   },
   {
    "lines": [
     "First Christmas as two.",
     "Plus Mochi."
    ],
-   "start_s": 18.5,
+   "start_s": 18.75,
    "end_s": 22.5
   }
  ],

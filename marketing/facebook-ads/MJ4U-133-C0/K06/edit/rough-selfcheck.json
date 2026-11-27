@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K06X1-H46_E0_916_rough.mp4",
-   "bytes": 60450109,
-   "sha256": "97015cd787fd917b1a12b23e8d514fa9ffc1d33ea76bd9c4879912be558f6f0b",
+   "bytes": 59923972,
+   "sha256": "1eca4132142e27a35f8a85a107cdb383f7e98e7c592b1ac8a6e32e965d1ec750",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -54,8 +54,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K06X1-H50_E0_916_rough.mp4",
-   "bytes": 59172956,
-   "sha256": "548127bdc93e8a377a2d2228f54d6ead5bafcba0214f385165941e1abe05a785",
+   "bytes": 58646819,
+   "sha256": "acd93f3c4e59986911c65bdf6c13bdb0f0584a0e76daf4b5bed3a20ddb9b720c",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -118,16 +118,16 @@
   "Big sister Sofia. / Mom. Dad.": {
    "verbatim_in_script": true,
    "on_s": 3.2083333333333335,
-   "off_s": 7.083333333333333,
+   "off_s": 6.791666666666667,
    "words": 5,
-   "w_per_s": 1.29,
+   "w_per_s": 1.4,
    "hook": false,
    "pace_ok": true
   },
   "All four, / on one ornament.": {
    "verbatim_in_script": true,
-   "on_s": 7.083333333333333,
-   "off_s": 10.583333333333334,
+   "on_s": 6.791666666666667,
+   "off_s": 10.291666666666666,
    "words": 5,
    "w_per_s": 1.43,
    "hook": false,
@@ -135,19 +135,19 @@
   },
   "Mateo got / the end spot.": {
    "verbatim_in_script": true,
-   "on_s": 10.583333333333334,
-   "off_s": 14.958333333333334,
+   "on_s": 10.291666666666666,
+   "off_s": 15.208333333333334,
    "words": 5,
-   "w_per_s": 1.14,
+   "w_per_s": 1.02,
    "hook": false,
    "pace_ok": true
   },
   "Sofia showed Mateo / where he sits.": {
    "verbatim_in_script": true,
-   "on_s": 15.458333333333334,
-   "off_s": 22.0,
+   "on_s": 15.208333333333334,
+   "off_s": 22.5,
    "words": 6,
-   "w_per_s": 0.92,
+   "w_per_s": 0.82,
    "hook": false,
    "pace_ok": true
   },

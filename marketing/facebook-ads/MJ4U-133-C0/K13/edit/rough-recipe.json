@@ -25,7 +25,8 @@
   "Sources are 720x1280 i2v clips cover-fitted to 1080x1920 (1.5x upscale) for 1Ba, 1Bb, B4: rough cut only.",
   "Previous rough cuts (stills version) kept in ROUGH-CUTS/_superseded-2026-11-26-stills/.",
   "REBUILD 2026-11-26 (hand fixes): B3 = new keeper K13-B3-r2v-v6 0.00-4.00 s at 0.80x (frame repeat; fills the 5.0 s slot), cupped palms, ornament tilted back, in-camera push-in. The thin silver ring on Mom's left ring finger (frame right, under the ornament, ~10-15 px at 720 wide) is cloned out in prep (k13_prep.py clone: OpenCV Telea inpaint inside a 12x8 px ellipse, -25 deg, tracked by a quadratic fit to a bright/low-saturation detector, keys in prep.clone); owner rule Mom bare-handed in K13. Nothing pasted. The v2 keyframed 1.25x reframe (prep.reframe) is removed: v6 is used full-frame with no post move. Caption over Mom's hair/forehead accepted (owner ruling). The earlier B3 notes about v2's reframe and its face crossing are superseded.",
-  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged."
+  "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.",
+  "2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean)."
  ],
  "prep": {
   "defocus_clip": [
@@ -297,16 +298,16 @@
   {
    "seg": "B2",
    "start_s": 2.0,
-   "end_s": 4.95
+   "end_s": 6.7
   },
   {
    "seg": "B3",
-   "start_s": 4.95,
-   "end_s": 9.95
+   "start_s": 6.7,
+   "end_s": 10.2
   },
   {
    "seg": "B4",
-   "start_s": 9.95,
+   "start_s": 10.2,
    "end_s": 14.65
   },
   {
@@ -332,22 +333,22 @@
     "his collar down."
    ],
    "start_s": 3.2,
-   "end_s": 4.95
+   "end_s": 6.7
   },
   {
    "lines": [
     "Mom had this year's",
     "ornament made."
    ],
-   "start_s": 4.95,
-   "end_s": 9.95
+   "start_s": 6.7,
+   "end_s": 10.2
   },
   {
    "lines": [
     "Biscuit's on it,",
     "right at the end."
    ],
-   "start_s": 9.95,
+   "start_s": 10.2,
    "end_s": 14.65
   },
   {

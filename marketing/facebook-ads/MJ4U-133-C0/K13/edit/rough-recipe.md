@@ -23,6 +23,8 @@
 - Sources are 720x1280 i2v clips cover-fitted to 1080x1920 (1.5x upscale) for 1Ba, 1Bb, B4: rough cut only.
 - Previous rough cuts (stills version) kept in ROUGH-CUTS/_superseded-2026-11-26-stills/.
 - REBUILD 2026-11-26 (hand fixes): B3 = new keeper K13-B3-r2v-v6 0.00-4.00 s at 0.80x (frame repeat; fills the 5.0 s slot), cupped palms, ornament tilted back, in-camera push-in. The thin silver ring on Mom's left ring finger (frame right, under the ornament, ~10-15 px at 720 wide) is cloned out in prep (k13_prep.py clone: OpenCV Telea inpaint inside a 12x8 px ellipse, -25 deg, tracked by a quadratic fit to a bright/low-saturation detector, keys in prep.clone); owner rule Mom bare-handed in K13. Nothing pasted. The v2 keyframed 1.25x reframe (prep.reframe) is removed: v6 is used full-frame with no post move. Caption over Mom's hair/forehead accepted (owner ruling). The earlier B3 notes about v2's reframe and its face crossing are superseded.
+- 2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.
+- 2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean).
 
 ## Sources
 
@@ -43,28 +45,28 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 ## Timelines (frames at 24 fps; cut points rounded to the nearest frame)
 
 **Arm A · `MJ4U-133_C0_K13X1-H16_E0_916_rough.mp4`**  
-1A f0–48 → B2 f48–119 → B3 f119–239 → B4 f239–352 → B5 f352–436 → B6 f436–540 → B7 f540–600
+1A f0–48 → B2 f48–161 → B3 f161–245 → B4 f245–352 → B5 f352–436 → B6 f436–540 → B7 f540–600
 
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | First Christmas / without Biscuit. | 0.000–3.208 | 84 px |
 | Lily wouldn't put / his collar down. | 3.208–6.708 | 84 px |
 | Mom had this year's / ornament made. | 6.708–10.208 | 84 px |
-| Biscuit's on it, / right at the end. | 10.208–14.417 | 84 px |
-| The kids hung it / together. | 14.917–18.417 | 84 px |
-| His collar stays / under his spot. | 18.417–22.000 | 84 px |
+| Biscuit's on it, / right at the end. | 10.208–14.667 | 84 px |
+| The kids hung it / together. | 14.667–18.167 | 84 px |
+| His collar stays / under his spot. | 18.167–22.500 | 84 px |
 
 **Arm B · `MJ4U-133_C0_K13X1-H17_E0_916_rough.mp4`**  
-1Ba f0–10 → 1Bb f10–48 → B2 f48–119 → B3 f119–239 → B4 f239–352 → B5 f352–436 → B6 f436–540 → B7 f540–600
+1Ba f0–10 → 1Bb f10–48 → B2 f48–161 → B3 f161–245 → B4 f245–352 → B5 f352–436 → B6 f436–540 → B7 f540–600
 
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | His bed is empty. / His spot on the tree isn't. | 0.000–3.208 | 77 px |
 | Lily wouldn't put / his collar down. | 3.208–6.708 | 84 px |
 | Mom had this year's / ornament made. | 6.708–10.208 | 84 px |
-| Biscuit's on it, / right at the end. | 10.208–14.417 | 84 px |
-| The kids hung it / together. | 14.917–18.417 | 84 px |
-| His collar stays / under his spot. | 18.417–22.000 | 84 px |
+| Biscuit's on it, / right at the end. | 10.208–14.667 | 84 px |
+| The kids hung it / together. | 14.667–18.167 | 84 px |
+| His collar stays / under his spot. | 18.167–22.500 | 84 px |
 
 ## Shared (round-wide)
 
@@ -78,7 +80,7 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 | check | arm A | arm B |
 |---|---|---|
 | file | MJ4U-133_C0_K13X1-H16_E0_916_rough.mp4 | MJ4U-133_C0_K13X1-H17_E0_916_rough.mp4 |
-| sha256 (12) | 04a35d504e48 | 9247bfa65587 |
+| sha256 (12) | 242ae7a7eb85 | f2103047c001 |
 | video | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive |
 | frames / duration | 600 / 25.021 s (target 600 / 25.000) | 600 / 25.021 s (target 600 / 25.000) |
 | audio | aac 2ch 48000 Hz 191 kb/s, 25.021 s | aac 2ch 48000 Hz 191 kb/s, 25.021 s |
@@ -87,8 +89,8 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 | true peak | -1.5 dBTP | -1.5 dBTP |
 | black segments | none | none |
 | freeze ≥0.5 s | none | none |
-| planned cuts (frames) | [48, 119, 239, 352, 436, 540] | [10, 48, 119, 239, 352, 436, 540] |
-| detected cuts (scdet 12) | [49, 120, 240, 353, 437, 541] | [11, 49, 120, 240, 353, 437, 541] |
+| planned cuts (frames) | [48, 161, 245, 352, 436, 540] | [10, 48, 161, 245, 352, 436, 540] |
+| detected cuts (scdet 12) | [49, 162, 246, 353, 437, 541] | [11, 49, 162, 246, 353, 437, 541] |
 | cuts missing / extra | [] / [] | [] / [] |
 
 - **framediff_A_vs_B**: 77 differing frames, f0–f76 (ends 3.2083333333333335 s; hook window 3.2 s).
@@ -98,9 +100,9 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 | First Christmas / without Biscuit. | True | 0.000–3.208 | 4 | 1.25 | [198, 281, 876, 479] | True |
 | Lily wouldn't put / his collar down. | True | 3.208–6.708 | 6 | 1.71 | [186, 282, 899, 479] | True |
 | Mom had this year's / ornament made. | True | 6.708–10.208 | 6 | 1.71 | [114, 282, 968, 479] | True |
-| Biscuit's on it, / right at the end. | True | 10.208–14.417 | 7 | 1.66 | [201, 282, 879, 496] | True |
-| The kids hung it / together. | True | 14.917–18.417 | 5 | 1.43 | [190, 282, 889, 496] | True |
-| His collar stays / under his spot. | True | 18.417–22.000 | 6 | 1.67 | [207, 282, 874, 495] | True |
+| Biscuit's on it, / right at the end. | True | 10.208–14.667 | 7 | 1.57 | [201, 282, 879, 496] | True |
+| The kids hung it / together. | True | 14.667–18.167 | 5 | 1.43 | [190, 282, 889, 496] | True |
+| His collar stays / under his spot. | True | 18.167–22.500 | 6 | 1.38 | [207, 282, 874, 495] | True |
 | His bed is empty. / His spot on the tree isn't. | True | 0.000–3.208 | 10 | 3.12 | [66, 289, 1013, 484] | True |
 
 ## Manual checks (06 by eye on the contact sheets and 1080-wide preview grabs, 2026-11-26)

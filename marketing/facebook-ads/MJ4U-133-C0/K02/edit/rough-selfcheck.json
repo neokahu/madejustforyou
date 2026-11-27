@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K02X1-H61_E0_916_rough.mp4",
-   "bytes": 48512370,
-   "sha256": "c5d720554d152a06d5b7c1926005d1883ddd9bc56bc617b5eecef2f10dc4511e",
+   "bytes": 48423468,
+   "sha256": "a2c348e8c51a67d52eedfa73b595f6acdd528f3e10988a2786c9d2cd9457b209",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -33,20 +33,20 @@
    "freeze": [],
    "scene_cuts_frames": [
     49,
-    127,
-    241,
+    147,
+    246,
     343,
-    421,
+    427,
     491,
     541
    ],
    "duration_ok": true,
    "planned_cuts": [
     48,
-    126,
-    240,
+    146,
+    245,
     342,
-    420,
+    426,
     490,
     540
    ],
@@ -55,8 +55,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K02X1-H63_E0_916_rough.mp4",
-   "bytes": 47112139,
-   "sha256": "b0df020c736d2f1e65ed4bc31fd84aa71e6164d2c068c305abc80acd68ec3473",
+   "bytes": 47023106,
+   "sha256": "7a674f58e1c5caa8b48c8cbc31d385dc28d758bef68384ba440d0af4b5ec51f8",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -86,20 +86,20 @@
    "freeze": [],
    "scene_cuts_frames": [
     49,
-    127,
-    241,
+    147,
+    246,
     343,
-    421,
+    427,
     491,
     541
    ],
    "duration_ok": true,
    "planned_cuts": [
     48,
-    126,
-    240,
+    146,
+    245,
     342,
-    420,
+    426,
     490,
     540
    ],
@@ -120,34 +120,34 @@
   "The kids didn't listen.": {
    "verbatim_in_script": true,
    "on_s": 3.2083333333333335,
-   "off_s": 6.708333333333333,
+   "off_s": 6.083333333333333,
    "words": 4,
-   "w_per_s": 1.14,
+   "w_per_s": 1.39,
    "hook": false,
-   "pace_ok": true
+   "pace_ok": false
   },
   "He tried to look / unimpressed.": {
    "verbatim_in_script": true,
-   "on_s": 6.708333333333333,
+   "on_s": 6.083333333333333,
    "off_s": 10.208333333333334,
    "words": 5,
-   "w_per_s": 1.43,
+   "w_per_s": 1.21,
    "hook": false,
    "pace_ok": true
   },
   "Every one of them. / Even Bailey and Luna.": {
    "verbatim_in_script": true,
    "on_s": 10.208333333333334,
-   "off_s": 14.5,
+   "off_s": 14.25,
    "words": 8,
-   "w_per_s": 1.86,
+   "w_per_s": 1.98,
    "hook": false,
    "pace_ok": true
   },
   "He pulled them in.": {
    "verbatim_in_script": true,
-   "on_s": 14.5,
-   "off_s": 18.0,
+   "on_s": 14.25,
+   "off_s": 17.75,
    "words": 4,
    "w_per_s": 1.14,
    "hook": false,
@@ -155,10 +155,10 @@
   },
   "He hung it / dead center.": {
    "verbatim_in_script": true,
-   "on_s": 18.0,
-   "off_s": 22.0,
+   "on_s": 17.75,
+   "off_s": 22.5,
    "words": 5,
-   "w_per_s": 1.25,
+   "w_per_s": 1.05,
    "hook": false,
    "pace_ok": true
   },

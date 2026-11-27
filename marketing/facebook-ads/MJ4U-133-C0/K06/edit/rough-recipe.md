@@ -19,6 +19,7 @@
 - Music: kit 25 s bed A (music_bed_norm_25s.wav). End card: kit per-concept end card with MJ4U-133-K06-render.png (kit endcard.hang render_w 860).
 - Previous rough cuts (stills version) kept in ROUGH-CUTS/_superseded-2026-11-26-stills/.
 - REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.
+- 2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.
 
 ## Sources
 
@@ -43,10 +44,10 @@ A1 f0–48 → S2 f48–163 → S3 f163–247 → S4 f247–365 → S5a f365–4
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | First Christmas / as four. | 0.000–3.208 | 84 px |
-| Big sister Sofia. / Mom. Dad. | 3.208–7.083 | 84 px |
-| All four, / on one ornament. | 7.083–10.583 | 84 px |
-| Mateo got / the end spot. | 10.583–14.958 | 84 px |
-| Sofia showed Mateo / where he sits. | 15.458–22.000 | 84 px |
+| Big sister Sofia. / Mom. Dad. | 3.208–6.792 | 84 px |
+| All four, / on one ornament. | 6.792–10.292 | 84 px |
+| Mateo got / the end spot. | 10.292–15.208 | 84 px |
+| Sofia showed Mateo / where he sits. | 15.208–22.500 | 84 px |
 
 **Arm B · `MJ4U-133_C0_K06X1-H50_E0_916_rough.mp4`**  
 B1 f0–48 → S2 f48–163 → S3 f163–247 → S4 f247–365 → S5a f365–442 → S5b f442–540 → S6 f540–600
@@ -54,10 +55,10 @@ B1 f0–48 → S2 f48–163 → S3 f163–247 → S4 f247–365 → S5a f365–4
 | caption (caption sheet = locked script O1 + BRIEF hook-width ruling) | on–off (s) | size |
 |---|---|---|
 | The newest one / on the ledge. | 0.000–3.208 | 84 px |
-| Big sister Sofia. / Mom. Dad. | 3.208–7.083 | 84 px |
-| All four, / on one ornament. | 7.083–10.583 | 84 px |
-| Mateo got / the end spot. | 10.583–14.958 | 84 px |
-| Sofia showed Mateo / where he sits. | 15.458–22.000 | 84 px |
+| Big sister Sofia. / Mom. Dad. | 3.208–6.792 | 84 px |
+| All four, / on one ornament. | 6.792–10.292 | 84 px |
+| Mateo got / the end spot. | 10.292–15.208 | 84 px |
+| Sofia showed Mateo / where he sits. | 15.208–22.500 | 84 px |
 
 ## Shared (round-wide)
 
@@ -71,7 +72,7 @@ B1 f0–48 → S2 f48–163 → S3 f163–247 → S4 f247–365 → S5a f365–4
 | check | arm A | arm B |
 |---|---|---|
 | file | MJ4U-133_C0_K06X1-H46_E0_916_rough.mp4 | MJ4U-133_C0_K06X1-H50_E0_916_rough.mp4 |
-| sha256 (12) | 97015cd787fd | 548127bdc93e |
+| sha256 (12) | 1eca4132142e | acd93f3c4e59 |
 | video | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive |
 | frames / duration | 600 / 25.021 s (target 600 / 25.000) | 600 / 25.021 s (target 600 / 25.000) |
 | audio | aac 2ch 48000 Hz 191 kb/s, 25.021 s | aac 2ch 48000 Hz 191 kb/s, 25.021 s |
@@ -89,10 +90,10 @@ B1 f0–48 → S2 f48–163 → S3 f163–247 → S4 f247–365 → S5a f365–4
 | caption | verbatim in script | on–off | words | w/s | bbox (x0,y0,x1,y1) | inside safe |
 |---|---|---|---|---|---|---|
 | First Christmas / as four. | True | 0.000–3.208 | 4 | 1.25 | [207, 281, 874, 479] | True |
-| Big sister Sofia. / Mom. Dad. | True | 3.208–7.083 | 5 | 1.29 | [199, 281, 882, 479] | True |
-| All four, / on one ornament. | True | 7.083–10.583 | 5 | 1.43 | [161, 281, 916, 479] | True |
-| Mateo got / the end spot. | True | 10.583–14.958 | 5 | 1.14 | [250, 282, 825, 495] | True |
-| Sofia showed Mateo / where he sits. | True | 15.458–22.000 | 6 | 0.92 | [110, 281, 971, 479] | True |
+| Big sister Sofia. / Mom. Dad. | True | 3.208–6.792 | 5 | 1.4 | [199, 281, 882, 479] | True |
+| All four, / on one ornament. | True | 6.792–10.292 | 5 | 1.43 | [161, 281, 916, 479] | True |
+| Mateo got / the end spot. | True | 10.292–15.208 | 5 | 1.02 | [250, 282, 825, 495] | True |
+| Sofia showed Mateo / where he sits. | True | 15.208–22.500 | 6 | 0.82 | [110, 281, 971, 479] | True |
 | The newest one / on the ledge. | True | 0.000–3.208 | 6 | 1.87 | [196, 282, 881, 496] | True |
 
 ## Manual checks (06 by eye on 1080-wide preview grabs and the contact sheets, 2026-11-26 stills->clips rebuild)

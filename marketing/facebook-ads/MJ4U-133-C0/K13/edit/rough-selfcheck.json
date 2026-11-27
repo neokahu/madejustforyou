@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K13X1-H16_E0_916_rough.mp4",
-   "bytes": 53179493,
-   "sha256": "04a35d504e486d2c2e41158eabf780ba37d24f15fadeac5c365a8c551db7bfaf",
+   "bytes": 52672485,
+   "sha256": "242ae7a7eb85579f2bb6ccad37dd3539d57d03237eff88224667dc86795427b1",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -33,8 +33,8 @@
    "freeze": [],
    "scene_cuts_frames": [
     49,
-    120,
-    240,
+    162,
+    246,
     353,
     437,
     541
@@ -42,8 +42,8 @@
    "duration_ok": true,
    "planned_cuts": [
     48,
-    119,
-    239,
+    161,
+    245,
     352,
     436,
     540
@@ -53,8 +53,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K13X1-H17_E0_916_rough.mp4",
-   "bytes": 51224536,
-   "sha256": "9247bfa6558775e5bd5a7978c473d0b7ef6cbb7bfee42dd43744c6200c8ead77",
+   "bytes": 50717528,
+   "sha256": "f2103047c001953d1df09e35f11cdaac50644a7f99156266cdb988cc345d79d2",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -85,8 +85,8 @@
    "scene_cuts_frames": [
     11,
     49,
-    120,
-    240,
+    162,
+    246,
     353,
     437,
     541
@@ -95,8 +95,8 @@
    "planned_cuts": [
     10,
     48,
-    119,
-    239,
+    161,
+    245,
     352,
     436,
     540
@@ -136,16 +136,16 @@
   "Biscuit's on it, / right at the end.": {
    "verbatim_in_script": true,
    "on_s": 10.208333333333334,
-   "off_s": 14.416666666666666,
+   "off_s": 14.666666666666666,
    "words": 7,
-   "w_per_s": 1.66,
+   "w_per_s": 1.57,
    "hook": false,
    "pace_ok": true
   },
   "The kids hung it / together.": {
    "verbatim_in_script": true,
-   "on_s": 14.916666666666666,
-   "off_s": 18.416666666666668,
+   "on_s": 14.666666666666666,
+   "off_s": 18.166666666666668,
    "words": 5,
    "w_per_s": 1.43,
    "hook": false,
@@ -153,10 +153,10 @@
   },
   "His collar stays / under his spot.": {
    "verbatim_in_script": true,
-   "on_s": 18.416666666666668,
-   "off_s": 22.0,
+   "on_s": 18.166666666666668,
+   "off_s": 22.5,
    "words": 6,
-   "w_per_s": 1.67,
+   "w_per_s": 1.38,
    "hook": false,
    "pace_ok": true
   },
