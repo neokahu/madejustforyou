@@ -1,0 +1,26 @@
+{
+ "v": 5,
+ "title": "AI Video Models & Pricing",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "basics",
+  "leaderboard",
+  "models-a",
+  "models-b",
+  "gone",
+  "seedance",
+  "platforms",
+  "faces",
+  "platforms-a",
+  "platforms-b",
+  "clip",
+  "choose"
+ ],
+ "faces": {
+  "sg": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"
+  }
+ }
+}
