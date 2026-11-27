@@ -15,7 +15,7 @@ _SESSION-LOGS/
 _Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
 
 1. **MJ4U-133 ornament C0** (`marketing/facebook-ads/MJ4U-133-C0/`): **all 12 rough cuts (25 s) built, with hand fixes**, in `products/.../MJ4U-133-C0/ROUGH-CUTS/` (restored from Drive 2026-11-27 after a power loss). **Captions re-timed and rendered 2026-11-27**: each caption changes on its cut, words unchanged, every body card ≥3.5 s except K02 'The kids didn't listen.' (2.9 s, footage limit).
-   **NEXT:** owner watches the 12 → K02 B5a ring (owner call) → final QA → 4:5 Feed → music licence → Gate D → upload ≈ Nov 30. Open: K01 H76 outline vs render, K01 B3 nail. AtlasCloud ≈ $22 left.
+   **NEXT:** (K02 2.9 s card + B5a ring accepted by owner 2026-11-27) → final QA → 4:5 Feed → music licence → Gate D → upload ≈ Nov 30. Open: K01 H76 outline vs render, K01 B3 nail. AtlasCloud ≈ $22 left.
 Full detail: `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md` (RESUME HERE); earlier `sessions/2026-11-25-mj4u-133-c0-gates-a-b.md`, `sessions/2026-11-23-mj4u-133-c0-shopify-ids.md`. Deep-plan background: `sessions/2026-11-19-video-team-ads-db.md`.
 
 ## Current state by area
@@ -34,7 +34,7 @@ Full detail: `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md` (RESUME
 | Theme | Home rework live; 3 admin items open |
 
 ## Pending user decisions
-- MJ4U-133: watch 12 rebuilt rough cuts · K02 B5a ring on Jacob's back hand (fix or keep) · K02 first card 2.9 s OK?
+- MJ4U-133: watch the other 10 rebuilt rough cuts (K02 accepted 2026-11-27)
 - Suncatcher: watch 6 ads · approve upload
 - Child vs adult granddaughter · Approve testing-plan page
 - Delete stale Workers `testing-plan`, `mj4u-test-protocol`? · Cancel TopView monthly plan?
