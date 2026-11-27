@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K02X1-H61_E0_916_rough.mp4",
-   "bytes": 48423468,
-   "sha256": "a2c348e8c51a67d52eedfa73b595f6acdd528f3e10988a2786c9d2cd9457b209",
+   "bytes": 48525585,
+   "sha256": "9756bfb50674691eefc1a63f624272359172a962990e43b7b18438adea07c7f4",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -34,9 +34,9 @@
    "scene_cuts_frames": [
     49,
     147,
-    246,
-    343,
-    427,
+    248,
+    345,
+    429,
     491,
     541
    ],
@@ -44,9 +44,9 @@
    "planned_cuts": [
     48,
     146,
-    245,
-    342,
-    426,
+    247,
+    344,
+    428,
     490,
     540
    ],
@@ -55,8 +55,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K02X1-H63_E0_916_rough.mp4",
-   "bytes": 47023106,
-   "sha256": "7a674f58e1c5caa8b48c8cbc31d385dc28d758bef68384ba440d0af4b5ec51f8",
+   "bytes": 47124413,
+   "sha256": "e149e59746ade629d93503913a46fdf3793c7474d4c9e660c630bc5730ba4252",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -87,9 +87,9 @@
    "scene_cuts_frames": [
     49,
     147,
-    246,
-    343,
-    427,
+    248,
+    345,
+    429,
     491,
     541
    ],
@@ -97,9 +97,9 @@
    "planned_cuts": [
     48,
     146,
-    245,
-    342,
-    426,
+    247,
+    344,
+    428,
     490,
     540
    ],
@@ -129,16 +129,16 @@
   "He tried to look / unimpressed.": {
    "verbatim_in_script": true,
    "on_s": 6.083333333333333,
-   "off_s": 10.208333333333334,
+   "off_s": 10.291666666666666,
    "words": 5,
-   "w_per_s": 1.21,
+   "w_per_s": 1.19,
    "hook": false,
    "pace_ok": true
   },
   "Every one of them. / Even Bailey and Luna.": {
    "verbatim_in_script": true,
-   "on_s": 10.208333333333334,
-   "off_s": 14.25,
+   "on_s": 10.291666666666666,
+   "off_s": 14.333333333333334,
    "words": 8,
    "w_per_s": 1.98,
    "hook": false,
@@ -146,8 +146,8 @@
   },
   "He pulled them in.": {
    "verbatim_in_script": true,
-   "on_s": 14.25,
-   "off_s": 17.75,
+   "on_s": 14.333333333333334,
+   "off_s": 17.833333333333332,
    "words": 4,
    "w_per_s": 1.14,
    "hook": false,
@@ -155,10 +155,10 @@
   },
   "He hung it / dead center.": {
    "verbatim_in_script": true,
-   "on_s": 17.75,
+   "on_s": 17.833333333333332,
    "off_s": 22.5,
    "words": 5,
-   "w_per_s": 1.05,
+   "w_per_s": 1.07,
    "hook": false,
    "pace_ok": true
   },

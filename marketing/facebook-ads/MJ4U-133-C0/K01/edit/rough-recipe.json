@@ -19,7 +19,8 @@
   "B6a re-framed in post: fixed 1.06x zoom anchored top-left (no letterbox) so Michael's face (frame-right, soft) sits right of the caption box instead of under its edge; the clip's own in-camera push-in carries the motion.",
   "REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.",
   "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.",
-  "2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean)."
+  "2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean).",
+  "2026-11-27 final-QA fixes ($0): F1 B5 starts later in the take (in 3.05 @0.8x) so printed Emma is past the caption band when the card comes up; B5 3.6 s, B6a 4.0 s. Frame re-aimed down (move src y 158->0) so the printed top row sits below the caption band."
  ],
  "segments": {
   "H76": {
@@ -58,9 +59,9 @@
   "B5": {
    "type": "clip",
    "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K01/clips/K01-B5-r2v-v2.mp4",
-   "in_s": 1.5,
+   "in_s": 3.05,
    "out_s": 5.95,
-   "speed": 1.0,
+   "speed": 0.8,
    "move": {
     "zoom": [
      1.06,
@@ -69,11 +70,11 @@
     "src": [
      [
       340,
-      158
+      0
      ],
      [
       470,
-      158
+      0
      ]
     ],
     "out": [
@@ -87,7 +88,7 @@
    "type": "clip",
    "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K01/03_K01-B6a-v2.mp4",
    "in_s": 0.0,
-   "out_s": 3.0,
+   "out_s": 3.3,
    "speed": 0.8,
    "move": {
     "zoom": [
@@ -182,11 +183,11 @@
   {
    "seg": "B5",
    "start_s": 10.3,
-   "end_s": 14.4
+   "end_s": 13.9
   },
   {
    "seg": "B6a",
-   "start_s": 14.4,
+   "start_s": 13.9,
    "end_s": 17.9
   },
   {
@@ -223,14 +224,14 @@
     "seven names."
    ],
    "start_s": 10.3,
-   "end_s": 14.4
+   "end_s": 13.9
   },
   {
    "lines": [
     "Everyone found",
     "their spot."
    ],
-   "start_s": 14.4,
+   "start_s": 13.9,
    "end_s": 17.9
   },
   {

@@ -17,6 +17,7 @@
 - No PLACEHOLDER tags: every shot has a real source.
 - REBUILD 2026-11-26 (hand fixes, HAND-AUDIT-2026-11-26): (1) kit default now frame REPEAT on slowed segments (no blend; B5a 0.94x ghosted Grandpa's gesturing hand). (2) 1A hook window moved to 2.20-4.00 s at 0.90x (2.0 s) so the pinching hand no longer covers printed Olivia's face in the opening frames; same post push. (3) B5b = new keeper K04-B5b-r2v-v2 (REVIEW 03_K04-B5b-r2v-v2.mp4) 1.30-4.85 s used of the 1.30-5.04 window at 1.0x: Grandpa pinches the cord, slow in-camera pull-back; no post move. Supersedes B5b-v1 (ornament floating above a flat palm, S1).
 - 2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.
+- 2026-11-27 final-QA fixes ($0): F3 B5b starts at 2.2 s in the take so the pull-back has Grandpa's eyes/glasses below the caption band.
 
 ## Sources
 
@@ -28,7 +29,7 @@
 | B3 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K04/clips/K04-B3-r2v-v2.mp4` | 421bca0df03a | 0.05 / 4.95 | 1.0 | zoom [1.2, 1.24] src [360, 0] out [540, 0] smooth |  |  |
 | B4 | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K04/clips/K04-B4-r2v-v2.mp4` | 72599ea12da1 | 0.05 / 6.0 | 1.0 | zoom [1.25, 1.25] src [362, 0] out [540, 0] smooth |  |  |
 | B5a | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K04/02_K04-B5a-v2.mp4` | 74a726f9ddbe | 1.0 / 3.2 | 0.94 | zoom [1.1, 1.16] src [50, 0] out [0, 0] smooth |  |  |
-| B5b | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K04/03_K04-B5b-r2v-v2.mp4` | d38327d4e223 | 1.3 / 5.04 | 1.0 | none (cover fit) |  |  |
+| B5b | clip | `products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K04/03_K04-B5b-r2v-v2.mp4` | d38327d4e223 | 2.2 / 5.04 | 0.8 | none (cover fit) |  |  |
 | B6 | endcard | `_kit/endcard (shared)` |  |  /  | 1 | none (cover fit) |  |  |
 
 Overlay keyframes and move parameters are exact in the JSON recipe (source pixel space of each segment).
@@ -69,7 +70,7 @@ Overlay keyframes and move parameters are exact in the JSON recipe (source pixel
 | check | arm A | arm B |
 |---|---|---|
 | file | MJ4U-133_C0_K04X1-H33_E0_916_rough.mp4 | MJ4U-133_C0_K04X1-H35_E0_916_rough.mp4 |
-| sha256 (12) | 328e0385e255 | 1f2d2f707cb2 |
+| sha256 (12) | 9586ac76c4fc | 6b45d5b756e0 |
 | video | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive | h264 High 1080x1920 yuv420p 24/1 sar 1:1 progressive |
 | frames / duration | 600 / 25.021 s (target 600 / 25.000) | 600 / 25.021 s (target 600 / 25.000) |
 | audio | aac 2ch 48000 Hz 191 kb/s, 25.021 s | aac 2ch 48000 Hz 191 kb/s, 25.021 s |

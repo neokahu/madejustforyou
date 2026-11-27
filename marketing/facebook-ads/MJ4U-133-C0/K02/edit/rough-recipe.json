@@ -20,7 +20,8 @@
   "Music: kit 25 s bed A (phrase-aligned loop), unchanged.",
   "REBUILD 2026-11-26 (HAND-AUDIT-2026-11-26): slowed segments now use frame REPEAT (kit default), not frame blending, which ghosted moving hands. No other change to this concept.",
   "2026-11-26 caption re-time (owner: 'the caption seems to move slower than the scene change'): every body caption now comes up on the first frame of the shot it describes (per script-25s.md) and goes off on the next caption's in-point (gap 0) or at the end-card start 22.50 s; pivot pauses and late in-points removed. Shots, windows and speeds unchanged.",
-  "2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean)."
+  "2026-11-27: owner 'caption stays, meaningful, not too short': words unchanged, captions on the cut; cuts moved so each body card >=3.5 s (windows extended only where frames checked clean).",
+  "2026-11-27 final-QA fixes ($0): F2 B2 beard colour-matched toward B3 (masked HSV: V x0.66, hue -6, sat x0.88; scratch script beardfix.py); F4 cuts moved so no two consecutive shots are equal length."
  ],
  "segments": {
   "H61": {
@@ -357,7 +358,7 @@
   },
   "B2": {
    "type": "clip",
-   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/REVIEW-accepted-shots/K02/03_B2-v1.mp4",
+   "src": "products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/K02/clips/K02-B2-v1-beardmatch.mp4",
    "in_s": 0.0,
    "out_s": 3.3,
    "speed": 0.8,
@@ -508,21 +509,21 @@
   {
    "seg": "B3",
    "start_s": 6.1,
-   "end_s": 10.2
+   "end_s": 10.2917
   },
   {
    "seg": "B4",
-   "start_s": 10.2,
-   "end_s": 14.25
+   "start_s": 10.2917,
+   "end_s": 14.3333
   },
   {
    "seg": "B5a",
-   "start_s": 14.25,
-   "end_s": 17.75
+   "start_s": 14.3333,
+   "end_s": 17.8333
   },
   {
    "seg": "B5bW",
-   "start_s": 17.75,
+   "start_s": 17.8333,
    "end_s": 20.4167
   },
   {
@@ -550,29 +551,29 @@
     "unimpressed."
    ],
    "start_s": 6.1,
-   "end_s": 10.2
+   "end_s": 10.2917
   },
   {
    "lines": [
     "Every one of them.",
     "Even Bailey and Luna."
    ],
-   "start_s": 10.2,
-   "end_s": 14.25
+   "start_s": 10.2917,
+   "end_s": 14.3333
   },
   {
    "lines": [
     "He pulled them in."
    ],
-   "start_s": 14.25,
-   "end_s": 17.75
+   "start_s": 14.3333,
+   "end_s": 17.8333
   },
   {
    "lines": [
     "He hung it",
     "dead center."
    ],
-   "start_s": 17.75,
+   "start_s": 17.8333,
    "end_s": 22.5
   }
  ],

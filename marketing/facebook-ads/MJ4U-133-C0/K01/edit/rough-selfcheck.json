@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K01X1-H76_E0_916_rough.mp4",
-   "bytes": 53805865,
-   "sha256": "bc8fb316b0b07bf28593d0feeddb54aece3c585a8ee9507a87e1acbaff41c58a",
+   "bytes": 51438398,
+   "sha256": "0f680eceb387ffe48b3067fda14197804487dee6da83e67aa4e1fd106b61f7b9",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -36,7 +36,7 @@
     107,
     162,
     248,
-    347,
+    335,
     431,
     541
    ],
@@ -46,7 +46,7 @@
     106,
     161,
     247,
-    346,
+    334,
     430,
     540
    ],
@@ -55,8 +55,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K01X1-H79_E0_916_rough.mp4",
-   "bytes": 56099952,
-   "sha256": "a28ab22169b8d1eefe05cac7fb502154da6d45a397dbb808759ed246d3b3c6e6",
+   "bytes": 53732485,
+   "sha256": "c9350eda6012de6988b0704852e2b00e2ab7b1a3e6d35f11d8536641095c68ce",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -89,7 +89,7 @@
     107,
     162,
     248,
-    347,
+    335,
     431,
     541
    ],
@@ -99,7 +99,7 @@
     106,
     161,
     247,
-    346,
+    334,
     430,
     540
    ],
@@ -138,18 +138,18 @@
   "Seven faces, / seven names.": {
    "verbatim_in_script": true,
    "on_s": 10.291666666666666,
-   "off_s": 14.416666666666666,
+   "off_s": 13.916666666666666,
    "words": 4,
-   "w_per_s": 0.97,
+   "w_per_s": 1.1,
    "hook": false,
    "pace_ok": true
   },
   "Everyone found / their spot.": {
    "verbatim_in_script": true,
-   "on_s": 14.416666666666666,
+   "on_s": 13.916666666666666,
    "off_s": 17.916666666666668,
    "words": 4,
-   "w_per_s": 1.14,
+   "w_per_s": 1.0,
    "hook": false,
    "pace_ok": true
   },

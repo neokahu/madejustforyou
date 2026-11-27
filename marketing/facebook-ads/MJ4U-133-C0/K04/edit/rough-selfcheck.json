@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K04X1-H33_E0_916_rough.mp4",
-   "bytes": 42686945,
-   "sha256": "328e0385e255ad535d7b53c47fe8f07468bd0b063ff84a580641193e8f8b1da5",
+   "bytes": 41625542,
+   "sha256": "9586ac76c4fca37abe333eb64c1c550bf43219c2dec8dda9694a77d673427564",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -53,8 +53,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-133-family-wood-ornament/ads/MJ4U-133-C0/ROUGH-CUTS/MJ4U-133_C0_K04X1-H35_E0_916_rough.mp4",
-   "bytes": 41216185,
-   "sha256": "1f2d2f707cb299dedb1ee42a8925fce05a9d459767d07a4dab0ddc6fc2ea81b1",
+   "bytes": 40154782,
+   "sha256": "6b45d5b756e00a4e02e88037ddf4ea9042db5fbccf324494c16c4e75d4944ab7",
    "video": {
     "codec": "h264",
     "profile": "High",
