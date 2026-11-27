@@ -106,7 +106,7 @@ html,body{margin:0;height:100%;background:#0d141b;overflow:hidden}
 <section id="keypoints" class="alt">
 <div class="head">
 <p class="eyebrow">Key points</p>
-<h2>H3 first, on kie.ai: about $3 per video</h2>
+<h2>H3 first, on kie.ai: about $3.30 per video</h2>
 </div>
 <div class="split">
 <div class="panel rise" style="--i:0">
@@ -122,14 +122,14 @@ html,body{margin:0;height:100%;background:#0d141b;overflow:hidden}
 <h3>Cost per finished video, 35% waste</h3>
 <table class="data">
 <tr><th>Length</th><th>Video</th><th>Stills</th><th>Total</th></tr>
-<tr><td>20 s</td><td>$1.07</td><td>$1.47</td><td><b>$2.54</b></td></tr>
-<tr><td>25 s</td><td>$1.34</td><td>$1.84</td><td><b>$3.18</b></td></tr>
-<tr><td>30 s</td><td>$1.61</td><td>$2.21</td><td><b>$3.82</b></td></tr>
+<tr><td>20 s</td><td>$1.07</td><td>$1.60</td><td><b>$2.67</b></td></tr>
+<tr><td>25 s</td><td>$1.34</td><td>$2.00</td><td><b>$3.34</b></td></tr>
+<tr><td>30 s</td><td>$1.61</td><td>$2.40</td><td><b>$4.01</b></td></tr>
 </table>
-<p class="lede"><b>Average about $3.20 per video</b>, against about $9.25 today for 25 s (Fast on AtlasCloud, 56% waste).</p>
+<p class="lede"><b>Average about $3.30 per video</b>, against about $9.25 today for 25 s (Fast on AtlasCloud, 56% waste).</p>
 </div>
 </div>
-<p class="source">Assumes 35% of generated takes are thrown away and a shot mix of 60% H3, 30% Mini, 10% Fast. Video seconds and still counts come from the MJ4U-133 batch. H3 price is billed; Mini and Fast are kie.ai list prices (Mini billed $0.038/s on Unifically).</p>
+<p class="source"><b>Video</b> = the moving clips. <b>Stills</b> = the AI images made first: the frame each clip starts from, plus the character and product reference pictures (about 27 per video). Assumes 35% of takes thrown away and a 60% H3, 30% Mini, 10% Fast mix. H3 price is billed; Mini and Fast are kie.ai list prices.</p>
 
 </section>
 <section id="basics"><div class="head"><p class="eyebrow">How video is priced</p><h2>You pay per second of output, scaled by resolution</h2></div><p class="formula rise" style="--i:0">tokens = width × height × seconds × 24 ÷ 1,024</p><div class="stats"><div class="stat rise" style="--i:1"><p class="num">21,600</p><p class="label">tokens per second at 720p, so $1 per million tokens ≈ $0.022 per second</p></div><div class="stat rise" style="--i:2"><p class="num">2–2.5×</p><p class="label">the price of 720p when you render at 1080p; 480p costs about half</p></div><div class="stat rise" style="--i:3"><p class="num">$0</p><p class="label">for failed or moderated jobs on most platforms (check: some charge refusals)</p></div></div><p class="source">ByteDance prices Seedance in video tokens; most resellers publish a flat per-second price. With a reference video, input seconds are usually billed too.</p></section>
