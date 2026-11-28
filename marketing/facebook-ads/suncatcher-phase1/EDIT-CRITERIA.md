@@ -1,5 +1,7 @@
 # Suncatcher Phase 1: editing criteria, audit, and re-edit spec
 
+> **Note (2026-11-28, owner):** when this sheet is used as a template, all timing and caption numbers now come from `research/reference/video-team/README.md` §2a (meaning clear by 3s, promise paid by about 10s, peak late and end on it, caption speed, time on screen and word caps). The numbers below (for example the ~55–60% pivot in E47 and ≥2.0s per caption in D3) are the archived Phase-1 record and are superseded.
+
 > Scope: the edit only (pacing, transitions, camera moves, captions, sound, CTA). No media or build script was changed while writing this.
 > Inputs: `_plan-page-text.txt` (approved plan, highest authority), `HOOKS-shared.md`, `C1/C2/C3-*.md`, and `research/reference/` `short-form-caption-design.md`, `script-method.md`, `video-ad-decomposition-2026.md`, `ad-video-director-research.md`, `ai-film-studio.md`, `ai-emotional-video-ad-playbook.md`, `RESEARCH-REPORT-2026-10-ad-production.md`, `fb-ads-benchmarks-2026-sources.md`, plus `research/scripts/motion_qa.py`.
 > Audited files: `products/suncatcher-dog-memorial/ads/out/phase1/S-C{1,2,3}-H{1,2}.mp4` (all 20.0s), `ads/build_phase1.py`, `out/phase1/_boards/`.

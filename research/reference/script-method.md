@@ -58,7 +58,7 @@ A further limit applies to all of the above: we only see ads that survived. Stru
 | **R12** | **The closing frame moves.** No frozen end card: keep the logo small, over a moving shot. | AUD E7: the last 3s of MJ4U-111 measured 0.00–0.01 motion; the winner ends on a spike of 23.08. | **WEAK** (n=1) |
 | **R13** | **Music plus captions, with no VO, is the default for short product-hero ads.** | GW 6/8 gift ads have no VO. PF: Reels says build with audio (+15% [B]), so the music bed is required. | **MODERATE** |
 | **R14** | **When the product carries a long letter, have a VO read it in the giver's first person** (grandma to grandchild). Let the camera find one line on screen while the VO carries the rest. | NW 2/3 do this, word for word with the same letter. OWN: a viewer cannot read 50 words in 20s (blanket README). | **WEAK–MODERATE.** B and C read the *same* script, so this may be one creative copied (effective n≈1–2). |
-| **R15** | **Put the emotional pivot line at ~55–60% of the runtime.** | NW B and C: "I squeezed this bracelet really tight and filled it with my love, hope, wishes and light" lands at 55–60% in both. **Our blanket's printed poem has the same lines** ("I SQUEEZED IT REALLY TIGHT / I FILLED IT WITH MY WISHES / Hope and Love and Light"). | **WEAK** (effective n≈1) |
+| **R15** | ~~**Put the emotional pivot line at ~55–60% of the runtime.**~~ **Superseded 2026-11-28 (owner):** no source supports any percentage. Peak late (about the last quarter to last third), product in frame, end on the peak; see `video-team/README.md` §2a. | NW B and C: "I squeezed this bracelet really tight and filled it with my love, hope, wishes and light" lands at 55–60% in both. **Our blanket's printed poem has the same lines** ("I SQUEEZED IT REALLY TIGHT / I FILLED IT WITH MY WISHES / Hope and Love and Light"). | **WEAK** (effective n≈1) |
 
 ### 1d. People, casting, story
 
@@ -85,13 +85,15 @@ A further limit applies to all of the above: we only see ads that survived. Stru
 
 Default format: **product-hero plus subtitled micro-story, with a music bed.** Letter products add a grandma VO (R14).
 
+> Timing and caption numbers (meaning clear by 3s, promise paid by about 10s, peak late and end on it, caption speed and word caps) come from `video-team/README.md` §2a (owner 2026-11-28). Where this table differs, §2a wins.
+
 | Sec | Beat | Visual | On-screen text | VO / music | Product on screen? | Rules |
 |---|---|---|---|---|---|---|
 | **0–1.5** | Hook | Moving ECU of the personalized product. The name, photo or letter line is legible. Real artwork only. | Buyer-facing, third-person reaction line: "Your granddaughter won't hold back the tears when she gets **this**" | Music starts at frame 1. Letter variant: VO opens "To my [sweetie pie]…" | ✅ **required** | R1 R2 R3 R4 R6 |
 | **1.5–4** | Name / letter | Push or rack across the personalization, second angle | Line 2 (what it is: "Her name. Grandma's words.") | music / VO continues | ✅ | R2 R11 |
 | **4–8** | Context / connection | Product in use: a cast-matched person, or hands. If grandma is the buyer, she is here (giving, wrapping, together). | 1 short line, character-described | music / VO | ✅ in frame (can be secondary) | R16–R19 |
-| **8–12** | Pivot | Camera finds **one** printed line. Cloth: video is fine. Rigid product: Ken Burns on a still. | the pivot line, or none | VO lands the pivot line at ~55–60% (≈11–12s of 20) | ✅ | R14 R15 R22 |
-| **12–16** | Payoff | Reaction or relationship: giver and receiver together, recipient holding it. Or a scale/hero shot. | optional payoff line | music swell | ✅ | R17 R18 |
+| **8–12** | Pivot | Camera finds **one** printed line. Cloth: video is fine. Rigid product: Ken Burns on a still. | the pivot line, or none | VO lands the pivot line here; the promise is paid by about 10s and the main peak comes later, in the payoff (R15 superseded: `video-team/README.md` §2a) | ✅ | R14 R22, README §2a |
+| **12–16** | Payoff | Reaction or relationship: giver and receiver together, recipient holding it. Or a scale/hero shot. | optional payoff line | music swell; the main emotional peak (about 14–18s of 20), product in frame, and the ad ends on it | ✅ | R17 R18, README §2a |
 | **16–20** | CTA | Moving hero shot. Small logo over the moving frame. | "Make one for her today" (create/customize verb + today) | music out | ✅ | R8 R12 |
 
 **Shot lengths:** vary them (for example 1.5 / 2.5 / 4 / 3.5 / 4 / 4.5). Use hard cuts. A 5s *generated* clip is trimmed to the beat; the generation length is never the edit length.
@@ -146,7 +148,7 @@ Each row is an A/B cell pair: change only the named variable. Judge on the appro
 | Issue | Rule | Change |
 |---|---|---|
 | **No verified long-running blanket video exists** in this niche. Both blanket "winners" ran 11 hours and 3 days. | §0 | Treat every blanket video script as a test. Build the **cheap NW-pattern control first**: hands unfold the blanket at 0s, the camera finds the poem, grandma's VO reads it, and the tears overlay runs on top. |
-| **The poem is the NW letter** ("squeezed it really tight… wishes… Hope and Love and Light") | R14 R15 | The VO reads the poem in grandma's voice. Land "SO WHEN YOU'RE FEELING LOW / JUST HOLD IT REALLY TIGHT" at ~55–60%. On screen, show only that one line legibly. Don't hold a wide shot expecting viewers to read 50 words. |
+| **The poem is the NW letter** ("squeezed it really tight… wishes… Hope and Love and Light") | R14, README §2a | The VO reads the poem in grandma's voice. Land "SO WHEN YOU'RE FEELING LOW / JUST HOLD IT REALLY TIGHT" as the late peak, about the last quarter to last third of the runtime (`video-team/README.md` §2a; the old ~55–60% rule is superseded). On screen, show only that one line legibly. Don't hold a wide shot expecting viewers to read 50 words. |
 | **User concept: "granddaughter growing up" timelapse** | R1, R18, R19, R20, T3 | Script it as the **T3 challenger**, not the default. Fixes: (1) **the blanket is in frame in every age shot from 0s**, as the constant through the years; (2) **grandma is alive and present**: she gives it in the first beat, her VO runs throughout, and the last beat shows them under it together (D5c). A timelapse without her reads as her death, and she is the buyer. (3) **Every age is cast to the printed figure** (NICOLE: warm brown skin, curly golden-brown puffs). That needs a turntable per age, and multiple ages multiply the identity-drift risk. (4) Decide the child vs adult question first, because the printed figure is a child. |
 | **Hands** | R24 | Use D7 "both hands inside the blanket" for wrapped shots. |
 | **Text QA** | R22 R23 | Video is fine on cloth. QA the poem across ≥5 frames by eye. |

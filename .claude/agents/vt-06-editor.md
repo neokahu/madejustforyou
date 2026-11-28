@@ -40,7 +40,7 @@ description: >
    - Every move starts on frame 1 and is still moving on the last frame.
    - Name beats on rigid products: a high-res still + slow move.
 5. **Captions.**
-   - Phrase captions, ≤2 lines, ≤2.5 w/s, ≥2.0s on screen.
+   - Phrase captions per `research/reference/video-team/README.md` §2a: ≤2.5 w/s and ≤17 chars/s, on screen ≥0.5s + 0.33s per word (never under 1.5s), ≤2 lines of ≤25–30 chars, ≤8 words per card.
    - Outline or box treatment; one fixed band per ad and format.
    - Never over a face, the payoff or the name. Gap between captions is 0 or ≥0.5s.
    - Word-highlight only with VO, inside a stable phrase.

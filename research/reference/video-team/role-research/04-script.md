@@ -13,11 +13,11 @@
 |---|---|
 | Product identifiable at 0–1s (R1, STRONG); personalization is the hero visual (R2); opening moves (R4); feeling-line hook allowed for memorial if product still by 1s (R5) | script-method §1a |
 | Character-described copy, never viewer-described (R6, HARD); captions carry the story muted (R7); create/customize CTA (R8); Phase-1 locked CTA "Make one that's only theirs" | script-method §1b, decomposition §CTA |
-| 15–25s default (R10); varied 2–5s shots, hard cuts (R11); music + captions, no VO default (R13); letter products → giver-voice VO (R14); emotional pivot ~55–60% (R15, WEAK) | script-method §1c |
+| 15–25s default (R10); varied 2–5s shots, hard cuts (R11); music + captions, no VO default (R13); letter products → giver-voice VO (R14); R15 (pivot at ~55–60%) superseded 2026-11-28 by README §2a (peak late, end on the peak) | script-method §1c; README §2a |
 | Show connection, never a lonely giftee (R17 + memory); living grandma buyer present (R18); casting names every trait to match printed figures and caption pronouns (R19 + memory `casting-matches-caption`) | script-method §1d |
 | Gift buyer = the giver; the recipient's anticipated smile *is* the benefit; personalization makes the giver's thought visible | ad-science-foundations §3 |
 | 12-field brief; emotion arc (anticipation → escalation → reveal + reaction), not PAS; proof ranking (reaction > personalization detail > volume > photo-UGC > craft) | decomposition §Body, §brief |
-| Worked caption spec: ≤2.5 words/s, ≥2.0s per card, ≤2 lines, hard on/off, one fixed band, numbers = 1 word | suncatcher-phase1/CAPTION-SHEET.md |
+| Worked caption spec: hard on/off, one fixed band, numbers = 1 word. Speed, time on screen, lines and word caps now come from README §2a (owner 2026-11-28) | suncatcher-phase1/CAPTION-SHEET.md; README §2a |
 | Process: plan page is test authority; scripts written by the agent from research, council per case, council may not restructure; compile all criteria before any build | memory `follow-plan-page-scripts-via-agent` |
 | Primary text = line-broken array, never a paragraph | memory `ad-copy-linebreak-format` |
 
@@ -46,7 +46,7 @@
 ### (c) Sound-off, captions, reading speed
 - **Feed is largely sound-off; Reels defaults sound-on.** Meta: "Reels default to Sound On"; Reels ads in 9:16 *with audio* and safe-zone elements had 34.5% lower cost per result than image ads on Reels (confounded: video vs image). **[STRONG]** that both modes matter — https://www.facebook.com/business/ads/facebook-instagram-reels-ads. Meta 2016: ~40–41% of video ads "don't communicate… unless sound is on"; captions +12% view time (internal, old). **[MODERATE]** — BI link above. Our caption doc: 92% mobile sound-off (Verizon/Publicis 2019, n=5,616). **[MODERATE]**
 - **Reading-speed standards (for subtitles):** BBC 160–180 wpm = 0.33–0.375 s/word, min ≈0.3 s/word on screen; max 2 lines. **[STRONG]** — https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles. Netflix English (USA): ≤20 cps adult, 42 chars/line, 2 lines, 5/6 s–7 s per event (the generic template page says 17 cps — the two Netflix pages disagree). **[STRONG]** — https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977 · https://partnerhelp.netflixstudios.com/hc/en-us/articles/219375728. DCMP (educational/special-interest): 130–160 wpm, ≥2 s. **[MODERATE]** — https://www.captioncraft.studio/guides/subtitle-guidelines
-- **No published standard for words per ad caption card.** Subtitle standards assume viewers already chose to watch; ad captions compete with a scroll and with picture. Our 2.5 w/s (=150 wpm), ≥2.0 s, ≤2 lines is *more conservative* than BBC/Netflix and sits inside DCMP — reasonable for a 55+ buyer. **[WEAK]** as an optimum; house choice.
+- **No published standard for words per ad caption card.** Subtitle standards assume viewers already chose to watch; ad captions compete with a scroll and with picture. Our 2.5 w/s (=150 wpm), ≤2 lines (now with ≤17 chars/s and 0.5 s + 0.33 s per word, never under 1.5 s: README §2a) is *more conservative* than BBC/Netflix and sits inside DCMP — reasonable for a 55+ buyer. **[WEAK]** as an optimum; house choice.
 
 ### (d) VO vs no VO vs dialogue; synthetic voice
 - Reels sound-on default + Meta "build with audio" argues audio matters; it does not say *voice* specifically. **[MODERATE]** (Meta link above).
@@ -121,7 +121,7 @@ Turn ONE plan cell (concept × hook) into a timed, word-budgeted beat script tha
 2. **One message, one thesis.** Write O2's one-message sentence and thesis before any beat. If it needs "and", it's two ads.
 3. **Lay the skeleton** from §3 using the plan's beat boundaries (plan wins over §3 defaults). Fill *visual intent* first, words second — the picture must carry each beat muted.
 4. **Budget words** per beat (§3 tables). Write captions to budget, then cut 10%.
-5. **Pay the promise early.** The hook's specific promise is visibly delivered by the PROOF beat (≤12s in a 20s ad, ≤9s in 15s).
+5. **Pay the promise early.** The hook's specific promise is visibly delivered by the PROOF beat: by about 10s in a 20–30s ad, about 6s in a 15s ad; 60% of runtime is a backstop only (README §2a).
 6. **Ground every claim** to an F-ID. No numbers, stats, order counts, reviews, testimonials or delivery claims unless in I4 and true.
 7. **Cast/pronoun pass:** for every caption pronoun, name the on-screen person/animal it refers to; check against I5 traits and gender (memory `casting-matches-caption`). Hands-only shots name whose hands.
 8. **Policy pass:** each caption, VO line, headline and primary-text line through the R6 / personal-attributes / FTC checks (§2 hard rules).
@@ -138,7 +138,7 @@ Turn ONE plan cell (concept × hook) into a timed, word-budgeted beat script tha
 - **H4** No invented facts, statistics, counts, reviews, testimonials, shipping/delivery or quality claims. Dramatized characters are not presented as real customers (FTC).
 - **H5** Names, breeds and text on screen = the real product sample (I4). Text beats on rigid products flagged "real artwork / still" for the visual director (R21–R22).
 - **H6** No lonely giftee; the relationship is visible or carried by a relationship prop (R17). Grandparent buyer is alive and present unless the cell is explicitly memorial (R18).
-- **H7** Every caption ≤2 lines, ≤2.5 w/s, ≥2.0s on screen; numbers count as one word.
+- **H7** Every caption meets README §2a: ≤2.5 w/s and ≤17 chars/s, on screen ≥0.5 s + 0.33 s per word (never under 1.5 s), ≤2 lines of ≤25–30 chars, ≤8 words per card; connected, complete phrases, never curt fragments; numbers count as one word.
 - **H8** Story readable with sound off. VO/dialogue, if present, is duplicated in captions (may be condensed, never contradicted).
 - **H9** Length per plan (default 20s; 15s cutdown from the same master).
 - **H10** No tool names, model names or generation prompts in the script; the visual director owns prompts.
@@ -149,10 +149,10 @@ Turn ONE plan cell (concept × hook) into a timed, word-budgeted beat script tha
 |---|---|---|
 | Q1 | Hook verbatim | character-for-character match with I3 |
 | Q2 | 3-second muted check | visual intent + caption at 0–3s names *what gift* is sold |
-| Q3 | Promise paid | O2 states the second/beat; ≤12s (20s) / ≤9s (15s) |
+| Q3 | Promise paid | O2 states the second/beat; by about 10s (20–30s ad) / about 6s (15s); never after the 60% backstop (README §2a) |
 | Q4 | One message | O2 sentence ≤15 words, no "and" joining two ideas |
 | Q5 | Product presence | every beat tagged; ≤1 absent beat with reason |
-| Q6 | Budgets | every caption ≤2.5 w/s, ≥2.0s, ≤2 lines; VO ≤2.5 w/s; totals within §3 |
+| Q6 | Budgets | every caption meets README §2a (w/s, chars/s, time on screen, lines, ≤8 words per card); VO ≤2.5 w/s; totals within §3 |
 | Q7 | Grounding | every factual word cites an F-ID; zero numbers without one |
 | Q8 | Policy | zero viewer-attribute lines across captions, VO, headline, primary text, description |
 | Q9 | Cast/pronouns | every pronoun resolved to a cast ID; traits match I5; no gender/role mismatch |
@@ -193,34 +193,33 @@ Why adapt: the source pipeline is a 60s first-person *argument* (HOOK → PROBLE
 | 2 PROBLEM (pain viewer recognizes) | **STAKES** | The *character's* situation, shown not asserted about the viewer (R6). Absence, ritual, occasion — the CEP (occasion × relationship). |
 | 3 REFRAME | **TURN** | The gift enters the story / its effect appears. Rising joy starts here (joy velocity). |
 | 4 PROOF (2–3 real data points) | **PROOF = personalization made visible** | No statistics. Proof is the name/breed/photo legible on the real product (proof rank #2) — this pays the hook's promise. |
-| 5 RESULT | **CONNECTION** | Emotional payoff through the relationship (giver↔receiver, photo, family) — the smile the giver is buying (ad-science §3①). Pivot line ~55–65%. |
+| 5 RESULT | **CONNECTION** | Emotional payoff through the relationship (giver↔receiver, photo, family) — the smile the giver is buying (ad-science §3①). The emotional peak lands here, late, with the product in frame; the ad ends on it (README §2a). |
 | 6 CTA (keyword) | **CTA** | Locked create-verb line over moving product; small logo; button preset. |
-| "Pay off hook in first 15s" | **Promise paid by 12s (20s) / 9s (15s)** | Same principle, scaled to length (~60%). |
+| "Pay off hook in first 15s" | **Promise paid by about 10s (20–30s) / about 6s (15s)** | README §2a (owner 2026-11-28). 60% of runtime is a backstop only. The 15s scaling is our judgement. |
 
-### 20s default (matches Phase-1 suncatcher boundaries)
-| Beat | Picture | Caption on–off | Caption budget (≤2.5 w/s, ≥2.0s) | VO budget if used | Product |
+### 20s default (re-timed 2026-11-28 to README §2a; the plan's boundaries win if they differ)
+| Beat | Picture | Caption on–off | Caption budget (README §2a) | VO budget if used | Product |
 |---|---|---|---|---|---|
-| 1 HOOK | 0.0–2.0 | 0.0–3.2 | ≤8 w | ≤5 w | hero, frame 1 |
-| 2 STAKES | 2.0–6.0 | 3.2–6.0 | ≤7 w | ≤8 w | in frame |
-| 3 TURN | 6.0–8.8 | 6.0–8.8 | ≤7 w | ≤6 w | product/effect |
-| 4 PROOF (promise paid) | 8.8–12.0 | 8.8–12.0 | ≤8 w | ≤7 w | hero, personalization legible |
-| — gap | 12.0–12.5 | none | — | — | — |
-| 5 CONNECTION (pivot ~12.5–13) | 12.0–17.0 | 12.5–17.0 | ≤9 w (aim 7) | ≤10 w | in frame / effect |
+| 1 HOOK | 0.0–2.0 | 0.0–3.0 | ≤7 w | ≤5 w | hero, frame 1; meaning clear by 3s |
+| 2 STAKES | 2.0–5.5 | 3.0–5.5 | ≤6 w | ≤7 w | in frame |
+| 3 TURN | 5.5–7.5 | 5.5–7.5 | ≤4 w | ≤5 w | product/effect |
+| 4 PROOF (promise paid by about 10s) | 7.5–10.0 | 7.5–10.0 | ≤6 w | ≤6 w | hero, personalization legible |
+| 5 CONNECTION (peak about 14–18s) | 10.0–17.5 | 10.3–17.0 | ≤12 w (2–3 cards; the peak may be wordless) | ≤12 w | in frame at the peak |
 | — gap | 17.0–17.5 | none | — | — | — |
-| 6 CTA | 17.0–20.0 | 17.5–20.0 | ≤6 w | ≤4 w (or none) | hero, moving; small logo |
-| **Total** | 20.0 | | **≤45 w (aim 35–40)** | **≤40 w (aim 30–35)** | |
+| 6 CTA (ends on the peak) | 17.5–20.0 | 17.5–20.0 | ≤6 w | ≤4 w (or none) | hero, moving; small logo |
+| **Total** | 20.0 | | **≤45 w cap (guide 28–36)** | **≤40 w (aim 30–35)** | |
 
 ### 15s variant (cut from the same master, not re-scripted)
 | Beat | Picture | Caption | Budget | Note |
 |---|---|---|---|---|
-| 1 HOOK | 0.0–2.0 | 0.0–3.0 | ≤7 w | identical hook |
-| 2 STAKES | 2.0–4.8 | 3.0–5.0 | ≤5 w | shortest stakes that still reads |
-| 3+4 TURN→PROOF | 4.8–9.0 | 5.0–9.0 | ≤9 w (two cards) | promise paid by 9s |
-| 5 CONNECTION | 9.0–12.5 | 9.3–12.5 | ≤7 w | pivot ~9–10s (60–65%) |
-| 6 CTA | 12.5–15.0 | 12.7–15.0 | ≤5 w | locked line |
-| **Total** | 15.0 | | **≤33 w (aim 26–30)** | VO ≤30 w |
+| 1 HOOK | 0.0–2.0 | 0.0–2.5 | ≤6 w | identical hook; meaning clear by 3s |
+| 2 STAKES | 2.0–3.8 | 2.5–4.0 | ≤3 w | shortest stakes that still reads |
+| 3+4 TURN→PROOF | 3.8–6.5 | 4.0–6.5 | ≤6 w | promise paid by about 6s (40%; our judgement); backstop 9s |
+| 5 CONNECTION | 6.5–12.8 | 6.8–12.8 | ≤12 w (two cards) | peak about 10–14s, product in frame |
+| 6 CTA | 12.8–15.0 | 13.0–15.0 | ≤4 w | locked line; ends on the peak |
+| **Total** | 15.0 | | **≤33 w cap (guide 21–27)** | VO ≤30 w |
 
-Adaptation notes: the 15s variant merges TURN and PROOF because a separate turn costs ~3s the payoff can't spare; if the concept has no turn (product-hero), the slot becomes a second personalization angle. Letter/poem products: VO carries the text in the giver's voice (R14), captions show the one pivot line only; VO budget then replaces caption budget in beats 2–5.
+Adaptation notes: the 15s variant merges TURN and PROOF because a separate turn costs ~3s the payoff can't spare; if the concept has no turn (product-hero), the slot becomes a second personalization angle. Letter/poem products: VO carries the text in the giver's voice (R14), captions show the one key printed line only (it lands at the late peak, README §2a); VO budget then replaces caption budget in beats 2–5.
 
 ---
 
@@ -232,11 +231,11 @@ Adaptation notes: the 15s variant merges TURN and PROOF because a separate turn 
 | X2 | **Late reveal vs product early** | ABCD brand/product in first 5s [STRONG]; System1 early brand recognition → higher memory [MODERATE]; Teixeira: centered brand raises zapping, pulsing helps [STRONG] | R1 product by 1s (STRONG); memory `ad-style-thai-emotional-film` overruled; old screenwriter agent says product ≈60% | Evidence agrees with R1. This spec keeps "payoff late, product early". Old agent's 60% rule must be dropped. T1 remains the only place a true late reveal is tested. |
 | X3 | **Logo end card** | Teixeira: brand pulsing > one long brand block; ABCD "early and often" | R12 small logo over moving shot (WEAK, n=1); old agent "brand end card" | External supports R12 direction and adds: pulse product/brand across beats. |
 | X4 | **No-VO default** | Reels sound-on default; Meta "with audio" result (confounded); WPP: synthetic VO performs ≈ human | R13 music + captions, no VO (MODERATE); decomposition: "sentiment-build = real human VO, never synthetic" [OPINION] | Unresolved. Music is required either way. Synthetic-voice ban is opinion vs one MODERATE study saying parity (but NIQ says AI-made ads draw negative halo). Keep in T4; don't hard-code either way. |
-| X5 | **Caption reading speed** | BBC 160–180 wpm (≈2.7–3 w/s); Netflix 17 vs 20 cps (Netflix pages disagree); DCMP 130–160 wpm | CAPTION-SHEET ≤2.5 w/s, ≥2.0s | Ours is stricter than broadcast and inside DCMP. Justified for 55+ and ad context, but it's a house choice, not evidence of an optimum. |
+| X5 | **Caption reading speed** | BBC 160–180 wpm (≈2.7–3 w/s); Netflix 17 vs 20 cps (Netflix pages disagree); DCMP 130–160 wpm | README §2a: ≤2.5 w/s, ≤17 chars/s, ≥0.5 s + 0.33 s per word (never under 1.5 s) | Ours is stricter than broadcast and inside DCMP. Justified for 55+ and ad context, but it's a house choice, not evidence of an optimum. |
 | X6 | **"Your granddaughter…" hook (R3)** | Meta bans "you/your" referencing a personal attribute; reported 2026 crackdown on indirect implication [WEAK] | R3 MODERATE; R6 lists it as allowed | "Your granddaughter" implies the viewer is a grandparent (age/family). Family status is not on Meta's listed attributes; age is. Risk is real but unconfirmed. Flag for policy check; prefer character-described variants in tests until verified. |
 | X7 | **2nd-person copy** | Meta policy above | old `film-screenwriter.md` rule "2nd-person" | Direct conflict with R6 (HARD). Drop from the agent. |
 | X8 | **Uniform 4–5s scenes** | Meta Stories guidance: short, concise scenes beat long slow ones [MODERATE] | old agent "duration 4–5s from the beat"; R11 varied 2–5s | External agrees with R11. Drop the old agent rule. |
-| X9 | **Hook→body "within 15s" rule** | creator pipeline (60s format) | our 20s plan pays name at ~9–12s | Scaled to ~60% of runtime here; no external evidence for the exact number. |
+| X9 | **Hook→body "within 15s" rule** | creator pipeline (60s format); Meta/Nielsen 74% of value by 10s; Kantar/IAB late reveals underperform | old rule: ~60% of runtime | **Resolved 2026-11-28 (owner):** promise by about 10s, 60% as a backstop only (README §2a). No study tests the exact second; our own A/B (about 8–10s vs about 15s) settles it. |
 | X10 | **Reaction as proof vs benefit** | Teixeira: joy velocity retains | decomposition ranks reaction as "proof #1"; ad-science §3 reframes it as the benefit, belonging early | Internal docs disagree with each other; this spec puts proof = personalization (pays the hook) and reaction = CONNECTION beat; a reaction cold-open is a hook test, not a script decision. |
 
 ### What to keep / drop from `.claude/agents/film-screenwriter.md`

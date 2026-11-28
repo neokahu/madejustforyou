@@ -20,16 +20,18 @@ I1 plan cell (beat boundaries, length, locked CTA, offer rule) · I2 12-field br
 - **O4 check report:** Q1–Q15 pass/fail, plus a list of plan-vs-research conflicts for the user.
 
 ## Default 20s structure (the plan's boundaries win if they differ)
+Timing and caption numbers come from `research/reference/video-team/README.md` §2a (owner 2026-11-28, all ads): meaning clear by 3s, promise paid by about 10s, peak late with the product in frame, end on the peak.
+
 | Beat | Picture | Captions on screen | Caption budget |
 |---|---|---|---|
-| HOOK | 0–2.0 | 0–3.2 | ≤8 words |
-| STAKES (the character's situation, never the viewer's) | 2.0–6.0 | 3.2–6.0 | ≤7 words |
-| TURN | 6.0–8.8 | 6.0–8.8 | ≤7 words |
-| PROOF (personalization legible; pays the hook) | 8.8–12.0 | 8.8–12.0 | ≤8 words |
-| CONNECTION (pivot about 12.5s) | 12.0–17.0 | 12.5–17.0 | ≤9 words |
-| CTA (locked line, small logo over motion) | 17.0–20.0 | 17.5–20.0 | ≤6 words |
+| HOOK | 0–2.0 | 0–3.0 | ≤7 words |
+| STAKES (the character's situation, never the viewer's) | 2.0–5.5 | 3.0–5.5 | ≤6 words |
+| TURN | 5.5–7.5 | 5.5–7.5 | ≤4 words |
+| PROOF (personalization legible; pays the hook by about 10s) | 7.5–10.0 | 7.5–10.0 | ≤6 words |
+| CONNECTION (main peak about 14–18s, product in frame) | 10.0–17.5 | 10.3–17.0 | ≤12 words, 2–3 cards |
+| CTA (locked line, small logo over motion; ends on the peak) | 17.5–20.0 | 17.5–20.0 | ≤6 words |
 
-The 20s ad totals ≤45 caption words and ≤40 VO words. For the 15s cut, use §3 of the research: TURN and PROOF merge, the promise is paid by 9s, and captions total ≤33 words.
+The 20s ad caps captions at ≤45 words (guide 28–36) and VO at ≤40. For the 15s cut, use §3 of the research: TURN and PROOF merge, the promise is paid by about 6s (our scaling; backstop 9s), the peak lands about 10–14s, and captions cap at ≤33 words (guide 21–27).
 
 ## Hard rules
 - H1: the hook is verbatim.
@@ -38,7 +40,7 @@ The 20s ad totals ≤45 caption words and ≤40 VO words. For the 15s cut, use �
 - H4: no invented facts, stats, counts, reviews or testimonials; a dramatized story is never presented as a real customer.
 - H5: names and text match the real sample.
 - H6: show connection, never a lonely giftee.
-- H7: captions ≤2.5 w/s, ≥2.0s, ≤2 lines.
+- H7: captions per README §2a: ≤2.5 w/s and ≤17 chars/s; on screen ≥0.5s + 0.33s per word, never under 1.5s; ≤2 lines of ≤25–30 chars; ≤8 words per card. Connected, complete phrases that tell the storyline, never curt fragments; a sentence may run across two cards.
 - H8: the story works muted, and any VO is mirrored in the captions.
 - H9: length per the plan.
 - H10: no tool names or prompts.

@@ -37,8 +37,8 @@ Then **real-time playback on a phone-sized screen, muted, then unmuted.**
 **Checklist** (full pass conditions in research §3):
 - **T technical:** T1 ratio/resolution · T2 codec, constant fps · T3 audio · T4 duration (and equal across variants) · T5 LUFS/true peak on the delivered file · T6 black/freeze/silence · T7 ≤3 flashes/s · T8 cuts = plan, motion gate
 - **V visual:** V1 identity/casting · V2 morphs, spurious objects · V3 product true to the real artwork · V4 personalization exact, ≥100px wide on ≥5 frames · V5 4:5 crop edges · V6 opening and closing frames move · V7 flicker/grade
-- **C captions:** C1 word-for-word vs sheet · C2 w/s, duration, lines, gaps · C3 safe zones · C4 contrast · C5 not over a face, payoff or name · C6 **muted cold read** (someone who didn't build it names the gift by 3s and retells the story) · C7 VO sync
-- **S story:** S1 beat map, hook, CTA and length = plan · S2 each picture matches its line · S3 connection, warmth by the end · S4 criteria-sheet items
+- **C captions:** C1 word-for-word vs sheet · C2 w/s, chars/s, time on screen, lines, words per card and per ad, gaps (numbers: `research/reference/video-team/README.md` §2a) · C3 safe zones · C4 contrast · C5 not over a face, payoff or name · C6 **muted cold read** (someone who didn't build it names the gift by 3s and retells the story) · C7 VO sync
+- **S story:** S1 beat map, hook, CTA and length = plan · S2 each picture matches its line · S3 connection, warmth by the end · S4 criteria-sheet items · S5 timing per README §2a (meaning by 3s, promise by about 10s, peak late with the product in frame, ends on the peak)
 - **B brand:** B1 logo · B2 one CTA ≥2s · B3 spelling of store and product names
 - **P policy/legal:**
   - P1 no viewer-attribute copy

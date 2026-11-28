@@ -22,3 +22,8 @@ Rulings:
 3. **K11 re-tagged by 00A** (BY1 → BY3, PX4 → PX1 as the judge noted), story unchanged.
 4. **No declared dialogue in this C0** (all 6 silent).
 5. **Route pairs funded:** media ≈ $280 total ($240 + ≈$40 for the 2 pair ads). Production estimate ≈ $55 (12 ads × ≈$3.34 + 2 pair re-renders on Seedance Fast ≈ $4 each + extra multi-dog references), inside the $80 cap. The 00C file's $88–93 used the old per-concept figure and is superseded.
+
+## Hook selection rulings — owner 2026-11-28
+1. **Long hook captions** (H50, H60, H62: 10 words; H66: 9 words) run onto a second caption card ending by about 5 s; E14 amended (hook window up to 5.0 s, same declared length in both ads of the concept). Also added to README §2a as a team-wide rule.
+2. **K21 arm A** has no valid reserve: role 01 writes 1–2 new over-the-shoulder cards whose caption places the neighbour; they are scored and cold-read before the K21 script locks.
+3. Note for 04 and the ad copy: cold readers assumed the panel is made from a pet photo. Say the breed and name are chosen (F8, F9).

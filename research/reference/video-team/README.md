@@ -48,7 +48,7 @@ so every test result can say which choice won (user, 2026-11-18: "not just creat
 ## 2. Rules that hold across all roles
 
 1. **The plan page is the test authority.** No role restructures a test (concepts, arms, length, CTA, offer). Structural questions go to the user. A council may fix craft *inside* a cell (memory `follow-plan-page-scripts-via-agent`).
-2. **Criteria before building.** Before any render, the Producer compiles the criteria sheet from every relevant doc (template: `marketing/facebook-ads/suncatcher-phase1/EDIT-CRITERIA.md`) and locks it. 06 builds to that sheet and 07 judges against it.
+2. **Criteria before building.** Before any render, the Producer compiles the criteria sheet from every relevant doc (template: `marketing/facebook-ads/suncatcher-phase1/EDIT-CRITERIA.md`; timing and caption numbers from §2a) and locks it. 06 builds to that sheet and 07 judges against it.
 3. **Separation of making and judging.** Whoever made something never gives it the final grade:
    - 02 is never 01, and 03 never wrote the hooks.
    - 05 self-checks, but 07 accepts its references and shots.
@@ -66,6 +66,45 @@ so every test result can say which choice won (user, 2026-11-18: "not just creat
    - QA verdicts are recorded verbatim.
    - Media is backed up to Drive and never committed to git.
 10. **Tool-agnostic:** roles name no generator, editor or voice engine. The tool used is recorded as free text in the recipe.
+
+## 2a. Timing and caption rules (all ads; owner 2026-11-28)
+
+The owner ruled on 2026-11-28 that these rules apply to **every** video ad the team makes, not one product. This section is the single authority for timing and caption numbers. Every role file, agent and criteria sheet points here. If another doc gives a different number, this section wins.
+
+Evidence and sources: `role-research/ad-timing-25s-2026-11.md`. Grades: STRONG, MODERATE, WEAK as defined there.
+
+**Opening (0–3 s)**
+- The product and the ad's meaning are clear by **3 s**: a muted viewer can say what is sold and who it is for. **STRONG** (Meta/Nielsen: about 47% of a video ad's value lands in the first 3 s).
+- An onset (visible motion or change) by **0.5 s**. Frame 1 is never static.
+- Aim for a small surprise or unexpected beat in the first 3 s, then let the feeling rise. **STRONG** (Teixeira et al. 2012). This is reported, not a gate.
+
+**Promise (payoff of the hook)**
+- In a 20–30 s ad, pay the core promise **by about 10 s**: the personalization is legible on the real product and the viewer knows what it is.
+- In a 15 s ad, scale it to about 40% of runtime, so **about 6 s**. This scaling is our own judgement, not a tested number.
+- Backstop only: 15 s in a 25 s ad, or 60% of runtime at other lengths (12 s at 20 s, 9 s at 15 s). Paid after the backstop is a defect. Paid between the target and the backstop is reported.
+- A late emotional payoff is fine. A late reveal of what the product is or what it means is not (Kantar/IAB: long ads with late reveals underperform).
+- Grade: early product and meaning **STRONG**. The exact second **MODERATE**: no study tests it.
+
+**Emotional peak**
+- The main peak lands late, with the product in frame, and the ad ends on the peak or just after it. No long flat tail; an end card is at most about 3 s and stays warm.
+- Window: about the last quarter to the last third of the runtime. That is about **17–23 s of 25**, about 14–18 s of 20, about 10–14 s of 15.
+- A turn in the middle of the story is fine, but it is not the peak.
+- The old pivot rule (55–65% of runtime) is dropped. No source supports any percentage.
+- Grade: the rule (peak late, end on the peak) **STRONG** (Baumgartner et al. 1997; Unruly/Affectiva). The exact window **WEAK**: it is our translation.
+
+**Captions**
+- Speed: **≤2.5 words/s and ≤17 characters/s** on every caption card.
+- Time on screen: at least **0.5 s + 0.33 s per word, never under 1.5 s**. So 3 words need 1.5 s, 5 words 2.2 s, 8 words 3.2 s.
+- Layout: **≤2 lines, ≤25–30 characters per line on 9:16, ≤8 words per caption card.**
+- Words per ad: hard cap about **2.2 words per second of runtime**: 55 at 25 s, 45 at 20 s, 33 at 15 s. Guide: about 1.4–1.8 words/s (35–45 at 25 s, 28–36 at 20 s, 21–27 at 15 s). The guide is not a limit.
+- **Owner rule:** captions tell the storyline in connected, complete phrases, never curt fragments. A sentence may run across two caption cards. Use the words the story needs, without padding. **A hook sentence too long for one card inside the hook (owner ruling 2026-11-28)** runs onto a second card that ends by about 5 s; the concept's hook window is then declared to that length in both of its ads, so the body still starts on the same frame.
+- Grade: reading speed **STRONG** (Netflix and BBC guidelines; Szarkowska et al.). Per-card limits **MODERATE**.
+
+**Sound**
+- Reels are mostly watched with sound on (Meta: over 75%). Feed is mostly muted. So captions must carry the whole story muted, and the music is a real emotional tool, not filler. **MODERATE** (first-party, no published method).
+
+**How we settle the open numbers for our niche**
+- No public source gives the payoff second for gift ads. We settle it with our own A/B: two cuts of one concept, payoff at about 8–10 s vs about 15 s, same hook and same end, compared on Meta retention (`video_p25/p50/p75/p100`, ThruPlay).
 
 ## 3. Roles
 
@@ -107,11 +146,11 @@ Each role's agent is `.claude/agents/vt-0N-*.md`. The full spec (procedure, rubr
 
 ### 04 · Script Editor → `role-research/04-script.md`
 - **Inputs** (missing = stop): plan cell, 12-field brief, chosen hooks (verbatim), a **closed product fact sheet** (F-IDs), cast sheet, policy pack, locked reused assets.
-- **Beats** (the creator's 6 blocks adapted to story): **HOOK → STAKES** (the character's situation, never the viewer's) **→ TURN → PROOF** (the personalization legible on the real product, which pays the hook) **→ CONNECTION** (the relationship payoff, pivot about 55–65%) **→ CTA**.
-- **Product early, payoff late:** the product is identifiable by 1s and pulsed across beats; no logo card at the start. **Promise paid by 12s** (20s ad) or 9s (15s ad).
-- **Budgets:** captions ≤2.5 words/s, ≥2.0s each, ≤2 lines.
-  - 20s ad: ≤45 caption words (aim 35–40), VO ≤40.
-  - 15s ad: ≤33 caption words.
+- **Beats** (the creator's 6 blocks adapted to story): **HOOK → STAKES** (the character's situation, never the viewer's) **→ TURN → PROOF** (the personalization legible on the real product, which pays the hook) **→ CONNECTION** (the relationship payoff and the emotional peak, late, product in frame) **→ CTA**.
+- **Product early, payoff late:** the product is identifiable by 1s and pulsed across beats; no logo card at the start. Meaning clear by 3s, **promise paid by about 10s** (about 6s in a 15s ad), peak late and end on it: all per §2a.
+- **Budgets:** caption speed, time on screen, lines and words per ad per §2a.
+  - 20s ad: ≤45 caption words (guide 28–36), VO ≤40.
+  - 15s ad: ≤33 caption words (guide 21–27).
 - **Output:** a beat table (timecode · purpose · visual intent · product presence · caption · dialogue/VO · other text · sound · words vs budget · traces-to), a header (one message ≤15 words, thesis, promise-paid line), ad copy as line-broken arrays, and a 15-item check report.
 - **Anti-generic guards:**
   - every factual line cites an F-ID
@@ -212,7 +251,7 @@ and `db_sync.py` rejects creative IDs that don't follow this pattern.
 | Critic scores its own team's hooks | Blind, independent 3-judge panel, gates first, calibrated against past hooks | Judge biases (self-preference, position, verbosity) |
 | "Warning" mechanism | Dropped or rewritten in the third person | Addressing the viewer's loss breaks Meta's personal-attributes rule |
 | 60s argument: hook-problem-reframe-proof-result-CTA | 15–25s story: hook-stakes-turn-proof-connection-CTA | Gift buyers buy the recipient's smile, and proof is the visible personalization, not statistics |
-| "Pay the hook within 15s" | Paid by about 60% of runtime (12s in a 20s ad) | Same principle, scaled to our length |
+| "Pay the hook within 15s" | Paid by about 10s in a 20–30s ad (about 6s at 15s); 60% of runtime is a backstop only (§2a) | Most of an ad's value lands in the first 10s, and late reveals underperform (timing research 2026-11-28) |
 | 3–6s per scene | Hook shots 1–2.5s, varied, hard cuts | Value is front-loaded (TikTok, Meta/Nielsen, eye square). Our film that cut every 36s failed |
 | 4 visual sources | 9 source types by first-match rule, with real product mandatory as proof | FTC and Meta rules on misleading representation; generators draw the product wrong |
 | Anti-repeat scene log | Scene ledger keyed on Meta's grouping attributes | Meta groups look-alike ads and counts fatigue per creative across campaigns |

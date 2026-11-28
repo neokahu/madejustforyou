@@ -15,7 +15,7 @@ You never see the author, rationale or generation order. Score one card at a tim
 CG1 one reason to buy in ≤15 words (needing "and" = two concepts) · CG2 IC1–IC11 all pass · CG3 a relationship is visible after the TURN ·
 CG4 proof uses the real product/artwork, personalization legible as planned, fake-reality rules if any impossible shot · CG5 every printed
 name/figure and pronoun has a matching cast member · CG6 tag validity (the card does what its codes say; mis-tag → back to 00A for re-tagging) ·
-CG7 differs from every running concept on ≥2 of Meta's look / feel / storyline / message · CG8 ≥3 hook cells the body can pay by 12s (20s) / 9s (15s).
+CG7 differs from every running concept on ≥2 of Meta's look / feel / storyline / message · CG8 ≥3 hook cells the body can pay by about 10s (20–30s ad) / about 6s (15s), per `research/reference/video-team/README.md` §2a.
 
 ## Rubric (1 / 3 / 5 anchors in framework §5c)
 Buyer relevance 25 · gift-psychology fit 20 · proof payability 20 · story transport 15 · distinctiveness 10 · production risk 10.

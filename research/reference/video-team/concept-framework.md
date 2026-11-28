@@ -65,10 +65,10 @@ Coded as `RCn×OCn`. RC: RC1 grandparent · RC2 parent · RC3 partner · RC4 chi
 ### D4 · ST Story structure / emotional arc (execution)
 All ST codes fill the same six beats; the code fixes what STAKES and TURN contain. Evidence for arcs at all: more complete dramatic acts → higher Super Bowl ratings (Quesenberry & Coolsen 2014, *J Marketing Theory & Practice*, 108 ads; https://hub.jhu.edu/2014/01/31/super-bowl-ads) [MODERATE, likability not sales]; narrative transportation raises affect (r=.57) and lowers critical thought (r=−.20); identifiable characters r=.20, imaginable plot r=.29, verisimilitude r=.27 (van Laer et al. 2014 meta-analysis, *JCR* 40:797, https://openaccess.city.ac.uk/id/eprint/18870/1/Extended%20Transportation-Imagery%20Model%20CRO.pdf) [STRONG]; mental simulation persuades via transportation, and argument strength stops mattering under simulation (Escalas 2004, *J Advertising* 33:2) [STRONG]; rising joy and early surprise cut zapping (Teixeira, Wedel & Pieters 2012) [STRONG].
 
-| ST | Structure | STAKES (2–6s) | TURN (6–9s) | Where PROOF/CONNECTION land | Decomposition skeleton | Fits |
+| ST | Structure | STAKES (≈2–5.5s) | TURN (≈5.5–7.5s) | Where PROOF/CONNECTION land | Decomposition skeleton | Fits |
 |---|---|---|---|---|---|---|
 | ST1 | **Reveal** | anticipation: someone about to see it | the personalization appears | proof = the reveal; connection = reaction + family | A | AN1, AN4, AN5 |
-| ST2 | **Sentiment build** (mini-film) | a relationship moment, product present but unexplained | the gift's meaning clicks | late-mid payoff ~12s | B | AN2, AN3 |
+| ST2 | **Sentiment build** (mini-film) | a relationship moment, product present but unexplained | the gift's meaning clicks | meaning paid by about 10s, emotional peak late (README §2a) | B | AN2, AN3 |
 | ST3 | **Absence → presence** | an empty ritual (bed, chair, window) | the product fills the gap (light lands, names glow) | connection = the person's response | — (suncatcher Phase 1) | AN3 |
 | ST4 | **Gift exchange** | the giver chooses/prepares | hand-off | proof = recipient reads it; connection = embrace | A/B hybrid | AN2, AN4, BY1/BY2 |
 | ST5 | **Vignettes** | 3–4 short recipients/moments with one rule | each payoff in turn | proof repeated per vignette | listicle-adjacent | AN5, AN6 |
@@ -87,7 +87,7 @@ All ST codes fill the same six beats; the code fixes what STAKES and TURN contai
 Ranking from decomposition, corrected by `ad-science` §3①: the reaction is the *benefit* (lives in CONNECTION or the hook), not evidence.
 | PF | Proof | Truth requirement | Default beat |
 |---|---|---|---|
-| PF1 | **Personalization legible on the real product** (name, breed, faces) | real product artwork, never model-drawn text (house rule 5) | PROOF (≤12s / ≤9s) |
+| PF1 | **Personalization legible on the real product** (name, breed, faces) | real product artwork, never model-drawn text (house rule 5) | PROOF (by about 10s; about 6s at 15s; README §2a) |
 | PF2 | **Recipient response** (dramatized) | character in a story; never presented as a real customer (FTC 2024) | CONNECTION or hook |
 | PF3 | **Source-to-product match** (photo → silhouette, handwriting → print) | real source + real output | PROOF |
 | PF4 | **Craft / material close-up** | real product photo | PROOF (Stage-2) |
@@ -111,7 +111,7 @@ The *product* is identifiable by 1s in every code (R1, gate). RV times when the 
 |---|---|---|
 | RV1 | 0–1s (in the hook) | H1 "name shown" lives here |
 | RV2 | pulsed: a cue by ~3s (tag, box card), full proof at PROOF beat | house default (C1 ALEX tag) |
-| RV3 | PROOF beat only (≈9–12s), nothing earlier | maximises curiosity, risks G1 "what is sold" |
+| RV3 | PROOF beat only (≈7.5–10s), nothing earlier | maximises curiosity, risks G1 "what is sold" |
 
 ### D9 · EM Emotional register (execution)
 | EM | Register | Evidence | Valid with |
@@ -303,7 +303,7 @@ Why not a third agent: a concept slate is a structural decision that the user al
 | CG5 Casting | every printed name/figure and pronoun has a matching cast member |
 | CG6 Tag validity | the card does what its codes say (an ST3 card has an absence; a PV1 card follows the giver) |
 | CG7 Distinct | differs from every running concept on ≥2 of Meta's look/feel/storyline/message (§0 map) |
-| CG8 Payable hook space | ≥3 hook cells from 2a/§3 of `hook-framework` that the body can pay by 12s/9s |
+| CG8 Payable hook space | ≥3 hook cells from 2a/§3 of `hook-framework` that the body can pay by about 10s (about 6s at 15s; README §2a) |
 
 | Criterion (/100) | Wt | 1 | 3 | 5 |
 |---|---|---|---|---|
