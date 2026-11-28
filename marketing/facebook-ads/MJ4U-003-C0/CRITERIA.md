@@ -220,3 +220,8 @@ From the suncatcher Phase-1 template (concept-specific or superseded):
 
 ## (e) Amendment 2026-11-28 · timing research applied (owner)
 Source: `research/reference/video-team/role-research/ad-timing-25s-2026-11.md`. Changed rows: E27 (meaning clear by 3 s), E28 (early surprise, reported), E30 (promise by about 10 s, 15 s backstop), E57 (peak late, end on the peak; 55–65% rule dropped), E60 (17 chars/s, length-based time on screen, per-card limits, 55-word cap with 35–45 as a guide). Also noted: Meta reports most **Reels** are watched with sound on (Feed mostly muted), so captions still carry the story muted, and the music bed is a real emotional tool, not filler.
+
+## (f) Amendment 2026-11-28 · Gate A (owner)
+- **Caption size: 76 px in all 12 ads** (replaces the 84 px house size for this round; safe width unchanged).
+- **E12 hook word cap counts per caption card** (≤8 words per card under E60); two-card hook sentences may total more than 10 words.
+- K11 uses its hook close-up as its one real-artwork name close-up (E40).

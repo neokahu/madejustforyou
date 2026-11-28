@@ -33,3 +33,12 @@ Rulings:
 2. **End card** starts at **22.50 s** and runs to 25.00 s in all 12 ads (E9), as in MJ4U-133.
 3. **Music bed** is chosen against the K01 control timeline (lift about 9 s, swell 18–22 s).
 4. **Owner input needed before Gate B:** a personalizer export of each ad's real design (breed + name + background), at full resolution. Only the German Shepherd "Alex" file exists today.
+
+## GATE A — approved by the owner 2026-11-28
+Hooks (12) and the six scripts approved **with all 22 council craft fixes** (`council/chairman.md`), applied by role 04 and re-checked against README §2a.
+Rulings:
+1. **Caption size 76 px in all 12 ads** (round-wide, replaces 84 px) so the wide hook cards (K21 H92 card 1, K11 H76/H78) fit the safe width.
+2. **Hook word cap counts per caption card** (≤8 words per card, E60); K21 arm A stays **H92** (12 words over two cards).
+3. **K11:** the hook's real-artwork name close-up is its one name close-up; no second close-up in the body.
+4. Remaining council questions follow the chairman's recommendations (K09 laugh, arm A flash-forward, peaks on hanging the panel, K03's 4-word card, US spelling of locked hooks).
+**Next (owner):** export all six real designs from the personalizer in one session (Labrador "Bear", Golden Retriever "Maple", Beagle "Bailey", the 4-dog K03 panel, Boxer "Duke", Cavalier "Daisy"), confirming each breed is on the list and choosing a background. Gate B (reference sheets) waits on these.
