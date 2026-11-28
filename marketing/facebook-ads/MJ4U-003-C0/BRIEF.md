@@ -50,3 +50,9 @@ The council's rule ("photo and panel never in the same or the next shot", `counc
 
 ## Owner ruling 2026-11-29 — K03 breed
 Rough Collie is not in the personalizer list. **Lady is a German Shepherd** (name unchanged; no caption names the breed). K03 script updated.
+
+## Designs received 2026-11-29 (owner)
+`products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/` (gitignored): K01 Maple, K03 Lady/Buster/Rosie/Finn, K09 Duke, K11 Daisy, K21 Bailey, all 2048×2048, names spelled right, six different backgrounds. **K06 Bear still owed** (pick a clearly cool background).
+- The exports are **product mockups hanging in a window** (usable as the hero product reference and scale anchor).
+- **Product shape (05 must use this):** a framed rectangle with spiral corners and a black chain; the dog is a black silhouette inside the stained-glass scene with the name in white script inside the silhouette. Script lines saying "cut to the dog's shape" mean the artwork's outline, not a dog-shaped cut-out.
+- K01's background mixes a blue sky with golden hills (asked for warm); owner to confirm or swap.
