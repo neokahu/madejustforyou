@@ -13,3 +13,12 @@
 - **Route lock (owner, 2026-11-27, council recommendation):** every ad's shots come from **one video route**, recorded in its recipe, so the test measures the concept, not the model. **2 matched pairs:** two ads are also built on Seedance 2.0 Fast with the same script and shots, run as extra ads outside the 12, and compared on hook rate and cost per sale on settled days.
 - **Naming:** test `MJ4U-003-C0`; concepts `MJ4U-003-K01…`; hooks `MJ4U-003-H01…`; ad key `MJ4U-003_C0_K01X1-H01_E0_v01`; pair copies use VAR `E0` on a separate `v` and are logged as route pairs.
 - **Rules carried:** show connection, never a lonely mourner alone with the product; casting matches the caption pronouns; product rendering follows the owner's rule (memory `no-flat-render-over-generated-product`, 2026-11-25): scene shots use the product as generated from real-product references and are left alone when on-model; **never paste a flat render over a generated product**; the real artwork appears only in a dedicated name close-up (still + camera move in the edit) and on the end card, which always shows that ad's own design; a generator never writes the dog's name; no invented facts, counts or reviews; describe characters, never the viewer (grief and loss are viewer attributes under Meta's Personal Attributes policy: never "your dog died", "are you grieving").
+
+## GATE 0 — approved by the owner 2026-11-28
+Slate (`concepts/00C-slate.md`): **K06** Bear's collar on the hook (reserve K26) · **K01** Maple's patch of sun, **control** (reserve K28) · **K21** The neighbour who knew the dog first (reserve K02) · **K03** Every dog they ever had (reserve K22) · **K09** The grandkids chipped in (reserve K24) · **K11** The first sunny morning (reserve K12).
+Rulings:
+1. **Living-dog concepts parked** (K05, K13, K27): the store page is titled "Pet Loss Gift". Revisit on a page that fits.
+2. **Multi-name designs (K03, reserve K22):** the camera pushes to each name in turn, each ≥100 px; CRITERIA E41 unchanged.
+3. **K11 re-tagged by 00A** (BY1 → BY3, PX4 → PX1 as the judge noted), story unchanged.
+4. **No declared dialogue in this C0** (all 6 silent).
+5. **Route pairs funded:** media ≈ $280 total ($240 + ≈$40 for the 2 pair ads). Production estimate ≈ $55 (12 ads × ≈$3.34 + 2 pair re-renders on Seedance Fast ≈ $4 each + extra multi-dog references), inside the $80 cap. The 00C file's $88–93 used the old per-concept figure and is superseded.

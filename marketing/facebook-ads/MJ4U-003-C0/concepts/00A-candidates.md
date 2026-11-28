@@ -173,16 +173,18 @@ one shared AI music bed · **no VO or dialogue** on any card (none declares dial
 ### MJ4U-003-K11 · "The first sunny morning"
 | Field | Value |
 |---|---|
-| core | **AN1** Only theirs · **BY1** Close giver · **RC5** Pet (memorial) × **OC5** Just because |
+| core | **AN1** Only theirs · **BY3** Self-buyer · **RC5** Pet (memorial) × **OC5** Just because |
 | reason_line | There was only one Daisy, so there is only one suncatcher like this. |
-| insight | Givers buy one-of-a-kind (pmid:15901395); recipients read personalization as the giver's effort (Pizzetti & Gibbert 2018) [MODERATE]; the sun arriving on the piece is a surprise/awe cue (Teixeira et al. 2012). |
-| execution_id | MJ4U-003-K11-X1 · **ST3** Absence → presence · **PV4** Object-led · **PF1** · **PX4** Product-hero motion · **RV1** Personalization in the hook · **EM5** Awe / wonder |
+| insight | Buyers pay for one-of-a-kind (pmid:15901395, 28914152), and a couple keeping their own dog's memory in their own window is the self-buyer form of it; the sun arriving on the piece is a surprise/awe cue (Teixeira et al. 2012). |
+| execution_id | MJ4U-003-K11-X1 · **ST3** Absence → presence · **PV4** Object-led · **PF1** · **PX1** Cinematic mini-film · **RV1** Personalization in the hook · **EM5** Awe / wonder |
 | logline | An empty windowsill where Daisy the Cavalier sat each morning. Her suncatcher hangs there now; the sun clears the roof and the light comes through soft onto her cushion. A husband and wife come to the window together. |
 | beat_map | HOOK 0–3 name close-up of the real artwork, "Daisy" + Cavalier outline, pulling out to the whole panel by 1.0 s (the one name close-up, used here) · STAKES 3–8 the sill in early light, a worn cushion still on it, no one there · TURN 8–12 the sun clears the roof and comes through the panel, soft colour falls on the cushion · PROOF 12–16 the panel on-model in the window, Cavalier silhouette clear, caption carries her name · CONNECTION 16–22 the wife comes to the window with her coffee, her husband behind her, arm round her; they look at it together · CTA 22–25 panel in morning light, end card |
 | hook_space | F5×T4 S★ (pull-out from the name to the panel) · F1×T2 S★ (sun onset on the panel, name already readable by 1.0 s on a second crop of the real artwork) · F6×T5 S★ (empty sill to the sill in soft light) · F2×T5 S★. **Planned arm:** a declared F×T bundle, **F5×T4 vs F1×T2**: a light onset carries T2, not T4, so the trigger cannot be held. Both arms open on the real artwork with different framing and onset. Reserve F6×T5 (would move the name to RV2). |
-| cast_artwork | Wife (woman, 60s) · husband (man, 60s, the giver) · Daisy (Cavalier King Charles Spaniel, deceased: the outline and her cushion only). Gift goes to: his wife. Pronouns: Daisy by name; "he" = the husband; the wife by name in captions. Design: 1 dog, Cavalier King Charles Spaniel, "Daisy", 6 in, chain + suction cup. |
+| cast_artwork | Wife (woman, 60s) · husband (man, 60s); the couple bought it for themselves · Daisy (Cavalier King Charles Spaniel, deceased: the outline and her cushion only). Gift goes to: their own home. Pronouns: Daisy by name; "he" = the husband; the wife by name in captions. Design: 1 dog, Cavalier King Charles Spaniel, "Daisy", 6 in, chain + suction cup. |
 | product feature | F3 light comes through soft · F4 cut to shape · F8 breed · F9 name · F6 chain + suction cup |
 | policy | IC1 pass (the couple after the TURN) · IC2 pass · IC3 n/a · IC4 pass · IC5 n/a · IC6 n/a · IC7 pass · IC8 pass (light only with sun behind the panel, never brighter than the product makes, no wall projection) · IC9 pass · IC10 pass · IC11 n/a |
+
+Re-tagged 2026-11-28 after 00B CG6 (owner Gate 0 ruling 3)
 
 ### MJ4U-003-K12 · "Dad still says goodnight to Otis"
 | Field | Value |
@@ -219,11 +221,11 @@ one shared AI music bed · **no VO or dialogue** on any card (none declares dial
 | Dimension | Spread in pool (13 cards) | Rule | Status |
 |---|---|---|---|
 | AN | AN1 ×2 (K04, K11) · AN2 ×2 (K02, K06) · AN3 ×3 (K01, K10, K12) · AN4 ×2 (K05, K09) · AN5 ×2 (K03, K13) · AN7 ×1 (K08) · AN8 ×1 (K07) → **7 codes** | ≥5, none >3 | pass (AN6 excluded: IC6, brief has no deadline) |
-| BY | BY1 ×5 (K05, K06, K11, K12, K13) · BY2 ×2 (K02, K10) · BY3 ×4 (K01, K04, K07, K08) · BY4 ×2 (K03, K09) → **4** | ≥3 | pass |
+| BY | BY1 ×4 (K05, K06, K12, K13) · BY2 ×2 (K02, K10) · BY3 ×5 (K01, K04, K07, K08, K11) · BY4 ×2 (K03, K09) → **4** | ≥3 | pass |
 | RC×OC | RC5×OC4 (K01, K02, K06, K09, K10) · RC5×OC5 (K07, K08, K11, K12) · RC5×OC6 (K03) · RC6×OC5 (K05, K13) · RC6×OC6 (K04) → **5 pairs** | ≥3 | pass |
 | ST | ST1 ×3 (K03, K04, K08) · ST2 ×2 (K10, K12) · ST3 ×2 (K01, K11) · ST4 ×2 (K02, K09) · ST5 ×2 (K07, K13) · ST6 ×1 (K06) · ST7 ×1 (K05) → **7** | ≥4, none >4 | pass |
 | PV | PV1 ×5 (K02, K06, K07, K10, K12) · PV2 ×1 (K05) · PV3 ×5 (K01, K03, K04, K09, K13) · PV4 ×2 (K08, K11) → **4** | ≥3 | pass |
-| PX | PX1 ×5 (K01, K02, K03, K05, K09) · PX2 ×1 (K12) · PX3 ×2 (K04, K06) · PX4 ×2 (K08, K11) · PX5 ×1 (K10) · PX6 ×2 (K07, K13) → **6** | ≥3; PX1 ≤50% | pass (5/13 = 38%) |
+| PX | PX1 ×6 (K01, K02, K03, K05, K09, K11) · PX2 ×1 (K12) · PX3 ×2 (K04, K06) · PX4 ×1 (K08) · PX5 ×1 (K10) · PX6 ×2 (K07, K13) → **6** | ≥3; PX1 ≤50% | pass (6/13 = 46%) |
 | EM | EM1 ×6 · EM2 ×2 (K01, K10) · EM3 ×2 (K04, K13) · EM4 ×1 (K05) · EM5 ×1 (K11) → **5** | ≥3 | pass |
 | RV | RV1 ×1 (K11) · RV2 ×10 · RV3 ×2 (K05, K09) | n/a | all three used |
 | PF | PF1 primary or secondary on all 13 · PF2 ×6 · PF3 ×1 (K06) · PF4 ×1 (K08) | n/a | PF5/PF6 unused: no real reviews or counts in the fact sheet (IC5) |
