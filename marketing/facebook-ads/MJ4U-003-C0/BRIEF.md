@@ -27,3 +27,9 @@ Rulings:
 1. **Long hook captions** (H50, H60, H62: 10 words; H66: 9 words) run onto a second caption card ending by about 5 s; E14 amended (hook window up to 5.0 s, same declared length in both ads of the concept). Also added to README §2a as a team-wide rule.
 2. **K21 arm A** has no valid reserve: role 01 writes 1–2 new over-the-shoulder cards whose caption places the neighbour; they are scored and cold-read before the K21 script locks.
 3. Note for 04 and the ad copy: cold readers assumed the panel is made from a pet photo. Say the breed and name are chosen (F8, F9).
+
+## Producer rulings 2026-11-28 (round-level craft, inside the brief)
+1. **US English** in every caption and the ad copy (Mom, neighbor, color). Spelling-only changes to a picked hook are craft fixes; the hook ledger records the shipped text.
+2. **End card** starts at **22.50 s** and runs to 25.00 s in all 12 ads (E9), as in MJ4U-133.
+3. **Music bed** is chosen against the K01 control timeline (lift about 9 s, swell 18–22 s).
+4. **Owner input needed before Gate B:** a personalizer export of each ad's real design (breed + name + background), at full resolution. Only the German Shepherd "Alex" file exists today.
