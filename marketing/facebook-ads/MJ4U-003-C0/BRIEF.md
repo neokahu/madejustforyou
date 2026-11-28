@@ -56,3 +56,4 @@ Rough Collie is not in the personalizer list. **Lady is a German Shepherd** (nam
 - The exports are **product mockups hanging in a window** (usable as the hero product reference and scale anchor).
 - **Product shape (05 must use this):** a framed rectangle with spiral corners and a black chain; the dog is a black silhouette inside the stained-glass scene with the name in white script inside the silhouette. Script lines saying "cut to the dog's shape" mean the artwork's outline, not a dog-shaped cut-out.
 - K01's background mixes a blue sky with golden hills (asked for warm); owner to confirm or swap.
+- **2026-11-29 update:** K06 Bear received (black Labrador, blue-sky/golden-hills background, the one K01 had). K01 Maple was re-exported on the **sunset-sea-with-pines background, the same as K03**. **Open (owner): re-export K01 or K03 on a background no other ad uses** (warm for K01). All six names and breeds are correct.
