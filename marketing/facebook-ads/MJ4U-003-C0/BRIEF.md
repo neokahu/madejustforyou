@@ -47,3 +47,6 @@ Rulings:
 The council's rule ("photo and panel never in the same or the next shot", `council/chairman.md` line 21, from 3 cold reads that assumed the product is made from a pet photo) is **relaxed to: never in the same shot.** A photo may sit in the shot next to the panel when a caption nearby says the breed and name were chosen.
 - **K06:** keeps its beat-3 fridge photo (the son matching Bear's breed).
 - **K03:** brings back one snapshot shot, never in the same shot as the panel.
+
+## Owner ruling 2026-11-29 — K03 breed
+Rough Collie is not in the personalizer list. **Lady is a German Shepherd** (name unchanged; no caption names the breed). K03 script updated.
