@@ -312,3 +312,140 @@ These survived 02 and are kept for later hook swaps on a proven body:
 - the 02 panel cuts (H18, H21, H31, H38, H39, H46, H61, H74, H77);
 - cold-read failures H17, H19, H20 and H64 ("for whom") and H73 ("what is sold");
 - H22 (G2 / E67 confirmed).
+
+---
+
+## K21 arm A re-selection (2026-11-28)
+
+> Role 03 re-run for one arm. Done by a selector that did not write or score these cards, and no card is reworded here. This section **supersedes the K21 · A rows of §1, §2, §4, §6 and §7**. Every other arm is unchanged.
+> Inputs: the cards in `01-candidates-K21A.md` (card fields only; its Rationale section was ignored), `02-scores-K21A-run1/2/3.md` (Y1 = H60, Y2 = H90, Y3 = H91, Y4 = H92), `BRIEF.md` (all ruling sections), `CRITERIA.md` (E3, E12, E14, E16, E27, E30, E60), `K21/script.md` (draft 1, shared body from 5.00 s), `K01/script.md`, `K11/script.md`, README §2a.
+> No stills exist, so every frame was judged from `frame1_visual` and the onset text. No calibration set was used, so the panel scores are advisory.
+
+### Candidates after 02
+
+| Card | Panel (j1 / j2 / j3) | Median | Body-pays S4 (j1 / j2 / j3) | Words (card 1 + card 2) |
+|---|---|---|---|---|
+| H60 | G1 fail / G1 fail / 60 | **cut** (two G1 fails: no receiver on screen and no gender in the caption by 3 s) | n/a | 10 (one card) |
+| H92 | 78 / 66 / 84 | **78** | 4 / 3 / 5 | 12 (7 + 5) |
+| H90 | 75 / 66 / 90 | **75** | 4 / 3 / 5 | 11 (6 + 5) |
+| H91 | 76 / 66 / 74 | **74** | 4 / 3 / 3 | 12 (7 + 5) |
+
+Judge 2 killed all three on total <70. The other two judges passed them, so all three survive on the median.
+
+### 1. Pairwise, both orders
+
+Two fresh judges (separate contexts, model Sonnet). Each got a neutral packet: the product by its look, the story, the right buyers, the shared 5.0–25 s body from `K21/script.md`, and each card's frame 1, onset and both caption cards in US spelling. They saw no scores and no IDs; the cards were labelled P = H91, Q = H92, R = H90. Judge 1 got the pairs in the order P–Q, R–P, Q–R; judge 2 got the reverse positions (Q–P, P–R, R–Q). The question was: "Which would more of the right buyers stop for in the feed, and then keep watching into the body?"
+
+| Pair | Order 1 | Order 2 | Result |
+|---|---|---|---|
+| H92 vs H91 | H92 | H92 | **H92 > H91** (o1, o2) |
+| H90 vs H91 | H90 | H90 | **H90 > H91** (o1, o2) |
+| H92 vs H90 | H92 | H92 | **H92 > H90** (o1, o2) |
+
+There are no flips, so the order is clean: **H92 > H90 > H91**. No tie-break was needed. The body-pays ranking was the same from both judges: H92 first (judge 1) or H90 first (judge 2), with H91 last both times.
+- **H92:** both judges said the woman in frame, watching her own empty porch, is the cue the sympathy-gift buyer stops for, and that "still watches the empty porch" rhymes with the body's first card, "Bailey's bowl is still out".
+- **H90:** it gives clear forward motion (he rises toward her door) and the biggest product in frame. Its weakness is that the grief cues sit soft in the background, and "for the woman next door" states the plot rather than opening a question.
+- **H91:** both judges said the panel against his own window, with her house seen through it, takes a beat to parse at scroll speed. Its distinctive promise, "it belongs in her window", is only paid at 15.9–18.8 s.
+
+### 2. Outsider cold read (muted, about 2 s, phone size, one fresh context per card)
+
+Each reader got only a plain description of 0–2 s (the product described by its look, never named) and caption card 1, the only card on screen by 2 s. The four questions were: what is sold; who it is for (buyer and receiver, and who the receiver is to the man); what happens next; and whether the caption talks about you.
+
+| Card | What is sold | For whom | Next | Viewer address | Verdict |
+|---|---|---|---|---|---|
+| H92 | a personalized pet-memorial panel with a dog silhouette | the older man → **the woman next door, his neighbor, not family**; her dog has died (empty porch, the bowl, her watching) | he goes through the hedge gap and hands it to her; her reaction | no (third person) | **pass** |
+| H90 | a personalized pet-memorial keepsake panel | the man → **"the woman next door", a neighbor, not a relative**; her dog is gone (doormat, bowl) | he walks over to her door; reveal and her reaction | no | **pass** |
+| H91 | a suncatcher with a dog silhouette, for a window | the man → **his next-door neighbor, not family**, "likely an older woman, possibly widowed"; a memorial for her dog | he crosses over and hangs it in her window; her reaction | no | **pass** (receiver right; her age read wrong) |
+
+"For whom" comes back as the woman next door on all three cards, so the H17 failure (where "her" read as his wife or mother) is fixed. No reader felt addressed (E67). No F4 arm, so the fake-reality question does not apply.
+
+### 3. Body-pays re-test (hook plus 5.0–10 s of the shared K21 body)
+
+- **H92 (pick).** The promise is "why her porch is empty, and whether today she'll smile".
+  - It is answered right away at 5.0 s: a low angle on her porch, Bailey's bowl by the door, "Bailey's bowl is still out.", and he climbs her steps with the panel face up (product in frame).
+  - She sees it at 7.8–9.9 s, and the breed and name are legible at 9.9 s (the core promise, E30).
+  - "Smile today" is paid at 19.1 s ("She smiled at him again."), the late emotional payoff E30 allows.
+  - The cut at 5.00 is continuous: he leaves the hedge stepping toward her yard and arrives on her steps. She is in her window at 0 s and opens her door at 7.8 s, with no continuity break.
+- **H90 (reserve).** The promise is "who she is, why she needs to smile again".
+  - Answered at 5.0 s, the same as H92: he rises toward her door and the body has him on her steps.
+  - She sees it at 7.8 s and the name is legible at 9.9 s.
+- **H91 (parked).** "Her smile" is paid at 7.8–9.9 s, but "it belongs in her window" is only paid at 15.9 s. The hook also ends inside his own kitchen, which breaks the script's hand-off condition (c): the window must end with him walking toward or near her house.
+
+All three keep the product in frame from 5.0 s (`03 §6` asks for it by 6.0 s).
+
+### 4. Distinctness
+
+- **Within K21 (vs arm B, H62).** H62 is frontal and medium-wide at the fence **gate**: the man faces camera with the panel at chest height toward the lens, steps through the gate, and the woman is not in frame. H92 is from **behind** his shoulder at a **hedge** with no gate; the panel is low in his hands, and her house and **her in her window** fill the background.
+  - Different framing, camera direction, composition subject (him alone vs both of them) and onset (through a gate toward camera vs into the hedge gap, away from camera). Not a caption-only difference: **pass**.
+  - Both frames sit at the boundary between the two yards, which is the one shared element. **05 must hold:** H92 strictly over the shoulder from behind, a hedge (never a fence or gate) in frame, and her window readable; H62 frontal at a fence with a gate. Never two front-on boundary shots.
+  - The mechanism axis holds: F8×T7 (giver POV, the smile he hopes for) vs F2×T3 (a statement of his bond with her Beagle), so both F and T change. Discovery only, not attributable.
+- **Against other concepts' window and sun openings (E16, at least 2 of setting, cast, framing, colour).**
+
+| Pair | Setting | Cast | Framing | Colour | Result |
+|---|---|---|---|---|---|
+| K21 H92 · K01 H12 | front yards, hedge, outdoors vs back-door glass, indoors | older man + woman (far) vs a woman's hands | over-shoulder medium-wide vs close, eye level | outdoor morning, green vs warm pale wood, sun onset | **pass (4 of 4)** |
+| K21 H92 · K11 H78 | front yards vs a kitchen window with a cushion | two people vs no people | over-shoulder medium-wide vs medium, near-still | outdoor green vs cool grey to warm | **pass (4 of 4)** |
+| K21 H90 (reserve) · K01 H12 / K11 H78 | a porch step outdoors vs window glass indoors | an older man vs a woman's hands / none | high over-shoulder vs close / medium | outdoor vs indoor | **pass (4 of 4)** |
+| K21 H90 (reserve) · K09 H33 | porch outdoors vs armchair indoors | **older man with the panel in his lap (shared)** | from behind vs a close on his face | outdoor vs interior | pass (3 of 4); 05 to keep the man's look unlike K09's Grandpa if H90 is ever promoted |
+| K21 H91 (parked) · K11 H78 | **kitchen window (shared)** | older man vs none | over-shoulder vs medium | warm in, cool out vs cool grey | 2 of 4, borderline: a third "panel at window glass" opening next to K01 and K11. Another reason it is parked |
+
+H92 has no setting in common with any other concept's pick.
+
+### 5. Gates and rule flags
+
+- **No 02 gate failed** on H92, H90 or H91.
+- **Spelling (Producer ruling 1, a craft fix):** H92 ships as "His neighbor still watches the empty porch." The hook ledger records the US text.
+- **E60 timing (judge 3's flag), resolved by retiming, not rewording.**
+  - Minimum time on screen for H92 is 2.81 s for card 1 (7 words) and 2.15 s for card 2 (5 words), 4.96 s in all.
+  - At the card's own times (0.2–3.0 / 3.0–4.95) card 2 gets 1.95 s and runs at 2.56 words/s: a fail.
+  - It fits only if **card 1 is on from frame 1**: **card 1 0.00–2.81 s, card 2 2.81–4.96 s**, cut at 5.00. That is 2.49 words/s and 15.3 characters/s, then 2.33 words/s and 13.0 characters/s, so every E60 limit is met, with no slack. K11 H76 already runs its caption from 0.00 s.
+  - Line breaks within 25–30 characters per line: "His neighbor still / watches the empty porch." (18 / 24) and "He hopes / she'll smile today."
+  - These are on/off times and line breaks (04's craft); no word changes.
+  - The reserve H90 fits with slack: 0.20–2.68 s and 2.68–4.83 s, at 0.20 s or later.
+- **E12 (hook caption ≤10 words, FIXED): all three cards break it.** H92 has 12, H90 11, H91 12. The 2026-11-28 owner ruling let a 9–10-word **sentence** run onto a second card. It did not raise the ≤10 cap, and these cards are two sentences. This is not a 02 gate, so the pick stands pending owner question Q-K21A-1 below. No K21 arm-A card that passed both 02 and the cold read has ≤10 words: H60 (10) was cut at 02.
+- **Product size (E3).** H92's panel is VS1 (~1/4 width, lower right). The cold reader still named a pet-memorial panel inside 2 s, but both pairwise judges named product size as its weakness. **05 must hold:** the Beagle outline clear and front-on by 1.0 s, never cut off by the 4:5 re-frame or the right-side action rail, and the panel lifting into the light on the 0.3 s step.
+
+### 6. Pick, reserve, reason
+
+| Arm | **Pick** | **Reserve** |
+|---|---|---|
+| K21 · A (F8×T7, mechanism) | **MJ4U-003-H92** | **MJ4U-003-H90** |
+
+- **H92:** it won all four of its comparisons in both orders, has the top panel median (78), and its cold read put the receiver as the woman next door, not family. Its card 1 is answered at 5.0 s by "Bailey's bowl is still out.", with the panel in his hands on her steps.
+- **H90 (reserve):** it beat H91 in both orders, has the cleanest cold read ("the woman next door", stated outright) and the only caption that meets E60 at its own timing. It is a different frame (seated on his own porch, no her in view), not a reword.
+
+**Caption H92 (US):** card 1 "His neighbor still watches the empty porch." · card 2 "He hopes she'll smile today."
+**Caption H90 (US):** card 1 "It's for the woman next door." · card 2 "He hopes she'll smile again."
+
+### 7. Handoff to 04 (fixed requirements for 0–6 s, K21 arm A; replaces the H60 row in §6)
+
+| Field | H92 |
+|---|---|
+| Hook window | 0.00–5.00 s, the same as arm B (E14). Hard cut to the shared body at 5.00 |
+| Frame 1 | Over the older man's right shoulder from behind (grey hair, cardigan), at a waist-high hedge between the two front yards (**no gate, no fence**). The panel face up in his hands at belly height, Beagle outline clear. Across her front yard: her empty porch with the water bowl, and **the woman (~40) inside her front window**, looking out at the porch |
+| Onset | 0.3 s: he steps toward the gap in the hedge; the panel moves up into the light |
+| Caption | "His neighbor still / watches the empty porch." **0.00–2.81** · "He hopes / she'll smile today." **2.81–4.96** (no word changes) |
+| Audio | bed only (AU0) |
+| Promise | Why her porch is empty, and whether today she'll smile |
+| paid_by | 5.0 s (bowl, "Bailey's bowl is still out.", him on her steps) · 9.9 s core (Beagle + "Bailey" on the real artwork) · 19.1 s smile (late emotional payoff) |
+| Notes for 04 | The script's A2 shot (her in her window, written for H60) is now redundant: she is in frame 1. 04 decides whether the window stays one shot or gets a closer second shot over his shoulder. The window must end with him heading into her yard. Re-run Q1, Q2, Q6 and Q9 in `K21/script.md`. The caption total becomes 12 + 35 = 47 (cap 55). Keep the cast rule: no wedding band, no other woman near him. Watch the "still" echo in card 1 and the body's K1 ("still out"): it is intended, a rhyme, and needs no change |
+
+### 8. Pre-registration (replaces the K21 line in §7; frozen 2026-11-28)
+
+| Concept | Pre-registration line |
+|---|---|
+| K21 | C0 · K21-X1 · **mechanism-arm: F8×T7 vs F2×T3 (discovery only, not attributable to F or T)** · A = **H92**, B = H62 · hypothesis: the giver's-eye view across the hedge to the neighbor watching her empty porch (hope for her smile) vs a frontal line naming his bond with her Beagle (recognition) · primary metric: hook rate (3-s plays ÷ impressions) · gate as in §7 (≥800 impressions per ad, settled days, single stop under 18%, concept pooled ≥21%; arm read descriptive only) · control K01 · keys `MJ4U-003_C0_K21X1-H92_E0_v01`, `MJ4U-003_C0_K21X1-H62_E0_v01` |
+
+### 9. Parked and out
+
+- **Parked for velocity:** **H91** passed 02 and the cold read but lost both orders to both other cards. It is cut for this test, not for quality; a later swap would need a non-window frame check against K01 and K11.
+- **Out:** H60 (02 cut: two G1 fails).
+
+### 10. Owner questions
+
+- **Q-K21A-1 (E12 word cap).**
+  - H92 (12 words), H90 (11) and H91 (12) all exceed E12's ≤10-word hook caption. Each card meets ≤8 words per card (E60).
+  - **Option A (recommended):** under the two-card rule, read E12 as "≤10 words per caption card, and the per-card limits of E60" (≤8 per card) for a 5.0 s window. H92 ships as picked.
+  - **Option B:** hold ≤10 words in total. Then no K21 arm-A card complies, and 01 writes new two-card cards of ≤10 words (for example 6 + 4), which go through 02 and 03 again before the K21 script locks. The selector cannot drop H92's card 2 itself (no rewording).
+- **Q-K21A-2 (caption from frame 1).** H92 meets E60 only with card 1 on screen at 0.00 s. If the owner wants a caption-free frame 1, H92 cannot meet E60 inside 5.0 s, and the reserve H90 (on at 0.20 s) is promoted.
+- **Ledger.** As in §5 Q3, `_ledgers/hooks.csv` is not written by this run, which was told to edit only this file. Rows are owed for H90, H91 and H92: H92 selected, H90 reserve, H91 parked; format F8, trigger T7 with trigger_2 T3 / T4 / T1, primitives as on the cards, and the US caption text.
