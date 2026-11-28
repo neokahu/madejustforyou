@@ -14,7 +14,7 @@ _SESSION-LOGS/
 
 _Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
 
-1. **MJ4U-003 suncatcher C0: Gate A approved (2026-11-28).** 6 concepts × 2 hooks, 6 scripts with council fixes, captions 76 px. **All 6 designs in (2026-11-29)** (`products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/`; product is a framed rectangle, see BRIEF). **One owner fix first: K01 and K03 share the same background; re-export one.** Then role 05 (shot list + reference sheets) → Gate B. Photo questions closed 2026-11-29 (never in the same shot as the panel; K06 keeps its photo; K03 one snapshot back).
+1. **MJ4U-003 suncatcher C0: Gate A approved (2026-11-28).** 6 concepts × 2 hooks, 6 scripts with council fixes, captions 76 px. **All 6 designs in (2026-11-29)** (`products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/`; product is a framed rectangle, see BRIEF). All six backgrounds distinct (K03 re-exported). **NEXT: start Gate B** ("start Gate B for MJ4U-003-C0"): role 05 (shot list + reference sheets) → Gate B. Photo questions closed 2026-11-29 (never in the same shot as the panel; K06 keeps its photo; K03 one snapshot back).
 2. **Cost stack (owner, 2026-11-27):** H3 → Seedance Mini → Fast; kie.ai → Unifically → AtlasCloud; stills NBP on kie at 2K. Prompt guard covers kie CLI + Unifically.
 3. **MJ4U-133 ornament: PAUSED** (Christmas cutoff passed). Rough cuts kept for next season.
 Full detail: `sessions/2026-11-28-mj4u-003-c0-to-gate-a.md` (RESUME HERE); earlier `sessions/2026-11-27-video-cost-platform-tests.md`, guard fix `sessions/2026-11-27b-prompt-guard-kie-unifically.md`; earlier `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md`.
