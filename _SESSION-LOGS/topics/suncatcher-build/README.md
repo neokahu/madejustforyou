@@ -1,6 +1,6 @@
 # Topic — Suncatcher build (dog memorial, German Shepherd "Alex")
 
-**Status:** ✅ 3 ads BUILT 2026-10-08 (S-C6 video, S-C1 video, S-STATIC) — awaiting user review + upload.
+**Status (2026-11-28):** C0 rerun through the video team: **Gate A approved** (6 concepts × 2 hooks, scripts in `marketing/facebook-ads/MJ4U-003-C0/`). Waiting on the six personalizer design exports for Gate B. The Phase-1 hand-built ads below are archived history.
 
 ## Product
 Printed acrylic panel — stained-glass landscape, solid black silhouette, name in small white script *inside* the silhouette. The name/florals are the panel's **most translucent** areas → read as bright script inside the shadow on the wall. Artwork already runs cool→warm.

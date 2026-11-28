@@ -10,20 +10,20 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-11-27)
+## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-11-28)
 
 _Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
 
-1. **Video/image cost (2026-11-27):** 5 routes tested on the same 10 shots. **OWNER DECISION:** models **H3 → Seedance 2.0 Mini → Seedance Fast**; platforms **kie.ai → Unifically → AtlasCloud (final backup)**; images kie.ai Nano Banana Pro $0.09. About $7.70 vs $18.50 per concept. ✅ Prompt-guard covers kie CLI + Unifically. ✅ NBP kie A/B: no quality difference vs AtlasCloud (owner), use kie at 2K.
-2. **MJ4U-133 ornament C0: PAUSED (owner, 2026-11-27): Christmas shipping cutoff has passed, no more Christmas products this season.** Rough cuts + QA kept for next season.
-3. **NEXT: MJ4U-003 suncatcher C0** through the full video-team pipeline from 00A (owner decision 2026-11-19; old 6 hand-built ads archived). Use the new cost stack (H3 → Mini → Fast; kie.ai → Unifically → AtlasCloud; stills NBP on kie at 2K).
-Full detail: `sessions/2026-11-27-video-cost-platform-tests.md` (RESUME HERE), guard fix `sessions/2026-11-27b-prompt-guard-kie-unifically.md`; earlier `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md`.
+1. **MJ4U-003 suncatcher C0: Gate A approved (2026-11-28).** 6 concepts × 2 hooks, 6 scripts with council fixes, captions 76 px. **NEXT: owner exports the 6 real designs from the personalizer** (list in the session log), then role 05 (shot list + reference sheets) → Gate B. Two owner questions open (K03 snapshots, K06 fridge photo).
+2. **Cost stack (owner, 2026-11-27):** H3 → Seedance Mini → Fast; kie.ai → Unifically → AtlasCloud; stills NBP on kie at 2K. Prompt guard covers kie CLI + Unifically.
+3. **MJ4U-133 ornament: PAUSED** (Christmas cutoff passed). Rough cuts kept for next season.
+Full detail: `sessions/2026-11-28-mj4u-003-c0-to-gate-a.md` (RESUME HERE); earlier `sessions/2026-11-27-video-cost-platform-tests.md`, guard fix `sessions/2026-11-27b-prompt-guard-kie-unifically.md`; earlier `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md`.
 
 ## Current state by area
 
 | Area | State (1–2 lines) |
 |---|---|
-| Suncatcher MJ4U-003 | Old 6 hand-built ads archived (2026-11-19); C0 rerun via video team started 2026-11-27 |
+| Suncatcher MJ4U-003 | C0 via video team: Gate A approved 2026-11-28; waiting on personalizer design exports for Gate B |
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
 | Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |
@@ -66,6 +66,7 @@ Full detail: `sessions/2026-11-27-video-cost-platform-tests.md` (RESUME HERE), g
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-11-28 | [mj4u-003-c0-to-gate-a](sessions/2026-11-28-mj4u-003-c0-to-gate-a.md) | suncatcher, ad-testing-framework |
 | 2026-11-27 | [prompt-guard-kie-unifically](sessions/2026-11-27b-prompt-guard-kie-unifically.md) | prompt-guard |
 | 2026-11-27 | [video-cost-platform-tests](sessions/2026-11-27-video-cost-platform-tests.md) | platforms, ad-testing-framework |
 | 2026-11-26 | [mj4u-133-c0-rough-cuts-power-loss](sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md) | ad-testing-framework |
