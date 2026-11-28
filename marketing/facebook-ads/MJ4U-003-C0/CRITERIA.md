@@ -225,3 +225,4 @@ Source: `research/reference/video-team/role-research/ad-timing-25s-2026-11.md`. 
 - **Caption size: 76 px in all 12 ads** (replaces the 84 px house size for this round; safe width unchanged).
 - **E12 hook word cap counts per caption card** (≤8 words per card under E60); two-card hook sentences may total more than 10 words.
 - K11 uses its hook close-up as its one real-artwork name close-up (E40).
+- **Photos (owner 2026-11-29):** a dog photo and the panel never share a shot; a photo may sit in the adjacent shot when a nearby caption says the breed and name were chosen (relaxes the council's "same or next shot" rule).

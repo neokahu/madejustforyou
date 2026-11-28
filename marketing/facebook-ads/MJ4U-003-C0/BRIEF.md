@@ -42,3 +42,8 @@ Rulings:
 3. **K11:** the hook's real-artwork name close-up is its one name close-up; no second close-up in the body.
 4. Remaining council questions follow the chairman's recommendations (K09 laugh, arm A flash-forward, peaks on hanging the panel, K03's 4-word card, US spelling of locked hooks).
 **Next (owner):** export all six real designs from the personalizer in one session (Labrador "Bear", Golden Retriever "Maple", Beagle "Bailey", the 4-dog K03 panel, Boxer "Duke", Cavalier "Daisy"), confirming each breed is on the list and choosing a background. Gate B (reference sheets) waits on these.
+
+## Owner ruling 2026-11-29 — dog photos near the panel
+The council's rule ("photo and panel never in the same or the next shot", `council/chairman.md` line 21, from 3 cold reads that assumed the product is made from a pet photo) is **relaxed to: never in the same shot.** A photo may sit in the shot next to the panel when a caption nearby says the breed and name were chosen.
+- **K06:** keeps its beat-3 fridge photo (the son matching Bear's breed).
+- **K03:** brings back one snapshot shot, never in the same shot as the panel.
