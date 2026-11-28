@@ -18,6 +18,7 @@ Each rule comes from a real incident; the detail is in the linked doc or session
 - **Read the prompt doc before any image/video generation.** The PreToolUse guard (`research/scripts/generation-prompt-guard.py`) blocks prompts that break `research/reference/seedance-prompt-method.md` and `image-to-video-prompt-method.md`. Why: three failed generations in one session from ignoring the documented method (2026-09-26).
 - **Casting matches the caption.** Check every person shot's gender, age and role against the caption pronouns; avoid hands-only hand-offs when identity matters. Why: S-C6 read as "giving the gift to some other man" (2026-10-08).
 - **Gift ads show family connection.** Relatives giving the gift and happy-family memories, never the giftee alone. Why: solo shots read as lonely on MJ4U-111.
+- **On-screen captions tell the storyline** in connected, complete phrases that follow the scene; never short, curt fragments. Use the caption word budget to carry the story. Why: the owner had to correct curt captions more than once (2026-11-28).
 - **Ad primary text uses line breaks**, authored as an array of lines in `products/<id>/ads/ad-content.json`; `engine/upload_draft.py --validate-only` enforces it.
 - **Kill or scale only on settled days** (yesterday and earlier). Meta's in-day ATC and purchase counts are estimates that revise down.
 - **WinningHunter: confirm the exact brand before a pull**, and query by landing domain (`searchkeyword=landingurl`), not page name. Why: fuzzy page matching pulled the wrong brand and burned credits.

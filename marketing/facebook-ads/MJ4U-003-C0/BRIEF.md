@@ -2,7 +2,7 @@
 
 - **Product:** MJ4U-003 · Dog Memorial Suncatcher, Personalized with Breed & Name - Pet Loss Gift (Shopify 9743524921701)
   Store: https://madejustforyou.net/products/personalized-dog-memorial-suncatcher-breed-name · tags: occasion-memorial, interest-pets, recipient-female, recipient-male
-  Facts (F-IDs): `products/suncatcher-dog-memorial/product.json`: **PENDING owner confirmation** (the store page fetch was blocked; partial facts in the archived Phase-1 docs). No concept or script work cites a fact until this file exists.
+  Facts (F-IDs): `products/suncatcher-dog-memorial/product.json` (F1–F12 + not_claimed; owner-confirmed 2026-11-28 from the product page text).
 - **Round:** C0 concept discovery (concept-framework §6): 6 concepts × 2 hooks = 12 ads, ~800 impressions each. Rerun from 00A (owner decision 2026-11-19); the 6 hand-built Phase-1 ads are archived history (`_ledgers/archive/2026-11-suncatcher-pre-pipeline/`). Their media may be reused as references.
 - **Season (owner, 2026-11-27):** the Christmas cutoff has passed. **No Christmas occasion, imagery or "first Christmas without him" angle.** Evergreen memorial only.
 - **FIXED in every ad:** length **25 s** · 9:16 + 4:5 · product visible from 0 s (VS1+) · captions (house style) · one shared AI music bed (paid plan) ·
