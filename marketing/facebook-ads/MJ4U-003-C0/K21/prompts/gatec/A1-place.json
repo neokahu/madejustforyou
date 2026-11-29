@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the structure and texture reference for the suncatcher, and Image 3 as the pose reference for how the suncatcher sits and its size against the hands. Place the suncatcher from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger: it lies face-up and level on his two upturned palms, its front facing up toward the camera, his thumbs resting on the black frame at its left and right edges and his fingers underneath it; its black chain hangs loose from its two top corner holes and falls down behind the panel under its own weight, out of sight; no part of the chain rises above the panel's top edge; his hands and fingers are bare. Remove the red rectangle. Keep everything else in Image 1 unchanged: his hands, his oatmeal cardigan sleeves and cuffs, the back of his head, the hedge, her house and the light.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/_build/A1-crop-marked.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/PS1-hands-v3.png"
+ ],
+ "aspect_ratio": "3:4",
+ "quality": "high",
+ "output_format": "png"
+}

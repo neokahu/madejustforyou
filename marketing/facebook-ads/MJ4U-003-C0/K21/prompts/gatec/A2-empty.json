@@ -1,0 +1,13 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the older man, Image 3 as the character reference for the woman, and Images 4 and 5 as the background and composition reference for her house, the hedge and the light, photograph from about 0.8 metres behind the man's right shoulder as he walks through the gap in the waist-high hedge into her front yard, mid-stride, left foot forward, hedge leaves at both frame edges brushing his cardigan sleeves. The back of his head and his oatmeal cardigan shoulder fill the right of the frame; both forearms forward at belly height, his two hands open palms-up side by side in front of his belly, the edges of his little fingers touching, fingers slightly curled, thumbs relaxed at the sides, open and empty, as if carrying a small flat tray; the cardigan cuffs at his wrists, his fingers bare; his hands show in the lower-middle of the frame. Ahead, in the upper half, her porch and her front window, where the woman stands inside behind the glass, her left hand resting on the sill, looking out. Low morning sun from the left, off-screen. Realistic photograph, 50mm lens, natural colour.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/ff/A1-empty.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

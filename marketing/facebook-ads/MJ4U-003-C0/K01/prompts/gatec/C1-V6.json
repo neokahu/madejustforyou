@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this woman's skin tone and her rust-orange ribbed crewneck sweater. Top-down close photograph of her two hands, 50mm lens: both hands rest palm-down on a light-oak table with a clear gap of table between them, fingers slightly spread so all five fingers of each hand are visible, nails short and natural. The rust-orange ribbed cuffs sit closed at both wrists. Every finger is bare skin, her wrists plain below the cuffs. Soft daylight from the left, natural skin texture, light film grain.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V1-ear2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V3.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

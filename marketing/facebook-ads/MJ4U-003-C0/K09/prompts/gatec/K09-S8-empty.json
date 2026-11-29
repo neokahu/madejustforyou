@@ -1,0 +1,16 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the grandfather seated, Images 3 and 4 as the character reference for the girl and her warm smile, Images 5 and 6 as the character reference for the boy seated, Image 7 as the texture reference for the leather lead and Image 8 as the background and style reference for the room and the window, keep every face, hairstyle and outfit identical. Photograph a medium shot three-quarters from the grandfather's left at seated eye height. He sits in the armchair. The boy sits on his left knee, his back upright against the grandfather's left side, his hands resting on his own knees. The girl sits on the chair's right arm on the window side, her left arm around his shoulders, her right hand resting on her own knee. The grandfather's arms are slightly open, his right hand resting on the girl's back, his left hand resting on the boy's back. All three smile softly, faces in the middle of the frame. The lead from Image 7 lies coiled on the chair's left arm beside the boy's knee. Behind them in the upper left of the frame, the sash window in soft focus: clear glass with warm low sun beyond, the sun itself outside the frame. 40mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-8.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-lead.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

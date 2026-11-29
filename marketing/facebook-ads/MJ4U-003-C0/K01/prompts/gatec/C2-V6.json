@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this boy's skin tone and his heather-grey sweatshirt. Top-down close photograph of his two hands, 50mm lens: both hands rest palm-down on a light-oak table with a clear gap of table between them, fingers slightly spread so all five fingers of each hand are visible, nails short. The grey sweatshirt cuffs sit at both wrists; his fingers and wrists are bare skin. Soft daylight from the left, natural skin texture, light film grain.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V3.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

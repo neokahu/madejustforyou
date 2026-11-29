@@ -1,0 +1,10 @@
+{
+ "prompt": "Using Image 1 as the structure and texture reference for the suncatcher and Image 2 as the texture reference for the kraft paper sleeve and the pale-blue ribbon, keep the panel, its black frame and its artwork exactly as in Image 1. Photograph the same wrapped gift standing upright on a plain light-grey tabletop against a plain light-grey wall, front facing the camera, straight on. The paper sleeve from Image 2 is pushed down so it wraps the lower half of the panel; its top edge runs straight and even just below the small heart on the dog's chest, so the head, neck, chest and the heart show above the paper. The ribbon stays tied in a small flat bow low on the sleeve's front. Its black chain hangs loose from its two top corner holes and falls down behind the panel under its own weight; no part of the chain rises above the panel's top edge. Soft daylight from the left, 50mm lens, product photograph, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-gift-W1.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

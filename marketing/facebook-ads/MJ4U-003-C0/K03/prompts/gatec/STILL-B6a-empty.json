@@ -1,0 +1,13 @@
+{
+ "prompt": "Using Images 1 and 5 as the character reference for the older man, Image 2 for the older woman, Image 3 for the young man and Image 4 for the young woman, create a wide photograph of a bright new apartment on moving day, eye level, the camera at 45 degrees to the window wall: white walls, a large bare white-framed window right of centre, taped moving boxes stacked under it, a light wood floor. The older man stands on the top step of a two-step stool facing the window, in profile to the camera, glasses on, his right palm raised and pressing one round clear suction cup about 4 cm across onto the glass at his head height, his left hand resting on the window frame. The glass below the cup is clear down to the boxes. The young man stands on the near side of the stool, back three-quarter to the camera, both hands holding its near rail. The young woman stands on the far side, three-quarter toward the camera, left hand on the far rail, looking up at the glass below the cup. The older woman stands one step behind them, hands clasped at her chest, looking up. Gold bands on the older couple's left ring fingers. Focus on the older man and the young woman; the young man and the older woman fall soft. Morning sun from the upper left outside, the sun itself out of frame. 28mm lens, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V2.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

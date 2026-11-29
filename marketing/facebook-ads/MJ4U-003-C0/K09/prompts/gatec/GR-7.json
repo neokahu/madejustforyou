@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this grandfather of about 75, keep his face, short white side-parted hair, clean-shaven face, rust-brown knit V-neck sweater vest and light-blue chambray shirt buttoned at the wrists identical. Photograph him head and shoulders, facing the camera three-quarters from frame left, in a moment of quiet grief: head lowered about 15 degrees, eyelids lowered halfway, eyes looking down to frame left, brows eased, lips closed in a flat neutral line with the mouth corners level, shoulders dropped low; both arms rest at his sides below the frame. Dry eyes. Plain light-grey seamless studio backdrop, soft daylight from camera left with gentle fill from the right, 85mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-3.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

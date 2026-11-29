@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this man, photograph a head-and-shoulders portrait to mid-chest in a plain light-grey photo studio, his head and shoulders turned three-quarters toward camera right. Keep his face, his balding crown with the short silver-white fringe at the sides, his neat short silver-white beard, and his oatmeal shawl-collar knit cardigan, two lower buttons done, over a pale-blue button-down shirt, identical to the references. No glasses. His ring fingers and wrists are bare: no rings, no watch. Expression: a warm open smile, lips parted showing his upper teeth, cheeks lifted, eyes creased at the corners, looking just past the lens. Both arms relaxed at his sides with the hands resting against his thighs below the frame. Soft window light from camera left with a gentle fill from the right, natural colour, realistic skin texture, documentary portrait style. 85mm lens at eye level.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V3.png"
+ ],
+ "aspect_ratio": "2:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

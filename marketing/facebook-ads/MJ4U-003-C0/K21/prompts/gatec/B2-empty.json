@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the older man and Image 3 as the background reference for her house, photograph a medium-wide side-on shot at eye level from her open front lawn, green grass running to the bottom of the frame; his full figure fills two-thirds of the frame height. He walks left to right up her front path in full profile at the left-centre of the frame, mid-stride, full figure visible. Both forearms forward at belly height, his two hands open palms-up side by side in front of his belly, the edges of his little fingers touching, fingers slightly curled, thumbs relaxed at the sides, open and empty, as if carrying a small flat tray; the cardigan cuffs at his wrists, his fingers bare, elbows bent against his sides. Her house front fills the right half of the frame: the porch, three steps, the white door, the front window with the bright sky reflected in its glass, and the small slate-blue bowl beside the door. Low morning sun from the left, the street side, off-screen. Sky and roofline in the top quarter. He wears charcoal trousers; his ring fingers and wrists are bare, no ring, no watch. Realistic photograph, 50mm lens, natural colour.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

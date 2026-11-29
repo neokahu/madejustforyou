@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this man's skin and sweater. Keep his face, age, medium-dark brown skin, close-cropped grey hair with a receding hairline, short neat salt-and-pepper beard and thin black rectangular glasses identical to the references, glasses always on; the same olive-green quarter-zip knit sweater over a light-blue collared shirt with the collar points showing, khaki chinos and brown leather shoes; he reads about 65. Close-up of his two hands from above: his forearms rest on a plain light-grey table top, both hands lie side by side, palms down, with a clear gap of table between them, fingers slightly spread so all five fingers of each hand are visible; the olive knit cuffs reach his wrists. one thin plain gold band sits on the ring finger of his left hand; every other finger is bare and both wrists are bare; his left hand is the one on the right side of the picture. Soft window light from the left, 85mm lens, natural skin texture, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V3.png"
+ ],
+ "aspect_ratio": "4:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

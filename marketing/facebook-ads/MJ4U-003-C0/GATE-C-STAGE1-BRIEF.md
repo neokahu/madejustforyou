@@ -1,0 +1,58 @@
+# Gate C, stage 1: prompts for views 4–8, first frames and generated stills (Producer, 2026-11-29)
+
+Gate B passed on 2026-11-29 (rulings at the end of `GATE-B-FIX-PASS-2.md`). Stage 1 makes the **stills** that every Gate C shot starts from. Stage 2 (video clips) comes after 07 accepts these stills.
+
+**You write prompts only. You never run a paid call** (no kie, Seedream, Seedance, AtlasCloud or any generator; no `kie-cli.mjs run`). The Producer runs every paid call in the main session, in the order you give. Free local work is fine (PIL crops, name-free fills with `scripts/name_free_ref.py`, reading images).
+
+## Read first
+- Your concept's `refs/REFS-PLAN.md` (views 4–8 per person; must-not-change lists), `shotlist.md` (first frames and stills per shot), `asset-plan.md` (takes, sizes, sources), `05-NOTES.md`, `script.md` (caption pronouns for casting)
+- `BRIEF.md` "Owner rulings 2026-11-29", `05-BRIEF-FOR-VISUAL-DIRECTORS.md` (product truth, method, **chain rule** at the end)
+- `GATE-B-FIX-PASS-2.md`: the end sections (owner rulings, falling-chain wording, cupped palms)
+- `research/reference/image-prompt-method.md` (Nano Banana Pro structure, LIMB rule, reference roles, positive framing)
+- `research/reference/video-team/adapters/README.md` "Model routing by task"
+
+## Accepted Gate B references
+Use only files in `products/suncatcher-dog-memorial/ads/MJ4U-003-C0/<K>/refs/` (not `_rejected/` or `_build/`). For each image the people views 1–3, the dog sheets, the name-free `P-SCENE*` panels, the angle views `P-34L/R` and the scale plates are accepted. **Pass the matching scale plate in every shot that shows the product** (E45).
+
+## Rules for every prompt
+1. **Format:** one JSON file per image in `marketing/facebook-ads/MJ4U-003-C0/<K>/prompts/gatec/<asset>.json`:
+   `{"prompt": "...", "image_input": ["@file:<repo-relative path>", ...], "aspect_ratio": "...", "resolution": "2K", "output_format": "png"}` (Nano Banana Pro).
+   Write references as `@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/<K>/refs/<file>.png`. A view made earlier in this stage may be referenced by the path it will be saved at (`refs/<asset>.png`); the Producer resolves it at run time. Never write a URL.
+2. Give every reference a role with the guard's words: character / style / pose / composition / background / texture ("structure and texture reference for the suncatcher").
+3. **Views 4–8** take views 1–3 as the character references (never chain from view 4 to 5). Follow the must-not-change list word for word (rings, cuffs, hair, wardrobe).
+4. **Product:** never re-describe the printed artwork or the name; the generator never draws lettering. Frame black. The name-free `P-SCENE` is the product reference.
+5. **Chain rule (owner):** held or standing panel → "its black chain hangs loose from its two top corner holes and falls down behind the panel under its own weight; no part of the chain rises above the panel's top edge". A chain rising to a cup or hook belongs only in a hanging (window, door) shot.
+6. **In hands:** prefer cupped palms (the panel standing on them) or a grip with no hand resting on the top edge. Name and place every limb (LIMB rule).
+7. **Size:** Nano Banana Pro draws the panel ≈8–11 in whatever the cue. If a first frame shows the product where its size can be judged, plan it as **empty scene (NBP) → Seedream placement in a red box measured against the named anchor** (`scripts/scale_plate.py`; crop method when the box is under ~30 % of the image width). List the box measurement step for the Producer; you may draw the box yourself once the empty scene exists only if the Producer hands it back to you, so normally write the empty-scene prompt and a placement note with the anchor and target pixels.
+8. **Casting** matches the caption pronouns; family connection, never a lonely giftee. No Christmas. No dog photo and panel in the same shot. A dog that has died never moves in the present.
+9. Positive framing; aspect ratio from the shot (9:16 for 9:16 shots; check `shotlist.md`).
+10. Stay inside the asset plan's take counts: write **one** prompt per still (retakes are re-runs of the same file).
+
+## Deliver
+1. The prompt files.
+2. `marketing/facebook-ads/MJ4U-003-C0/<K>/gatec/RUNLIST.md`: a table in run order with these columns:
+   - `#` · `asset` · `kind` (view / ff / still / empty / place)
+   - `model`: `nano-banana-pro` or `seedream/5-pro-image-to-image`
+   - `prompt file` · `save to` (`refs/<asset>.png` for views, `gatec/ff/<asset>.png` for first frames and stills)
+   - `depends on` (assets that must exist first) · `self-check focus` (one line: what to look at)
+
+   Views come first. Then the empty scenes and first frames that need no placement. Then the placements, each with a note giving the anchor, the px per cm method and the target box size.
+3. Count the paid calls and the estimated dollars against the asset plan.
+
+Do not commit and do not touch other concepts' folders. Reply with your run-list path, the number of calls, the estimated cost, and any shot you think should change (as a question, not a change).
+
+## Lesson (2026-11-30, after the first empty-scene run)
+The 05 checks rejected 12 of 25 empty scenes. In 9 of the 12, details the prompt did not lock drifted:
+- trousers (khaki or jeans instead of charcoal)
+- rings on bare-fingered people, and a watch
+- hair (locs worn loose)
+- casting (a different couple in K11 B2)
+- a planter drawn instead of the dog bowl
+
+The other 3 failed on framing or staging. **Every empty-scene or first-frame prompt carries, for each person in it, the full must-not-change list (wardrobe, hands, rings, hair, age, ethnicity) and the named props, not only the pose.** Placements run only on empty scenes that passed the check (owner, 2026-11-30).
+
+Status 2026-11-30:
+- **Built:** 129 Gate C images (views, locations, stills, empty scenes, 13 placements), ≈$11.4.
+- **Placements:** 13 run (K01 HA, HB; K06 H50, H04, 3, 5a, 5b, 5d; K11 B3, B5a, B6; K21 A1, B1).
+- **Re-run prompts written, not run:** K01 2a, 3, 5a, 5b; K06 5c; K11 B2, B4; K21 B2, S2, S3, S5b, S6.
+- **On hold for owner rulings:** K03 1A; K21 S5a.

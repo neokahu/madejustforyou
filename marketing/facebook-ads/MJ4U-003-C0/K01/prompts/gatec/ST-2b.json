@@ -1,0 +1,10 @@
+{
+ "prompt": "Using Image 1 as the background reference for the light-oak floorboards, the plain brushed-steel dog bowl and the warm morning sun, and Image 2 as the character reference for the dog in a framed photo, create a close photograph with the lens about six inches above the floor, looking along the boards toward the kitchen's left side wall. The empty steel bowl sits sharp at the lower centre of the frame, at the edge of a gold patch of sunlight, with empty sunlit boards beside it; the sun comes from behind the camera on the left. Against the white wall a low plain pale-wood shelf holds one small plain light-wood picture frame, in the upper right third of the image, about one twelfth of the frame's width, soft and out of focus. The photo in it shows one Golden Retriever seated on green grass in three-quarter front view, like the centre dog in Image 2. The bowl, frame and shelf are plain with clean unmarked surfaces; the room is tidy and quiet. Shallow depth of field focused on the bowl rim, natural documentary photography, light film grain, 24mm lens.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/LOC-K.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/D1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

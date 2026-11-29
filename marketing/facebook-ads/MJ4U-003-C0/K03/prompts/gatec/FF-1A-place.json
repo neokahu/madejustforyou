@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the structure and texture reference for the suncatcher, and Image 3 as the scale reference showing the suncatcher's true size. Place the suncatcher from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger: the suncatcher is wrapped in plain brown kraft paper and stands upright on the box top between their hands, its front facing the camera; the paper is torn open at the top-left corner, a torn flap curling forward, showing the panel's black spiral frame corner and the first dog's head and pointed ears from Image 2; the rest of the package is smooth plain kraft paper, the chain wrapped inside it. Remove the red rectangle. Keep everything else in Image 1 unchanged: the two people, their faces, their hands resting on the box top, the gold band, the box, the room and the light.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/_build/FF-1A-marked.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SP1-hands-v2.png"
+ ],
+ "aspect_ratio": "9:16",
+ "quality": "high",
+ "output_format": "png"
+}

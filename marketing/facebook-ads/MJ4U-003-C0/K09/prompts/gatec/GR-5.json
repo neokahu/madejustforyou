@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this grandfather of about 75, keep his face, short white side-parted hair, clean-shaven face, rust-brown knit V-neck sweater vest and light-blue chambray shirt buttoned at the wrists identical. Photograph him full body, seated, facing the camera three-quarters from frame left. He sits back in a tan leather wingback armchair, his back against the chair, both forearms resting along the chair arms, his hands open over the ends of the arms, fingers relaxed; his feet rest flat on the floor in brown leather slippers; charcoal-grey trousers. Bare fingers, bare wrists. Plain light-grey backdrop and floor, soft daylight from camera left, 50mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-3.png"
+ ],
+ "aspect_ratio": "2:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

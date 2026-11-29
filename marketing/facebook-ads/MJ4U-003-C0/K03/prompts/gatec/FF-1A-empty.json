@@ -1,0 +1,13 @@
+{
+ "prompt": "Using Image 1 as the character reference for the older woman, Image 2 as the character reference for her hands and gold band, Image 3 as the character reference for the young man, Image 4 as the character reference for his hands and rolled check cuffs, and Image 5 as the style and background reference for the room and the light, create a medium close-up photograph at eye level on moving day. A taped brown moving box stands in the lower middle of the frame, its top about two thirds of the way down the frame; the space above the middle of the box top is clear and shows the soft room behind. The older woman kneels at frame left, her face in the top-left third, looking down at the middle of the box top; her left hand rests flat on the box top at its left end and her right hand rests on the box top beside it, fingers relaxed; one thin plain gold band on her left ring finger. The young man kneels at frame right, his face in the top-right third, smiling with closed lips, eyes on the middle of the box top; both his hands rest on the box top at its right end, sleeves rolled to mid-forearm, fingers bare. A bare uncurtained window glows softly far behind at camera left. Soft daylight from camera left, 35mm lens, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-S2-empty.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

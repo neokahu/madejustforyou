@@ -1,0 +1,10 @@
+{
+ "prompt": "Using Image 1 as the character reference for the man's right hand, olive cuff and gold band, and Image 2 as the style and background reference for the window, the walls and the light, create a medium close-up photograph straight on to the bare white-framed window at eye level. The clear glass fills most of the frame, a soft green view beyond. One round clear suction cup about 4 cm across is stuck on the glass at the horizontal centre, about one fifth of the way down the frame; it is small, about one twelfth of the frame width. The man's right hand rests flat against the glass just to the right of the cup at the top of the frame, fingers lifting away, olive sleeve cuff at the wrist, one thin plain gold band on its ring finger. The glass below the cup is clear down to the middle of the frame. The tops of three taped brown moving boxes run along the bottom of the frame in front of the white sill. Direct sun from the upper left outside, out of frame. 50mm lens, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/STILL-B6a-empty.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this man. Keep his face, age, hair, beard and clothing identical to them: short sandy-brown hair, neatly cut, and a short, evenly trimmed sandy-brown beard; fair skin, light blue-grey eyes; a man about 35, medium build; slate-blue oxford shirt, untucked, sleeves rolled twice to mid-forearm in two neat folds, dark grey chinos. Head-and-shoulders portrait to mid-chest, turned about 30 degrees towards camera right as in Image 3, head tilted about 10 degrees down, both arms relaxed down at his sides with the hands resting against his thighs below the frame. Expression: eyes lowered towards chest height, a small closed-mouth smile, mouth corners lifted slightly, cheeks raised a little, brows relaxed. His ring fingers and wrists are bare: no ring, no watch, no bracelet, no glasses. The same plain light-grey photo studio, soft window light from camera left with a gentle fill from the right, 85mm lens at eye level, shallow depth of field, realistic skin texture.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V3.png"
+ ],
+ "aspect_ratio": "2:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

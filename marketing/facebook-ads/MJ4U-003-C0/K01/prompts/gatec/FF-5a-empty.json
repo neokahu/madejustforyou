@@ -1,0 +1,12 @@
+{
+ "prompt": "Using Image 1 as the background reference for the kitchen, its pale-oak back door with the tall clear glass pane, the floorboards and the steel bowl, create a medium-wide photograph from a camera about three feet high, slightly left of the door's centre line, facing the door. The clear glass pane fills the upper half of the frame. Fresh low sun from outside, upper left, lays a gold patch on the floorboards inside the door. Use Images 2 and 3 as the character reference for the boy: he sits cross-legged on the boards inside the gold patch, between two thirds and four fifths of the frame's height, turned three-quarters toward the door so his face shows in profile, his hands resting on his knees, head level, eyes on the floor in front of him; the steel bowl sits on the boards at his left knee. He wears a faded navy plain long-sleeve tee, dark-grey joggers and white socks. Use Image 4 as the character reference for the woman: she stands at the counter at the left edge of the frame in the mid-ground, in profile, soft and out of focus, her right hand holding a plain glass carafe above the first of two plain cream mugs, her left hand resting on the counter. She wears the rust-orange ribbed crewneck sweater with its cuffs at her wrists, olive straight trousers and cream socks; every finger of hers is bare skin. Focus on the boy, 28mm lens, light film grain.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/LOC-K.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V10.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V9.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V4.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

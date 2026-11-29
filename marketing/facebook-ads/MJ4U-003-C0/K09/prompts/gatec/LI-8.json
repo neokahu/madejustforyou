@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this teenage girl of 15, keep her face, shoulder-length straight black hair with a blunt fringe worn loose, small plain gold stud earrings and plain coral-pink pullover hoodie identical. Photograph her head and shoulders, facing the camera, with a warm soft smile, lips closed, eyes gentle, head tilted about 10 degrees to her left; both arms rest at her sides below the frame. Plain light-grey seamless studio backdrop, soft daylight from camera left with gentle fill from the right, 85mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-3.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

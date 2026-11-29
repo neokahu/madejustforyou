@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this woman, photograph a head-and-shoulders portrait to mid-chest in a plain light-grey photo studio, her head and shoulders turned three-quarters toward camera left. Keep her face, deep brown skin, shoulder-length locs tied back low at the nape in one low ponytail, small plain gold stud earrings and sage-green crewneck sweater identical to the references. Natural look. Her fingers and wrists are bare: no rings, no bracelet. Expression: deeply moved. The fingertips of her right hand rest on her lips, that forearm across her chest; her eyes are wide and glistening, the tears held at the lower lids and her cheeks dry; brows lifted. Her left arm hangs relaxed with the hand against her thigh below the frame. Soft window light from camera left with a gentle fill from the right, natural colour, realistic skin texture, documentary portrait style. 85mm lens at eye level.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V3.png"
+ ],
+ "aspect_ratio": "2:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

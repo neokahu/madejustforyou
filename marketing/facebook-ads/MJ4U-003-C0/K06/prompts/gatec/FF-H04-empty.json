@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the background and style reference for this back door and hall: the deep slate-blue painted wooden back door, its clear glass pane, and inside, the pale grey-green side wall with the brass coat hook holding the faded red dog collar. Photograph the same door from outside the house on an overcast day, vertical frame, camera at the height of the glass about one metre from the door, so the clear glass pane and its wooden surround fill about 85 percent of the frame width, slate-blue door paint around it. The camera is angled about 20 degrees off square, so the hall's side wall shows through the left half of the glass, with the brass hook and the faded red collar hanging on it, slightly out of focus. The glass is clean, clear and empty, with a faint cool reflection of the grey sky. Soft flat daylight on the door's outside face, the hall inside dim. 35mm lens, realistic, quiet.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

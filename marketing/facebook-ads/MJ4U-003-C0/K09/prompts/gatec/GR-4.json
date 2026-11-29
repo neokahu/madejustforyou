@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this grandfather of about 75, keep his face, short white side-parted hair, clean-shaven face, rust-brown knit V-neck sweater vest and light-blue chambray shirt buttoned at the wrists identical. Photograph him full body, standing, facing the camera, on a plain light-grey seamless backdrop and floor. He stands upright with the slight stoop of a 75-year-old, weight on both feet, both arms relaxed at his sides with his palms resting against the sides of his thighs, fingers loose. He wears charcoal-grey trousers and brown leather slippers. Bare fingers, bare wrists, clear eyes. Soft daylight from camera left with gentle fill from the right, 50mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-3.png"
+ ],
+ "aspect_ratio": "2:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

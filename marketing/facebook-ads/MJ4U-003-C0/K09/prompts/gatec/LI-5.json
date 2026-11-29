@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this teenage girl of 15, keep her face, shoulder-length straight black hair with a blunt fringe worn loose, small plain gold stud earrings and plain coral-pink pullover hoodie identical. Photograph her full body, kneeling on a plain grey rug, three-quarters to the camera from frame left: she kneels upright on both knees, her two hands held out in front of her at waist height, palms up and cupped side by side, the edges of the little fingers touching, fingers gently curled, open and empty, ready to hold a small gift upright; her elbows bent close to her sides; light-wash jeans, the soles of her plain white sneakers behind her. A teenager of 15. Bare fingers with short plain nails. Plain light-grey backdrop, soft daylight from camera left, 50mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-3.png"
+ ],
+ "aspect_ratio": "2:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

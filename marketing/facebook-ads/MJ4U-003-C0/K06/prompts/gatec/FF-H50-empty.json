@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this man, Image 4 as the pose reference for his cupped hands, and Image 5 as the background and style reference for the pale grey-green hall wall, the brass coat hook and the faded red dog collar hanging on it. Photograph a vertical medium close-up, camera at the height of the hook and square to the wall. The brass hook and the faded red collar, hanging as a loop with its brass buckle and its small round brass tag turned to the wall, fill the upper right of the frame. The man stands with his back close to the wall, just left of the hook, facing the camera; the top edge of the frame crosses his chin, so the edge of his short sandy-brown beard shows at the top. In the lower third of the frame, at belly height, his two hands are held together, palms up and cupped side by side, little-finger edges touching, thumbs along the outer edges, fingers curled slightly upward, empty, ready to hold a small framed picture; his slate-blue oxford sleeves are rolled twice to mid-forearm. His ring fingers and wrists are bare: no ring, no watch, no bracelet, no glasses. Soft cool overcast daylight from frame left, 50mm lens, shallow depth of field, realistic, quiet.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

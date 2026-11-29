@@ -1,0 +1,13 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the woman, Images 3 and 4 as the character reference for the older man and Image 5 as the background reference for her porch and door, photograph a medium two-shot at eye level at her open front door, the camera on her side of the doorway about 45 degrees off its axis. She stands in the doorway at the right of the frame in profile facing left, her left hand resting on the edge of the door, which is swung open inward, her right arm relaxed with the hand against her thigh, her eyes on his face. He stands on the porch at the left of the frame facing her, his face three-quarters to the camera with a small hopeful smile; his two hands together, palms up and cupped side by side, the edges of his little fingers touching, fingers slightly curled and thumbs relaxed at the sides, open and empty, as if about to receive a small gift; the cardigan cuffs at his wrists, his fingers bare, his forearms extended toward her so his hands are at the height of her chest, between them. Morning sun from the street side, off-screen, on his face; her face in soft doorway shade. He wears charcoal trousers; his ring fingers and wrists are bare, no ring, no watch. Her locs are tied back low at the nape; her fingers are bare, no rings. Realistic photograph, 50mm lens, natural colour.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

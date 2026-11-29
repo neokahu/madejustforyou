@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this boy. Keep his face, age of about 15, smooth youthful skin, slim shoulders and short dark-brown hair with its soft messy fringe identical to the references. Full-body photograph from slightly above, 35mm lens. He sits cross-legged on a plain light-oak wooden floor in the studio, back upright, both hands resting on his knees, looking at the camera with a calm face. He wears a faded navy plain long-sleeve tee with a round neck, dark-grey joggers and white socks, all plain fabric with clean unmarked surfaces. Plain warm-grey seamless studio background, soft daylight from camera left with a gentle fill from the right. Natural skin texture, light film grain.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V3.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

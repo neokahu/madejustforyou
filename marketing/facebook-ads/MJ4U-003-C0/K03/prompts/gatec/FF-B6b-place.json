@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the structure and texture reference for the suncatcher, and Image 3 as the scale reference showing the suncatcher's true size. Place the suncatcher from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger: it hangs flat against the glass, its front facing the room, from the round suction cup above it; its short black chain runs in a V from that cup down to its two top corner holes; daylight from behind lights the panel softly through the glass; the glass around it is clear. Remove the red rectangle. Keep everything else in Image 1 unchanged: his hand against the glass, its cuff and gold band, the cup, the window, the boxes and the light.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/_build/FF-B6b-marked.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SP2-window-v3.png"
+ ],
+ "aspect_ratio": "9:16",
+ "quality": "high",
+ "output_format": "png"
+}

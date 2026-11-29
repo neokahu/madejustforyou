@@ -1,0 +1,14 @@
+{
+ "prompt": "Use Images 1 and 2 as the character reference for the older woman, Images 3 and 4 as the character reference for the man, Image 5 as the pose reference for his cupped hands, and Image 6 as the background and style reference for this back hall: the slate-blue back door with its clear glass pane, the pale grey-green side wall, the brass hook holding the faded red collar. Photograph a vertical medium two-shot on an overcast day, camera at chest height facing the corner where the door meets the side wall at about 45 degrees: the door and its glass left of centre, the side wall with the hook and collar on the right. The man stands on the left, nearer the door; the woman stands on the right beside him, about 40 cm apart; both turned three-quarters to the camera, faces in the upper third. At his chest height, his two hands are held together, palms up and cupped side by side, little-finger edges touching, thumbs along the outer edges, fingers curled slightly upward, empty, ready to hold a small framed picture; he watches her. Her right hand rests at her waist, fingers lightly curled; her left arm is relaxed, the hand resting against her left thigh; her eyes rest on the collar on the hook beside her right shoulder, mouth soft. Every ring finger bare, wrists bare: no rings, no watch, no jewellery. Soft cool daylight through the door glass from frame left, 35mm lens, realistic, quiet.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

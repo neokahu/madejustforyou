@@ -1,0 +1,15 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the grandfather standing, Images 3 and 4 as the character reference for the 15-year-old girl on her toes, Images 5 and 6 as the character reference for the 8-year-old boy and Image 7 as the background and style reference for the room, the sash window and the mug on the sill, keep every face, hairstyle and outfit identical. Photograph a medium shot from inside the room at 45 degrees to the window wall, at a standing adult's eye height. At the tall sash window the grandfather stands at frame right, three-quarters to the camera, his right hand raised to his eye height with the fingertips resting against the glass, his left arm relaxed at his side. The girl stands at frame left on her toes, her right arm raised, her right thumb pressed flat on the glass about two hand-lengths above his fingertips, her left hand resting on the sill. The boy stands at the grandfather's left hip, his hand resting on the sill, head tilted up, watching. A clear stretch of glass lies between her thumb and his fingertips. Warm, low late-afternoon sun through the window from frame left, the sun itself outside the frame, warm light on the glass. 35mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-8.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

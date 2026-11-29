@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the background and style reference for the street, the light and the season, photograph a low white wooden picket fence with its top rail at hip height running across the frame between two front lawns, its small gate standing open at the centre. Beyond the fence: a green lawn and the side of a modest pale-cream clapboard house, soft in the distance, with a leafy tree. The same mild sunny late-spring morning, low sun from frame-right, off-screen. Medium-wide, eye level, 35mm lens, natural colour, realistic photograph.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this boy of 8, keep his face, short black hair with a soft fringe and plain teal crewneck sweatshirt identical. Photograph his head and shoulders, facing the camera, with a closed-mouth grin, cheeks raised, eyes lowered to something in his lap; both hands rest in his lap below the frame. Plain light-grey seamless studio backdrop, soft daylight from camera left with gentle fill from the right, 85mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-3.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

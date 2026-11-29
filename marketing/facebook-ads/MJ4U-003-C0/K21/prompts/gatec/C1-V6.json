@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this man, photograph a close-up of his two hands resting palms-down on a plain light-grey table top in front of him, a clear gap of tabletop between them, fingers slightly spread so all five fingers of each hand are visible. The oatmeal cardigan cuffs sit at his wrists with a pale-blue shirt cuff showing under each. Fair, slightly ruddy aged skin with natural lines and veins. His ring fingers and wrists are bare: no rings, no watch, no band. Soft window light from camera left, 50mm lens from slightly above, shallow depth of field, realistic texture.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V3.png"
+ ],
+ "aspect_ratio": "3:2",
+ "resolution": "2K",
+ "output_format": "png"
+}

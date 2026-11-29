@@ -1,0 +1,14 @@
+{
+ "prompt": "Using Image 1 as the background and composition reference for the living room and the lead on the chair, Images 2 and 3 as the character reference for the grandfather seated and his quiet grief, Image 4 as the character reference for the girl's hair and hoodie and Images 5 and 6 as the character reference for the boy's hair and sweatshirt, keep every person's hair and clothes identical. Photograph a wide shot from the living-room doorway at chest height, from behind the two children. Foreground, soft: the back of the girl's head and her right shoulder at frame left; the boy at frame right with his back to the camera, his two hands behind his back at the small of his back, palms facing the camera, palms up and cupped side by side, the edges of the little fingers touching, fingers gently curled, open and empty, ready to hold a small gift upright. Background, sharp: across the room the grandfather sits in the armchair beside the window, head bowed, eyes on the leather lead coiled over the chair's left arm, his left fingertips resting on the lead, his right hand resting on his knee. Faces of the children turned away toward him. Warm, low late-afternoon sun through the window from frame left, the sun itself outside the frame. 35mm lens, focus on the grandfather, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-4.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

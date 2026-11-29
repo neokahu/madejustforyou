@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this boy of 8, keep his face, short black hair with a soft fringe and plain teal crewneck sweatshirt identical. Photograph him full body, seated sideways on the front edge of a plain wooden chair seat, three-quarters to the camera from frame left: his back upright, both hands resting on his own knees, his feet dangling above the floor in grey sneakers; navy joggers. A child of 8. Bare wrists, bare fingers. Plain light-grey backdrop, soft daylight from camera left, 50mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-3.png"
+ ],
+ "aspect_ratio": "2:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Image 1 as the character reference for the woman's hand and heather-grey cuff, Image 2 as the character reference for the man's cupped hands and rolled slate-blue cuffs, Images 3 and 4 as the character reference for the woman's and the man's chins and clothing, and Image 5 as the style reference for the faded red collar and the hall light. Photograph a vertical close-up at chest height, camera square to the man's chest. Along the top edge of the frame: the man's chin and short sandy-brown beard on the left, the woman's chin and soft closed mouth on the right, both looking down. In the middle of the frame, his two hands are held together, palms up and cupped side by side, little-finger edges touching, thumbs along the outer edges, fingers curled slightly upward, empty, ready to hold a small framed picture, his rolled slate-blue sleeves at the bottom of the frame. From the right edge, the woman's right hand, in its heather-grey knit cuff, holds the faded red nylon collar up by its strap, her thumb resting on the brass buckle, fingers behind the strap, so the collar hangs as a loop about a hand's width to the right of his hands, its bottom level with his fingertips, its small round tag turned away. Three hands in frame, five fingers each, every finger bare: no rings, no watch, no bracelet. Soft daylight from frame left, 85mm lens, shallow depth of field, realistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

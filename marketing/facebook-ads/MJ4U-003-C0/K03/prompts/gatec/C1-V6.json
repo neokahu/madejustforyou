@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this woman's skin and cardigan. Keep her face, age, warm medium-dark brown skin, short natural silver-grey curly hair cropped close and small gold stud earrings identical to the references; the same open rust-terracotta chunky cable-knit cardigan over a cream crew-neck tee, charcoal straight trousers and tan flat shoes; her face free of glasses; she reads about 65. Close-up of her two hands from above: her forearms rest on a plain light-grey table top, both hands lie side by side, palms down, with a clear gap of table between them, fingers slightly spread so all five fingers of each hand are visible; the rust cable-knit cardigan cuffs reach her wrists. one thin plain gold band sits on the ring finger of her left hand; every other finger is bare and both wrists are bare; her left hand is the one on the right side of the picture. Soft window light from the left, 85mm lens, natural skin texture with fine age lines, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V3.png"
+ ],
+ "aspect_ratio": "4:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

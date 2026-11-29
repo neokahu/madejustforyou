@@ -1,0 +1,12 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the structure and texture reference for the suncatcher and Image 3 as the structure reference for the suncatcher seen at an angle, and Image 4 as the pose reference for how the suncatcher sits and its size against the hands. Place the suncatcher from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger: it hangs flat against the inside of the lower pane, seen at an angle from the room's right side, its front facing the room, on its black chain in a V from its two top corner holes up to one small clear round suction cup on the glass just above it, below the meeting rail. Remove the red rectangle. Keep everything else in Image 1 unchanged: both people, the window, the sill, the room and the light.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/_build/S6-crop-marked.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-34R.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/PS2-window-sd2.png"
+ ],
+ "aspect_ratio": "3:4",
+ "quality": "high",
+ "output_format": "png"
+}

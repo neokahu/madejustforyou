@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this woman, photograph a close-up of her two hands resting palms-down on a plain light-grey table top in front of her, a clear gap of tabletop between them, fingers slightly spread so all five fingers of each hand are visible, short natural nails. The sage-green sweater cuffs sit at her wrists. Deep brown skin with natural texture. Her fingers and wrists are bare: no rings, no bracelet. Soft window light from camera left, 50mm lens from slightly above, shallow depth of field, realistic texture.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V3.png"
+ ],
+ "aspect_ratio": "3:2",
+ "resolution": "2K",
+ "output_format": "png"
+}

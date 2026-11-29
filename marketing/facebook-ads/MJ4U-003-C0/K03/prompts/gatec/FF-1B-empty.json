@@ -1,0 +1,12 @@
+{
+ "prompt": "Using Image 1 as the character reference for the woman's face and expression, Image 2 as the character reference for her hair, skin and earrings, Image 3 as the character reference for the young woman's hand and mustard sleeve, and Image 4 as the style and background reference for the room and the light, create a close-up photograph of the woman seated among taped moving boxes, the camera slightly above her eye line. Her face sits in the upper-middle third of the frame, eyes looking down toward her lap, eyes wet, lips pressed together, about to laugh. The lower third of the frame shows the plain front of her rust cable-knit cardigan and cream tee; her hands rest in her lap below the bottom edge of the frame. The young woman's right hand rests on the older woman's right shoulder at the frame edge, mustard sleeve visible, fingers bare and still. Boxes soft behind her, soft daylight from camera left, 85mm lens, shallow depth of field, natural skin texture, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-S2-empty.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

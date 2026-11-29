@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this man's skin, age and shirt. Photograph him from the lower chest to the waist in the same plain light-grey studio, facing the camera: his two hands are held together, palms up and cupped side by side, little-finger edges touching, thumbs along the outer edges, fingers curled slightly upward, empty, ready to hold a small framed picture, held in front of his chest; his forearms angle up from his waist with the slate-blue oxford sleeves rolled twice to mid-forearm in two neat folds. Every finger is bare skin, both ring fingers bare, both wrists bare: no rings, no watch, no bracelet. Short clean nails, light sandy hair on the forearms. Soft window light from camera left, 85mm lens at chest height, shallow depth of field, realistic skin texture.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V3.png"
+ ],
+ "aspect_ratio": "3:4",
+ "resolution": "2K",
+ "output_format": "png"
+}

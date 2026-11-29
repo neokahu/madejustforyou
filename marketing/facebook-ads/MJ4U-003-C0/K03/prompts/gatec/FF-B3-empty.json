@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Image 1 as the character reference for the older woman, Image 2 as the character reference for the older man, and Image 3 as the style reference for the room's light and the moving boxes, create a medium-wide photograph at eye level from three-quarter behind and to the right of the couple, inside an emptied old house. They stand side by side facing a bare back window that fills the upper two thirds of the frame. Through the clear glass: a worn wooden back-porch step, the back door at the left of the window with a small dog-door flap in its lower panel, and a bare patch of worn lawn beside a weathered wooden fence; the yard is still and empty under overcast-bright daylight. The woman stands on the right, nearer the camera, her head turned slightly down toward her right hip, a sliver of her cheek visible; her two hands are held low in front of her right hip, palms up and cupped side by side, open and empty, as if about to receive a small gift; one thin plain gold band on her left ring finger. The man stands on her left, his right arm around her back, his hand resting on her right shoulder. Their backs face the camera: her short silver curls and rust cardigan, his close grey hair and olive quarter-zip. The room is a little darker than the yard. 35mm lens, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-S2-empty.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

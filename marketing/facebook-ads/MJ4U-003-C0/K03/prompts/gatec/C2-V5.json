@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this man. Keep his face, age, medium-dark brown skin, close-cropped grey hair with a receding hairline, short neat salt-and-pepper beard and thin black rectangular glasses identical to the references, glasses always on; the same olive-green quarter-zip knit sweater over a light-blue collared shirt with the collar points showing, khaki chinos and brown leather shoes; he reads about 65. Full body, seated on a low plain grey sofa cushion, facing the camera, knees apart a little, both feet flat on the floor. Both hands rest on his knees, palms down, fingers slightly spread so all five fingers of each hand are visible; one thin plain gold band sits on the ring finger of his left hand; every other finger is bare and both wrists are bare. Calm warm expression. Whole figure in frame. 50mm lens at chest height. Plain light-grey studio backdrop and floor, soft window light from camera left, natural skin texture, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V3.png"
+ ],
+ "aspect_ratio": "3:4",
+ "resolution": "2K",
+ "output_format": "png"
+}

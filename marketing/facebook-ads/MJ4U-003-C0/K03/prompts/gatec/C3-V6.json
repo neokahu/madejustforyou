@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this man's skin and shirt. Keep his face, short black hair in a low fade, short trimmed black beard and medium-dark brown skin identical to the references; the same navy-and-white small-check button-down shirt with both sleeves rolled twice to mid-forearm as in Image 2, forearms bare, dark-wash jeans and white sneakers; every finger and both wrists bare; he reads about 35. Close-up of his two hands and forearms from above: his forearms rest on a plain light-grey table top, both hands lie side by side, palms down, with a clear gap of table between them, fingers slightly spread so all five fingers of each hand are visible; the navy check sleeves are rolled twice and sit at mid-forearm, the folds clearly visible. Soft window light from the left, 85mm lens, natural skin texture, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V3.png"
+ ],
+ "aspect_ratio": "4:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

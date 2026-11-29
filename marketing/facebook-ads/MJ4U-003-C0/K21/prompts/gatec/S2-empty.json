@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the older man and Image 3 as the background reference for her porch, door, steps and bowl, photograph from her porch at door-handle height, about one metre up, looking down her three wooden front steps. In the lower-left foreground, beside the white door frame, a low, wide, shallow speckled slate-blue ceramic dog water bowl, about 20 cm across and 7 cm tall with water inside, sits on the porch boards. He stands at the foot of the steps, right foot on the first step, left foot on the path, looking up toward the door, his face in three-quarter view in the upper-middle of the frame; both forearms forward at belly height, his two hands open palms-up side by side in front of his belly, the edges of his little fingers touching, fingers slightly curled, thumbs relaxed at the sides, open and empty, as if carrying a small flat tray; the cardigan cuffs at his wrists, his fingers bare, seen from above. A plain brown doormat. Morning sun from behind the camera's left, off-screen; porch-roof shade on the boards; his green lawn and the street behind him, soft. He wears charcoal trousers; his ring fingers and wrists are bare, no ring, no watch. Realistic photograph, 50mm lens, natural colour.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

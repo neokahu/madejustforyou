@@ -1,0 +1,14 @@
+{
+ "prompt": "Using Images 1, 2, 3 and 4 as the composition and texture reference for four printed photographs, each kept exactly as it is, Image 5 as the character reference for the young man's right hand and rolled navy check cuff, and Image 6 as the character reference for the young woman's left hand and pushed-up mustard sleeve, create a top-down photograph of the lid of a taped brown cardboard moving box, a strip of plain clear packing tape running across it. The four prints lie in a loose row across the middle of the lid, left to right Image 1, Image 2, Image 3, Image 4, slightly overlapping, each turned at a different small angle, flat on the cardboard with faint shadows under their edges. The young man's right hand rests flat on the lid at frame left, fingertips just touching the left edge of the first print, sleeve rolled to mid-forearm, fingers bare. The young woman's left hand rests at frame right, index and middle fingers on the corner of the fourth print as if she has just set it down, sleeve pushed up, fingers bare. The print borders and the cardboard are plain. Soft daylight from frame left, 35mm lens, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/D1-SNAP.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/D2-SNAP.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/D3-SNAP.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/D4-SNAP.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V6.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

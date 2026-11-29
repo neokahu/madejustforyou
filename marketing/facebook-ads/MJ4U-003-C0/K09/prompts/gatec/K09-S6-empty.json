@@ -1,0 +1,14 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the grandfather and his open laugh, Image 3 as the character reference for the girl, Images 4 and 5 as the character reference for the boy and Image 6 as the background and style reference for the living room, keep every face, hairstyle and outfit identical. Photograph a medium shot three-quarters from the grandfather's left at seated eye height, the sash window glowing behind him at frame left. He sits forward in the armchair and raises both arms toward the window at frame left, elbows slightly bent, his two hands together at his eye height, palms up and cupped side by side, the edges of the little fingers touching, fingers gently curled, open and empty, ready to hold a small gift upright; his eyes on his hands, mouth opening into a laugh. The girl stands just behind his right shoulder, her hands resting on the back of the chair, grinning at him. The boy kneels at the chair's left arm at frame right, his forearms resting on the arm, grinning up at him. All three faces sit in the upper half of the frame and keep natural warm light. Bare fingers and wrists on all three. Warm, low late-afternoon sun through the window from frame left, the sun itself outside the frame. 40mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-8.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-8.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

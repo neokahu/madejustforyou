@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this woman. Keep her face, natural black hair pulled up in a high rounded puff, medium-brown skin and small silver hoop earrings identical to the references; the same mustard-yellow ribbed knit sweater with both sleeves pushed up to mid-forearm, light-wash jeans and white sneakers; every finger and both wrists bare; she reads about 30. Full body, standing, facing the camera, weight on both feet, feet hip-width apart on the floor. Her arms hang relaxed, palms resting against the sides of her thighs, the pushed-up sleeves at mid-forearm clearly visible. Warm smile, eyes to the lens. Whole figure from hair to shoes in frame with a little space above and below. 50mm lens at waist height. Plain light-grey studio backdrop and floor, soft window light from camera left, natural skin texture, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V3.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

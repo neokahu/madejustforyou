@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this grandfather of about 75, keep his face, short white side-parted hair, clean-shaven face, rust-brown knit V-neck sweater vest and light-blue chambray shirt buttoned at the wrists identical. Photograph a close-up of his two hands from slightly above as he sits: both hands rest on his knees on charcoal-grey trousers, palms up and cupped side by side, the edges of the little fingers touching, fingers gently curled, open and empty, ready to hold a small gift upright. The light-blue chambray shirt cuffs are buttoned at both wrists. Aged skin with soft wrinkles, visible veins and a few age spots; five fingers on each hand, every finger bare skin, both wrists bare below the cuffs. Plain light-grey seamless studio backdrop, soft daylight from camera left with gentle fill from the right, 85mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-3.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

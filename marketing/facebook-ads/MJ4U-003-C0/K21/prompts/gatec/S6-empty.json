@@ -1,0 +1,13 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the older man, Images 3 and 4 as the character reference for the woman and Image 5 as the background and composition reference for the room and the window, photograph a medium-wide two-shot inside her front room from the room's right side, the camera about 2.5 metres back and about 40 degrees off the window's axis, at chest height. The white sash window is at the left of the frame; one small clear round suction cup sits on its lower pane just below the meeting rail. The woman stands at the left-centre, farther from the camera, and the man at the right, nearer, side by side about one metre back from the window, both facing it in three-quarter profile and looking at the lower pane. His hands are loosely clasped in front of his waist, resting against his cardigan. Her arms hang relaxed with her hands resting against her thighs. Morning sun through the window, off-screen, warm on their faces from the left. Ceiling and upper wall above their heads. He wears charcoal trousers; his ring fingers and wrists are bare, no ring, no watch. Her locs are tied back low at the nape; her fingers are bare, no rings. Realistic photograph, 50mm lens, natural colour.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L3.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

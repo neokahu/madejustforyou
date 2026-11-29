@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Image 1 as the background reference for the pale-oak back door, its tall glass pane and the garden beyond, and Images 2 and 3 as the character reference for the woman's hands and rust-orange ribbed sweater cuffs, create a close photograph at eye level from inside the kitchen, facing the door glass, which fills the frame. Outside, the garden rests in cool soft shade, greens muted, the sun hidden behind a cloud. The woman stands just in front of the camera facing the glass. Her two hands press flat against the inside of the glass at the same height, centred at about two fifths of the frame's height, fingers pointing up, the backs of her hands toward the camera, thumbs toward each other with a gap of about two and a half palm-widths of clear glass between them; her forearms rise from the lower corners of the frame with the rust ribbed cuffs at her wrists. Every finger is bare skin. Soft cool room light, focus on the glass, 50mm lens. Natural documentary photography, warm morning palette, light film grain.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/LOC-K.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V4.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

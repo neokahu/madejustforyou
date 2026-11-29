@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for this woman, photograph her full body sitting on a low plain wooden step in a plain light-grey photo studio, facing the camera, knees together, feet flat on the floor. Keep her face, deep brown skin, shoulder-length locs tied back low at the nape in one low ponytail, small plain gold stud earrings and sage-green crewneck sweater identical to the references. Natural look. Her fingers and wrists are bare: no rings, no bracelet. She wears blue jeans and white canvas sneakers. Both hands wrap around a plain white ceramic mug that rests on her knees, all fingers curled around the mug. She is laughing, lips parted, eyes creased, head tipped back slightly. Soft window light from camera left with a gentle fill from the right, natural colour, realistic skin texture, documentary portrait style. 50mm lens at her eye level.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V3.png"
+ ],
+ "aspect_ratio": "2:3",
+ "resolution": "2K",
+ "output_format": "png"
+}

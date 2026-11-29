@@ -1,0 +1,13 @@
+{
+ "prompt": "Using Images 1 and 4 as the character reference for the older woman, Images 2 and 5 for the older man, and Image 3 as the character reference for the young woman's hand and mustard sleeve, create a photograph of an emptied living room on moving day: cream walls with paler rectangles where pictures once hung, taped brown moving boxes stacked behind, a wood floor. The camera looks over the older woman's left shoulder from slightly above her. She sits on a low grey sofa; her two hands rest together on her lap in the lower middle of the frame, palms up and cupped side by side, the edges of her little fingers touching, fingers slightly curled, open and empty, as if about to receive a small gift; one thin plain gold band on her left ring finger. A loose strip of torn plain brown kraft paper lies across her knees. The older man sits at her right, his shoulder against hers, leaning toward her hands, eyes on them, his face three-quarter to the camera in the right third of the frame, glasses on, his left hand resting on his own knee with one thin plain gold band on its ring finger. From behind the sofa, the young woman's right hand rests on the older woman's left shoulder, mustard sleeve pushed up, fingers bare. Soft bright daylight from a window off frame at camera left. 35mm lens, natural skin texture, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

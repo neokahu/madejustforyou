@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this woman's skin, age and cardigan. Photograph a close-up of her two hands resting palms down on a plain light-grey tabletop, side by side with a clear gap of table between them, fingers relaxed and slightly spread so all five fingers of each hand are visible. The heather-grey knit cardigan cuffs sit at each wrist. Every finger is bare skin, both ring fingers bare, both wrists bare: no rings, no watch, no bracelet. The hands of a woman about 65: fair skin, fine creases at the knuckles, short plain unpainted nails. Soft window light from camera left, 85mm lens looking down at 45 degrees, shallow depth of field, realistic skin texture.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V3.png"
+ ],
+ "aspect_ratio": "3:2",
+ "resolution": "2K",
+ "output_format": "png"
+}

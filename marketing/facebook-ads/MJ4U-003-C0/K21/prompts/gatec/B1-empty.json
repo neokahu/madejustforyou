@@ -1,0 +1,12 @@
+{
+ "prompt": "Using Images 1, 2 and 3 as the character reference for the older man and Image 4 as the background reference for the picket fence, the gate and the light, photograph a frontal medium shot at eye level, head to mid-thigh. He stands in the open gate of the low white picket fence, its top rail at his hip, facing the camera. His two hands together, palms up and cupped side by side, the edges of his little fingers touching, fingers slightly curled and thumbs relaxed at the sides, open and empty, as if about to receive a small gift; the cardigan cuffs at his wrists, his fingers bare, held in front of his lower chest, elbows bent against his ribs. His eyes look just past the lens; a quiet, purposeful expression. Behind him, his green lawn and the side of his pale-cream house, soft. Low morning sun from frame-right, off-screen, on his face. Sky above his head in the top quarter of the frame. Realistic photograph, 50mm lens, natural colour.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L2.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

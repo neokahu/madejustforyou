@@ -1,0 +1,12 @@
+{
+ "prompt": "Using Image 1 as the background reference for the kitchen's pale-oak back door, its tall glass pane, the garden and the gold sun patch, create a medium shot at eye level facing the door, the glass pane centred and about three fifths of the frame wide. Use Images 2 and 3 as the character reference for the boy and Image 4 as the character reference for the woman. The boy stands at the left of the door and the woman at the right, both turned three-quarters toward the glass so their faces show in profile between one quarter and two fifths of the frame's height. The boy's two palms press flat on the glass at his chest height, fingers pointing up, with a gap of about one hand-length of clear glass between his hands, his elbows bent. The woman's right hand presses a small clear suction cup onto the glass a hand's width above the middle of that gap, her right forearm raised beside her face; her left hand rests at her waist. She wears the rust-orange ribbed crewneck sweater with its cuffs at her wrists, olive straight trousers and cream socks; every finger of hers is bare skin. He wears the plain heather-grey crewneck sweatshirt, dark-grey joggers and white socks. Low morning sun from outside, upper left, comes softly through the glass; the gold patch and the steel bowl sit at the bottom edge. 35mm lens, light film grain.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/LOC-K.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V2.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

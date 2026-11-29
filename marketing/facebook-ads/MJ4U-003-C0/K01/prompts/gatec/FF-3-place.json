@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the structure and texture reference for the suncatcher, and Image 3 as the style reference for how this suncatcher hangs on this door glass only. Place the suncatcher from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger: it rests flat against the inside of the door glass between the boy's hands, its front facing the camera, the inner edges of his hands resting on the front of its left and right black frame edges; its short black chain rises from its two top corner holes in one inverted V to the small clear suction cup under the woman's fingers. Soft sun comes through it from behind. Remove the red rectangle. Keep everything else in Image 1 unchanged: both people's hands and fingers, the suction cup, the glass, the garden and the light.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/ff/FF-3-crop-marked.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/SP1-door.png"
+ ],
+ "aspect_ratio": "3:4",
+ "quality": "high",
+ "output_format": "png"
+}

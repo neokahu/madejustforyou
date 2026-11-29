@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the background and style reference for the house's window style and the season, photograph a quiet front room from inside on a sunny morning, from the room's right side about 2.5 metres back and about 40 degrees off the window's axis, at chest height. At the left of the frame stands a white wooden sash window: an upper sash of six small panes over a single clear lower pane, with a wide white painted sill. The glass is clear and bare; through it, a soft out-of-focus green front yard, a white picket fence along the sidewalk and trees in full leaf in bright sun. Light warm off-white painted walls, plain and evenly lit; a simple linen armchair at the right edge; a plain wooden floor. The sun stays outside behind the window and soft bounce light fills the room. 35mm lens, natural colour, realistic photograph.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

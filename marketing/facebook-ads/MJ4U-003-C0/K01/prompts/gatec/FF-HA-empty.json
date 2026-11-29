@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Image 1 as the background reference for the light-oak floorboards, the plain brushed-steel dog bowl and the morning light, and Images 2 and 3 as the character reference for the woman's hands, sweater and trousers, create a photograph taken with the camera resting on the floorboards, the lens at the height of the bowl's rim, looking into the kitchen away from the back door. The empty steel bowl sits sharp in the lower third, centred, inside a warm gold patch of low sun that comes from behind the camera on the left. Just beyond the bowl the woman kneels on the floor facing the camera; the top edge of the frame crosses her chest. Her two hands are together just above the middle of the frame, palms up and cupped side by side, the edges of her little fingers touching, fingers slightly curled, open and empty, with open space above them; her elbows rest bent at her sides. She wears the rust-orange ribbed crewneck sweater with its cuffs at her wrists, olive straight trousers and cream socks; every finger of hers is bare skin. Behind her, cream cabinets and a white wall stay soft. Shallow depth of field focused on the bowl rim, 24mm lens. Natural documentary photography, warm morning palette, light film grain.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/LOC-K.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V4.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

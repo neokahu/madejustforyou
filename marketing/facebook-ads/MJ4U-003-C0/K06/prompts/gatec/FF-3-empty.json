@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this man, Image 4 as the character reference for his lowered eyes and small smile, and Image 5 as the pose reference for his cupped hands. Photograph a vertical over-the-shoulder medium close-up in a kitchen on an overcast day, the camera just behind and slightly above his right shoulder. At the left edge of the frame, in soft focus: his right cheek, the edge of his short sandy-brown beard, his right ear, and the collar and shoulder of his slate-blue oxford shirt. He stands at a pale kitchen counter, head tilted about 10 degrees down, a small closed-mouth smile. In the middle of the frame, a little above centre, at chest height, his two hands are held together, palms up and cupped side by side, little-finger edges touching, thumbs along the outer edges, fingers curled slightly upward, empty, ready to hold a small framed picture; his sleeves are rolled twice to mid-forearm. His ring fingers and wrists are bare: no ring, no watch, no bracelet, no glasses. Beyond his hands, soft and out of focus: a kitchen window with grey overcast daylight, pale painted cabinets on either side. 50mm lens, shallow depth of field, cool soft light, realistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V6.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

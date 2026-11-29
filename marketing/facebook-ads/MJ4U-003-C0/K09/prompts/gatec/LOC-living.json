@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the texture reference for the worn leather lead, photograph the empty, lived-in living room of an elderly man, wide shot from the doorway at chest height. In the middle of the frame a tan leather wingback armchair stands angled into the room, facing the camera. Directly at the chair's right side, at frame left, a tall white-painted wooden sash window, full size, its lower pane about 70 cm wide, a soft green summer garden beyond the glass; a plain white mug sits on the window sill. A low wooden side table stands at the chair's left side, at frame right, with a small potted plant. A worn wool rug in muted reds and creams lies in front of the chair. The lead from Image 1 lies coiled over the chair's left arm, at frame right. Plain cream walls, wooden floorboards. Warm, low late-afternoon sun through the window from frame left, the sun itself outside the frame, long soft light across the rug. 35mm lens, documentary realism.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-lead.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

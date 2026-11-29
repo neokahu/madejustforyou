@@ -1,0 +1,13 @@
+{
+ "prompt": "Using Image 1 as the background reference for the kitchen's pale-oak back door with its tall clear glass pane, the garden and the morning light, create a medium two-shot from low, the lens about two feet above the floor and tilted up slightly, facing the door. The clear glass pane rises behind the two people through the top third of the frame and spans more than half its width. Use Images 2 and 3 as the character reference for the boy: he sits cross-legged on the floorboards in the gold sun patch, turned three-quarters toward the door, holding a plain cream mug in both hands in his lap, his eyes lifted toward the upper part of the glass. He wears a faded navy plain long-sleeve tee, dark-grey joggers and white socks. Use Images 4 and 5 as the character reference for the woman, on the right of the picture beside him: she is lowering herself to the floor, knees bent and almost on the boards, one hand holding her own plain cream mug at her hip, her other arm reaching behind his back toward his far shoulder. She wears the rust-orange ribbed crewneck sweater with its cuffs at her wrists, olive straight trousers and cream socks; every finger of hers is bare skin. Both faces sit between one third and one half of the frame's height. Low morning sun from outside, upper left, warms their hair. 35mm lens. Natural documentary photography, warm morning palette, light film grain.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/LOC-K.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V10.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V9.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V1-ear2.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

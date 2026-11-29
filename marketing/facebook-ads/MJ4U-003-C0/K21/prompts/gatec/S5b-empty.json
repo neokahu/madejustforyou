@@ -1,0 +1,12 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the older man seen from behind, Image 3 as the character reference for the woman and Image 4 as the background reference for her front window and room, photograph a medium close-up from behind and between them, inside her front room, the camera square to the window at shoulder height. The single clear lower pane of the white sash window fills the middle of the frame, bright with morning sun, a green yard and a white picket fence soft beyond. The woman stands at the left of the frame with her back to the camera, locs tied back low, sage sweater shoulder; her right arm is raised and her right palm presses a small clear round suction cup, about 4 cm across, onto the glass just below the meeting rail; her left hand rests on the wide sill. The man stands at the right of the frame with his back to the camera, bald crown and silver-white fringe, cardigan shoulder; the fingertips of his left hand press flat against the glass at the centre of the lower pane, below her hand, and his right hand rests on the sill. The sun stays outside behind the glass; soft bounce light on their shoulders. He wears charcoal trousers; his ring fingers and wrists are bare, no ring, no watch. Her locs are tied back low at the nape; her fingers are bare, no rings. Realistic photograph, 50mm lens, natural colour.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L3.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

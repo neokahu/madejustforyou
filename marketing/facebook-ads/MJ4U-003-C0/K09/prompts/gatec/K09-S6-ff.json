@@ -1,0 +1,12 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the structure and texture reference for the suncatcher, and Image 3 as the composition reference for its true size beside an adult's hands, and Image 4 as the structure reference for the panel turned about 30 degrees. Place the suncatcher from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger: it stands upright on his raised cupped palms at his eye height, resting on its bottom edge, its front turned about 30 degrees toward the camera with the window glass behind it, his fingertips curled lightly against the front of its bottom black border; its black chain hangs loose from its two top corner holes and falls down behind the panel under its own weight; no part of the chain rises above the panel's top edge; the low sun behind it makes its colours glow softly, and the faces and the wall keep their natural warm light; his hands are bare. Take only the size relation from Image 3; the people, hands and room come from Image 1. Remove the red rectangle. Keep everything else in Image 1 unchanged: his laugh, the girl and the boy and their grins, the armchair, the window and the light.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/ff/_build/K09-S6-marked.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-hands-v4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-34R.png"
+ ],
+ "aspect_ratio": "1:1",
+ "quality": "high",
+ "output_format": "png"
+}

@@ -65,3 +65,4 @@ products/suncatcher-dog-memorial/ads/build/
 __pycache__/
 *.pyc
 .claude/guard-ack
+.cache/

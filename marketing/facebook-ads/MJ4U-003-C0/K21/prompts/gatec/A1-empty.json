@@ -1,0 +1,12 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference for the older man, Image 3 as the character reference for the woman and Image 4 as the background and composition reference for the street, her house and the hedge, photograph the scene from just behind the man's right shoulder, the camera about 1.3 metres behind him and a little above his shoulder. At the right of the frame, from the middle down, the back of his head (bald crown, short silver-white fringe) and his oatmeal cardigan shoulder. He stands facing the gap in the waist-high hedge, weight on his left foot, both forearms forward at belly height, his two hands open palms-up side by side in front of his belly, the edges of his little fingers touching, fingers slightly curled, thumbs relaxed at the sides, open and empty, as if carrying a small flat tray; the cardigan cuffs at his wrists, his fingers bare; his hands show just left of and below his shoulder, in the lower-middle of the frame. Beyond the hedge gap, about six metres away, her house: the empty porch with the slate-blue bowl beside the white door, and her front window in the upper-left third, where the woman stands inside behind the glass, her left hand resting on the sill, face turned down toward the porch. Sky and roofline fill the top quarter. Low morning sun from the left, off-screen; his back in soft shade. Realistic photograph, 50mm lens, natural colour.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

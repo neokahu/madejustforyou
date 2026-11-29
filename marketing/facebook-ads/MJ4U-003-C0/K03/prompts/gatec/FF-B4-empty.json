@@ -1,0 +1,12 @@
+{
+ "prompt": "Using Image 1 as the character reference for the older woman's left hand, cuff and gold band, Image 2 as the character reference for the young man, Image 3 as the character reference for the young woman, and Image 4 as the style and background reference for the room and the light, create a photograph at eye level in the emptied living room. About two metres from the camera the young man and the young woman crouch side by side among taped moving boxes, softly out of focus but recognisable, faces three-quarter toward the camera, both looking toward frame left; he rests his forearms on his knees, she rests one hand on a box top. In the near foreground the older woman's left hand enters from frame left at mid-height, sharp, index finger extended toward the middle of the frame, other fingers curled, one thin plain gold band on its ring finger, the rust cardigan cuff at the wrist; the hand spans about a quarter of the frame width. The middle and lower foreground is open, soft-focus room. Soft daylight from camera left, 50mm lens at f/2, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-S2-empty.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

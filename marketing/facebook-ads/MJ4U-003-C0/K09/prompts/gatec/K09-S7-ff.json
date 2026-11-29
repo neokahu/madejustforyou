@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the structure and texture reference for the suncatcher, and Image 3 as the composition reference for its true size on a window beside a 9.5 cm mug. Place the suncatcher from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger: it hangs flat against the inside of the window glass, its front facing the room, on its thin black chain in a V from its two top corner holes up to one small clear suction cup on the glass under the girl's right thumb; the grandfather's fingertips rest against the bottom edge of its black frame, steadying it on the glass; the sun behind it makes its colours glow softly, and the faces and the wall keep their natural warm light. Take only the size relation from Image 3; the people, hands and room come from Image 1. Remove the red rectangle. Keep everything else in Image 1 unchanged: all three people, the girl's thumb, the grandfather's hand, the sash window, the mug on the sill and the light.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/ff/_build/K09-S7-marked.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-window-sd.png"
+ ],
+ "aspect_ratio": "1:1",
+ "quality": "high",
+ "output_format": "png"
+}

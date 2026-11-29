@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the background and composition reference, edit it: remove the small framed photo from the shelf and fill that area with the bare pale-wood shelf top and the white wall behind it. Keep everything else in Image 1 exactly the same: the steel bowl, the floorboards, the sunlight, the focus and the framing.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/ff/ST-2b.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

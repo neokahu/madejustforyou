@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this woman. Keep her face, age with the fine lines at her eyes, medium olive-tan skin, shoulder-length dark-brown wavy hair with the side part on her right, small gold stud earrings and rust-orange ribbed crewneck sweater identical to the references. Her hair is tucked behind her left ear, the ear on the right side of the picture, that ear visible with its stud. Head-and-shoulders portrait at eye level, 85mm lens. Her head faces the camera while her eyes turn to camera right, watching someone off-camera; her brows draw slightly together and her lips press closed. Her shoulders are square, her arms resting at her sides below the frame. Plain warm-grey seamless studio background, soft daylight from camera left with a gentle fill from the right. Natural skin texture, light film grain.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V1-ear2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V3.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

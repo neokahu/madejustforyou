@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1, 2 and 3 as the character reference for this woman. Keep her face, age, hair and clothing identical to them: silver-blonde hair, mostly silver with a little ash-blonde left, in a low bun at the nape with a few loose strands at the temples; fair skin, light blue-grey eyes, a soft oval face with fine lines at the eyes and mouth; a woman about 65; heather-grey long open knit cardigan over a plain navy crew-neck top, charcoal trousers. Head-and-shoulders portrait to mid-chest, turned about 30 degrees towards camera right as in Image 3, both arms relaxed down at her sides with the hands resting against her thighs below the frame. Expression: eyelids lowered halfway, eyes looking down towards chest height, brows eased, lips closed and soft, mouth corners level, cheeks relaxed as she slowly breathes out, shoulders dropped low. Her hands, wrists, ears and neck are bare: no rings, no watch, no bracelet, no earrings, no necklace, no glasses. The same plain light-grey photo studio, soft window light from camera left with a gentle fill from the right, 85mm lens at eye level, shallow depth of field, realistic skin texture.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V3.png"
+ ],
+ "aspect_ratio": "2:3",
+ "resolution": "2K",
+ "output_format": "png"
+}
