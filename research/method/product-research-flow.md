@@ -201,6 +201,14 @@ stop out of season, so they get Hold with a recheck at the next season start. Wa
 land on a short code (`xx123abc456-fbf`); search that code too before calling a product weak. Use
 WinningHunter for ad counts; Koala's "stores advertising it" missed products with 20+ live creatives.
 
+**Verify in Meta, not WinningHunter (added 2026-11-30):** WinningHunter's start and last-seen dates were
+wrong for 4 of 7 products in the first batch (ads it marked as seen yesterday had stopped in June), and most
+of its ad ids do not open in the Meta Ad Library. The Go evidence is what Meta shows: open the advertiser's
+page in the Ad Library with the "active" filter and a keyword from the product (`view_all_page_id=<page>&q=<word>`),
+and read the start date of each live ad. Days live = today minus that start date. Reviews: Judge.me stores
+answer `judge.me/reviews/reviews_for_widget?...&sort_by=created_at&sort_dir=desc`; Loox stores show a
+"Newest" sort in their `loox.io/widget` iframe. Many reviews with the same timestamp are seeded; ignore them.
+
 Saturation is a flag, not a kill: if many stores sell the same listing and the count has stopped
 rising, step 5 must find a clear edge. (Margin and a better version beat headcount; see the scorecard,
 principle P4.)
