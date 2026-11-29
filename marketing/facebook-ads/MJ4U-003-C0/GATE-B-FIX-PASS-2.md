@@ -26,7 +26,7 @@ The 07 verdicts are in `<K>/qa/GATE-B-07.md`, under "Re-check 2026-11-29". The s
 | 11 | K21 PS2-window-sd | ~12.5 in (the 311 px box was ignored) | tight-crop placement (box ≈50% of the crop width) |
 | 12 | K21 PS1-hands-sd | 4 chain ends; a grey strand on the hand | re-place with the chain wording below |
 
-**Chain wording for held or standing panels (lesson):** every free-text chain description went wrong (necklace, bottom corners, four ends). Use: "its short black chain hangs from its two top corner holes in one small loose loop just above the panel's top edge; nothing else touches the hands or the neck."
+**Chain wording for held or standing panels (owner rule 2026-11-29, replaces the old "loop above the edge" wording):** when a person holds the panel, or it stands on a surface, the chain **falls down under its own weight**. It never stands up or forms a loop above the panel, as if the panel were hanging. Use: "its black chain hangs loose from its two top corner holes and falls down behind the panel under its own weight, out of sight; no part of the chain rises above the panel's top edge". A chain that rises to a cup or hook belongs only in a hanging (window or door) shot.
 
 Then 07 re-checks only these files, and Gate B goes to the owner.
 
@@ -47,3 +47,38 @@ Still open:
 - #8 K09 left orbit and #9 K11 right orbit: new orbits from plain grey fronts (K03 method: an NBP grey front, then a Mini orbit)
 
 **Lesson:** an empty scene made by removing a product can leave a ghost, and Seedream then turns the ghost into an object. Check every empty scene at full resolution for ghosts before placing.
+
+## Progress (2026-11-29, session 2): all 12 built, waiting for the 07 re-check
+New files in `<K>/refs/` (older takes moved to `_rejected/`; sheets rebuilt):
+- #2 K01 `SP2-hands-v3.png`: new pose, the panel stands on her **cupped palms** (crewneck, ear tucked, bare fingers). Box 515 px wide (8 in: midpoint of 1.45 face widths and 2.4 palm widths), crop method, pasted back with a feather.
+- #4 K03 `P-SP2-window-v3.png`: a new empty window (NBP), suction cup cloned out locally and the box set low in the lower pane; Seedream adds the cup at the chain's apex. Mug 169 px = 9.5 cm → 17.8 px/cm; panel box 347 × 292 px (8 in, −4 % for glass depth). **Flag:** by the mug, the sash is ≈24 in and the outer frame ≈27 in, not 30 in. The panel is ≈33 % of the sash (plan band 21–32 % on a 30 in sash) and ≈28 % of the outer frame. It is right against the mug and the chain.
+- #5 K03 `P-SP1-hands.png`: cupped palms, gold band on the left ring finger visible below the panel. Box 640 px wide. **Note:** the chain rises as two short legs, not a loop.
+- #7 K09 `SCALE-hands-v3.png`: the old empty-hands scene with the ghost **repainted locally** (plain wall fit, $0), then 300 px of wall cut from between the hands so the hands agree with a 6 in panel, true-size box 864 px (no ×0.8 offset). My estimate ≈6.7 in.
+- #8 K09 `P-34L.png` (from `P-34L-orbit-grey.mp4` at 1.5 s) and #9 K11 `P-34R.png` (from `P-34R-orbit-grey.mp4` at 2.4 s): grey fronts `P-FRONT-grey.png`, then Mini orbits. No screws, rim or pinholes. Run with `ACK-SHOTS` (one-move utility clip, per the routing table).
+
+Rejected this pass: `K01/_rejected/K01-SP2-misrouted.png` (my shell bug sent the K03 wording to the K01 scene, and it added a ring). Board-in-hands scenes `_build/*-hands-board*.png` were not used (see lesson 2).
+
+**Lessons:**
+1. A ghost on a **plain wall** can be repainted locally for free (fit the wall gradient, repaint the space between the hands). On a busy background, generate a fresh scene instead.
+2. **In-hand plates: use cupped palms, not a two-sided grip.** With a grip on the left and right edges, the hand spacing sets the panel width, and NBP always spaces the hands for an oversized object (a blank board came out ≈2.4 face widths). An NBP edit shortened the board but did not move the hands. With cupped palms the hands span ≈17 cm, which fits a 6 or 8 in panel whatever NBP prefers.
+3. In zsh arrays start at 1: `${U[0]}` is empty. Write URLs into the JSON with Python, never via shell arrays.
+
+Spend this pass: ≈$1.58 (MJ4U-003 total today $14.03).
+
+
+## Fix pass 3 (2026-11-29, after the 07 re-check 2 and the owner's chain rule)
+**Owner:** "when people hold it, the chain should fall down, not be held up like it is hanging; it looks unnatural." Every held or standing plate was redone with the falling-chain wording (re-placed on the same measured boxes, so scale is unchanged):
+- K01 `SP2-hands-v4.png`, K01 `SP3-bowl-v3.png` (chain falls down the panel's side onto the floor), K03 `P-SP1-hands-v2.png`, K21 `PS1-hands-v3.png`
+- K06 `SP1-hands-v6.png`: new **cupped-palms** scene. The old pose, with one hand on the top edge, put the chain round his neck twice, then on his hand.
+- K09 `SCALE-hands-v3.png`: the floating chain V was repainted off the plain wall ($0). A short link shows in each hole.
+
+**Still open:**
+- K01 ear: three Nano Banana Pro edits failed to tuck the ear on the right of the picture while her head is lowered. A crop edit tucked it, but restyled the hair and left seams. Needs an owner decision.
+- K03 window: the owner's ruling on the anchor (07 S2: the panel is 34 % of a ≈24 in sash, but right by the mug and the chain).
+
+**Lesson:** a hand resting on the panel's top edge invites the generator to route the chain upward (to the neck or the hand). Cupped palms put the chain behind the panel every time (3 of 3).
+
+## After 07 re-check 3 (2026-11-29)
+- K01 `SP2-hands-v4.png`: removed a silver arc on her left ring finger that read as a ring (local, $0).
+- K01 `SP3-bowl-v4.png`: re-placed. The chain now falls straight down behind the panel (v3's chain ran across the floor, ≈2× its real length).
+- K09 `SCALE-hands-v4.png`: re-placed on the same box with the falling-chain wording. The chain hangs loose below the panel behind his hands. Hand-painting the cut chain stubs off the tabs failed: the tab outline is not a simple circle. A $0.07 re-place is cheaper than repairing it by hand.

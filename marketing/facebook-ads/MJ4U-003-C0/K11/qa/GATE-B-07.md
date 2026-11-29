@@ -100,3 +100,21 @@ Scope: only the five replacement files, with the same criteria and method as abo
 - Ring proof for both people at view 6 (no hands in any Gate B view).
 
 Log line: `2026-11-29 · 07 · K11 Gate B re-check · FAIL · S1 ×1 (P-34R-2.0s edge pinholes E51) · S2 ×1 (C1-V2-studs stud not plain) · ACCEPT: C1-V3-studs, C2-V3b · ACCEPT-WITH-NOTE: SCALE-SILL-sd (mug 1.84× image plane, ≈2.0× depth-corrected; also as H-B1)`
+
+---
+
+## Re-check 2 (fix pass 2), 2026-11-29
+
+Scope: `C1-V2b.png` (#10) and `P-34R.png` taken from `P-34R-orbit-grey.mp4` at 2.4 s (#9). Same criteria and method: full resolution, a 2× stud crop, a side-by-side of C1-V1 / V2b / V3-studs, a 1.5× edge crop of P-34R, a silhouette comparison against `P-FRONT-grey.png`; the orbit sampled with ffmpeg at 0.0 / 0.5 / 1.0 / 1.5 / 2.0 / 2.4 / 3.0 / 4.0 / 4.9 s.
+
+| file | result | measured evidence |
+|---|---|---|
+| C1-V2b.png (1696×2528) | **ACCEPT-WITH-NOTE** | ¾ view facing frame-left. Same face as V1 and V3-studs, silver-streaked black hair pulled back into a low bun at the nape, mustard ribbed cardigan open over a plain white tee, no glasses, no bindi, reads early 60s ✓. **Stud:** a smooth, polished, plain gold dome, no beading or texture (crop centred x 1170, y 1044) ✓, consistent with V1's dome and V3-studs' ball. Note: it reads a little larger than V1's (≈37 px across at this framing; about 7–8 mm against V1's ≈5–6 mm). Hands are out of frame (ring at view 6). |
+| P-34R.png (960², = orbit frame 2.4 s, mean diff 0.0) | **ACCEPT-WITH-NOTE** | **Edge clean:** at 1.5× crop of the right edge, a flat black edge band ≈18 px with no pits and no dots at the three old pinhole spots (≈ y 227, 473, 558) ✓ (closes the S1). Edge thickness ≈18 / sin 40° ≈ 28 px at ≈129 px/in ≈ **5.5 mm** (real 5 mm) ✓. Cavalier rear silhouette, drooping feathered ears, red heart, white florals, tail at the right, four spirals, jump rings into both top tabs, one flat rigid panel; **no lettering** ✓. The silhouette is the front artwork compressed by the turn, not redrawn. **Angle:** face width ≈565 px vs mean height ≈650 → aspect 0.87 against 1.2 → **yaw ≈40°** (plan ≈30°, owner ruling ≈25°): more turned than asked. Note: a suction cup with an empty boss sits above while the chain legs run out of frame (angle ref only). Orbit source only: edge-on at ≈4.0 s; never cut from the clip. |
+
+### Defects (re-check 2)
+- `[S3] P-34R.png · REFS-PLAN P-34R "≈30° turned right" · yaw ≈40° · 05 · acceptable as an angle reference; if a shot needs ≈30°, an earlier frame of the same orbit (2.0 s) carries less turn, but check its edge for pinholes first`
+- `[S3] C1-V2b.png · C1 must-not-change "small plain gold stud" · plain dome ✓ but slightly larger than V1's · 05 · name "small" in every brief`
+
+### Concept verdict after re-check 2
+**K11 Gate B: PASS. 0 S1 · 0 S2.** P-34R closes the edge S1 and C1-V2b closes the stud S2. Lockable: C1-V1, C1-V2b, C1-V3-studs, C2-V1, C2-V2, C2-V3b, P-SCENE, P-FRONT-grey (source), P-34R, SCALE-SILL-sd (also as H-B1, with its Gate C watch). P-34L stays dropped by owner ruling. Still open before first frames, not Gate B: the ring proof for both people at view 6.

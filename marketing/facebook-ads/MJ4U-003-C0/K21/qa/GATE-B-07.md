@@ -80,3 +80,38 @@ Only the replaced or new files were judged, with the same criteria and method: f
 
 ### Concept verdict after re-check
 **Gate B (K21): FAIL. S1 = 2** (PS2-window-sd at 0.53 of the pane, ≈12.5 in; PS1-hands-sd with 4 chain ends on 2 holes). **S2 = 1** (metal strand on his right hand). D1-B closes the missing standing-Bailey ref. Every other ref accepted in the first pass stands. To pass: retake PS1 and PS2 once more, then re-run this check on those two files.
+
+---
+
+## Re-check 2 (fix pass 2), 2026-11-29
+
+Scope: `PS2-window-sd2.png` (#11) and `PS1-hands-v2.png` (#12). Same criteria and method: full resolution, pixel-row scans for the pane and the panel, 2–4× crops of the chain, cup and both hands, a silhouette check against `designs/K21.png`.
+
+| file | result | measured evidence |
+|---|---|---|
+| PS2-window-sd2.png (1536×2752) | **ACCEPT-WITH-NOTE** | **Scale passes:** panel outer ≈ **300 px** (dark run x ≈ 625–925 at y 1500, plus the thin edges); lower-pane glass x ≈ 302–1236 = **934 px** → **0.32 of the pane** (target 0.33, band 0.27–0.40) → ≈19.4 cm on the 60 cm pane ≈ **7.6 in** (plan 8 in, band 6.4–9.6) ✓. Aspect 300/250 = 1.20 vs 1.19 ✓. Beagle silhouette with the **head to the left**, heart, florals, rainbow sky and daisies match the export; four spirals, black frame; **no lettering** ✓. Chain: one inverted V from both top tabs to one clear suction cup ✓. No seam around the placed area; no ghost. **Notes:** (1) the cup is ≈40 px = **0.13 of the panel** (target ≈0.20, band 0.16–0.24): small, as before; (2) the cup sits on the lower sash's glass just under the meeting rail, while the plan says "on the upper glass". The panel rests on the lower pane, as planned. |
+| PS1-hands-v2.png (1530×2720) | **ACCEPT-WITH-NOTE** | **Chain fixed:** at each top lug a jump ring, then a short run that turns and drops **behind the panel's top edge** (the panel is held face-up, tilted to camera, so the far edge hides the rest). One chain, no tails, nothing over the fingers or thumbs ✓. **Hands fixed:** no grey strand, wire, ring, watch or bracelet on either hand at 2× (crops x 150–550 × 1500–2100 and x 1050–1450 × 1400–1850) ✓. Thumbs on the front border, fingers behind; light-blue shirt cuff and oatmeal cardigan ✓. **Scale:** panel ≈ 680–700 px across against a hand back ≈ 310 px → **≈2.2–2.3 palm widths** (band 1.92–2.88) ✓. Silhouette head left, heart, florals; **no lettering** ✓. Note: the viewpoint is still over his left shoulder (head at frame-right), as before. |
+
+### Defects (re-check 2)
+- `[S3] PS2-window-sd2.png · REFS-PLAN §4.4 cup ≈1/5 of the panel, cup on the upper glass · cup 0.13 of the panel, on the lower sash's glass · 05 · state the cup size in window briefs`
+- `[S3] PS1-hands-v2.png · REFS-PLAN §3 viewpoint · over his left shoulder; A1 is over his right · 05 (carried over)`
+
+### Concept verdict after re-check 2
+**K21 Gate B: PASS. 0 S1 · 0 S2.** PS2-window-sd2 closes the scale S1 (0.32 of the pane, ≈7.6 in), and PS1-hands-v2 closes the chain S1 and the strand S2. Lockable: C1-V1…V3, C2-V1b/V2/V3, D1-A, D1-B (buckle note), P-SCENE, P-34L, P-34R, PS1-hands-v2, PS2-window-sd2.
+
+---
+
+## Re-check 3 (chain rule), 2026-11-29
+
+Scope: `PS1-hands-v3.png` only (re-placed with the falling-chain wording). New criterion applied (owner rule 2026-11-29): when a person holds the panel, the chain falls down under its own weight behind the panel; it never stands up or loops above it. Method: full resolution, 10–20 px grids, 2–3× crops of both tabs, the left edge and both hands, corner-to-corner edge lengths (the panel is tilted), a diff against `_build/K21-hands-empty.png`, a side-by-side with `_rejected/PS1-hands-v2-chain-up.png`.
+
+| file | result | measured evidence |
+|---|---|---|
+| PS1-hands-v3.png (1530×2720) | **ACCEPT-WITH-NOTE** | **Chain rule passes:** right tab (x 890–1000, y 1170–1230): a jump ring and 3 links run along the top edge and drop behind the panel; left tab (x 200–290, y 1340–1400): a jump ring, the chain passes behind, and its slack hangs **straight down past the panel's left edge** (x 245–262, y 1430–1545) and goes on behind his left hand. One chain, no free ends, nothing above the panel, nothing over a finger or thumb ✓. **Scale:** corners ≈ (245, 1375), (1005, 1215), (1222, 1755), (467, 1993) → top edge ≈777 px, bottom ≈792 px, **≈785 px across**; his left hand back at the knuckles ≈ 320 px (x ≈100–420) → **≈2.45 palm widths (plan 2.4, band 1.92–2.88)** → ≈8.2 in (v2 read ≈7.5 in; the panel is ≈13 % larger than in v2, now nearer the 8 in target). **Hands:** no ring, watch, bracelet or strand (2× crops) ✓; thumbs on the front border, fingers behind; light-blue cuff under the oatmeal cardigan ✓. Beagle silhouette **head left**, heart, daisies, rainbow sky, four spirals, black frame; **no lettering** ✓. The whole scene was regenerated (block diff 0.1–13 % on his head and shoulder), but the read is the same man: white hair, short white beard, oatmeal cardigan. |
+
+### Defects (re-check 3)
+- `[S3] PS1-hands-v3.png · REFS-PLAN §3 viewpoint · over his left shoulder; A1 is over his right (carried) · 05`
+- `[S3] PS1-hands-v3.png · E45 watch · ≈8.2 in, 13 % larger than the accepted v2 on the same box · 05 · measure scene hand shots against this plate`
+
+### Concept verdict after re-check 3
+**K21 Gate B: PASS. 0 S1 · 0 S2.** PS1-hands-v3 meets the owner's chain rule and replaces PS1-hands-v2, whose chain the rule now fails. Lockable: C1-V1…V3, C2-V1b/V2/V3, D1-A, D1-B (buckle note), P-SCENE, P-34L, P-34R, PS1-hands-v3, PS2-window-sd2.

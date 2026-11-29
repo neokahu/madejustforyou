@@ -138,3 +138,7 @@ Use the **"Model routing by task"** table in `research/reference/video-team/adap
    - the credits you spent
 
 Do not commit. Do not touch other concepts' folders.
+
+
+## Chain rule (owner, 2026-11-29)
+When a person holds the panel, or it stands on a surface, its chain falls down under its own weight, behind the panel. It never stands up in a loop, as if the panel were hanging. A chain rising to a cup or hook belongs only in a hanging shot. For in-hand plates, use cupped palms (the panel standing on them), not a hand on the top edge. Wording: `GATE-B-FIX-PASS-2.md`.

@@ -87,3 +87,39 @@ Any generated collar tag in a close shot is blank, turned away, or reads the pri
 - **SP2-door:** they record the pane as ≈464 px. I measured 436 px of clear glass at the panel's height; they likely included the glass rebate. Both readings put the panel in band.
 - **SP1-hands:** they record hand length ≈860 px. I agree, and my scale result matches.
 - **Missed by the build:** neither note mentions the ghost object or the chain length.
+
+---
+
+## Re-check 2 (fix pass 2), 2026-11-29
+
+Scope: `SP1-hands-v2.png` (#6). I also verified the producer's SP2-door ghost fix in passing, because the concept verdict depends on it. Same criteria and method: full resolution, 10–50 px grids, 3× edge crops, a side-by-side against `_rejected/SP1-hands.png`, and a diff of SP2-door against L1.
+
+| file | result | measured evidence |
+|---|---|---|
+| SP1-hands-v2.png (1728×2304) | **ACCEPT-WITH-NOTE** | **Chain fixed:** one continuous chain from the top-left tab, up in a slack loop whose apex sits ≈240 px (≈2 in) above the top edge at his shirt placket (well below the beard), then down behind his right fingers to the top-right tab. Not taut, nothing round the neck, no tails ✓. **Scale:** outer frame x ≈ 475–1285 = **810 px** (3× edge crops), against 735 px in the earlier take, which measured 6.35 in on the same body scale (the shirt, collar and buttons sit at the same pixels in both). Same-scale ratio → **≈7.0 in**, inside the plan's 4.8–7.2 in band but at its top. Cross-checks spread: finger length (knuckle to tip ≈450 px ≈ 9 cm) gives ≈6.8 in; shirt placket (≈135 px ≈ 3.5 cm) and button (≈42 px ≈ 11.5 mm) give ≈7.6–8.0 in after a depth correction; the hand-back breadth is not usable in this pose. **Hands:** both bare, no ring, no watch, no bracelet; five digits on the lower hand (thumb up the left edge, four fingers under the bottom edge); slate-blue sleeves rolled to mid-forearm ✓. On-model: black Labrador rear silhouette, drop ears, heart, florals, swirling-tree sky, four spirals, black face with a tan ply edge, as in the export; **no lettering** ✓. No ghost of the old taut chain above the panel or at the beard. Note: his upper hand rests flat over the top edge, not the plan's grip "by its left and right frame edges" (S3, as before). |
+| SP2-door.png (verified, not re-judged) | **ACCEPT** | The diff against L1 now sits only inside x 228–691, y 623–1327 (the pane); 0 changed px at x > 700, and 0 in the old ghost box x 735–775, y 1170–1290. The earlier S2 is closed. Scale numbers from the first re-check stand. The S3 about the redrawn view through the glass stands. |
+
+### Defects (re-check 2)
+- `[S3] SP1-hands-v2.png · E45 watch · ≈7.0 in by the hands (band top 7.2); the shirt cross-check reads ≈7.6–8.0 in · 05 shot · in every hand shot, measure against this plate and reject anything larger than it`
+- `[S3] SP1-hands-v2.png · physics (proposed criterion, cross-concept) · the chain loop stands above the top edge with no support; the panel is vertical in his hands, so a real chain would fall behind it · 05 (prefer "chain falls behind the panel" in scene briefs)`
+- `[S3] SP1-hands-v2.png · REFS-PLAN SP1 grip · top hand flat over the top edge, not side-edge grip · 05 / owner at sign-off`
+
+### Concept verdict after re-check 2
+**K06 Gate B: PASS. 0 S1 · 0 S2.** SP1-hands-v2 closes the S1, and SP2-door's ghost S2 is verified closed. Lockable: C1-V1…V3, C2-V1…V3, D1-A, D1-B, L1, P2-SCENE, P2-34L, P2-34R, P2-BACK/P2-BACK-HERO as judged in the first pass, SP1-hands-v2, SP2-door. Open S3s go to the owner with the sheet (rings at view 6, the L1 tag, the scale watch above).
+
+---
+
+## Re-check 3 (chain rule), 2026-11-29
+
+Scope: `SP1-hands-v6.png` (new cupped-palms scene `_build/K06-hands-cupped.png`, crop method) only. New criterion applied (owner rule 2026-11-29): when a person holds the panel, the chain falls down under its own weight behind the panel; it never stands up or loops above it. Method: full resolution, 10–20 px grids, 4–6× crops of both tabs, a shirt button and both hands, a diff against the empty scene, my own palm and button measurements before reading the box.
+
+| file | result | measured evidence |
+|---|---|---|
+| SP1-hands-v6.png (1792×2400) | **ACCEPT-WITH-NOTE** | **Chain rule passes:** at each tab a jump ring and 3–4 links arc inward at tab height (highest link y ≈ 1322–1325, tab tops ≈1335, top edge ≈1362, i.e. ≈0.4 in above the edge and no higher than the tabs) and drop behind the panel; no loop, no strand at his neck or hands. **Scale:** panel outer x ≈ 615–1180 = **≈565 px**, height ≈ 495 px (1.14). Palm: his left cupped hand from the centre seam to the outer palm edge ≈ 330–340 px → **≈1.7 palm widths (plan 1.75, −3 to −5 %)** → ≈5.7–5.9 in. Cross-check: shirt button 37 px across (x 886–923) ≈ 11.5 mm → 3.2 px/mm at the shirt → 6.9 in at the shirt plane, ≈6.3–6.4 in after the hands-forward depth correction. Best estimate **≈6.1 in** (plan 6 in, band 4.8–7.2), closer than v2's ≈7.0 in. **Son vs C2-V1…V3:** sandy-brown short even beard, slate-blue oxford, sleeves rolled to mid-forearm ✓; **both hands bare: no ring band on either ring finger, no watch, no bracelet** (2× crops) ✓; five digits per hand (thumb up each side edge, four fingers curled under) ✓. The scene crops his head at the nose, so face and hair identity are judged only by beard, mouth and wardrobe (the SP1 anchor is his hands, so this is allowed). On-model: black Labrador rear silhouette, drop ears, heart, florals, swirling-tree sky, four spirals, black frame; **no lettering** ✓. **Paste-back:** diff box x 371–1407, y 968–2399; no seam on the placket, buttons, pocket or sleeves at 1:1; buttons and placket continuous through the feather. |
+
+### Defects (re-check 3)
+- `[S3] SP1-hands-v6.png · REFS-PLAN SP1 pose "held by its left and right frame edges, thumbs on the front border" · cupped palms, thumbs up the side edges · owner to accept the pose change at sign-off (the plan's anchor relation holds: ≈1.7 vs 1.75 palm widths)`
+- `[S3] SP1-hands-v6.png · identity coverage · head cropped at the nose; identity rests on beard, wardrobe and hands · 05 (scene shots of the son take face and hair from C2-V1…V3, never from this plate)`
+
+### Concept verdict after re-check 3
+**K06 Gate B: PASS. 0 S1 · 0 S2.** SP1-hands-v6 meets the owner's chain rule and replaces SP1-hands-v2, whose standing loop the rule now fails. Lockable: C1-V1…V3, C2-V1…V3, D1-A, D1-B, L1, P2-SCENE, P2-34L, P2-34R, P2-BACK/P2-BACK-HERO as judged in the first pass, SP1-hands-v6, SP2-door. Open S3s go to the owner with the sheet.
