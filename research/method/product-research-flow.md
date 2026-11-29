@@ -59,15 +59,22 @@ the tracker (what we already sell), memory notes on season cutoffs.
 1. List the seasonal occasions whose `start_selling_by` is 4 to 12 weeks away.
 2. Always include the evergreen occasions: birthday, anniversary, memorial, new baby, housewarming,
    "just because" for family.
-3. For each, name the recipients (grandparents, parents, couples, pets, kids...) and check the tracker
-   for gaps: a recipient × occasion with no live product is a gap worth hunting.
-4. Write a hunt list of 3 to 5 targets (recipient × occasion). At least half must be evergreen.
+3. For each occasion, **list every buyer group before scanning** (for Christmas: whole family, couples
+   and first Christmas, baby, pets, kids, long-distance family, memorial, new home, grandparents).
+   Each group gets at least 1 or 2 candidates in step 2, or a written reason why not. Without this the
+   list drifts to last season's favourite group (the team's Christmas 2026 list leaned to grandparents).
+   Check the tracker for gaps: a recipient × occasion with no live product is worth hunting.
+4. **Work out the order deadline per supplier:** last customer order date = occasion date minus
+   (production days + shipping days + 2 to 6 days of delay), per supplier we would use (US and Vietnam
+   workshops differ a lot). Mark it "estimate" when the supplier gave no numbers.
+5. Write a hunt list of 3 to 5 targets (recipient × occasion). At least half must be evergreen.
 
 **Pass criteria (Gate 0):**
 
 | Check | Pass | Else |
 |---|---|---|
-| Seasonal runway | `start_selling_by` is at least **4 weeks** away (time to design, build, make ads) `[CALIBRATE]` | Hold to next year |
+| Seasonal runway | `start_selling_by` is at least **4 weeks** away (time to design, build, make ads), and the supplier's last order date leaves at least 3 weeks of selling `[CALIBRATE]` | Hold to next year |
+| Buyer groups | every buyer group of the occasion is listed | list them |
 | Mix | at least half the targets are evergreen | add evergreen targets |
 | Gap | each target has no live MJ4U product, or the live one is winning and we want a second | drop the target |
 
@@ -92,6 +99,8 @@ open. Mother's Day and evergreen grandparent and memorial gifts are open.
 | S3 | A spiking brand's best ads | WinningHunter `get_store_top_ads` | 1 credit | when S2 shows a spike |
 | S4 | Long-running ads in the gift niche we don't track | WinningHunter `search_facebook_ads` for the hunt-list recipient, US, ads running 30 days or more | 1 credit | weekly |
 | S5 | Marketplace best sellers | Apify Etsy or Amazon best-seller actor for the hunt-list keywords | Apify credits | monthly |
+| S6 | Competitor best-seller pages | the store's `/collections/<occasion>?sort_by=best-selling` (or `/collections/all`), then `/products/<handle>.js` for price and type. Fastest buyer-group coverage: take the top 60-70 of a big competitor's occasion collection and sort them by buyer group | free | per occasion |
+| S7 | Competitor variant growth | count how many versions of one design a competitor lists (materials, shapes, recipients). Many new versions = they are expanding a design that sells | free | when a design repeats |
 
 **S1 survivor rule:** a new product seen on `tracked_shops` becomes a card only when it is **still
 listed on the next weekly read** (14 days or more). Note the read date, since Koala shows no dates.
@@ -126,9 +135,9 @@ to 40% to pass. Any failed veto ends the card.
 | # | Veto check | Pass | Else |
 |---|---|---|---|
 | V1 | Buildable | Teeinblue can do the personalization with features we know work (`research/reference/teeinblue-assets-guide.md`) | Kill (or Recycle if one question needs an answer) |
-| V2 | Base product exists | our POD supplier sells the base product and ships to the US | Kill |
+| V2 | Someone can make it | at least one of our suppliers can make the base product and ship to the US: a POD platform (Merchize and others) or a local workshop. Local workshops often have no website, so the answer can come from the owner or a supplier message, not a data pull | Kill, or Recycle while waiting for a supplier answer |
 | V3 | Price band | planned price **$25 to $70** | Kill |
-| V4 | Margin | break-even CPA = price + shipping charged − all-in cost − fees is **$25 or more** (formula in `marketing/facebook-ads/engine/economics.py`; MJ4U-111 sits near $38) | Kill, or Recycle with a higher price or bundle |
+| V4 | Margin | break-even CPA = price + shipping charged − all-in cost − fees is **$25 or more** (formula in `marketing/facebook-ads/engine/economics.py`; MJ4U-111 sits near $38). At this gate the cost can be an estimate from a similar product we already make; mark it "est." The real quote comes at step 6 | Kill, or Recycle with a higher price or bundle |
 | V5 | Timing | evergreen, or the occasion still has 4 weeks of runway | Hold to next season |
 | V6 | Family connection | the ad can show a relative giving it and a family memory, not the receiver alone | Kill |
 | V7 | Brand fit | warm, personal, heartfelt; not edgy, political or crude | Kill |
@@ -154,6 +163,29 @@ inside about 100 tokens a month for validation. Run the pulls in a subagent that
 3. **Store side:** Koala `product` (2 tokens: best-seller rank, ads pointing to it) and
    `product_saturation` (2 tokens: how many stores sell the same listing, and whether that is rising).
 4. Optional: Koala `price_check` (2 tokens) when our price would sit far above theirs.
+5. **New reviews in the last 30 days** on the competitor's product page (read in the browser; the review
+   widgets load by JavaScript). This is the closest thing to real recent sales. Traps from the team's
+   Christmas 2026 run:
+   - Koala's best-seller rank and "% growth" are cumulative. A pajama product ranked first had 1 new
+     review in 30 days (its rank came from Father's Day); a "+269%" product had 0.
+   - Some stores share the same reviews across products (same review ID on two products): then the
+     review count for that store means nothing.
+   - Reviews dated before the product's publish date were moved over from another product. Don't count them.
+6. **Exact copies:** Koala `find_retailers` (2 tokens) lists the stores selling the same design. Check
+   them by image, not by name or store; "same design" means the same design on any store. 0 exact
+   copies = open. A factory selling it ready-made = prices will be pushed down.
+
+**Searching ads well (before concluding "no ads"):**
+- Search several parts of the product URL in one call, comma-separated (WinningHunter reads them as OR),
+  then a search in ad text (`searchkeyword=adtext`) on the product's main phrase.
+- Include stopped ads of the same design: "tested and turned off" is a signal too.
+- Report one of three: running now / ran and stopped (how many days) / never advertised.
+- A keyword search pulls in other products of the same idea. Count only the same design (check by image);
+  same-idea ads go in a separate "same concept" group.
+
+**Read across, never one number.** A Go needs the layers to agree: ads (running, long, several
+creatives) + recent reviews + store count. When they disagree, write down what each says and decide in
+step 5, not here.
 
 **Pass criteria:**
 
@@ -226,7 +258,15 @@ competitor with more pixel data and reviews.
    and ad capacity]`. Ties go to evergreen, then to the bigger edge.
 2. For each pick: a one-page brief (`research/templates/design-brief.md`), a concept mockup (read the
    generation prompt docs first; the guard enforces them), a Teeinblue layer and option plan, and a
-   real cost quote with the final price.
+   real cost quote from the supplier that will make it (any supplier, including local workshops), with
+   the final price. Price rule: match the competitor's price, rounded to .95; ask the owner only if a
+   live product on the same base is priced differently.
+   **Product-type balance:** count the slate (and the season's picks so far) by product type. If one
+   type is more than 2/3 of the picks, write why and add 1 or 2 picks of another type, preferring
+   ones that raise order value (apparel) or sell alongside. The team's first Christmas 2026 picks were
+   all ornaments: correct by the data, but the store looked like an ornament shop with low order value.
+   **Competitor ads for the video team:** after approval, save the competitor's ads for the design
+   (same design / same concept, live and stopped) for `/video:new` and `rea-video` as references.
 3. **The user approves the slate.** This gate is the user's decision, not Claude's.
 4. Add each approved idea to the tracker as `MJ4U-NNN`, stage `backlog`, with `ref_product_link`,
    `ref_ads_link` and the score in `notes`. Push the Google Sheet in the same step. Write the
