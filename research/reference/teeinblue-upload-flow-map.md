@@ -193,3 +193,10 @@ Output at the end:
 - Drive folder `Hồ sơ sản phẩm/<STT>. <working name>/` with README, listing doc, images, `Artwork-ban-dang-ban/`, competitor ads.
 - Registry CSV row and master Google Sheet updated.
 - FireTasks Output filled with links only: reference link, store page, competitor ads (parent task); Teeinblue campaign edit link (Setup campaign); Drive folder link (Publish task).
+
+## Installed here (2026-11-30)
+
+- Teeinblue MCP: `claude mcp add -s user --transport http teeinblue https://mcp.teeinblue.com/mcp --header "Authorization: Bearer <token>"`, token = `TEEINBLUE_API_KEY` in `~/.global-keys.env`. Tools load in sessions started after the add.
+- Plugins `mj4u-setup` and `mj4u-launch` (user scope) from a local marketplace `mj4u` at `~/.claude/local-marketplaces/mj4u`, whose `plugins/` are symlinks into the clone `~/Desktop/projects/mj4u-product/plugins/`. The plugin.json version in `plugins/` lags (says 1.6.0); content matches `dist/` 1.8.0 / 1.3.19.
+- Update after the teammate ships: `git -C ~/Desktop/projects/mj4u-product pull && claude plugin marketplace update mj4u && claude plugin update mj4u-setup@mj4u && claude plugin update mj4u-launch@mj4u`.
+- Still not set up: logged-in Teeinblue portal browser, Shopify connection for the launch steps, local paths that point to the teammate's machine.
