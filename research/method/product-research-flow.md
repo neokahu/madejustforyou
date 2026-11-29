@@ -334,6 +334,8 @@ FB-ads engine applies the kill and scale rules (`engine/config/thresholds.json`)
 | Friday | Slate pick with the user, briefs, tracker | 6 | free |
 | Ongoing | Tests and verdicts | 7 | ad spend |
 
+The Monday part runs automatically: scheduled task `mj4u-weekly-product-research` (desktop app, Mondays 08:00 local, set up 2026-11-30). It writes `research/sprints/<date>-weekly/` and appends Gate 1 cards to the pool. Wednesday and Friday stay manual.
+
 ## How this relates to the older docs
 
 This flow is the entry point. The older docs hold the detail it points to: `0-foundation.md`
