@@ -1,0 +1,114 @@
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+
+== LỚP TRONG TIF (số | tên lớp, tối đa ~30 ký tự | cỡ+vị trí) ==
+0||2000x2000+0+0
+1|Background|2000x2000+0+0
+2|Layer 4|2000x1989+0+11
+3|bg|2027x2000-13+0
+4|Layer 3|1085x1085+0+1090
+5|ChatGPT Image Apr 29, 2026, 05_|868x1085+0+1090
+6|Layer 2|436x938+365+1334
+7|File in_Crystal Ball Night Ligh|443x431+215+1333
+8|File in_Crystal Ball Night Ligh|2000x2000+0+0
+9|File in_Crystal Ball Night Ligh|2000x2000+0+0
+10|crystal k5|388x50+1225+1319
+11|- It is highly resistant to imp|832x49+883+1788
+12|- K5 crystal has a transparent,|1066x189+882+1564
+13|- Made from high-clarity K5 cry|856x49+883+1463
+14|1|721x726+226+309
+15|File in_Crystal Ball Night Ligh|482x475+346+414
+16|File in_Crystal Ball Night Ligh|2088x2029+0+0
+17|File in_Crystal Ball Night Ligh|2088x2029+0+0
+18|1 copy|721x726+1053+309
+19|File in_Crystal Ball Night Ligh|482x475+1172+414
+20|File in_Crystal Ball Night Ligh|2053x2029+0+0
+21|File in_Crystal Ball Night Ligh|2053x2029+0+0
+22|Front|241x55+467+1087
+23|Back|193x55+1318+1087
+24|6 x 6 cm ~ 2.36 x 2.36 in|36x545+145+371
+25|8 x 8 cm ~ 3.15 x 3.15 in|36x544+92+372
+26|10 x 10 cm ~ 3.94 x 3.94 in|36x596+39+371
+27|bg copy|2027x2000-13+0
+28|1|939x716+1243+317
+29|3.1 cm ~ 1.22 in|187x19+1389+610
+30|7 cm ~ 2.75 in|217x25+1373+523
+31|2 cm ~ 0.79 in|216x25+1045+981
+32|1|923x713+256+317
+33|3.1 cm ~ 1.22 in|186x19+401+610
+34|6 cm ~ 2.36 in|216x25+386+523
+35|2 cm ~ 0.79 in|216x25+69+982
+36|Stand base for a 6 cm sphere|635x45+50+306
+37|Stand base for a 8, 10 cm spher|719x45+1044+306
+38|Layer 12|446x627+185+1341
+39|1 copy 2|1899x1448+757+264
+40|1|654x462+1305+1379
+41|USB Cable|295x47+223+1833
+42|Natural Wooden Base|465x97+767+1833
+43|Multicolor or Monochrome|378x97+1444+1833
+44|bg copy 4|2027x2000-13+0
+45|1|808x1099+101+423
+46|1 copy 3|808x1099+1093+423
+47|ds|567x169+1213+1310
+48|Unengraved Base|651x50+181+1635
+49|Engraved Base|550x50+1223+1635
+50|bg copy 2|2027x2000-13+0
+51|multicolor led light|1848x102+76+61
+52|2|1282x1138-180+40
+53|Layer 9 copy|390x390+400+1593
+54|ChatGPT Image May 4, 2026, 10_1|2000x2016+0+0
+55|Layer 9 copy 2|390x390+1206+1593
+56|ChatGPT Image May 4, 2026, 10_1|851x851-11+1156
+57|ChatGPT Image May 4, 2026, 10_1|851x851-25+1156
+58|ChatGPT Image May 4, 2026, 10_1|851x851+351+735
+59|ChatGPT Image May 4, 2026, 10_1|851x851+1202+730
+60|Layer 9|390x390+1608+1189
+61|- This is a USB multicolor ligh|858x644+1122+310
+62|bg copy 3|2027x2000-13+0
+63|monochrome led light|1918x97+41+68
+64|2|900x1074+27+308
+65|- This is a USB monochrome LED |966x314+982+462
+66|- The warm yellow light is gent|964x314+59+1449
+67|Layer 11|813x813+1089+1046
+68|1|2032x2021-16-5
+69|Layer 6 copy|985x955+0+0
+70|Layer 7|985x1045+0+955
+71|light-bulb-14|189x221+48+35
+72|light-bulb-14 copy|189x221+1764+35
+73|on|79x38+103+116
+74|off|77x50+1821+107
+75|Multicolor|330x54+22+872
+76|Monochrome|434x54+22+982
+77|File in_Crystal Ball Night Ligh|894x880+602+362
+78|File in_Crystal Ball Night Ligh|2000x2000+0+0
+79|File in_Crystal Ball Night Ligh|2000x2000+0+0
+80|Layer 4|1693x1556+226-16
+81|Layer 6|985x955+0+0
+82|ChatGPT Image Apr 29, 2026, 05_|2000x2000+0+0
+83|Layer 1|1212x897+335+444
+84|File in_Crystal Ball Night Ligh|880x866+561+592
+85|File in_Crystal Ball Night Ligh|2000x2000+0+0
+86|File in_Crystal Ball Night Ligh|2000x2000+0+0
+87|Layer 8|1666x1531+191+220
+88|bg|2000x2000+0+0
+89|d copy 2|768x756+587+492
+90|d|768x756+589+494
+91|d copy|768x756+585+493
+92|ds|898x185+561+1477
+93|bg|2000x2000+0+0
+94|Layer 10|2000x2000+0+0
+95|File in_Crystal Ball Night Ligh|683x672+665+524
+96|File in_Crystal Ball Night Ligh|2000x2001+0+0
+97|File in_Crystal Ball Night Ligh|2000x2001+0+0
+98|Layer 8 copy|1292x1187+378+235
+99|ds|558x158+731+1345
+100|bg|2000x2000+0-36
+101|d copy 2|656x646+672+631
+102|d|656x646+674+633
+103|d copy|656x646+670+632
+104|d copy 2|656x646+672+631
+105|d|656x646+674+633
+106|d copy|656x646+670+632
+
+CANVAS (2000, 2000)
+
+Đã tách lớp vào /Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-050-moon-crystal-ball/00_cong0/mockup -> MỞ XEM template_tong_tren/duoi.jpg để đọc chữ hướng dẫn, và lớp thiết kế mẫu (tên 'des' hoặc 'Design') đặt trên nền xám để thấy chỗ nền trong.

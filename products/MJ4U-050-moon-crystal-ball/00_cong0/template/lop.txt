@@ -1,0 +1,20 @@
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+
+== LỚP TRONG TIF (số | tên lớp, tối đa ~30 ký tự | cỡ+vị trí) ==
+0||1500x1500+0+0
+1|Background|1500x1500+0+0
+2|ds|1438x1416+32+31
+3|s?n ph?m: Crystal Ball Night Li|1095x332+174+315
+4|     V�ng an to�n: 12.2 x 12.2 |650x173+745+688
+5|      �u?ng c?t: 12.7 x 12.7 cm|612x180+81+681
+6|ch� �: - Kh�ng thi?t k? c�c chi|1263x193+114+916
+7|Template d�ng cho 3 k�ch thu?c:|1112x34+194+1152
+8|Product: Crystal Ball Night Lig|1043x326+211+314
+9|     SAFE ZONE: 12.2 x 12.2 cm |680x171+751+697
+10|      DIE - CUT: 12.7 x 12.7 cm|646x179+63+697
+11|NOTE:  - Do not design importan|1192x194+122+927
+12|Template design to 3 size: 6 x |1115x38+193+1150
+
+CANVAS (1500, 1500)
+
+Đã tách lớp vào /Users/neovh34/Desktop/projects/worktree/madejustforyou/product-research/products/MJ4U-050-moon-crystal-ball/00_cong0/template -> MỞ XEM template_tong_tren/duoi.jpg để đọc chữ hướng dẫn, và lớp thiết kế mẫu (tên 'des' hoặc 'Design') đặt trên nền xám để thấy chỗ nền trong.
