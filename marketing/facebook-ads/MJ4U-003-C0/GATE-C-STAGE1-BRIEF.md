@@ -68,3 +68,7 @@ The Seedream box placement gets the size right but not the contact: the fingers 
 - **Seedream box placement and the blend edit are rejected for held shots** ("too fake… no one ever holds a panel like that"). Placement stays only for hanging (window or door) shots, where it worked: K06 H04/5d and K11 B3/B5a/B6.
 - **H3 clip prompt** (passes the guard): ≤100 words. One camera move and one action, plus a mood line. The constraint sentence uses "remain exactly as in the first frame". `ACK-SHOTS` is used for a single continuous beat.
 - **Rule:** new methods are tested on one shot through to video before any batch (memory `test-one-shot-before-scaling`).
+
+## Owner rulings 2026-11-30 (held shots unblocked)
+- **K21 S5a:** use the script's alternative. The picket fence runs along her street front, matching the accepted PS2 window plate; the hedge between the yards stays, so both hooks agree. Rewrite `K21/prompts/gatec/S5a.json` to the `briefs/K21-S5a.md` alternative before running it.
+- **K03 1A:** frame 1 shows Lady's head **and the tips of Buster's ears** through the torn corner, so the second dog reads by 1.0 s whatever the tear speed.
