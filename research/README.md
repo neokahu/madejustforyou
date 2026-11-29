@@ -63,6 +63,7 @@ research/
 
 | File | Stage | What it is |
 |------|-------|-----------|
+| [`method/product-research-flow.md`](method/product-research-flow.md) | all | **start here**: the gated 7-step flow (spy lane + original lane, pass criteria per step); idea pool = `idea-pool.csv` |
 | [`method/0-foundation.md`](method/0-foundation.md) | 0 | controlled vocabularies (products, recipients, occasions, personalization, angles) |
 | [`method/1-discover.md`](method/1-discover.md) | 1 | every demand-signal source + the exact tool/query to pull it |
 | [`method/2-generate.md`](method/2-generate.md) | 2 | the **idea engine** — *craft* a design from a validated slot (mechanic+angle+hook+aesthetic) |
