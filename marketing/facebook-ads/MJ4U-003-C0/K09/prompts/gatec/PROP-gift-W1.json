@@ -1,9 +1,9 @@
 {
- "prompt": "Using Image 1 as the structure and texture reference for the suncatcher, keep the panel, its black frame and its artwork exactly as in Image 1. Photograph it as a wrapped gift standing upright on a plain light-grey tabletop against a plain light-grey wall, front facing the camera, straight on. A plain kraft-brown paper sleeve wraps the lower two-thirds of the panel; the sleeve's top edge runs straight and even across the panel just below the dog's ears, so the sunset sky, the top of the head and both ears show above the paper. A pale-blue satin ribbon circles the sleeve and ties in a small flat bow low on its front. Its black chain hangs loose from its two top corner holes and falls down behind the panel under its own weight; no part of the chain rises above the panel's top edge. Plain unprinted paper, plain ribbon. Soft daylight from the left, 50mm lens, product photograph, documentary realism.",
+ "prompt": "Using Image 1 as the structure and texture reference for the suncatcher, keep the panel, its black frame and its artwork exactly as in Image 1. Photograph it as a small wrapped gift standing upright on a plain light-grey tabletop against a plain light-grey wall, front facing the camera, straight on, centred with plenty of empty wall around it. The wrapped gift keeps the panel's exact landscape shape from Image 1, unstretched: wider than tall, about 15 cm wide and 13 cm high; the sleeve ends flush with the panel's bottom edge and sides, fitting it snugly like a paper band. A plain kraft-brown paper sleeve wraps the lower two-thirds of the panel; the sleeve's top edge runs straight and even across the panel just below the dog's ears, so the sunset sky, the top of the head and both ears show above the paper. A pale-blue satin ribbon circles the sleeve and ties in a small flat bow low on its front. Its black chain hangs loose from its two top corner holes and falls down behind the panel under its own weight; no part of the chain rises above the panel's top edge. Plain unprinted paper, plain ribbon. Soft daylight from the left, 50mm lens, product photograph, documentary realism.",
  "image_input": [
   "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-SCENE.png"
  ],
- "aspect_ratio": "4:5",
+ "aspect_ratio": "4:3",
  "resolution": "2K",
  "output_format": "png"
 }

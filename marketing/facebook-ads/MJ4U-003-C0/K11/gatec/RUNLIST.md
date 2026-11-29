@@ -120,3 +120,13 @@ Box shares of the full width: B3 25 %, B4 20 %, B5a 20 %, B6 23 %, so all four u
 - no lettering
 - B5a: the cup sits at about y 1069, just right of the cabinet's edge (x > 125)
 - B6: the wash on the cushion stays soft and shapeless
+
+## Paste-back and self-check (role 05, 2026-11-30, local, $0)
+
+Ran `k11_plate.py paste FF-B3 FF-B5a FF-B6`. B2 and B4 are on hold (their empty scenes were rejected). Measured on the final files at full resolution, with dark-pixel scans of the frame edges.
+
+| final file | panel as placed | vs anchor | chain / cup | lettering | rings / people | seam | verdict |
+|---|---|---|---|---|---|---|---|
+| `gatec/ff/FF-B3.png` | x 407–788 (381 px), y 1120–1485 (365 px); box 383 × 368 | height 1.26 × mug height (target 1.27); width 1.69 × mug width (target ≈1.6 at the turn) ✓ | inverted V from both top tabs to one cup at ≈(590, 830) ✓ | none; silhouette solid black, heart, florals, tail, four spirals ✓ | outside the mask, untouched (diff > 30 only along the chain, x 660–755, y 938–1100; her face is unchanged) ✓ | none visible ✓ | **PASS**. S3 watch: the panel's colours read brighter than the cool pre-sun room asks ("muted"); 07 to judge, and the clip's light change starts from it. |
+| `gatec/ff/FF-B5a.png` | x 79–338 (≈255 px), frame body y 1325–1615 (≈290 px); box 304 × 272 | height 0.53 × mean head height (target 0.47–0.55) ✓; height +7 % vs the box | V to one cup at ≈(215, 1120), clear of the cabinet ✓ | none; drooping ears, heart, florals, tail ✓ | untouched (max diff 27 outside the panel) ✓ | none ✓ | **PASS**. S3: it reads nearly square (more foreshortened than "nearly square to the camera"), and its right side is a little taller than its left. |
+| `gatec/ff/FF-B6.png` | x ≈547–890 (≈340 px), y 1290–1573 (≈283 px); box 347 × 289 | height 1.18 × mug height (target 1.20); width 1.9 × mug width (target 1.85, the mug nearer) ✓ | V to one cup at ≈(700, 1055) ✓ | none; on-model ✓ | untouched (max diff 3 outside) ✓ | see note | **PASS after a mask fix.** Seedream drew a second window rail under the panel plus a mottled colour patch on it (y ≈1580–1640). The default mask cut that patch with a straight edge. `BOXES["FF-B6"]` now ends the mask at y 1582 with an 8 px feather, so the invented rail and patch are gone. A faint grey line under the panel's bottom edge remains (S3). There is no colour wash on the cushion; the clip brings the light, as planned. |

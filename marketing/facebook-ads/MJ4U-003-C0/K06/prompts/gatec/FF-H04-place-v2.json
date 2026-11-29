@@ -1,0 +1,10 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference and Image 2 as the structure and texture reference for the suncatcher. This is a close crop of one part of a door's glass pane; keep its framing exactly. Place the suncatcher from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger: it hangs flat against the inside of the clear door glass, its face towards the camera, its black chain rising in a V from its two top corner holes to one small clear suction cup on the glass above it. The hall behind is dim, so the suncatcher's colours read soft and matte from outside. Remove the red rectangle. Keep everything else in Image 1 unchanged and in the same place: the wall seen through the glass, the brass hook and the red collar, the light.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/ff/FF-H04-crop2-marked.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/P2-BACK.png"
+ ],
+ "aspect_ratio": "3:4",
+ "quality": "high",
+ "output_format": "png"
+}

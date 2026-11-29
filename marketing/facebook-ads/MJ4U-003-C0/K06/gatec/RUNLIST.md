@@ -91,6 +91,25 @@ All seven empty scenes are 1536×2752. Every marked file is in `gatec/ff/` and i
 
 **Also seen (not placements):** `ST-2b` Bear's coat reads **dark chocolate-brown** under the warm print grade and the collar reads pink. E48 says never chocolate. A local fix in 06 is probably enough (cool and desaturate the coat inside the print, $0); otherwise one re-run. 07 should rule on it. `ST-2a` and the eight views look on-model at sheet size (no rings seen); I did not grade them at full resolution in this pass.
 
+## Finals after placement (05, 2026-11-30; local, $0)
+
+Alignment: each Seedream output was matched to its empty scene by the lowest mean difference outside the box. Direct outputs (1530×2720) fit by height (×1.0118, centred; dx 0 / −2 / +2 for H50 / 3 / 5b). The 5a crop output fits by width. Mask for direct shots: box + 25 % on the sides, + 45 % above (keeps the tab links) and + 45 % below, 40 px feather. Pixels outside the mask are unchanged from the empty scene.
+
+| final | size | panel measured | inches (band 4.8–7.2) | chain | hands / seams | verdict |
+|---|---|---|---|---|---|---|
+| `gatec/ff/FF-H50.png` (frame-1 crop of `_FF-H50-full.png`, x 40–1425, y 0–2462) | 1385×2462 | 550×485 px (box was 471: Seedream drew it 1.17× larger) | **≈7.0** at 31 px/cm, top of the band | 2–4 links arc over each tab, ≈1.3 cm, then drop behind (owner ruling 4: pass) | hands redrawn, natural; a faint see-through fingertip right of the near hand (S3); no seam | accept with note: 39.7 % of frame width (≥1/3 ✓, ≤45 % ✓); 07 to measure the size |
+| `gatec/ff/FF-3.png` | 1536×2752 | 484×425 px | **≈5.95** at 32 px/cm | links drape at the tabs | palms under the panel, no seam | accept; bottom edge at y 1166 of 1920 sits in the caption band at frame 0 (07 checks the 1.5 s frame) |
+| `gatec/ff/FF-5a.png` | 1536×2752 | 287×260 px (box 258) | **≈6.6** at 17 px/cm | a few links at the tabs | cupped hands redrawn under the panel, continuous through the mask edge; left hand 5 fingers, right thumb hidden | accept |
+| `gatec/ff/FF-5b.png` | 1536×2752 | 540×455 px | **≈5.9** at 36 px/cm | links drape at the tabs | collar 82 px (≈2.3 cm) right of the panel, never over the silhouette; loop = 1.95 × panel height; no seam | accept |
+
+None of the four shows any lettering. The silhouette, heart, florals, spirals and black frame are all on-model.
+
+**Rejected raw outputs (no final made):** `FF-H04-crop-placed.png` and `FF-5d-crop-placed.png`. Seedream ignored both crops and redrew a whole door scene from Image 3, the SP2-door composition reference (alignment error 51 and 93 against 5–9 for the good ones). H04 came out as an inside view, so the mirror check doesn't apply. Both crops gave it nothing to hold on to: a plain wall seen through glass, or all-white glass.
+**Fix, ready to run (2 Seedream calls, ≈$0.14):** wider crops with context, the box at 40 % of the crop, and **no Image 3**. The box carries the scale; the SP2 plate is what pulled the recomposition, so this is a deliberate exception to "pass the scale plate", for 07 to note.
+- `prompts/gatec/FF-H04-place-v2.json` → `gatec/ff/FF-H04-crop2-marked.png`. Crop x 300–975, y 680–1580 (675×900, includes the hook and the collar seen through the glass), ×3 → 2025×2700, box up 510,960–1320,1734.
+- `prompts/gatec/FF-5d-place-v2.json` → `gatec/ff/FF-5d-crop2-marked.png`. Crop x 700–1108, y 673–1217 (408×544, includes the pane's right wooden edge and the door paint), ×3 → 1224×1632, box up 480,606–969,1026.
+- Paste-back as before: resize the output to the crop size, mask = box + 25 % (+ 100 % above for the cup and chain), 13 px feather, kept inside the glass. Then the H04 frame-1 crop x 225–955, y 700–1998 → 1080×1920.
+
 ## Calls and cost
 
 | | calls | credits | dollars |

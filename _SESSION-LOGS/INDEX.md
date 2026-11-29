@@ -14,7 +14,7 @@ _SESSION-LOGS/
 
 _Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
 
-1. **MJ4U-003 suncatcher C0: Gate B PASSED (2026-11-29, owner rulings).** All 12 fixes plus the chain-falls rule are in. Detail, rulings and lessons: `marketing/facebook-ads/MJ4U-003-C0/GATE-B-FIX-PASS-2.md` (end). **NEXT: Gate C prep**, views 4–8 and first frames per each `<K>/shotlist.md`. Held or standing product: the chain falls behind the panel (owner rule; wording in the fix doc); in-hand plates use cupped palms. Spend $15.21 of $80. Paid calls run in the main session.
+1. **MJ4U-003 suncatcher C0: Gate C, method settled (2026-11-30).** Held shots = **one-pass Nano Banana Pro frame (panel drawn in place, as with MJ4U-133) → H3 clip**. Proven on K06 5a; the owner said "clip worked". Seedream placement is for hanging shots only. **NEXT:** rewrite the held first-frame prompts as one-pass prompts, then run ONE concept end to end and get owner review before the others (rule: one shot or concept before any batch). Detail: `marketing/facebook-ads/MJ4U-003-C0/GATE-C-STAGE1-BRIEF.md` (end) and `sessions/2026-11-30-mj4u-003-c0-gate-c-method.md`. Spend ≈$27.40 of $80 (12 ads). Open: K21 S5a fence, K03 1A.
 2. **Cost stack (owner, 2026-11-27):** H3 → Seedance Mini → Fast; kie.ai → Unifically → AtlasCloud; stills NBP on kie at 2K. Prompt guard covers kie CLI + Unifically.
 3. **MJ4U-133 ornament: PAUSED** (Christmas cutoff passed). Rough cuts kept for next season.
 4. **Product research flow: first batch done, 7 survivors open** (050, 080, 001, 038, 004, 014, 024). Next: Koala for 001/038/004, 30-day reviews + Ad Library in browser, supplier cost (owner input for local workshops), Gate 3a, then slate pick with owner. Flow `research/method/product-research-flow.md`; batch `research/sprints/2026-11-first-batch/README.md`. Log `sessions/2026-11-29-research-flow-first-batch-teeinblue.md`.
@@ -26,7 +26,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Area | State (1–2 lines) |
 |---|---|
-| Suncatcher MJ4U-003 | C0: Gate B passed 2026-11-29 (owner rulings); next Gate C prep |
+| Suncatcher MJ4U-003 | C0: Gate C, one-pass method proven (K06 5a clip); next: one concept end to end |
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
 | Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |
@@ -70,6 +70,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-11-30 | [mj4u-003-c0-gate-c-method](sessions/2026-11-30-mj4u-003-c0-gate-c-method.md) | suncatcher, video-prompting |
 | 2026-11-29 | [research-flow-first-batch-teeinblue](sessions/2026-11-29-research-flow-first-batch-teeinblue.md) | idea-research, competitor-research, teeinblue |
 | 2026-11-29 | [mj4u-003-c0-gate-b](sessions/2026-11-29-mj4u-003-c0-gate-b.md) | suncatcher, platforms, video-prompting |
 | 2026-11-28 | [mj4u-003-c0-to-gate-a](sessions/2026-11-28-mj4u-003-c0-to-gate-a.md) | suncatcher, ad-testing-framework |

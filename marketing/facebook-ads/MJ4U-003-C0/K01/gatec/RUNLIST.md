@@ -119,3 +119,17 @@ Each crop is 3:4 (0.75), upscaled ×3 with Lanczos, with the box drawn ×3 (box 
 
 ### FF-HA final crop (ruling: full-panel placement, then a local crop)
 A crop that hides the panel's upper part cannot keep 9:16 at ≥1080 wide: with the panel at 1000–1420 and the bowl at 1990–2350, showing only the lower 40 % of the panel needs a window 838 × 1490 from (349, 1262). That window also lifts the bowl to 49–73 % height, into the caption band. **Recommended crop:** (28, 120) size 1480 × 2632. It trims her chin off the top edge and keeps the panel at 33–49 % and the bowl at 71–85 %, so frame 1 shows the whole panel on her palms above the bowl. The narrow crop is listed here if the Producer prefers it (≥768 wide, enough for 768p video).
+
+## E · Final first frames, HA and HB (2026-11-30, role 05, $0)
+
+Direct placements; Seedream returned the whole frame at 1530 × 2720 (exact 9:16), so there is no paste-back seam. Measured on the Seedream output at full resolution with 20 px grids.
+
+| file | how made | panel size | chain | lettering, artwork | hands, rings | verdict |
+|---|---|---|---|---|---|---|
+| `gatec/ff/FF-HA.png` (1462 × 2600) | crop (34, 120) of `FF-HA-placed.png` (the agreed 1480 × 2632 crop, re-mapped to Seedream's 1530 × 2720 frame); her face is above the frame, only hair ends at the top edge | outer 590 × 490 px (1.20 : 1, export 1.19). **0.90 × the bowl rim** (rim 652 px), exactly the plan's rule for a panel ≈1 ft behind the bowl; against the palm anchor it is +18 % of the 500 px box (inside ±20 %, at the edge: 07 to judge) | a jump ring at each tab with a few links draped inward over the top edge and down behind it; nothing loops in mid-air (owner ruling 4) | no lettering; silhouette, heart, florals, butterflies, tail right, four spirals, black frame ✓ | Seedream restyled her hands: fingers wrap the side edges and cup under the bottom edge; nails visible, no ring or band at 3× | **accept, flag scale to 07** |
+| `gatec/ff/FF-HB.png` (1530 × 2720) | `FF-HB-placed.png` with both standing jump rings painted out above the tab tops (diffusion fill on the blurred garden, x 438–530 / y 629–704 and x 1018–1088 / y 635–716); a short link stays through each hole | outer 666 × 585 px vs the 672 px box (−1 %); 44 % of frame width (plan ≈45 %); centre at ≈36 % height ✓ | before the fix, each tab carried a tall upright ring ≈70 px above the tab (reads as a hanger); after the fix nothing rises above the tabs, the chain is out of sight behind | no lettering; artwork ✓; aspect 1.14 (export 1.19, −4 %) | index and middle fingertips of both hands press the bottom frame edge; the right index tip sits just below the dog's tail, not on the silhouette; 5 + 5, bare, cuffs ✓ | **accept**, with a note |
+
+Notes for 07 and the HB clip:
+- **HB light:** the panel already reads vivid under the overcast sky, so the shade → sun change in the clip has less headroom. If the clip's onset reads weak, use the planned FF-HB-lit fallback (first + last frame).
+- **HB repaint:** at 2× a faint smooth patch shows where the rings were; at 1:1 it reads as out-of-focus garden.
+- **HA continuity:** the bowl is the tapered one with a black rubber base (as SP3, not LOC-K).

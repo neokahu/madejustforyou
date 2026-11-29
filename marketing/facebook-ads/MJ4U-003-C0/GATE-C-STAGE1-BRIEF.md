@@ -56,3 +56,15 @@ Status 2026-11-30:
 - **Placements:** 13 run (K01 HA, HB; K06 H50, H04, 3, 5a, 5b, 5d; K11 B3, B5a, B6; K21 A1, B1).
 - **Re-run prompts written, not run:** K01 2a, 3, 5a, 5b; K06 5c; K11 B2, B4; K21 B2, S2, S3, S5b, S6.
 - **On hold for owner rulings:** K03 1A; K21 S5a.
+
+## Owner verdict 2026-11-30: in-hand placements look fake
+Owner: "the placing on hand looking too fucking fake, the k01 ff-hb even have finger in front and behind the panel."
+The Seedream box placement gets the size right but not the contact: the fingers don't wrap the panel, the lighting doesn't match, and in K01 HB the fingers sit both in front of and behind it. **All in-hand placements are stopped.** Hanging (window or door) placements are not affected. In-hand first frames need a new method, chosen by the owner, before any more spend.
+
+## METHOD DECISION (owner, 2026-11-30): one-pass first frames, as with MJ4U-133
+- **Held or in-hand shots:** one Nano Banana Pro call draws the person already holding the panel. References: the empty scene or location (background and composition), the cast views (character), `P-SCENE` (structure and texture), and the scale plate (style). Use at most 2 takes. Size is judged only by eye ("they only look at the panel"). Rings and props in other hands don't matter.
+  - Proven on K06 5a: `gatec/ff/FF-5a-onepass.png` → H3 clip `gatec/clips/CLIP-5a-test.mp4`. The owner said "clip worked". Prompts: `K06/prompts/gatec/FF-5a-onepass.json`, `CLIP-5a-test.json`.
+  - A natural hold, such as raising it by the chain with the other hand under it, beats any staged "cupped palms" pose.
+- **Seedream box placement and the blend edit are rejected for held shots** ("too fake… no one ever holds a panel like that"). Placement stays only for hanging (window or door) shots, where it worked: K06 H04/5d and K11 B3/B5a/B6.
+- **H3 clip prompt** (passes the guard): ≤100 words. One camera move and one action, plus a mood line. The constraint sentence uses "remain exactly as in the first frame". `ACK-SHOTS` is used for a single continuous beat.
+- **Rule:** new methods are tested on one shot through to video before any batch (memory `test-one-shot-before-scaling`).

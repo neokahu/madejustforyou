@@ -91,3 +91,36 @@ Against `K09/asset-plan.md`: the same items were planned at 32 stills = $2.88 (v
 5. **LOC-living has a white mug on the sill** as the S7 anchor (carried to S8 through the pane width), and a full-size sash (07 note).
 6. **Wrap states measured from the top:** W1 = paper top edge just below the ears (covers the lower two-thirds), W2 = just below the heart (lower half). The shot list's "≈ 35 % / ≈ 52 %" read from the top; read from the bottom, W1 would expose the name.
 7. **Props are shot front-on, standing** (not flat from 45° above) so they work as the placement structure reference. They carry no scale plate: they are not shots, and their size is set by the box in D.
+
+---
+
+## 05 self-check of the first batch (2026-11-30, free local step)
+
+Producer rulings on the 7 deviations above: all OK (2026-11-30). The owner rule now: place only scenes that pass.
+
+Method: full-resolution crops of every hand, a kraft-colour mask and dark-row scan on the props, and box geometry worked out on the picked empties. Frame-zone rule (`shotlist.md` §0.8): faces and the visible silhouette inside y 290–1030 of 1920 (15–54 % of height). The round's caption band is y 1058–1248 (55–65 %), and the Reels UI covers the bottom ≈ 35 %.
+
+| image | verdict | evidence |
+|---|---|---|
+| GR-4…8, LI-4…8, MX-4…8 | **pass** (sheet + full-res hand crops) | Same people as views 1–3. No ring, watch or bracelet. Lily studs only. Cupped palms 5 + 5 in GR-6, LI-6 and MX-6. Notes: GR-4 wears brown loafers, not slippers (feet rarely in frame). **LI-4's raised hand is a pinch with curled fingers**, not an open hand with the thumb forward, and she stands flat. Use LI-4 for identity and wardrobe only; the S7 prompt carries the pose. |
+| PROP-lead | **pass** | Worn tan leather, dulled brass clip, no tag or text. |
+| LOC-living | **pass, with a note** | Full-size sash at frame left (the chair's right), mug on the sill (S7 anchor), no dog pictures, no text, no Christmas, sun out of frame. **The lead lies on the chair's right arm (window side), not its left.** The fix is in the prompts: S2 no longer takes the lead from this plate and names the left arm at frame right; S8 already does. |
+| LOC-car | **pass** | Plain grey interior, hedge and a driveway outside. Red seat-belt buttons are too small to read. |
+| PROP-gift-W1 | **reject** | **Shape off-model (E44).** The gift reads portrait. Frame ≈ 1197 px wide (x ≈ 340–1537), so the real panel is ≈ 1006 px tall and its bottom edge should be near y ≈ 1390, but the paper runs to y 1872. The panel and artwork are stretched tall to match: the dog sits low in a tall panel. A box drawn at 1.19 : 1 would squash it. Wrap level, no lettering and the falling chain are right. |
+| PROP-gift-W2 | **reject** | Same tall shape (paper y 1067–1874). Only the left chain hangs, none from the right hole. No lettering at the paper edge (checked at 2×). Heart shows, white florals covered: the state is right. |
+| K09-S1A-empty-a / -b | **reject both** (better: **a**: fuller face, window clearly frame left) | Identity, wardrobe and bare hands (5 + 5, no ring) are fine, but **the cupped palms sit too low**. On a: palm breadth ≈ 230 px = 8.5 cm, so 27 px/cm. Box 411 × 300 px (6 in, × 0.87 tilt). The palms at y ≈ 2280 of 2752 put the box at y ≈ 1980–2280 (72–83 %), which is 1381–1590 at 1920: under the Reels UI and outside the key zone. The box is also 27 % of the width against the 44 % target, more than 25 % off. b has the same geometry (palms ≈ 0.80–0.88). |
+| K09-S1B-empty-a / -b | **reject both** (better: **b**: camera between the front seats, both ages read right, Max in navy joggers) | **Cupped palms too low.** On b: Max's palm breadth ≈ 150 px = 6 cm, so 25 px/cm. Box 380 × 319 px. The palms at y ≈ 1830 of 2730 put the box at 55–67 % (y ≈ 1062–1287 at 1920), right on the caption band, and 25 % of the width against the 40 % target. Wardrobe: on b, Lily wears dark navy trousers (her list says light-wash jeans). On a, Lily is in black trousers and Max in blue jeans. No rings. Lily's nails look natural. |
+
+**Picks:** S1A → a, S1B → b, kept only as the record of the better take. Both fail, so **no box was drawn and no `_build/K09-S1A-marked.png` or `_build/K09-S1B-marked.png` exists.** No paste-back geometry is needed until a scene passes.
+
+### Prompts rewritten (not re-run; waiting for the owner)
+
+- **PROP-gift-W1, W2:** the aspect ratio is now 4:3 landscape, so the model is not filling a portrait frame. Both name the exact landscape shape (≈ 15 × 13 cm, unstretched), and the sleeve now "ends flush with the panel's bottom edge and sides". W2 names both chain legs. W2 still takes the new W1 as its paper reference, so re-run W1 first.
+- **K09-S1A-empty:** framed from head to waist. Grandpa holds his cupped hands up in front of his chest, a hand's length below his chin, with the hands just above the middle and the lap in the lower third. The panel then lands at ≈ 38–54 % with his face above it.
+- **K09-S1B-empty:** Max holds his cupped hands up at chest height, above the middle. Wardrobe is spelled out: Lily in light-wash jeans, Max in navy joggers. Lily's right hand rests on his forearm. **K09-S1B-ff** now keeps her hand on his forearm and no longer moves it to the sleeve.
+- **Preventive, same failure** (not yet run): K09-S3-empty and K09-S4-empty now put the cupped hands just above the middle with the lower third named, and K09-S2-empty gets the lead side from the text.
+- All 36 files pass the guard again. S1B-empty is at 249 words (cap 250).
+
+### Box and paste-back method once a scene passes (unchanged from section D)
+
+Measure the palm breadth across the knuckles (Grandpa 8.5 cm, Lily 7.5 cm, Max 6.0 cm) and compute px/cm. Box width = 15.2 cm × px/cm; height = width ÷ 1.19 (× 0.87 for a tilted-back panel). The box's bottom edge sits on the palm line, centred on the gap between the hands. Accept the framing only if the box lands inside 15–54 % of the height and within 25 % of the target width share. Crop shots (box under 30 % of W): take a square crop centred on the box, sized so the box is 50 % of the crop's width; upscale ×3; place at 1:1; scale back by ⅓; paste at the crop's origin with a 40 px feathered edge.

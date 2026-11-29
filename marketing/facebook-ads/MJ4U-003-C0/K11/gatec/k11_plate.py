@@ -24,7 +24,10 @@ BOXES = {
     "FF-B3":  {"box": (400, 1127, 783, 1495), "crop": (181, 720, 1001, 1540), "cup_y": 759},
     "FF-B4":  {"box": (585, 1419, 895, 1677), "crop": (430, 1110, 1050, 1730), "cup_y": 1161},
     "FF-B5a": {"box": (40, 1341, 344, 1613),  "crop": (0, 1041, 800, 1841),   "cup_y": 1069},
-    "FF-B6":  {"box": (547, 1304, 894, 1593), "crop": (340, 920, 1100, 1680), "cup_y": 1015},
+    "FF-B6":  {"box": (547, 1304, 894, 1593), "crop": (340, 920, 1100, 1680), "cup_y": 1015,
+               # paste override (2026-11-30): Seedream added a mottled colour patch on the sash below the panel; the
+               # default mask cut it with a straight edge; it also drew a second bottom rail under the panel. Stop the mask just under the drawn panel (its bottom edge runs y 1548-1573).
+               "mask_bottom": 1582, "feather": 8},
 }
 
 
@@ -54,16 +57,16 @@ def paste(name):
     side = cx1 - cx0
     placed = Image.open(os.path.join(FF, f"{name}-crop-placed.png")).convert("RGB").resize((side, side), Image.LANCZOS)
     bx0, by0, bx1, by1 = g["box"]
-    pad = FEATHER
+    pad = g.get("feather", FEATHER)
     # mask: the box plus the chain V and the cup above it, padded by the feather, clipped to the crop
     # polygon: a narrow cap round the cup, widening along the chain V to the padded box (keeps faces outside)
     cup_x = (bx0 + bx1) // 2
     poly = [(cup_x - 35, g["cup_y"] - 45), (cup_x + 35, g["cup_y"] - 45), (bx1 + pad, by0 - pad),
-            (bx1 + pad, by1 + pad), (bx0 - pad, by1 + pad), (bx0 - pad, by0 - pad)]
+            (bx1 + pad, g.get("mask_bottom", by1 + pad)), (bx0 - pad, g.get("mask_bottom", by1 + pad)), (bx0 - pad, by0 - pad)]
     poly = [(min(max(x, cx0), cx1), min(max(y, cy0), cy1)) for x, y in poly]
     m = Image.new("L", base.size, 0)
     ImageDraw.Draw(m).polygon(poly, fill=255)
-    m = m.filter(ImageFilter.GaussianBlur(FEATHER / 2))
+    m = m.filter(ImageFilter.GaussianBlur(pad / 2))
     layer = base.copy()
     layer.paste(placed, (cx0, cy0))
     out = Image.composite(layer, base, m)
