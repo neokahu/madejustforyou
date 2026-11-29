@@ -273,8 +273,14 @@ competitor with more pixel data and reviews.
    type is more than 2/3 of the picks, write why and add 1 or 2 picks of another type, preferring
    ones that raise order value (apparel) or sell alongside. The team's first Christmas 2026 picks were
    all ornaments: correct by the data, but the store looked like an ornament shop with low order value.
-   **Competitor ads for the video team:** after approval, save the competitor's ads for the design
-   (same design / same concept, live and stopped) for `/video:new` and `rea-video` as references.
+   **Competitor ads, downloaded (owner rule 2026-11-30):** whenever we capture a competitor product,
+   also download all its related ads: same design and same concept, live and stopped, with media
+   (video or image), copy, page and start date. Store them in
+   `products/<ID>-<slug>/ads/competitor/`: `wh/` + `wh-ads.tsv` (WinningHunter landing-URL pull: the
+   only source for stopped and deleted ads) and `meta/` + `meta-live-ads.tsv` (what runs today, from the
+   advertiser page in the Meta Ad Library). Media stays out of git. Method that works logged out: one
+   download per fresh browser tab (Chrome blocks repeat downloads per page), media taken from the ad's
+   own card after checking it holds exactly one Library ID. These feed `/video:new` and `rea-video`.
 3. **The user approves the slate.** This gate is the user's decision, not Claude's.
 4. Add each approved idea to the tracker as `MJ4U-NNN`, stage `backlog`, with `ref_product_link`,
    `ref_ads_link` and the score in `notes`. Push the Google Sheet in the same step. Write the
