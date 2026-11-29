@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the structure and texture reference for the suncatcher panel, place the same panel alone on a plain seamless white studio background. Turn the panel about 35 degrees to the right around its vertical axis, so the camera sees its face in perspective and its thin black outer edge, about 5 mm thick, along the left side. The panel is one flat rigid sheet: the black frame, the corner spirals, the stained-glass scene and the black dog silhouette stay exactly as in Image 1, seen in perspective. The two hang tabs at the top corners hold the short ends of the black chain, which rise and leave the top of the frame. Soft even three-point softbox light, a faint soft shadow on the white floor under the panel. Product photograph, 85mm lens, camera at panel height, whole panel centred with white space around it.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795904797-P2-SCENE.png"
+ ],
+ "aspect_ratio": "1:1",
+ "resolution": "2K",
+ "output_format": "png"
+}

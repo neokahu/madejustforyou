@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the pose and composition reference for the seated dog silhouette, create a dog breed reference photograph of one adult Golden Retriever with a feathered medium-gold coat, a shade between cream and red, drop ears set level with the eyes, a broad head, a deep chest and a long plumed tail resting on the ground and curling to the dog's right. Show three views of the same dog side by side at equal scale on a plain light-grey studio background: on the left, seated and seen from behind with the head turned slightly to its right, matching the silhouette pose in Image 1; in the centre, seated in three-quarter front view; on the right, seated in side view. In every view the dog sits with its front paws together on the ground. Soft even daylight, natural pet photography.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795904814-P-SCENE-crop.png"
+ ],
+ "aspect_ratio": "16:9",
+ "resolution": "2K",
+ "output_format": "png"
+}

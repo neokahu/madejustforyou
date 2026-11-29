@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the composition and texture reference for the suncatcher and its chain. Show that same suncatcher hanging straight down on its black chain, turned 35 degrees so its right edge sits farther from the camera, the whole object and chain centred on a plain light-grey studio backdrop. Keep its artwork, colours, black spiral-corner frame and proportions exactly as Image 1: one thin flat acrylic sheet in a black frame about 4 mm deep. Soft even light from camera left. Product photograph, 50mm lens.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795904872-P-SCENE.png"
+ ],
+ "aspect_ratio": "1:1",
+ "resolution": "2K",
+ "output_format": "png"
+}

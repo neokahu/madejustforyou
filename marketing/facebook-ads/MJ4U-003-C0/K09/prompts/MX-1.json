@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the style reference for lighting and sibling resemblance, photograph her younger brother: an East Asian-American boy about 8 with a round child's face and short black hair with a soft fringe, wearing a plain teal crewneck sweatshirt. Head and shoulders, facing the camera straight on, small closed-lip grin, eyes to the lens, arms resting at his sides below the frame. Plain light-grey seamless studio backdrop, soft daylight from camera left with gentle fill from the right, 85mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795930859-LI-1.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

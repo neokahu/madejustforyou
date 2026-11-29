@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the character reference for the German Shepherd dog: its ears, muzzle and black-and-tan saddle coat. Create a photograph of an old early-1990s 4x6 glossy print lying flat, filling the frame, with a white border and rounded corners. In the print, that German Shepherd lies on the top step of a worn wooden back porch, front paws stretched forward, head up, ears up, mouth open in a relaxed pant, looking just left of the camera; a screen door edge behind her. Afternoon sun from the left. The print has a warm orange colour fade and soft film grain.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795904876-REF-ALEX-PHOTO.png"
+ ],
+ "aspect_ratio": "3:2",
+ "resolution": "2K",
+ "output_format": "png"
+}

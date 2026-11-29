@@ -9,7 +9,7 @@ description: >
 
 # 05 · Visual Director (incl. art/continuity)
 
-**Read first:** `research/reference/video-team/role-research/05-visual-director.md` (§2 spec, §2.5 source rules, §2.7 acceptance, §4 brief template). For the specific tool in use, also read its adapter in `research/reference/video-team/adapters/`. The generation prompt guard hook enforces the adapter mechanically.
+**Read first:** `research/reference/video-team/role-research/05-visual-director.md` (§2 spec, §2.5 source rules, §2.7 acceptance, §4 brief template). For the specific tool in use, also read its adapter in `research/reference/video-team/adapters/`. **Assign each asset to a model using the "Model routing by task" table in `adapters/README.md`** (for example, product angle views come from a Seedance 2.0 Mini orbit, not a still edit). Don't spend on re-testing a row that already has evidence. The generation prompt guard hook enforces the adapter mechanically.
 
 ## Inputs (reject the handoff if any is missing)
 Approved script (04) · product truth pack (real photos ≥1500px on a plain background, angles, real lettering file, the exact personalization values) · brand kit + safe zones · scene ledger + list of running ads · reference library · adapter docs + cost and limits of each available tool.

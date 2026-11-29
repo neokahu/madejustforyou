@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the style reference for lighting and family resemblance, photograph his granddaughter: an East Asian-American girl about 15 with shoulder-length straight black hair worn loose with a blunt fringe, a plain coral-pink pullover hoodie, small plain gold stud earrings. Head and shoulders, facing the camera straight on, small closed-mouth smile, eyes to the lens, arms resting at her sides below the frame. Plain light-grey seamless studio backdrop, soft daylight from camera left with gentle fill from the right, 85mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795930620-GR-1.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

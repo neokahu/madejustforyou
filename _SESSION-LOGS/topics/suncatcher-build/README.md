@@ -1,6 +1,6 @@
 # Topic — Suncatcher build (dog memorial, German Shepherd "Alex")
 
-**Status (2026-11-28):** C0 rerun through the video team: **Gate A approved** (6 concepts × 2 hooks, scripts in `marketing/facebook-ads/MJ4U-003-C0/`). Waiting on the six personalizer design exports for Gate B. The Phase-1 hand-built ads below are archived history.
+**Status (2026-11-29):** C0 via the video team. **Gate B in progress:** role-05 plans done; references built; 07 re-check left 12 defects, 6 fixed. Open items: `marketing/facebook-ads/MJ4U-003-C0/GATE-B-FIX-PASS-2.md`. Session log: [2026-11-29](../../sessions/2026-11-29-mj4u-003-c0-gate-b.md). Product truth: black frame, chain on two top holes, 6 or 8 in; angle views via Seedance Mini orbit; scale plates via Seedream with a measured box.
 
 ## Product
 Printed acrylic panel — stained-glass landscape, solid black silhouette, name in small white script *inside* the silhouette. The name/florals are the panel's **most translucent** areas → read as bright script inside the shadow on the wall. Artwork already runs cool→warm.

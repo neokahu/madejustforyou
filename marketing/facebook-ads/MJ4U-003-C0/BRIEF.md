@@ -58,3 +58,18 @@ Rough Collie is not in the personalizer list. **Lady is a German Shepherd** (nam
 - K01's background mixes a blue sky with golden hills (asked for warm); owner to confirm or swap.
 - **2026-11-29 update:** K06 Bear received (black Labrador, blue-sky/golden-hills background, the one K01 had). K01 Maple was re-exported on the **sunset-sea-with-pines background, the same as K03**. **Open (owner): re-export K01 or K03 on a background no other ad uses** (warm for K01). All six names and breeds are correct.
 - **2026-11-29 resolved:** K03 re-exported on a sunflowers-and-sun background. All six designs now use different backgrounds: K06 blue swirl sky/golden hills · K01 sunset sea with pines · K21 rainbow and daisies · K03 sunflowers and sun · K09 purple flowers and mountains · K11 red flower meadow and sunrise. **Gate B can start.**
+
+## Owner rulings 2026-11-29: role 05 planning pass (before Gate B)
+The six 05 plans are in `<K>/` (`shotlist.md`, `refs/REFS-PLAN.md`, `briefs/`, `asset-plan.md`, `05-NOTES.md`; shared brief `05-BRIEF-FOR-VISUAL-DIRECTORS.md`). Planned cost ≈ $53 for all six, including ≈ $10 of Gate B references (≈84 images). Nothing has been generated yet.
+1. **Casting rebalanced** so each concept has a distinct look:
+   - K01: Latina mom (mid-40s) + Latino son (15), unchanged
+   - K03: Black American family, unchanged
+   - K06: **white** mom (~65) + son (~35)
+   - K09: East Asian-American three generations, unchanged
+   - K11: **South Asian-American** couple in their 60s
+   - K21: **white** man (~70) + **Black** woman (~40)
+2. **The frame is black** (ash plywood painted black). Plan to the exports. "Ash plywood" copy stays true. Visual notes that say "wood edge" become "black frame edge".
+3. **Name-free scene reference:** generated scene shots use a product reference made from the export with the name letters filled black (made locally). The real name appears only in the name close-up and on the end card (E40/E41).
+4. **K06 hook B (filmed from outside):** the panel's back is the same artwork **mirrored**, as through the frosted back. Build it as a mirrored copy of the export. No real back photo is needed.
+5. **Panel angle views come from Seedance 2.0 Mini (owner, 2026-11-29).** Still edits could not turn the panel, and an H3 orbit barely moved it. One Mini orbit clip per direction (720p, 5 s, $0.205) gives a clean ≈25° view around 2.6 s. Method and evidence: `_ANGLE-TEST/ANGLE-TEST-2026-11-29.md`.
+6. **"Whatever H3 is weak at, use Seedance to compare" (owner).** When H3 handles a shot weakly, run the same shot on Seedance 2.0 Mini (kie.ai) and compare. The route lock still holds: if Mini wins, that whole ad moves to Mini.

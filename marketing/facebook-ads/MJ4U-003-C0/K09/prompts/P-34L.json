@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the structure and texture reference, keep the suncatcher panel and its black chain exactly as they are and turn the whole panel about 35 degrees to frame left around its vertical axis, so its thin flat black frame edge shows as a narrow strip of a few millimetres. The chain hangs from the two top corner holes. Place it centred on a plain light-grey studio backdrop, soft even light from camera left, product photograph, 50mm lens.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795904791-P-SCENE.png"
+ ],
+ "aspect_ratio": "1:1",
+ "resolution": "2K",
+ "output_format": "png"
+}

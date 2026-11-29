@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the character reference, keep this same boy, his short black hair with a soft fringe and plain teal sweatshirt identical. Photograph him head and shoulders turned about 35 degrees to frame left, eyes following the head direction, small closed-lip grin, arms resting at his sides below the frame. Plain light-grey seamless studio backdrop, soft daylight from camera left with gentle fill from the right, 85mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795931038-MX-1.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

@@ -1,0 +1,10 @@
+{
+ "prompt": "Using Images 1 and 2 as the character reference, keep this same grandfather, his white side-parted hair, clean-shaven face, rust-brown sweater vest and light-blue chambray shirt identical. Photograph him head and shoulders with his head and body turned about 35 degrees to frame right, eyes following the head direction, mouth relaxed and closed, arms resting at his sides below the frame. Plain light-grey seamless studio backdrop, soft daylight from camera left with gentle fill from the right, 85mm lens, natural skin texture, documentary realism.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795930620-GR-1.png",
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795930727-GR-2.png"
+ ],
+ "aspect_ratio": "4:5",
+ "resolution": "2K",
+ "output_format": "png"
+}

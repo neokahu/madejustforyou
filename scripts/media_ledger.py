@@ -6,6 +6,7 @@ Ledger: marketing/facebook-ads/media-cost-ledger.csv (append-only; one row per p
 
   media_ledger.py log  <prediction_id> <local_file> [--purpose P] [--notes N] [--status kept|rejected|test]
   media_ledger.py sum  [--by test_id|concept|product_id|model|purpose] [--test MJ4U-133-C0]
+  media_ledger.py log-kie <task_id> <local_file> --credits N [--model M] [--prompt-file F.json] [--purpose P] [--status S] [--notes N]
   media_ledger.py set  <prediction_id> status=<kept|rejected|test> [notes=...]
   media_ledger.py refresh                          # re-read price for rows logged before Atlas billed them
   media_ledger.py reconcile [--since 2026-11-24]   # pull AtlasCloud job history: log missing jobs
@@ -246,6 +247,38 @@ def cmd_log(pid, path, opts):
           f"{row['width']}x{row['height']} {row['duration_s']}")
 
 
+def cmd_log_kie(task_id, path, opts):
+    """Log a kie.ai job. kie's CLI prints creditsConsumed; 1 credit = $0.005 (deducted at submit)."""
+    rows = read()
+    if any(r["prediction_id"] == task_id for r in rows):
+        print(f"ledger: {task_id} already logged")
+        return
+    row = {c: "" for c in COLS}
+    row.update(infer(path))
+    row.update(probe(path))
+    now = datetime.datetime.now().isoformat(timespec="seconds")
+    credits = float(opts.get("credits", "0") or 0)
+    row.update({
+        "logged_at": now, "created_at": now[:10],
+        "asset_name": os.path.splitext(os.path.basename(path))[0],
+        "provider": "kie.ai", "model": opts.get("model", "nano-banana-pro"), "prediction_id": task_id,
+        "charge_status": "charged", "price_usd": round(credits * 0.005, 4),
+        "status": opts.get("status", ""), "notes": opts.get("notes", ""),
+    })
+    if opts.get("purpose"):
+        row["purpose"] = opts["purpose"]
+    pf = opts.get("prompt-file")
+    if pf:
+        with open(pf) as f:
+            inp = json.load(f)
+        row["prompt"] = inp.get("prompt", "")
+        row["n_ref_images"] = len(inp.get("image_input") or inp.get("image_urls") or [])
+        row["request_params"] = json.dumps({k: v for k, v in inp.items() if k != "prompt"})
+    rows.append(row)
+    write(rows)
+    print(f"ledger: +{row['asset_name']} {row['model']} ${row['price_usd']} {row['width']}x{row['height']}")
+
+
 def cmd_set(pid, kv):
     rows = read()
     for r in rows:
@@ -283,6 +316,8 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     if a[0] == "log" and len(a) >= 3:
         cmd_log(a[1], a[2], opts(a[3:]))
+    elif a[0] == "log-kie" and len(a) >= 3:
+        cmd_log_kie(a[1], a[2], opts(a[3:]))
     elif a[0] == "set" and len(a) >= 3:
         cmd_set(a[1], dict(x.split("=", 1) for x in a[2:]))
     elif a[0] == "refresh":

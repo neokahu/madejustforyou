@@ -1,0 +1,9 @@
+{
+ "prompt": "Using Image 1 as the structure and texture reference for the hanging suncatcher panel, show the same panel turned about 30 degrees so its left edge comes toward the camera, centred at about 70 percent of the frame width on a plain light-grey seamless studio background. The panel hangs from its black chain, which rises from the two top-corner tabs in an inverted V to one small clear suction cup above the centre of the frame. The panel is one flat rigid sheet, and its black frame edge shows as a thin flat black band about 5 mm thick. Keep the panel's artwork, colours, frame shape and chain exactly as in Image 1. Soft daylight from behind and above the panel makes its colours glow softly, with a gentle front fill.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1795904814-P-SCENE-crop.png"
+ ],
+ "aspect_ratio": "1:1",
+ "resolution": "2K",
+ "output_format": "png"
+}
