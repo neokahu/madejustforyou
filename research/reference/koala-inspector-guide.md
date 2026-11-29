@@ -58,7 +58,9 @@ Koala's blog "Research Shopify Stores in Claude and ChatGPT", Semrush KB 1390 (t
 
 **Competitor watch (core use).** Track the main POD gift competitors once, then read `tracked_shops` weekly
 for free:
-- Macorner (macorner.co), Wander Prints (wanderprints.com), PFG (trendingcustom.com). Setup: 45 tokens.
+- Tracked as of 2026-11-29 (9 stores): Macorner, Wander Prints and Trending Custom (PFG; tracked that day,
+  15 tokens), plus ALMAGEMS, Wrappiness UK, Wrappiness Gifts, Unitrophy, Jesuspirit and A Gift Customized,
+  which were already on the account. `track_shop` on an already-tracked store costs nothing.
 - New products that appear and **survive** several weeks are their winners. New products that vanish within
   days are failed tests. Price drops and sales show which items they push.
 
@@ -76,11 +78,12 @@ from `products/_registry/product-tracker.csv`:
   (see memory "WinningHunter ad-counting").
 - Koala: store side. Catalog changes, best-seller rank, product saturation, traffic estimates.
 
-**Monthly budget (220 tokens on Premium):** first month 45 for tracking + about 100 for product validation
+**Monthly budget (220 tokens on Premium):** tracking is set up (15 spent) + about 100 for product validation
 (about 16 products at 6 tokens each) + the rest for trend checks. After setup, weekly monitoring is free.
 
 ## Open questions
 
 - Whether tracking keeps costing after the first 15 tokens, or how long a store stays tracked. Check
   `account` a month after setup.
-- How many stores Premium can track at once (the older Semrush app version allowed 75).
+- How many stores Premium can track at once (the older Semrush app version allowed 75; 9 tracked now).
+- `tracked_shops` shows no dates on changes; note the read date when logging findings.
