@@ -31,7 +31,7 @@ Gate 1 passed 64%, above the 20-40% target, because these rows were already hand
 - Supplier and cost for each (any supplier, local workshops included; owner input where there is no data), then margin veto V4.
 - Gate 3a (our edge, open hook angles, family story).
 - Re-search the 6 short-code rows; recheck the 8 holds on 2026-12-13.
-- Tracker + Google Sheet not yet updated with the kills (waiting for owner approval).
+- Tracker + Google Sheet updated 2026-11-29: the 67 kills moved to `killed`, reason in `notes`.
 
 ## Rules learned in this batch (now in the flow doc, step 4)
 
