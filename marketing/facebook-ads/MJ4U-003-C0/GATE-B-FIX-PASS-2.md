@@ -82,3 +82,13 @@ Spend this pass: ≈$1.58 (MJ4U-003 total today $14.03).
 - K01 `SP2-hands-v4.png`: removed a silver arc on her left ring finger that read as a ring (local, $0).
 - K01 `SP3-bowl-v4.png`: re-placed. The chain now falls straight down behind the panel (v3's chain ran across the floor, ≈2× its real length).
 - K09 `SCALE-hands-v4.png`: re-placed on the same box with the falling-chain wording. The chain hangs loose below the panel behind his hands. Hand-painting the cut chain stubs off the tabs failed: the tab outline is not a simple circle. A $0.07 re-place is cheaper than repairing it by hand.
+
+## Owner rulings and Gate B result (2026-11-29)
+Rulings, after 07 re-check 4:
+1. **K01 ear:** accept `SP2-hands-v4` as is. It is a scale reference, and the tucked ear shows in her views 1–3.
+2. **K03 window:** accept the mug and chain anchor for `P-SP2-window-v3` (7.7 in by the mug, 11.3 in by the chain). The drawn window is ≈24 in wide; the sash band is waived.
+3. **Chain length:** a chain that falls naturally passes, even if its visible strands add up to more than 11.8 in (K01 `SP3-bowl-v4`, K09 `SCALE-hands-v4`).
+4. **Tab ring:** a jump ring or a few links resting on or draped over a tab is fine. Only chain standing up or looping in mid-air above the panel fails. K09 v4's rings arc over the edge and drop behind it, so they pass.
+
+**Gate B: all six concepts pass** (K01, K03, K06, K09, K11, K21), with these rulings applied to 07's open S2s. Current sheets: `products/.../MJ4U-003-C0/<K>/refs/GATE-B-sheet.jpg`.
+**Next:** Gate C prep (views 4–8 and first frames). Every held or standing product prompt uses the falling-chain wording, and in-hand shots use cupped palms or a grip with no hand on the top edge.

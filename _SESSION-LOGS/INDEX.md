@@ -14,7 +14,7 @@ _SESSION-LOGS/
 
 _Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
 
-1. **MJ4U-003 suncatcher C0: Gate B in progress (2026-11-29).** The six role-05 plans are done; owner rulings are in BRIEF.md (recast, black frame, name-free scene ref, K06 mirrored back, angles via Seedance Mini, scale plates via Seedream with a measured box). The refs are built (`products/.../MJ4U-003-C0/<K>/refs/`, sheets `GATE-B-sheet.jpg`); 07 ran a first check and a re-check (`<K>/qa/GATE-B-07.md`). **NEXT: finish the open items in `marketing/facebook-ads/MJ4U-003-C0/GATE-B-FIX-PASS-2.md`** ("Still open": K01 and K03 hands plates, K03 window, K09 clean empty hands, K09 and K11 grey-start orbits), then 07 re-checks those files, then owner Gate B. Paid calls run in the main session (the owner approves each; subagent paid calls get denied). Spend $12.45 of $80; kie ≈$44 left. Model routing: `research/reference/video-team/adapters/README.md` table. Helpers: `scripts/kie_upload.sh`, `kie_fetch_log.sh`, `make_views_2_3.py`, `name_free_ref.py`, `orbit_sheet.sh`, `scale_plate.py`, `gate_sheet.py`, `media_ledger.py log-kie`.
+1. **MJ4U-003 suncatcher C0: Gate B PASSED (2026-11-29, owner rulings).** All 12 fixes plus the chain-falls rule are in. Detail, rulings and lessons: `marketing/facebook-ads/MJ4U-003-C0/GATE-B-FIX-PASS-2.md` (end). **NEXT: Gate C prep**, views 4–8 and first frames per each `<K>/shotlist.md`. Held or standing product: the chain falls behind the panel (owner rule; wording in the fix doc); in-hand plates use cupped palms. Spend $15.21 of $80. Paid calls run in the main session.
 2. **Cost stack (owner, 2026-11-27):** H3 → Seedance Mini → Fast; kie.ai → Unifically → AtlasCloud; stills NBP on kie at 2K. Prompt guard covers kie CLI + Unifically.
 3. **MJ4U-133 ornament: PAUSED** (Christmas cutoff passed). Rough cuts kept for next season.
 Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before that `sessions/2026-11-28-mj4u-003-c0-to-gate-a.md`; earlier `sessions/2026-11-27-video-cost-platform-tests.md`, guard fix `sessions/2026-11-27b-prompt-guard-kie-unifically.md`; earlier `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md`.
@@ -23,7 +23,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Area | State (1–2 lines) |
 |---|---|
-| Suncatcher MJ4U-003 | C0: Gate B in progress (2026-11-29); refs built, 07 re-check in, 6 fixes open (GATE-B-FIX-PASS-2.md) |
+| Suncatcher MJ4U-003 | C0: Gate B passed 2026-11-29 (owner rulings); next Gate C prep |
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
 | Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |
