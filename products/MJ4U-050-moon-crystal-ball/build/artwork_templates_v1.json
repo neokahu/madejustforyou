@@ -1,0 +1,440 @@
+[
+ {
+  "id": "template-511204",
+  "name": "MM.DD.YYYY",
+  "visible": true,
+  "layers": [
+   {
+    "id": "layer-411001",
+    "type": "text",
+    "name": "Title",
+    "customization_type": "no_customization",
+    "text": "OUR MOON",
+    "top": 153,
+    "left": 750,
+    "width": 600,
+    "align": "center",
+    "color": "#FFFFFF",
+    "letter_spacing": 120,
+    "typography_type": "google",
+    "typography": {
+     "family": "Montserrat",
+     "variant": "regular",
+     "size": 108
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-411002",
+    "type": "moon-phase",
+    "name": "Choose Your Special Date (Year > Month > Day)",
+    "customization_type": "normal",
+    "required": true,
+    "text": "2020-06-10",
+    "top": 257,
+    "left": 344,
+    "width": 812,
+    "height": 812,
+    "moon_type": "round",
+    "moon_color": "silver",
+    "maps_seacher_enabled": false,
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-411003",
+    "type": "text",
+    "name": "Person's Name #1",
+    "form_label": "Person's Name #1",
+    "customization_type": "normal",
+    "required": true,
+    "text": "Charlie",
+    "max_length": 12,
+    "form_input_textcase": "capitalize",
+    "top": 664,
+    "left": 200,
+    "width": 260,
+    "align": "center",
+    "color": "#FFFFFF",
+    "typography_type": "google",
+    "typography": {
+     "family": "Great Vibes",
+     "variant": "regular",
+     "size": 122
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-411004",
+    "type": "text",
+    "name": "Person's Name #2",
+    "form_label": "Person's Name #2",
+    "customization_type": "normal",
+    "required": true,
+    "text": "Sophia",
+    "max_length": 12,
+    "form_input_textcase": "capitalize",
+    "top": 664,
+    "left": 1300,
+    "width": 260,
+    "align": "center",
+    "color": "#FFFFFF",
+    "typography_type": "google",
+    "typography": {
+     "family": "Great Vibes",
+     "variant": "regular",
+     "size": 122
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-411005",
+    "type": "text",
+    "name": "Date",
+    "customization_type": "normal",
+    "required": false,
+    "text": "06.10.2020",
+    "retrieval_value_enabled": true,
+    "retrieval_layer": "layer-411002",
+    "retrieval_value": "{{date.MM.dd.yyyy}}",
+    "top": 1142,
+    "left": 750,
+    "width": 560,
+    "align": "center",
+    "color": "#FFFFFF",
+    "letter_spacing": 100,
+    "typography_type": "google",
+    "typography": {
+     "family": "Montserrat",
+     "variant": "regular",
+     "size": 60
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-411006",
+    "type": "clipart-category",
+    "name": "Choose The Quote",
+    "form_label": "Choose The Quote",
+    "customization_type": "normal",
+    "required": true,
+    "clipart": 2880813,
+    "url": "users/47729/cliparts/2880813/261129_KNSOg9sDsVzr6Edb_large.webp",
+    "direct_clipart_style": "contain",
+    "top": 1215,
+    "left": 440,
+    "width": 620,
+    "height": 119,
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-411007",
+    "type": "paragraph",
+    "name": "Enter Your Custom Quote",
+    "customization_type": "normal",
+    "required": true,
+    "text": "THE NIGHT YOU SAID YES",
+    "max_length": 35,
+    "lines_limit_enabled": true,
+    "max_lines": 2,
+    "form_input_textcase": "uppercase",
+    "align": "center",
+    "align_vertical": "middle",
+    "line_height": 1.15,
+    "autoscale_enabled": true,
+    "autoscale_max_width": 620,
+    "color": "#FFFFFF",
+    "typography_type": "google",
+    "typography": {
+     "family": "Montserrat",
+     "variant": "regular",
+     "size": 56
+    },
+    "custom_font": [],
+    "top": 1215,
+    "left": 440,
+    "width": 620,
+    "height": 119,
+    "rotate": 0,
+    "visible": true,
+    "dependency": {
+     "action": "show",
+     "match_type": "all",
+     "show_by_default": false,
+     "dependencies": [
+      {
+       "element": "layer-411006",
+       "value": [
+        "users/47729/cliparts/2880813/261129_6j6u7NF45JhHVenM_large.webp"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "layer-411008",
+    "type": "text",
+    "name": "Add Family Names (optional)",
+    "form_label": "Add Family Names (optional)",
+    "customization_type": "normal",
+    "required": false,
+    "text": "",
+    "prefix_suffix_enabled": true,
+    "prefix": "with love, ",
+    "max_length": 30,
+    "top": 1372,
+    "left": 750,
+    "width": 520,
+    "align": "center",
+    "color": "#FFFFFF",
+    "typography_type": "google",
+    "typography": {
+     "family": "Montserrat",
+     "variant": "regular",
+     "size": 40
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   }
+  ],
+  "positions": [
+   "layer-411002",
+   "layer-411005",
+   "template-layer",
+   "layer-411003",
+   "layer-411004",
+   "layer-411006",
+   "layer-411007",
+   "layer-411008"
+  ]
+ },
+ {
+  "id": "template-511205",
+  "name": "DD.MM.YYYY",
+  "visible": true,
+  "layers": [
+   {
+    "id": "layer-412001",
+    "type": "text",
+    "name": "Title",
+    "customization_type": "no_customization",
+    "text": "OUR MOON",
+    "top": 153,
+    "left": 750,
+    "width": 600,
+    "align": "center",
+    "color": "#FFFFFF",
+    "letter_spacing": 120,
+    "typography_type": "google",
+    "typography": {
+     "family": "Montserrat",
+     "variant": "regular",
+     "size": 108
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-412002",
+    "type": "moon-phase",
+    "name": "Choose Your Special Date (Year > Month > Day)",
+    "customization_type": "normal",
+    "required": true,
+    "text": "2020-06-10",
+    "top": 257,
+    "left": 344,
+    "width": 812,
+    "height": 812,
+    "moon_type": "round",
+    "moon_color": "silver",
+    "maps_seacher_enabled": false,
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-412003",
+    "type": "text",
+    "name": "Person's Name #1",
+    "form_label": "Person's Name #1",
+    "customization_type": "normal",
+    "required": true,
+    "text": "Charlie",
+    "max_length": 12,
+    "form_input_textcase": "capitalize",
+    "top": 664,
+    "left": 200,
+    "width": 260,
+    "align": "center",
+    "color": "#FFFFFF",
+    "typography_type": "google",
+    "typography": {
+     "family": "Great Vibes",
+     "variant": "regular",
+     "size": 122
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-412004",
+    "type": "text",
+    "name": "Person's Name #2",
+    "form_label": "Person's Name #2",
+    "customization_type": "normal",
+    "required": true,
+    "text": "Sophia",
+    "max_length": 12,
+    "form_input_textcase": "capitalize",
+    "top": 664,
+    "left": 1300,
+    "width": 260,
+    "align": "center",
+    "color": "#FFFFFF",
+    "typography_type": "google",
+    "typography": {
+     "family": "Great Vibes",
+     "variant": "regular",
+     "size": 122
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-412005",
+    "type": "text",
+    "name": "Date",
+    "customization_type": "normal",
+    "required": false,
+    "text": "10.06.2020",
+    "retrieval_value_enabled": true,
+    "retrieval_layer": "layer-412002",
+    "retrieval_value": "{{date.dd.MM.yyyy}}",
+    "top": 1142,
+    "left": 750,
+    "width": 560,
+    "align": "center",
+    "color": "#FFFFFF",
+    "letter_spacing": 100,
+    "typography_type": "google",
+    "typography": {
+     "family": "Montserrat",
+     "variant": "regular",
+     "size": 60
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-412006",
+    "type": "clipart-category",
+    "name": "Choose The Quote",
+    "form_label": "Choose The Quote",
+    "customization_type": "normal",
+    "required": true,
+    "clipart": 2880813,
+    "url": "users/47729/cliparts/2880813/261129_KNSOg9sDsVzr6Edb_large.webp",
+    "direct_clipart_style": "contain",
+    "top": 1215,
+    "left": 440,
+    "width": 620,
+    "height": 119,
+    "rotate": 0,
+    "visible": true
+   },
+   {
+    "id": "layer-412007",
+    "type": "paragraph",
+    "name": "Enter Your Custom Quote",
+    "customization_type": "normal",
+    "required": true,
+    "text": "THE NIGHT YOU SAID YES",
+    "max_length": 35,
+    "lines_limit_enabled": true,
+    "max_lines": 2,
+    "form_input_textcase": "uppercase",
+    "align": "center",
+    "align_vertical": "middle",
+    "line_height": 1.15,
+    "autoscale_enabled": true,
+    "autoscale_max_width": 620,
+    "color": "#FFFFFF",
+    "typography_type": "google",
+    "typography": {
+     "family": "Montserrat",
+     "variant": "regular",
+     "size": 56
+    },
+    "custom_font": [],
+    "top": 1215,
+    "left": 440,
+    "width": 620,
+    "height": 119,
+    "rotate": 0,
+    "visible": true,
+    "dependency": {
+     "action": "show",
+     "match_type": "all",
+     "show_by_default": false,
+     "dependencies": [
+      {
+       "element": "layer-412006",
+       "value": [
+        "users/47729/cliparts/2880813/261129_6j6u7NF45JhHVenM_large.webp"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "layer-412008",
+    "type": "text",
+    "name": "Add Family Names (optional)",
+    "form_label": "Add Family Names (optional)",
+    "customization_type": "normal",
+    "required": false,
+    "text": "",
+    "prefix_suffix_enabled": true,
+    "prefix": "with love, ",
+    "max_length": 30,
+    "top": 1372,
+    "left": 750,
+    "width": 520,
+    "align": "center",
+    "color": "#FFFFFF",
+    "typography_type": "google",
+    "typography": {
+     "family": "Montserrat",
+     "variant": "regular",
+     "size": 40
+    },
+    "custom_font": [],
+    "rotate": 0,
+    "visible": true
+   }
+  ],
+  "positions": [
+   "layer-412002",
+   "layer-412005",
+   "template-layer",
+   "layer-412003",
+   "layer-412004",
+   "layer-412006",
+   "layer-412007",
+   "layer-412008"
+  ]
+ }
+]
