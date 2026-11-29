@@ -17,6 +17,9 @@ _Scope of this worktree: products + ads only. Support tickets live in the `custo
 1. **MJ4U-003 suncatcher C0: Gate B PASSED (2026-11-29, owner rulings).** All 12 fixes plus the chain-falls rule are in. Detail, rulings and lessons: `marketing/facebook-ads/MJ4U-003-C0/GATE-B-FIX-PASS-2.md` (end). **NEXT: Gate C prep**, views 4–8 and first frames per each `<K>/shotlist.md`. Held or standing product: the chain falls behind the panel (owner rule; wording in the fix doc); in-hand plates use cupped palms. Spend $15.21 of $80. Paid calls run in the main session.
 2. **Cost stack (owner, 2026-11-27):** H3 → Seedance Mini → Fast; kie.ai → Unifically → AtlasCloud; stills NBP on kie at 2K. Prompt guard covers kie CLI + Unifically.
 3. **MJ4U-133 ornament: PAUSED** (Christmas cutoff passed). Rough cuts kept for next season.
+4. **Product research flow: first batch done, 7 survivors open** (050, 080, 001, 038, 004, 014, 024). Next: Koala for 001/038/004, 30-day reviews + Ad Library in browser, supplier cost (owner input for local workshops), Gate 3a, then slate pick with owner. Flow `research/method/product-research-flow.md`; batch `research/sprints/2026-11-first-batch/README.md`. Log `sessions/2026-11-29-research-flow-first-batch-teeinblue.md`.
+5. **Teeinblue build flow (team plugins) installed, dry run not started.** Needs a NEW session (tools load at start) + owner portal login. Map `research/reference/teeinblue-upload-flow-map.md`.
+6. **Owner:** `~/.global-keys.env` line 103 is a bare value with no name; it leaked into one tool output. Fix the line, rotate if live.
 Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before that `sessions/2026-11-28-mj4u-003-c0-to-gate-a.md`; earlier `sessions/2026-11-27-video-cost-platform-tests.md`, guard fix `sessions/2026-11-27b-prompt-guard-kie-unifically.md`; earlier `sessions/2026-11-26b-mj4u-133-c0-rough-cuts-power-loss.md`.
 
 ## Current state by area
@@ -31,13 +34,14 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 | Testing plan page | Live, approval pending; blanket row fix not redeployed |
 | Ad-testing method | Deep plan (C0→H1+C1→C2+H2→B) built into the system 2026-11-23; first run = MJ4U-133 C0 (12 rough cuts built, captions on cuts) |
 | Shopify catalog | All 43 products tagged MJ4U-NNN (2026-11-23); apps mj4u-catalog + mj4u-orders |
-| Teeinblue / pajama | Base PSD done; campaign build + anchors + Route A/B open |
+| Teeinblue / pajama | Team build plugins + Teeinblue MCP installed 2026-11-30; pajama campaign build + Route A/B open |
+| Product research | Gated flow live; first batch: 7 pass Gate 2, 67 killed (tracker + Sheet) |
 | Theme | Home rework live; 3 admin items open |
 
 ## Pending user decisions
 - Child vs adult granddaughter · Approve testing-plan page
 - Delete stale Workers `testing-plan`, `mj4u-test-protocol`? · Cancel TopView monthly plan?
-- Teeinblue title render Route A vs B · Which new Tier-1 products for Phase 1
+- Teeinblue title render Route A vs B · Slate pick from the 7 research survivors (after Gate 3a)
 
 ## Topic map
 
@@ -58,7 +62,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 | FB-ads automation + MJ4U-111 | [topics/fb-ads-mj4u-111](topics/fb-ads-mj4u-111/README.md) |
 | AI film studio (demoted) | [topics/ai-film-studio](topics/ai-film-studio/README.md) |
 | Competitor research | [topics/competitor-research](topics/competitor-research/README.md) |
-| Idea research + GPD | [topics/idea-research-gpd](topics/idea-research-gpd/README.md) |
+| Product/idea research flow + GPD | [topics/idea-research-gpd](topics/idea-research-gpd/README.md) |
 | Teeinblue + pajama | [topics/teeinblue-and-pajama](topics/teeinblue-and-pajama/README.md) |
 | Shopify theme | [topics/shopify-theme](topics/shopify-theme/README.md) |
 
@@ -66,6 +70,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-11-29 | [research-flow-first-batch-teeinblue](sessions/2026-11-29-research-flow-first-batch-teeinblue.md) | idea-research, competitor-research, teeinblue |
 | 2026-11-29 | [mj4u-003-c0-gate-b](sessions/2026-11-29-mj4u-003-c0-gate-b.md) | suncatcher, platforms, video-prompting |
 | 2026-11-28 | [mj4u-003-c0-to-gate-a](sessions/2026-11-28-mj4u-003-c0-to-gate-a.md) | suncatcher, ad-testing-framework |
 | 2026-11-27 | [prompt-guard-kie-unifically](sessions/2026-11-27b-prompt-guard-kie-unifically.md) | prompt-guard |
