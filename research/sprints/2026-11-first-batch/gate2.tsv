@@ -1,0 +1,67 @@
+id	verdict	reason	recheck
+MJ4U-001	go	33 creatives, 248d, 7 ads seen last 7d; $29.95	
+MJ4U-004	go	14 creatives, 309d, 3 ads seen since 10-29; $29.95	
+MJ4U-014	go	2 creatives, 996d, live 11-27; $29.95	
+MJ4U-024	go	23 creatives on 4 pages, 356d, 8 live; $24.99 (price edge)	
+MJ4U-038	go	8 creatives, 301d, all 7 ads live; $36.95	
+MJ4U-050	go	88 creatives / 73 ads, 199d, 38 ads live; $29.99	
+MJ4U-080	go	20 creatives, 160d, all 13 ads live; $31.95; V1 flag photo-to-line-art	
+MJ4U-006	hold	183d ad stopped 10-13, new ad started 10-31	2026-12-13
+MJ4U-022	hold	7 short tests, longest 4d, 1 live: trending watch	2026-12-13
+MJ4U-023	hold	18 creatives, 295d, stopped 2026-08-07; no price	2026-12-13
+MJ4U-026	hold	1 creative, 240d, live, rank climbing	2026-12-13
+MJ4U-065	hold	4 new ads started 11-05 (fresh test)	2026-12-13
+MJ4U-069	hold	344d, Mother's Day seasonal, stopped 04-03	2027-03-01
+MJ4U-086	hold	4 creatives, 227d, last seen 11-08	2026-12-13
+MJ4U-093	hold	1 creative, 201d, last seen 09-27	2026-12-13
+MJ4U-032	recycle	ads use short code yn316ele2736-fbf, not searched; 130d history	
+MJ4U-077	recycle	ads use short code ti297cla2549, not searched	
+MJ4U-085	recycle	ads use short code at979cin1594, not searched	
+MJ4U-092	recycle	ads use short code tu271dsr678, not searched	
+MJ4U-098	recycle	ads use short code kk1183cin3263, not searched	
+MJ4U-102	recycle	ads use short code ak982nah3096-fbf, not searched; $24.99	
+MJ4U-019	kill	V3 price $21.95	
+MJ4U-020	kill	V3 price $19.99	
+MJ4U-021	kill	V3 price $19.95; 2d ad, stale	
+MJ4U-034	kill	V3 price $21.95	
+MJ4U-043	kill	V3 price $19.99	
+MJ4U-044	kill	V3 price $21.95	
+MJ4U-045	kill	V3 price $19.99; 25d stale	
+MJ4U-046	kill	V3 price $19.95	
+MJ4U-048	kill	V3 price $22.95; 1 creative, stale	
+MJ4U-055	kill	V3 price $17.95	
+MJ4U-059	kill	V3 price $22.95; stale	
+MJ4U-060	kill	V3 price $20.99 (mug); stale	
+MJ4U-063	kill	V3 price $22.95; 12d stale	
+MJ4U-078	kill	V3 price $16.95	
+MJ4U-082	kill	V3 price $21.95; stale since 2025-05	
+MJ4U-087	kill	V3 price $22.95; 11d stale	
+MJ4U-101	kill	V3 price $20.99; stale	
+MJ4U-103	kill	V3 price $21.95; stale	
+MJ4U-106	kill	V3 price $21.95; stale	
+MJ4U-007	kill	stopped 2024-05, 18 months gone	
+MJ4U-013	kill	32d, stopped 2023	
+MJ4U-015	kill	39d, stopped 2024	
+MJ4U-017	kill	86d, stopped 2025-06	
+MJ4U-018	kill	1 creative, stopped 2024	
+MJ4U-031	kill	stopped 2024-04	
+MJ4U-033	kill	1-day test, 2024	
+MJ4U-035	kill	28d, stopped 2025	
+MJ4U-054	kill	Father's Day 2026 burst, 26d max, stopped	
+MJ4U-057	kill	1 creative, stopped 2025-05	
+MJ4U-070	kill	33d, stopped 2025	
+MJ4U-071	kill	1 creative 33d, stopped 2025	
+MJ4U-072	kill	26d test, 2025	
+MJ4U-073	kill	5d test, 2026-08	
+MJ4U-074	kill	20d test, 2025	
+MJ4U-081	kill	1-day test	
+MJ4U-084	kill	1 creative 51d, 2024	
+MJ4U-088	kill	15d test, 2024	
+MJ4U-090	kill	29d test, 2024 (polo shirt)	
+MJ4U-091	kill	1-day affiliate ad only	
+MJ4U-097	kill	1 creative 67d, 2025	
+MJ4U-099	kill	1 creative, stopped 2025-06	
+MJ4U-104	kill	15d test, 2024	
+MJ4U-107	kill	44d, stopped 2025-07	
+MJ4U-108	kill	1 test ad, EU spend $0.76	
+MJ4U-109	kill	1 short test, 2026-03	

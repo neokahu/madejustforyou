@@ -162,6 +162,13 @@ inside about 100 tokens a month for validation. Run the pulls in a subagent that
 | Evergreen | longest **verified** ad **60 days or more** AND **2 or more** active creatives on the URL. Strong: 90+ days and 4+ creatives | under 60 days, or only 1 creative | ads stopped (0 active) and the product's ads never passed 30 days |
 | Trending | ads under 30 days old but **4 or more** creatives and rising | 2 to 3 creatives | 1 creative and under 30 days |
 
+**Live-ad rule (added after the first batch, 2026-11-29):** WinningHunter has no days-running field, so
+days = last seen minus start. For evergreen products the long ads must have been **seen in the last 14
+days**; an ad stopped more than 6 months ago is a Kill. Seasonal products (Mother's Day, Father's Day)
+stop out of season, so they get Hold with a recheck at the next season start. Wander Prints ads often
+land on a short code (`xx123abc456-fbf`); search that code too before calling a product weak. Use
+WinningHunter for ad counts; Koala's "stores advertising it" missed products with 20+ live creatives.
+
 Saturation is a flag, not a kill: if many stores sell the same listing and the count has stopped
 rising, step 5 must find a clear edge. (Margin and a better version beat headcount; see the scorecard,
 principle P4.)
