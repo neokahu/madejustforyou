@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the older woman, Image 3 as the character reference for the man, Image 4 as the structure and texture reference for the suncatcher, and Image 5 as the style reference for its size against the glass pane. Keep the suncatcher exactly as Image 4, nearly square and only slightly wider than tall. Vertical medium shot framed as Image 1, holding the slate-blue door, its whole glass pane and the side wall with the brass hook. Both waist-up, faces three-quarters to camera, eyes on the suncatcher. The faded red collar hangs on the hook, tag to the wall; she stands beside it, her right hand resting on its strap, her left hand at her side. The man stands at the door, turned toward the glass: his right hand presses one small clear suction cup to the glass near the pane's right edge, by the hook; the black chain runs in a V from the cup to the suncatcher's two top corner holes; his left hand is flat under its bottom edge, holding it against the glass, front to the room. It is about a quarter of the pane's width. She: white, about 65, silver-blonde low bun, heather-grey long cardigan, navy top, charcoal trousers. He: white, about 35, sandy-brown hair and short beard, slate-blue oxford rolled to mid-forearm, dark grey chinos. Every hand bare: no rings, no watch, no bracelet. Overcast daylight, 28mm, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/L1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/P2-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/SP2-door.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

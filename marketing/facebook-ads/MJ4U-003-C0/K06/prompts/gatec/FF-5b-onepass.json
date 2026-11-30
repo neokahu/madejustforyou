@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the woman's hands, Image 3 as the character reference for the man, Image 4 as the structure and texture reference for the suncatcher, and Image 5 as the style reference for its size in a man's hands. Keep the suncatcher exactly as Image 4, nearly square and only slightly wider than tall. Vertical close-up at chest height, camera square to the suncatcher. Along the top edge: his bearded chin on the left, her chin and soft closed mouth on the right, both looking down at it. In the middle of the frame he holds the suncatcher front to camera: one hand under each bottom corner, thumbs on the front border, fingers behind it, his rolled slate-blue sleeves at the bottom of the frame. It is small, about as wide as one and three-quarter of his palms. Its black chain hangs loose from its two top corner holes and falls behind the panel; no part of the chain rises above its top edge. From the right edge, her right hand in its heather-grey cuff holds the faded red collar by its strap, thumb on the brass buckle, fingers behind the strap; the collar hangs as a loop beside the suncatcher's right edge, a little lower, its tag turned away. Three hands, five fingers each, all bare: no rings, no watch, no bracelet. Soft daylight, 85mm, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/ff/FF-5b-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/P2-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/SP1-hands-v6.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

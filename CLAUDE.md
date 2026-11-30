@@ -7,7 +7,11 @@ Shopify print-on-demand **personalized-gift** store. This repo is the research, 
 1. Read `_SESSION-LOGS/INDEX.md` (the `⏸ RESUME HERE` block and state table), then only the `topics/<topic>/README.md` for your task. Never load every session log.
 2. Use `PROJECT-INDEX.md` as the map of where things live.
 3. Run `bash scripts/verify.sh` for a green baseline before changing anything.
-4. Active work is on branch `product-research` (worktree `~/Desktop/projects/worktree/madejustforyou/product-research`); `main` lags behind until merged.
+4. Work is split across worktrees (owner, 2026-11-30); `main` lags behind until merged. Stay inside your worktree's scope:
+   - `video-ads` (branch `video-ads`, `~/Desktop/projects/worktree/madejustforyou/video-ads`): **all ad production**. That covers `marketing/facebook-ads/` (test plans, C0 builds, engine, deck), `products/*/ads/` and its media, the video-team pipeline and prompt docs, and model and platform tests (Muse, H3, Seedance).
+   - `product-research` (branch `product-research`): finding and vetting products: the research flow, sprints, the product tracker, competitor pulls, product briefs.
+   - `customer-support`: support tickets.
+   Why: research and ad production were mixing in one worktree and its session logs.
 
 ## Hard rules
 

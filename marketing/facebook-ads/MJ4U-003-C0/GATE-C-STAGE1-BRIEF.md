@@ -72,3 +72,10 @@ The Seedream box placement gets the size right but not the contact: the fingers 
 ## Owner rulings 2026-11-30 (held shots unblocked)
 - **K21 S5a:** use the script's alternative. The picket fence runs along her street front, matching the accepted PS2 window plate; the hedge between the yards stays, so both hooks agree. Rewrite `K21/prompts/gatec/S5a.json` to the `briefs/K21-S5a.md` alternative before running it.
 - **K03 1A:** frame 1 shows Lady's head **and the tips of Buster's ears** through the torn corner, so the second dog reads by 1.0 s whatever the tear speed.
+
+## K06 end to end with the one-pass method (2026-11-30, waiting for owner review)
+- **Frames:** one-pass NBP for H50, 3, 5a-v2, 5b, 5c (5c needed take 2: with `SP2-door` as Image 5, NBP copied the hung panel and drew a second one; swapping in `SP1-hands-v6` fixed it, prompt `FF-5c-onepass-t2.json`). Hanging frames H04 and 5d come from the v2 Seedream placements (wider crops, no SP2), pasted back.
+- **Clips:** all 7 on H3, 768P, one take each. No Seedance Mini comparison was needed. Run list `K06/gatec/RUNLIST-ONEPASS.md`.
+- **5a re-made (v2):** the proven 5a test didn't match card 5a ("Mom finally took the collar down"). In v2, Mom lifts the collar off the hook.
+- **Rough cuts (06):** `products/.../K06/gatec/cuts/K06-A-rough.mp4`, `K06-B-rough.mp4`; recipe `K06/gatec/ROUGH-CUT.md`. Open items: the 5b caption covers the panel base (E65); H04 has no door swing; music is a placeholder; 768P upscaled (review only); no 4:5 yet; 07 QA not run.
+- **Spend this pass:** $2.13 (15 calls, all in the ledger). MJ4U-003 total ≈$29.50 of $80.

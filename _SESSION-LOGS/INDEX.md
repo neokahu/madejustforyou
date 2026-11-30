@@ -12,9 +12,9 @@ _SESSION-LOGS/
 
 ## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-11-29)
 
-_Scope of this worktree: products + ads only. Support tickets live in the `customer-support` worktree._
+_Worktrees (2026-11-30): **ad production** (items 1–3 below, MJ4U-003 C0, MJ4U-133, Muse/H3 tests, FB-ads engine) lives in the `video-ads` worktree; **product research** (items 4–5) in `product-research`; support tickets in `customer-support`. Each worktree's INDEX carries on its own items._
 
-1. **MJ4U-003 suncatcher C0: Gate C, method settled (2026-11-30).** Held shots = **one-pass Nano Banana Pro frame (panel drawn in place, as with MJ4U-133) → H3 clip**. Proven on K06 5a; the owner said "clip worked". Seedream placement is for hanging shots only. **NEXT:** rewrite the held first-frame prompts as one-pass prompts, then run ONE concept end to end and get owner review before the others (rule: one shot or concept before any batch). Detail: `marketing/facebook-ads/MJ4U-003-C0/GATE-C-STAGE1-BRIEF.md` (end) and `sessions/2026-11-30-mj4u-003-c0-gate-c-method.md`. Spend ≈$27.40 of $80 (12 ads). K21 S5a and K03 1A ruled 2026-11-30 (see brief).
+1. **MJ4U-003 suncatcher C0: K06 built end to end, waiting for owner review (2026-11-30).** One-pass NBP frames, then H3 clips, worked on every K06 shot (5c needed take 2). Rough cuts A and B are at `products/.../K06/gatec/cuts/`. Open: the 5b caption covers the panel, H04 has no door swing, the music is a placeholder, no 4:5 cut yet, 07 not run. **Muse test running:** Muse Image is as good as NBP for the frame. Muse Video v1 redrew the product after 3 s; v2 held it through 10 s with a locked camera and an exact product description, but the actor overacts. v3 (product reference attached, calm face) is waiting for the owner to run it by hand. Folder `.../K06/gatec/muse-test/`. **NEXT:** owner verdict on the K06 cuts and Muse v3, then the other 5 concepts. Detail: the end of `GATE-C-STAGE1-BRIEF.md`. Spend ≈$29.50 of $80.
 2. **Cost stack (owner, 2026-11-27):** H3 → Seedance Mini → Fast; kie.ai → Unifically → AtlasCloud; stills NBP on kie at 2K. Prompt guard covers kie CLI + Unifically.
 3. **MJ4U-133 ornament: PAUSED** (Christmas cutoff passed). Rough cuts kept for next season.
 4. **Product research flow: first batch done, 7 survivors open** (050, 080, 001, 038, 004, 014, 024). Next: Koala for 001/038/004, 30-day reviews + Ad Library in browser, supplier cost (owner input for local workshops), Gate 3a, then slate pick with owner. Flow `research/method/product-research-flow.md`; batch `research/sprints/2026-11-first-batch/README.md`. Log `sessions/2026-11-29-research-flow-first-batch-teeinblue.md`.
@@ -26,7 +26,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Area | State (1–2 lines) |
 |---|---|
-| Suncatcher MJ4U-003 | C0: Gate C, one-pass method proven (K06 5a clip); next: one concept end to end |
+| Suncatcher MJ4U-003 | C0: K06 rough cuts built (one-pass + H3); Muse test running; owner review next (video-ads worktree) |
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
 | Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |
