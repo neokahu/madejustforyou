@@ -70,6 +70,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-11-30 | [k06-end-to-end-muse-split](sessions/2026-11-30b-k06-end-to-end-muse-split.md) | suncatcher, video-prompting, platforms |
 | 2026-11-30 | [mj4u-003-c0-gate-c-method](sessions/2026-11-30-mj4u-003-c0-gate-c-method.md) | suncatcher, video-prompting |
 | 2026-11-29 | [research-flow-first-batch-teeinblue](sessions/2026-11-29-research-flow-first-batch-teeinblue.md) | idea-research, competitor-research, teeinblue |
 | 2026-11-29 | [mj4u-003-c0-gate-b](sessions/2026-11-29-mj4u-003-c0-gate-b.md) | suncatcher, platforms, video-prompting |
