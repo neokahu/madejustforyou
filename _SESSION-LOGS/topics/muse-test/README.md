@@ -10,7 +10,7 @@
 - Detail: `products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/muse-test/RESULTS.md` (+ COMPARE-*.mp4, prompts STEP*.txt).
 
 ## In flight
-- **Full-flow tests (image → video, all on Muse):** `products/.../K06/gatec/muse-flow/` with T1 H04 door swing, T2 5b hands + collar, T3 5d mother's lean. README there has the run steps and a usage table. The collar is now locked like the panel.
+- **Full-flow tests, ALL on Muse (cast sheets + hall → scene frames → clips; only the real product artwork comes from outside):** `products/.../K06/gatec/muse-flow/`, with T1 H04 door swing, T2 5b hands + collar and T3 5d mother's lean. The README there has the run order and a usage table. The collar is locked like the panel.
 - **If they pass:** build all of K06 arm A on Muse, images to video, logging usage % per step, then compare cost and cut against the NBP + H3 rough cut.
 
 ## Routes (if we script it later)
