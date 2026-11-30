@@ -16,3 +16,14 @@
 ## Routes (if we script it later)
 - useapi.net: drives your own muse.ai account, $15/month, unofficial. muse-mcp (kleprevost) is chat-only, with no image upload: not usable.
 - Meta's official Model API: Muse Image only (~$0.01 per image), no video.
+
+## Prompt rules for Muse (learned 2026-11-30)
+Muse follows the words literally and **fills any gap by copying an uploaded image**. So:
+1. Say what each uploaded image is AND its viewpoint ("the hall seen from inside, looking at the back door; in this photo we are outside looking in"). T1 v1 pasted the hall ref behind the glass and showed a second outside door at the far end.
+2. Spell out the spatial layout: what is where, what is behind what, what is at the far end.
+3. Name what must NOT be there ("no second outside door, no daylight at the far end", "the only suncatcher", "fabric webbing, not leather").
+4. Describe the product and the collar exactly every time, in both the image step and the video step (v1 redrew the product; v3 turned the collar to leather).
+5. State ages as a number plus how they read ("looks exactly 63, youthful for her age"). "About 65" came out ~75.
+6. Ask for the mood of the place ("clean, well-kept, lived-in home"), or it may go grungy.
+7. Video: locked camera, one action in the first 2–3 s, then a hold; describe faces positively (dry eyes, warm smile).
+Stage-1 results: son pass first time; mom and hall passed on v2. T1 frame passed on v2.
