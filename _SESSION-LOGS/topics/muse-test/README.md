@@ -27,3 +27,4 @@ Muse follows the words literally and **fills any gap by copying an uploaded imag
 6. Ask for the mood of the place ("clean, well-kept, lived-in home"), or it may go grungy.
 7. Video: locked camera, one action in the first 2–3 s, then a hold; describe faces positively (dry eyes, warm smile).
 Stage-1 results: son pass first time; mom and hall passed on v2. T1 frame passed on v2.
+- **T1 clip v1 (door swing) FAILED:** the door swings, but the panel comes off the glass and floats in the hall; the camera pushes into the house despite "locked-off"; after 3 s the panel balloons and the dog gains a collar and tag. H3 failed the same shot (no swing). v2 prompt ties the panel to the glass physically and pins the camera. If v2 fails, change the shot (no door swing), not the model.
