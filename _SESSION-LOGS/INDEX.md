@@ -12,6 +12,8 @@ _SESSION-LOGS/
 
 ## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-11-29)
 
+**READ FIRST: `sessions/2026-12-01-video-route-tests-handoff.md`** — full, self-contained state of MJ4U-003 C0, the video-model tests (Muse dropped), the PlenxAI Seedance 2.5 Flash pricing and plenx MCP setup, and the next steps.
+
 _Worktrees (2026-11-30): **ad production** (items 1–3 below, MJ4U-003 C0, MJ4U-133, Muse/H3 tests, FB-ads engine) lives in the `video-ads` worktree; **product research** (items 4–5) in `product-research`; support tickets in `customer-support`. Each worktree's INDEX carries on its own items._
 
 1. **MJ4U-003 suncatcher C0: K06 built end to end, waiting for owner review (2026-11-30).** One-pass NBP frames, then H3 clips, worked on every K06 shot (5c needed take 2). Rough cuts A and B are at `products/.../K06/gatec/cuts/`. Open: the 5b caption covers the panel, H04 has no door swing, the music is a placeholder, no 4:5 cut yet, 07 not run. **Muse tested and DROPPED (owner, 2026-12-01)**, record in `topics/muse-test/README.md`. **NEXT:** owner verdict on the K06 rough cuts (NBP + H3), then the other 5 concepts on NBP + H3. Detail: the end of `GATE-C-STAGE1-BRIEF.md`. Spend ≈$29.79 of $80 (H04 API-route test $0.29 on 2026-11-30).
@@ -71,6 +73,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-12-01 | [video-route-tests-handoff](sessions/2026-12-01-video-route-tests-handoff.md) | suncatcher, platforms, muse-test |
 | 2026-11-30 | [k06-end-to-end-muse-split](sessions/2026-11-30b-k06-end-to-end-muse-split.md) | suncatcher, video-prompting, platforms |
 | 2026-11-30 | [mj4u-003-c0-gate-c-method](sessions/2026-11-30-mj4u-003-c0-gate-c-method.md) | suncatcher, video-prompting |
 | 2026-11-29 | [research-flow-first-batch-teeinblue](sessions/2026-11-29-research-flow-first-batch-teeinblue.md) | idea-research, competitor-research, teeinblue |

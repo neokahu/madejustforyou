@@ -1,0 +1,52 @@
+# 2026-11-30 → 12-01: K06 built, video-route tests (Muse dropped), PlenxAI Seedance found — FULL HANDOFF
+
+Read this whole file before doing any MJ4U-003 video work. It is self-contained.
+
+## 1. Where MJ4U-003 C0 stands
+- **K06 "Bear's collar on the hook" is built end to end on NBP + H3** (one-pass Nano Banana Pro frames with the panel drawn in hand → MiniMax H3 clips). Both rough cuts exist and **wait for owner review**:
+  `products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/cuts/K06-A-rough.mp4` (arm A, hook H50), `K06-B-rough.mp4` (arm B, hook H04). Recipe + deviations: `marketing/facebook-ads/MJ4U-003-C0/K06/gatec/ROUGH-CUT.md`.
+- **Arm** = one of the two ads per concept; they differ only in the hook (0.00–2.40 s picture, captions to 4.60 s). A = H50 (son lifts the panel beside the collar), B = H04 (the panel in the door glass, seen from outside). From 4.60 s on they are frame-identical.
+- **Known fixes still owed on the K06 cuts:** the 5b caption covers the panel base (E65); H04 has no door swing on H3; music is a placeholder; no 4:5; 07 QA not run.
+- **Other 5 concepts (K01, K03, K09, K11, K21):** refs and Gate C stills done; not built. Spend MJ4U-003 ≈ $30 of $80 (ledger `marketing/facebook-ads/media-cost-ledger.csv`, test_id MJ4U-003-C0).
+
+## 2. Video-model findings (evidence; don't re-test)
+| shot | H3 (kie, $0.04/s) | Muse (Meta, by hand) |
+|---|---|---|
+| H50 lift (product large, big move) | panel turns narrow after 2.3 s | v3 held the product 10 s (prompt rules below) |
+| H04/T1 door swing | no swing | v2 swings with the panel stuck to the glass |
+| T2 hands + collar (still) | clean, camera stays put | Muse moves the camera by itself; faces drift |
+| T3 lean (product small) | product and collar hold | Muse redrew the small product (wrong design) at 0.2 s |
+- **Muse is DROPPED** (owner, 2026-12-01: "disregard muse"). Record: `_SESSION-LOGS/topics/muse-test/README.md`. Do not use it.
+- H3 keeps the first frame's pixels (good for small product, still shots) but fails big product/camera moves.
+
+## 3. NEW cheapest video route found: Seedance 2.5 Flash on PlenxAI
+- **Owner pricing (seen in the PlenxAI GUI):** 149,000 VND = 2,000 credits → **74.5 VND/credit (≈$0.0028)**. Seedance 2.5 Flash **720p = 40 credits per 5 s, also with first + last frame attached** (8 cr/s). 480p 5 cr/s, 1080p 12 cr/s.
+- **Per 5 s clip at 720p ≈ 2,980 VND ≈ $0.11** vs H3 $0.20 vs Seedance 2.5 Flash on kie ≈ $1.03 (kie: 41 cr/s = $0.205/s). 30 s at 720p ≈ 240 cr ≈ 17,900 VND ≈ $0.68.
+- Seedance 2.5 Flash (kie doc): 4–30 s per call; modes are mutually exclusive: first frame / first+last frame / multimodal reference (≤10 images, ≤5 videos, ≤5 audio); edit + extend modes on a reference video.
+- **PlenxAI MCP:** added at user scope: `claude mcp add --transport http -s user plenx https://plenxai.com/mcp`. Status "Needs authentication": in a NEW session run `/mcp` → plenx → Authenticate. (Tools only load at session start.)
+- **Still to verify once connected:** the credit price of a **multi-reference** job (needed for a 30 s one-shot); real model vs knock-off (one test clip); refunds on failure.
+
+## 4. Next steps (in order)
+1. Owner reviews the K06 rough cuts (NBP + H3).
+2. Connect plenx, check tools/pricing, run **one first+last-frame test on H50** (NBP start frame + NBP end frame with the panel beside the collar) — fixes H3's narrowing panel. Then H04 the same way (door closed → door swung).
+3. If the reference-mode price is 8 cr/s: **one 25–30 s single-generation test of K06 arm A** (refs: cast sheets, clean product cutout, hall; shot 4 real artwork + end card + captions added in the edit). Compare against the rough cut.
+4. Then build the other 5 concepts on the winning route.
+
+## 5. Assets made this session
+- Clean product cutouts (no background, no chain): `products/.../K06/refs/P2-CLEAN.png` (front), `P2-CLEAN-BACK.png` (mirrored, seen from outside). Owner: generators copy the mockup's chain and background literally — use these and describe the chain per shot (held: hangs loose and falls behind; hung: V to one suction cup).
+- Muse test files (record only): `products/.../K06/gatec/muse-test/`, `muse-flow/`.
+
+## 6. Prompt rules that carry over to any model (learned this session)
+1. Say what each reference image is AND its viewpoint; the model fills gaps by copying a reference.
+2. Spell out the layout and what must NOT be there ("no second outside door", "the only suncatcher", "fabric webbing, not leather").
+3. Describe the product and collar exactly in every image and video step.
+4. Ages as a number plus how they read ("looks exactly 63, youthful").
+5. Ask for the place's mood ("clean, well-kept, lived-in home").
+6. Product attached to something (glass): describe it as one connected object that moves with it.
+7. Every face that should hold must be fully in the first frame.
+8. Pin the camera in plain words ("does not move at all, no zoom, no pull-back").
+
+## 7. Infra
+- Worktrees: `video-ads` = all ad production; `product-research` = product research. This file lives in video-ads.
+- Daily ads sync LaunchAgent repointed to video-ads and working (stderr `~/Library/Logs/mj4u-ads-daily-sync.err`; /bin/bash has Full Disk Access). It synced 0 ads on 2026-11-30: check whether any ads are live.
+- ffmpeg reinstalled (no drawtext: use PIL for text overlays).
