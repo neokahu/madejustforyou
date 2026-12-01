@@ -1,6 +1,6 @@
 # Muse (Meta) image + video test: is it better and cheaper than NBP + H3?
 
-**Status (2026-11-30):** running by hand in the Muse app (no official video API). The owner suspects Muse is cheaper and better than H3.
+**Status: DROPPED (owner, 2026-12-01: "disregard muse").** Don't use Muse for MJ4U ads; the build stays on NBP frames + H3 clips. Everything below is the test record only.
 
 ## Evidence so far (K06 H50, the opening lift shot)
 - Muse Image ≈ NBP for a one-pass held frame: real artwork, natural hold, right cast.
