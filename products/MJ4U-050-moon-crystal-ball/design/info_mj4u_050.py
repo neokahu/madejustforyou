@@ -41,16 +41,16 @@ header(d, "See the Size at a Glance", "Shown to scale, next to balls you already
 px0, py0, px1, py1 = 140, 460, 1860, 1330
 mask = Image.new('L', c.size, 0); ImageDraw.Draw(mask).rounded_rectangle([px0, py0, px1, py1], 28, fill=255)
 panel = Image.new('RGBA', c.size, (14, 12, 10, 255)); floor = py1 - 150
-k = 3.2 * S / pd.D
+k = 3.2 * S / (pd.D * pd.F8)
 labels = []
-for scale, pcx, ball, bin_, bname, gin in [(1.0, 370, baseball, 2.9, "Baseball", "3.2 in"), (1.25, 1200, softball, 3.8, "Softball", "4 in")]:
+for scale, pcx, ball, bin_, bname, gin in [(pd.F8, 370, baseball, 2.9, "Baseball", "3.2 in"), (pd.F8 * 1.25, 1200, softball, 3.8, "Softball", "4 in")]:
     im, ox, oy = pd.product(scale)
     im = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
     x = int(pcx - (ox + pd.bcx) * k); y = int(floor - (oy + pd.ybase_bot) * k)
     sh = Image.new('RGBA', c.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse([pcx - 230, floor - 20, pcx + 230, floor + 24], fill=(255, 190, 120, 70))
     panel.alpha_composite(sh.filter(ImageFilter.GaussianBlur(22))); panel.alpha_composite(im, (x, y))
     bd = int(bin_ * S); bb = ball.resize((bd, bd), Image.LANCZOS)
-    bx = int(pcx + scale * 3.2 * S / 2 + 40 + bd / 2)
+    bx = int(pcx + scale / pd.F8 * 3.2 * S / 2 + 40 + bd / 2)
     sh = Image.new('RGBA', c.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse([bx - bd * .45, floor - 14, bx + bd * .45, floor + 16], fill=(0, 0, 0, 150))
     panel.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14))); panel.alpha_composite(bb, (int(bx - bd / 2), floor - bd + 4))
     labels.append((pcx, f"{gin} ball", bx, f"{bname} ~{bin_} in"))
@@ -81,9 +81,9 @@ c.alpha_composite(hero, (140, 410))
 pr = Image.open(A + 'p_married.png').convert('RGBA'); dk = Image.new('RGBA', pr.size, (14, 12, 10, 255)); dk.alpha_composite(pr); pr = dk.convert('RGB')
 s04 = Image.open(A + '04.png').convert('RGB'); W4 = s04.width
 q = lambda f, b: Image.open(A + f).convert('RGB').crop(b)
-items = [(q('04.png', (455, 320, 745, 610)), "The real moon of your night", "Pick a date and see the moon\nexactly as it was"),
-         (q("04.png", (300, 400, 620, 720)), "Your names and words", "Two names, the date, a quote\nand an optional family line"),
-         (q('04.png', (390, 760, 810, 1180)), "A warm glow at night", "Soft warm-white LED,\nUSB powered"),
+items = [(q('04.png', (440, 385, 740, 685)), "The real moon of your night", "Pick a date and see the moon\nexactly as it was"),
+         (q('04.png', (325, 410, 625, 710)), "Your names and words", "Two names, the date, a quote\nand an optional family line"),
+         (q('04.png', (360, 800, 860, 1100)), "A warm glow at night", "Soft warm-white LED,\nUSB powered"),
          (q('03.png', (230, 280, 830, 880)), "A gift made to keep", "Laser engraved inside the glass,\nit will not fade")]
 cw, ch = 845, 230; gx = 30
 for i, (im, t, s) in enumerate(items):

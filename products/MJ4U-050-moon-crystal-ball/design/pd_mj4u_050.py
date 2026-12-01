@@ -61,6 +61,10 @@ cols = np.nonzero(g[yw])[0]; bcx = (cols[0] + cols[-1]) / 2; bcy = ytop + D / 2
 below = [r for r in range(int(bcy + D / 2), rows[-1]) if widths[r] < 0.5 * widths[int(bcy + D / 2)]]
 ybase_bot = below[0] if below else rows[-1]
 print('ball D', D, 'centre', bcx, bcy, 'base bottom', ybase_bot)
+# The photo's ball is narrower than its base (D / base = 0.95), but an 8 cm ball is 3.15 / 2.75 = 1.145 x the 7 cm base.
+# F8 = ball scale that makes the 8 cm ball true to the base; the 10 cm ball is F8 * 1.25.
+BW = widths[int(bcy + D / 2) + 40]
+F8 = (3.15 / 2.75) / (D / BW)
 
 def product(ball_scale):
     """Base kept, ball scaled about its bottom point (bigger ball sits in the same base hole)."""
@@ -102,13 +106,13 @@ panel = Image.new('RGBA', c.size, (14, 12, 10, 255))
 floor = py1 - 55  # base bottom line inside the panel
 PX = 1 / 2.75 * 0  # placeholder
 base_w_px = None
-items = [(1.0, 600, "3.2 in  (8 cm)"), (1.25, 1340, "4 in  (10 cm)")]
+items = [(F8, 560, "3.2 in  (8 cm)"), (F8 * 1.25, 1320, "4 in  (10 cm)")]
 dims = []
 for s, cx, label in items:
     im, ox, oy = product(s)
     # scale so the BASE is the same width in both (true ratio): base width = 7 cm -> 330 px
     bw = widths[int(bcy + D / 2) + 40]
-    k = 400 / bw
+    k = 320 / bw
     im = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
     x = int(cx - (ox + bcx) * k); y = int(floor - (oy + ybase_bot) * k)
     sh = Image.new('RGBA', c.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse([cx - 260, floor - 22, cx + 260, floor + 26], fill=(255, 190, 120, 70))

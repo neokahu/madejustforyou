@@ -12,3 +12,5 @@ Compared with the reference print guide `clipart-goc/2026-02_DkXpmG404D__hdsu-mo
 | 7-13 | Quote 24-32 px higher, height x0.91 | Deliberate: room for our optional family line below the quote (our edge over the reference). With the reference position the family line would cross the y 1400 line hidden by the wooden base. Width matches (x1.00-1.01). Row 10/11 split "&" and "I" differently (matcher artefact). |
 
 Worst case (12-letter names, "You Became My Mom", 34-char family line) content box x 60-1467, y 123-1400 before the last 4 px lift; family line moved to y 1376 so the box ends above 1400.
+
+Correction 2026-12-02 (independent review): the worst case is NOT fully inside the safe circle. 164 px sit up to 10 px past r 720.5 (max 730.4) at four corners: title top-right, quote line ends, family line ends. See 00_cong0/review_doc_lap.md row 3.
