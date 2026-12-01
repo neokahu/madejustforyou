@@ -22,3 +22,5 @@ Each row is the reviewer's finding, then what the main session did.
 | 23 | yellow | Image 10 cards crop text into fragments | FIXED: crops on the moon, names and base; mockup 11850807 updated |
 | 24 | yellow | so_form on a stand-in JSON | OPEN, re-run on the storefront JSON after draft launch |
 | 25 | yellow | bang_ten images section lists 11/12 only | Images 1-10 show no option names (only buyer text), so not listed |
+
+**Owner decisions 2026-12-02** ("accept the overflow, keep the disc, continue to gate 5"): row 3 overflow accepted as is; row 7 dark disc in the live preview kept; Gate A passed, go to Gate 5 listing. Row 1/2/5 Printway question still open before launch.

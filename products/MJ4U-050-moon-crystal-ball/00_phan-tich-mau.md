@@ -5,7 +5,7 @@ Folder deviation: this repo keeps products in `products/<ID>-<slug>/`, not the t
 
 ## Times
 - Start: 2026-11-30
-- Sent to Gate A: -
+- Sent to Gate A: 2026-12-02 (passed same day: overflow accepted, disc kept)
 - Launch: -
 - Fix rounds after launch: -
 
