@@ -1,0 +1,11 @@
+{
+ "khung": [1500, 1500],
+ "doi_toa_do": {"s": 0.7205, "tx": 29.5, "ty": -73.53},
+ "nguong": {"vi_tri_pct": 0.5, "rong_min": 0.9, "rong_max": 1.05, "cao_min": 0.85, "cao_max": 1.15, "cong_px": 4},
+ "gop": [3, 15, 2],
+ "ca": [
+  {"ten": "robert_ashley",
+   "mau": {"mask": "mau/mask_ref.png"},
+   "minh": {"mask": "minh/mask_minh.png"}}
+ ]
+}

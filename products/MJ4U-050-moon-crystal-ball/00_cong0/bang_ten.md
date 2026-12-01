@@ -40,8 +40,9 @@ Competitor labels: "2.4 INCHES", "3.2 INCHES", "4 INCHES". We keep their inch nu
 | custom quote | Enter Your Custom Quote | - | Enter Your Custom Quote |
 | family line | Add a Family Line (optional), greyed example "With love, Anna, Ben & Cara", 34 chars | - | Add a Family Line (optional) |
 
-**Nguoi duyet chot:** 
+**Nguoi duyet chot:** 2026-12-01 (owner: "approved")
 
 ## Anh co ghi ten
 
-- Product Details image (size names "3.2 Inches (8 cm)", "4 Inches (10 cm)"): not built yet, will be built after sign-off
+- Product Details `build/anh/12_product_details.png` (sizes "3.2 in (8 cm)", "4 in (10 cm)", same sizes as variants "3.2 Inches (8 cm)", "4 Inches (10 cm)"): da cap nhat 2026-12-01
+- Size at a glance `build/anh/11_size.png` (same two size names): da cap nhat 2026-12-01

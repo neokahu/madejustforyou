@@ -1,0 +1,98 @@
+{
+ "data": {
+  "customizationForm": {
+   "elements": [
+    {
+     "type": "dropdown",
+     "label": "Choose The Quote",
+     "helpText": null,
+     "typeConfig": {
+      "config": {
+       "placeholder": "Please select an option",
+       "defaultValue": "The night you & I became us"
+      }
+     },
+     "validationRules": {
+      "isRequired": true
+     },
+     "values": [
+      {
+       "value": "The beginning of our forever"
+      },
+      {
+       "value": "The night we got married"
+      },
+      {
+       "value": "The night you & I became us"
+      },
+      {
+       "value": "The night you became my mom"
+      },
+      {
+       "value": "(blank = custom quote)"
+      }
+     ]
+    },
+    {
+     "type": "text_input",
+     "label": "Enter Your Custom Quote",
+     "helpText": "Please INPUT BLANK SPACES between the texts to ensure the best look.",
+     "typeConfig": {
+      "config": {
+       "placeholder": "Type here"
+      }
+     },
+     "validationRules": {
+      "isRequired": true,
+      "maxLength": 35
+     },
+     "values": []
+    },
+    {
+     "type": "date_picker",
+     "label": "Choose Anniversary Date ( Start with Year > Month > Day )",
+     "helpText": "Select the date to display the moon phase",
+     "typeConfig": {
+      "config": {
+       "placeholder": "Select date"
+      }
+     },
+     "validationRules": {
+      "isRequired": true
+     },
+     "values": []
+    },
+    {
+     "type": "text_input",
+     "label": "Person's Name #1",
+     "helpText": "Please use standard English only and exclude emojis. If you don't want to include text, please hit a space bar. ",
+     "typeConfig": {
+      "config": {
+       "placeholder": "Type here"
+      }
+     },
+     "validationRules": {
+      "isRequired": true,
+      "maxLength": 12
+     },
+     "values": []
+    },
+    {
+     "type": "text_input",
+     "label": "Person's Name #2",
+     "helpText": "Please use standard English only and exclude emojis. If you don't want to include text, please hit a space bar. ",
+     "typeConfig": {
+      "config": {
+       "placeholder": "Type here"
+      }
+     },
+     "validationRules": {
+      "isRequired": true,
+      "maxLength": 12
+     },
+     "values": []
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "_note": "PRE-LAUNCH stand-in built by build/so_form_inputs.py; replace with storefront JSON after draft launch",
+ "artworks": [
+  {
+   "id": 1487523,
+   "data": [
+    {
+     "id": "template-511204",
+     "layers": [
+      {
+       "id": "layer-282499",
+       "type": "clipart-category",
+       "name": "Choose The Quote",
+       "form_label": "Choose The Quote",
+       "required": true,
+       "clipart": 2880813,
+       "default_value": "users/47729/cliparts/2880813/261129_KNSOg9sDsVzr6Edb_large.webp",
+       "customization_type": "normal"
+      },
+      {
+       "id": "layer-956244",
+       "type": "paragraph",
+       "name": "Enter Your Custom Quote",
+       "required": true,
+       "max_length": 35,
+       "input_hint": "Please INPUT BLANK SPACES between the texts to ensure the best look.",
+       "form_placeholder": "Type here",
+       "customization_type": "normal"
+      },
+      {
+       "id": "layer-818141",
+       "type": "moon-phase",
+       "name": "Choose Your Special Date (Year > Month > Day)",
+       "required": true,
+       "input_hint": "Select the date to display the moon phase",
+       "customization_type": "normal"
+      },
+      {
+       "id": "layer-879170",
+       "type": "text",
+       "name": "Date",
+       "customization_type": "no_customization"
+      },
+      {
+       "id": "layer-666991",
+       "type": "text",
+       "name": "Person's Name #1",
+       "form_label": "Person's Name #1",
+       "required": true,
+       "max_length": 12,
+       "input_hint": "Please use standard English only and exclude emojis. If you don't want to include text, please hit a space bar.",
+       "form_placeholder": "Type here",
+       "customization_type": "normal"
+      },
+      {
+       "id": "layer-994603",
+       "type": "text",
+       "name": "Person's Name #2",
+       "form_label": "Person's Name #2",
+       "required": true,
+       "max_length": 12,
+       "input_hint": "Please use standard English only and exclude emojis. If you don't want to include text, please hit a space bar.",
+       "form_placeholder": "Type here",
+       "customization_type": "normal"
+      },
+      {
+       "id": "layer-157179",
+       "type": "text",
+       "name": "Add a Family Line (optional)",
+       "form_label": "Add a Family Line (optional)",
+       "required": false,
+       "max_length": 34,
+       "form_placeholder": "With love, Anna, Ben & Cara",
+       "customization_type": "normal"
+      }
+     ],
+     "positions": [
+      "layer-282499",
+      "layer-956244",
+      "layer-818141",
+      "layer-879170",
+      "layer-666991",
+      "layer-994603",
+      "layer-157179"
+     ]
+    }
+   ]
+  }
+ ],
+ "clipart_categories": [
+  {
+   "id": 2880813,
+   "name": "MJ4U-050 Quote",
+   "display_type": "text",
+   "placeholder": "Please select an option",
+   "show_clipart_name": true,
+   "options": [
+    {
+     "name": "The Beginning of Our Forever",
+     "url": "users/47729/cliparts/2880813/261129_bC85enTUOGBHVDDV_large.webp",
+     "thumbnail": "users/47729/cliparts/2880813/261129_bC85enTUOGBHVDDV_thumbnail.webp"
+    },
+    {
+     "name": "The Night We Got Married",
+     "url": "users/47729/cliparts/2880813/261129_qiBZZvxBJWVk2UDH_large.webp",
+     "thumbnail": "users/47729/cliparts/2880813/261129_qiBZZvxBJWVk2UDH_thumbnail.webp"
+    },
+    {
+     "name": "The Night You & I Became Us",
+     "url": "users/47729/cliparts/2880813/261129_KNSOg9sDsVzr6Edb_large.webp",
+     "thumbnail": "users/47729/cliparts/2880813/261129_KNSOg9sDsVzr6Edb_thumbnail.webp"
+    },
+    {
+     "name": "The Night You Became My Mom",
+     "url": "users/47729/cliparts/2880813/261129_AGiHuuKjG2ZQoU63_large.webp",
+     "thumbnail": "users/47729/cliparts/2880813/261129_AGiHuuKjG2ZQoU63_thumbnail.webp"
+    },
+    {
+     "name": "Your Custom Quote",
+     "url": "users/47729/cliparts/2880813/261129_6j6u7NF45JhHVenM_large.webp",
+     "thumbnail": "users/47729/cliparts/2880813/261129_6j6u7NF45JhHVenM_thumbnail.webp"
+    }
+   ]
+  }
+ ]
+}
