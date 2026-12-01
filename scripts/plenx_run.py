@@ -59,13 +59,14 @@ def upload(path):
 
 def credits_for(job):
     models = call("GET", "/models", auth=False)
-    for m in models.get("video_models", []):
+    group = "image_models" if job.get("kind") == "image" else "video_models"
+    for m in models.get(group, []):
         if m["id"] != job["model"]:
             continue
         for s in m.get("servers", []):
             if s.get("slug") == job.get("server") or (not job.get("server") and s.get("is_default")):
                 for p in s.get("pricing", []):
-                    if p.get("quality") == job.get("resolution", "720p"):
+                    if p.get("quality") == job.get("resolution", "1k" if job.get("kind") == "image" else "720p"):
                         c = float(p["credit_cost"])
                         return c * job.get("duration", 5) if p.get("cost_type") == "per_second" else c
     return 0.0
@@ -77,13 +78,20 @@ def main():
     label = a[a.index("--label") + 1] if "--label" in a else os.path.splitext(os.path.basename(dest))[0]
     notes = a[a.index("--notes") + 1] if "--notes" in a else ""
     job = json.load(open(jf))
-    body = {k: v for k, v in job.items() if k not in ("input_image", "reference_images")}
+    kind = job.get("kind", "video")
+    endpoint = job.get("endpoint", "/generate/image" if kind == "image" else "/generate/video-omni")
+    body = {k: v for k, v in job.items() if k not in ("input_image", "reference_images", "endpoint", "kind")}
     if job.get("input_image"):
-        body["input_image_url"] = upload(job["input_image"].removeprefix("@file:"))
+        # /generate/video (Veo I2V) names the first frame start_image_url; video-omni uses input_image_url
+        field = "start_image_url" if endpoint == "/generate/video" else "input_image_url"
+        body[field] = upload(job["input_image"].removeprefix("@file:"))
     if job.get("reference_images"):
-        body["reference_images"] = [upload(p.removeprefix("@file:")) for p in job["reference_images"]]
+        urls = [upload(p.removeprefix("@file:")) for p in job["reference_images"]]
+        body["references_urls" if kind == "image" else "reference_images"] = urls
+    if endpoint == "/generate/video" and "resolution" in body:
+        body["quality"] = body.pop("resolution")
     credits = credits_for(job)
-    r = call("POST", "/generate/video-omni", body)
+    r = call("POST", endpoint, body)
     if not r.get("success"):
         sys.exit(f"rejected: {r}")
     tid = r["task_id"]

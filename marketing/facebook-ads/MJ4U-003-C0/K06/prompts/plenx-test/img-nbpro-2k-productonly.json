@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the structure and texture reference for the suncatcher. A photo of this exact stained-glass suncatcher hanging on its black chain from a small clear suction cup on a sunny kitchen window, soft daylight coming through it, a few green plants softly out of focus behind the glass. Keep the suncatcher exactly as Image 1. Photorealistic, 50mm, no text.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/P2-CLEAN.png"
+ ]
+}

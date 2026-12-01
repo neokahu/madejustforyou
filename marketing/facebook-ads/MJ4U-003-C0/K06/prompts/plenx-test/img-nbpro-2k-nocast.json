@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the man, Image 3 as the character reference for the woman, Image 4 as the structure and texture reference for the suncatcher, and Image 5 as the style reference for its size in a man's hands. Keep the suncatcher exactly as Image 4, nearly square and only slightly wider than tall. The man stands on the left, the woman on the right beside the brass hook, both faces three-quarters to camera. He holds the suncatcher at his chest, front to camera: each hand holds one side of its black frame, thumbs on the front border, fingers behind it. It is small, about as wide as one and three-quarter of his palms. Its black chain falls loose behind it from its two top corner holes. He watches her. Her right hand is raised to the hook, fingers under the strap of the faded red collar hanging there, tag to the wall; her left arm at her side; eyes on the collar. He: white, about 35, short sandy-brown hair and short even beard, untucked slate-blue oxford rolled twice to mid-forearm, dark grey chinos; ring fingers and wrists bare: no ring, no watch, no bracelet. She: white, about 65, silver-blonde hair in a low bun, heather-grey long open cardigan over a navy crew-neck top, charcoal trousers; hands bare: no rings, no watch, no bracelet, no earrings, no necklace. Soft daylight, 35mm, photorealistic.",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/ff/FF-5a-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/P2-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/SP1-hands-v6.png"
+ ]
+}
