@@ -1,0 +1,10 @@
+{
+ "prompt": "Slow push-in. Her right hand lifts the red collar up and off the brass hook and brings it down to her chest, eyes on it, a slow breath out, while he holds the suncatcher still and watches her. Soft, hushed hallway daylight. Constraint: faces, hands, the hook and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; one collar only, and the hook stays empty afterwards; no lettering appears.",
+ "duration": 5,
+ "resolution": "720p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/ff/FF-5a-onepass-v2.png",
+ "model": "kling-4.0",
+ "server": "gon"
+}
