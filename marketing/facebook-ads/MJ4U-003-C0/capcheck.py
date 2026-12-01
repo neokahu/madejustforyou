@@ -20,7 +20,7 @@ C=[
 ('K03','C7','AB',17.30,19.80,"before a single box / was unpacked."),
 ('K06','A1','A',0.20,3.05,"He noticed Mom never / took Bear's collar"),
 ('K06','A2','A',3.05,4.60,"off its hook."),
-('K06','B1','B',0.20,4.60,"Mom kept Bear's / collar on its hook."),
+('K06','B1','B',0.20,4.60,"Mom always kept Bear's / collar on its hook."),
 ('K06','3','AB',4.60,7.90,"Her son picked Bear's / breed from over 100,"),
 ('K06','4','AB',7.90,10.40,"and added Bear's / name for Mom."),
 ('K06','5a','AB',10.40,13.20,"Mom finally took / the collar down,"),

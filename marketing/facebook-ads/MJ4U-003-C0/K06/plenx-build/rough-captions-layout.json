@@ -1,0 +1,72 @@
+{
+ "He noticed Mom never took / Bear's collar off its hook.": {
+  "bbox": [
+   73,
+   1063,
+   1007,
+   1227
+  ],
+  "size": 70,
+  "inside_safe": true
+ },
+ "Her son picked Bear's / breed from over 100,": {
+  "bbox": [
+   134,
+   1055,
+   947,
+   1241
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "and added Bear's / name for Mom.": {
+  "bbox": [
+   215,
+   1055,
+   864,
+   1232
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Mom finally took / the collar down,": {
+  "bbox": [
+   232,
+   1054,
+   849,
+   1241
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "and held it up / to Bear's suncatcher.": {
+  "bbox": [
+   144,
+   1055,
+   932,
+   1232
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "They hung Bear's / suncatcher by the collar.": {
+  "bbox": [
+   83,
+   1055,
+   994,
+   1247
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Mom always kept Bear's / collar on its hook.": {
+  "bbox": [
+   94,
+   1055,
+   987,
+   1232
+  ],
+  "size": 76,
+  "inside_safe": true
+ }
+}

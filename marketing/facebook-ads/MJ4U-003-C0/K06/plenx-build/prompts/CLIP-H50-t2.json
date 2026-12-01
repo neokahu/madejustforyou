@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Very slow push-in. For the first two seconds only a breath: he looks at the red collar on its hook. Then, over about four seconds, he slowly raises the suncatcher in both hands, flat and front to the camera, from his belly up to his chest, and stops there: it stays below and to the left of the collar, a hand's width away from it, so the hook and the whole collar stay in clear view the entire time. He does not hang it and it never touches the hook or the collar. For the last two seconds he holds it still; his eyes move from the collar to the suncatcher, he swallows, his brow softens. He breathes the whole time and is never frozen. Soft, hushed hallway daylight. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: his face, hands, the hook, the collar and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; the collar stays on its hook, unchanged; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FF-H50.png"
+}

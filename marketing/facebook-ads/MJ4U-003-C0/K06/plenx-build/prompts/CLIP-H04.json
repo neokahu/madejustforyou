@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FF-H04-1080.png",
+ "prompt": "Slow, unhurried, quiet pacing. Very slow dolly in toward the door glass from outside. After half a second the door begins to swing slowly open inward, away from the camera, hinged on the left side of the frame, pushed gently from inside by someone out of view; over about three seconds it opens about twenty degrees and stops. The suncatcher is fixed to the glass by its suction cup and travels with the door as one connected object, swaying a few degrees on its chain, then settles, still facing the camera. Through the glass the red collar stays on its brass hook on the hall wall. For the last seconds everything is still. Overcast, cool, still mood. Clean, sharp digital video like a modern phone camera: no film grain, no noise. Constraint: the suncatcher's shape, size, frame and artwork and the collar on its hook remain exactly as in the first frame; it never spins, flips or narrows; nobody appears; no lettering appears."
+}

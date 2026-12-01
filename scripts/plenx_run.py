@@ -1,7 +1,7 @@
 #!/usr/local/bin/python3
 """Run one PlenxAI video job (REST API, not MCP), download it and log it in the media cost ledger.
 
-  /usr/local/bin/python3 scripts/plenx_run.py <job.json> <dest.mp4> [--label NAME] [--notes TEXT]
+  /usr/local/bin/python3 scripts/plenx_run.py <job.json> <dest.mp4> [--label NAME] [--notes TEXT] [--resume TASK_ID] [--purpose first-frames|stills|clips]
 
 job.json: {"prompt": ..., "model": "minimax-h3", "server": "enhance", "duration": 5, "resolution": "720p",
            "aspect_ratio": "9:16", "generate_audio": false,
@@ -68,10 +68,27 @@ def upload(path):
 
 
 def _upload(path):
+    """Docs' recommended flow is presign -> PUT to R2 -> confirm; /direct (base64) is for small files and was
+    returning 504 on 2026-12-01, so it is only the fallback."""
     im = Image.open(os.path.join(ROOT, path)).convert("RGB")
     buf = io.BytesIO()
     im.save(buf, "JPEG", quality=92)
-    d = call("POST", "/media-upload/direct", {"image_data": base64.b64encode(buf.getvalue()).decode(),
+    data = buf.getvalue()
+    name = os.path.basename(path).rsplit(".", 1)[0] + ".jpg"
+    try:
+        p = call("POST", "/media-upload/presign", {"filename": name, "content_type": "image/jpeg",
+                                                    "file_size": len(data), "media_type": "image"})
+        put = urllib.request.Request(p["upload_url"], data=data, method="PUT",
+                                     headers={"Content-Type": "image/jpeg", "User-Agent": "mj4u-video-pipeline/1.0"})
+        urllib.request.urlopen(put, timeout=120, context=CTX).read()
+        c = call("POST", "/media-upload/confirm", {"upload_key": p["upload_key"], "media_type": "image",
+                                                    "push_to_cdn": False})
+        if c.get("success") and c.get("url"):
+            return c["url"]
+        print(f"presign upload not confirmed ({c}), trying direct", flush=True)
+    except (SystemExit, OSError, KeyError) as e:
+        print(f"presign upload failed ({e}), trying direct", flush=True)
+    d = call("POST", "/media-upload/direct", {"image_data": base64.b64encode(data).decode(),
                                                "filename": os.path.basename(path).rsplit(".", 1)[0] + ".jpg",
                                                "media_type": "image"})
     if not d.get("success"):
@@ -99,6 +116,7 @@ def main():
     jf, dest = a[0], a[1]
     label = a[a.index("--label") + 1] if "--label" in a else os.path.splitext(os.path.basename(dest))[0]
     notes = a[a.index("--notes") + 1] if "--notes" in a else ""
+    purpose = a[a.index("--purpose") + 1] if "--purpose" in a else "model-test"
     job = json.load(open(jf))
     kind = job.get("kind", "video")
     endpoint = job.get("endpoint", "/generate/image" if kind == "image" else "/generate/video-omni")
@@ -113,15 +131,31 @@ def main():
     if endpoint == "/generate/video" and "resolution" in body:
         body["quality"] = body.pop("resolution")
     credits = credits_for(job)
-    r = call("POST", endpoint, body)
-    if not r.get("success"):
-        sys.exit(f"rejected: {r}")
-    tid = r["task_id"]
+    if "--resume" in a:
+        # pick up a task already submitted (e.g. the poller died): no second charge
+        tid = a[a.index("--resume") + 1]
+    else:
+        try:
+            r = call("POST", endpoint, body)
+        except SystemExit as e:
+            # 2026-12-02: a 504 on submit still ran and charged the job (no task id came back). Never resubmit
+            # blindly: check the PlenxAI transactions first, then download it from the web history.
+            if " 5" in str(e)[:9]:
+                sys.exit(f"{e}\n{label}: the job MAY STILL HAVE RUN AND BEEN CHARGED. Check PlenxAI transactions "
+                         "before resubmitting; if it ran, download it from the PlenxAI history.")
+            raise
+        if not r.get("success"):
+            sys.exit(f"rejected: {r}")
+        tid = r["task_id"]
     print(f"{label}: queued {tid} (~{credits:g} credits)", flush=True)
     t0 = time.time()
     while True:
         time.sleep(5)
-        s = call("GET", f"/status/{tid}")
+        try:
+            s = call("GET", f"/status/{tid}", timeout=60)
+        except OSError as e:  # one slow status read must not orphan a paid task
+            print(f"{label}: status read failed ({e}), retrying", flush=True)
+            continue
         if s.get("status") == "completed":
             break
         if s.get("status") == "error":
@@ -141,7 +175,7 @@ def main():
     row.update({"logged_at": now, "created_at": now[:10], "asset_name": label, "provider": "plenxai",
                 "model": f"{job['model']} ({job.get('server', 'default')})", "prediction_id": tid,
                 "charge_status": "charged",
-                "price_usd": round(credits * VND_PER_CREDIT / VND_PER_USD, 4), "purpose": "model-test",
+                "price_usd": round(credits * VND_PER_CREDIT / VND_PER_USD, 4), "purpose": purpose,
                 "status": "kept", "notes": (notes + f" credits={credits:g}").strip(),
                 "prompt": job.get("prompt", ""), "n_ref_images": len(job.get("reference_images") or []),
                 "request_params": json.dumps({k: v for k, v in job.items() if k != "prompt"})})

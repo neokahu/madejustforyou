@@ -1,0 +1,263 @@
+{
+ "arms": {
+  "A": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/cuts/K06-A-plenx-35s.mp4",
+   "bytes": 54248367,
+   "sha256": "89c9c87f77902e1d0591b0b85fd873bcf7408d1578951aa4ce29618072256bbd",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 192080,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.0,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    54,
+    159,
+    217,
+    323,
+    409,
+    510,
+    601,
+    683,
+    781
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    53,
+    158,
+    216,
+    322,
+    408,
+    509,
+    600,
+    682,
+    780
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  },
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/cuts/K06-B-plenx-35s.mp4",
+   "bytes": 53025849,
+   "sha256": "d9748c5784d4f46f3b17b48aa068c9df1f04a84e53fa79bb23ad27336f54709e",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 192080,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.0,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    54,
+    159,
+    217,
+    323,
+    409,
+    510,
+    601,
+    683,
+    781
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    53,
+    158,
+    216,
+    322,
+    408,
+    509,
+    600,
+    682,
+    780
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  }
+ },
+ "captions_vs_script": {
+  "He noticed Mom never took / Bear's collar off its hook.": {
+   "verbatim_in_script": true,
+   "on_s": 0.20833333333333334,
+   "off_s": 6.583333333333333,
+   "words": 10,
+   "w_per_s": 1.57,
+   "hook": true,
+   "pace_ok": true
+  },
+  "Her son picked Bear's / breed from over 100,": {
+   "verbatim_in_script": true,
+   "on_s": 9.0,
+   "off_s": 13.416666666666666,
+   "words": 8,
+   "w_per_s": 1.81,
+   "hook": false,
+   "pace_ok": true
+  },
+  "and added Bear's / name for Mom.": {
+   "verbatim_in_script": true,
+   "on_s": 13.416666666666666,
+   "off_s": 17.0,
+   "words": 6,
+   "w_per_s": 1.67,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Mom finally took / the collar down,": {
+   "verbatim_in_script": true,
+   "on_s": 17.0,
+   "off_s": 21.208333333333332,
+   "words": 6,
+   "w_per_s": 1.43,
+   "hook": false,
+   "pace_ok": true
+  },
+  "and held it up / to Bear's suncatcher.": {
+   "verbatim_in_script": true,
+   "on_s": 21.208333333333332,
+   "off_s": 25.0,
+   "words": 7,
+   "w_per_s": 1.85,
+   "hook": false,
+   "pace_ok": true
+  },
+  "They hung Bear's / suncatcher by the collar.": {
+   "verbatim_in_script": true,
+   "on_s": 25.0,
+   "off_s": 28.416666666666668,
+   "words": 7,
+   "w_per_s": 2.05,
+   "hook": false,
+   "pace_ok": false
+  },
+  "Mom always kept Bear's / collar on its hook.": {
+   "verbatim_in_script": true,
+   "on_s": 0.20833333333333334,
+   "off_s": 6.583333333333333,
+   "words": 8,
+   "w_per_s": 1.25,
+   "hook": true,
+   "pace_ok": true
+  }
+ },
+ "planned_cuts": {},
+ "framediff_A_vs_B": {
+  "differing_frames": 158,
+  "first": 0,
+  "last": 157,
+  "last_s": 6.583333333333333,
+  "hook_window_s": 6.6
+ },
+ "caption_layout": {
+  "He noticed Mom never took / Bear's collar off its hook.": {
+   "bbox": [
+    73,
+    1063,
+    1007,
+    1227
+   ],
+   "size": 70,
+   "inside_safe": true
+  },
+  "Her son picked Bear's / breed from over 100,": {
+   "bbox": [
+    134,
+    1055,
+    947,
+    1241
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "and added Bear's / name for Mom.": {
+   "bbox": [
+    215,
+    1055,
+    864,
+    1232
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "Mom finally took / the collar down,": {
+   "bbox": [
+    232,
+    1054,
+    849,
+    1241
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "and held it up / to Bear's suncatcher.": {
+   "bbox": [
+    144,
+    1055,
+    932,
+    1232
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "They hung Bear's / suncatcher by the collar.": {
+   "bbox": [
+    83,
+    1055,
+    994,
+    1247
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "Mom always kept Bear's / collar on its hook.": {
+   "bbox": [
+    94,
+    1055,
+    987,
+    1232
+   ],
+   "size": 76,
+   "inside_safe": true
+  }
+ }
+}

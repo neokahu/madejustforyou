@@ -5,7 +5,7 @@
   Facts (F-IDs): `products/suncatcher-dog-memorial/product.json` (F1–F12 + not_claimed; owner-confirmed 2026-11-28 from the product page text).
 - **Round:** C0 concept discovery (concept-framework §6): 6 concepts × 2 hooks = 12 ads, ~800 impressions each. Rerun from 00A (owner decision 2026-11-19); the 6 hand-built Phase-1 ads are archived history (`_ledgers/archive/2026-11-suncatcher-pre-pipeline/`). Their media may be reused as references.
 - **Season (owner, 2026-11-27):** the Christmas cutoff has passed. **No Christmas occasion, imagery or "first Christmas without him" angle.** Evergreen memorial only.
-- **FIXED in every ad:** length **25 s** · 9:16 + 4:5 · product visible from 0 s (VS1+) · captions (house style) · one shared AI music bed (paid plan) ·
+- **FIXED in every ad:** length **35 s** (owner ruling 2026-12-01: 25 s cut too fast to follow the captions and story; was 25 s) · 9:16 + 4:5 · product visible from 0 s (VS1+) · captions (house style) · one shared AI music bed (paid plan) ·
   **no voiceover** unless a concept's format needs dialogue (declared) · CTA button "Shop Now" + end card "Personalize yours" with the store name ·
   **offer: none** (no discount, no deadline or arrival claim) · Advantage+ creative enhancements OFF.
 - **Budget caps:** media $240 (C0 ceiling at CPM $25) · **production $80** (AI images + video, retakes and the 2 route pairs included). Producer stops and asks before exceeding.

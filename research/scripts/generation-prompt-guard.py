@@ -114,11 +114,27 @@ def _kie_calls(cmd, cwd):
                 calls.append((body["model"], body.get("input") or {}))
     return calls
 
+def _plenx_calls(cmd, cwd):
+    """PlenxAI REST jobs run through scripts/plenx_run.py <job.json> (added 2026-12-01).
+    The job file holds the prompt; "kind": "image" marks image jobs."""
+    out = []
+    # only a real job call (a .json job file follows), not prose that names the script, e.g. a commit message
+    for m in re.finditer(r"plenx_run\.py\s+['\"]?([^\s'\"]+\.json)\b", cmd):
+        try:
+            with open(os.path.join(cwd, os.path.expanduser(m.group(1)))) as f:
+                job = json.load(f)
+        except Exception:
+            out.append("UNREADABLE")
+            continue
+        model = "plenx:" + str(job.get("model", "")) + ("-image" if job.get("kind") == "image" else "-video")
+        out.append((model, job))
+    return out
+
 def kie_from_bash(cmd, cwd):
-    """Find the kie generation call in a Bash command.
-    Returns None (no kie generation call), "UNREADABLE", "MULTI" (more than one
+    """Find the kie or PlenxAI generation call in a Bash command.
+    Returns None (no generation call), "UNREADABLE", "MULTI" (more than one
     call: only one per command can be checked), or (model, input dict)."""
-    calls = _kie_calls(cmd, cwd)
+    calls = _kie_calls(cmd, cwd) + _plenx_calls(cmd, cwd)
     if not calls:
         return None
     if "UNREADABLE" in calls:

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the character reference for the dog in the photograph: an adult black Labrador Retriever with a jet-black coat everywhere, including the chest and face, broad head and drop ears, wearing the same faded red nylon collar with a brass buckle. Photograph an extreme close-up, straight on, of a plain white fridge door holding one printed 6 by 4 inch landscape snapshot, slightly faded, with a plain white border, centred and filling most of the frame width, pinned at its top edge by one plain round grey magnet. In the snapshot: the dog lies on green summer grass in soft afternoon sun, front legs stretched forward, head up, facing the camera, mouth relaxed and closed, ears hanging close to the head, his thick otter tail resting on the grass behind him. The print has warm, slightly low-contrast colour like an old photo-lab print, its lower corners curling a little. The fridge door around it is smooth white enamel in cool, dim overcast kitchen light. 100mm macro lens, shallow depth of field, realistic paper texture.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/D1-A.png"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Images 1 and 2 as the character reference for the older woman, Image 3 as the character reference for the man, and Image 4 as the background and style reference for this same back hall: the slate-blue back door with its glass pane, the pale grey-green right side wall, the brass coat hook holding the faded red collar, the worn dark floorboards. Photograph the hall at dusk, vertical frame, camera at chest height in the corner beside the back door, looking along the right side wall towards the far end. Mid-ground right: the woman, in the plum cardigan and navy top from Image 2, stands in three-quarter profile facing the hook; her right hand is raised to shoulder height, fingertips resting on the collar's red strap where it hangs from the hook; her left hand rests against her left thigh; head slightly lowered, eyes on the collar. Deep background left: the kitchen doorway in the left wall, warm lamplight spilling out; the man from Image 3, in his charcoal sweater, stands in that doorway about three metres behind her, one shoulder resting against the door frame, arms folded loosely at his waist, looking towards her, in soft focus. At the left edge of the frame, the edge of the door's glass pane holds deep blue dusk, clear and empty. Her fingers are bare: no ring, no watch. 35mm lens, shallow depth of field, quiet, realistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-W2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-W2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/L1.png"
+ ]
+}

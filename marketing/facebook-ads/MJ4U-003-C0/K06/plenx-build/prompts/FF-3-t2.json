@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Images 2 and 3 as the character reference for the man, Image 4 as the structure and texture reference for the suncatcher, and Image 5 as the style reference for its size in a man's hands. Keep the suncatcher exactly as Image 4, nearly square and only slightly wider than tall. Vertical over-the-shoulder close-up, camera just behind and above his right shoulder, looking down past it at his hands. He is the one person in the picture, seen from behind: at the left edge, soft, his right cheek, beard edge, ear and shoulder; his face turns down toward the suncatcher. He stands at a kitchen counter. In the upper half of the frame, at chest height, he holds the suncatcher out, its front tilted toward the camera: each hand holds one side of its black frame, thumbs on the front border, fingers behind it. It is small, about as wide as one and three-quarter of his palms. Its black chain hangs loose from its two top corner holes and falls behind the panel; no part of the chain rises above its top edge. Beyond his hands, soft and empty: the counter, a kitchen window and pale cabinets. He: white, about 35, short sandy-brown hair and short even beard, untucked slate-blue oxford rolled twice to mid-forearm, dark grey chinos; ring fingers and wrists bare: no ring, no watch, no bracelet. Clean, well-kept, lived-in home. 50mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/ff/FF-3-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/P2-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/SP1-hands-v6.png"
+ ]
+}

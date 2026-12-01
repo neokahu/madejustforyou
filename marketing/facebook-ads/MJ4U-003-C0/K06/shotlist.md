@@ -59,7 +59,7 @@ Columns per role-05 §2.3. `P2-SCENE`, `P2-34L/R`, `SP1`, `SP2`, `L1`, `L1e`, `C
 - **cut in / out:** opens the ad · hard cut to 2a at 2.40.
 
 ### H04 · arm B hook · 0.00–2.40
-- **serves:** card B1 `Mom kept Bear's / collar on its hook.` (0.20–4.60). The viewer must see: a Labrador suncatcher hanging in a back door's glass, a red collar on a hook behind it.
+- **serves:** card B1 `Mom always kept Bear's / collar on its hook.` (0.20–4.60). The viewer must see: a Labrador suncatcher hanging in a back door's glass, a red collar on a hook behind it.
 - **regime:** energy · **size/angle:** MCU from **outside** the back door, eye level with the panel, camera ≈60 cm from the glass, angled ≈20° so the hall's right side wall is visible through the glass.
 - **camera_move:** slow **dolly in** toward the glass, moving from frame 0, ease-out, ends ≈1.12× closer.
 - **subject + action in space:** the panel hangs inside the glass on its chain from one clear suction cup near the pane's right edge, its back face to camera (see note), filling ≈38 % of frame width at y 380–900. Through the glass, out of focus, on the side wall: the brass hook and the red collar. **One action:** at ≈0.3 s the door swings inward ≈20° (pushed open from inside, nobody in frame), the panel moves with the glass and sways a few degrees on its chain, still facing camera.

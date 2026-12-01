@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the older woman, Image 3 as the character reference for the man, and Image 4 as the structure and texture reference for the suncatcher. Keep the suncatcher exactly as Image 4, nearly square and only slightly wider than tall. Keep Image 1's framing, the two people and their poses: both stand with their backs half to camera in the narrow hall, she on the left, he on the right, side by side, looking at the door's glass pane. On the inside of the clear glass, in the pane's upper right quarter near the hook, the suncatcher hangs flat against the glass, front to the hall and the camera, its black chain rising in a V from its two top corner holes to one small clear suction cup on the glass above it. It is about a quarter of the pane's width. On the wall at the right, the faded red nylon collar hangs on the brass hook. It is the only suncatcher in the scene. She: white, about 65, silver-blonde low bun, heather-grey long cardigan, navy top, charcoal trousers. He: white, about 35, sandy-brown hair and short beard, slate-blue oxford rolled to mid-forearm, dark grey chinos. Clean, well-kept, lived-in home. Quiet, soft daylight, 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/ff/FF-5d-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/P2-SCENE.png"
+ ]
+}

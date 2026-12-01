@@ -1,0 +1,292 @@
+{
+  "concept": "K06",
+  "version": "plenx-35s",
+  "script": "marketing/facebook-ads/MJ4U-003-C0/K06/script.md",
+  "duration_s": 35.0,
+  "band_center_y": 1140,
+  "caption_box": null,
+  "hook_window_s": 6.6,
+  "segments": {
+    "H50": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-H50-t2.mp4",
+      "in_s": 0.1,
+      "out_s": 2.3,
+      "move": {
+        "zoom": [
+          1.15,
+          1.2
+        ],
+        "src": [
+          600,
+          0
+        ],
+        "out": [
+          540,
+          0
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S2a": {
+      "type": "still",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/ST-2a.png",
+      "move": {
+        "zoom": [
+          1.0,
+          1.06
+        ],
+        "src": [
+          1020,
+          888
+        ],
+        "out": [
+          730,
+          640
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S2b": {
+      "type": "still",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/ST-2b.png",
+      "move": {
+        "zoom": [
+          1.0,
+          1.08
+        ],
+        "src": [
+          329,
+          443
+        ],
+        "out": [
+          462,
+          620
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S3": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-3.mp4",
+      "in_s": 1.6,
+      "out_s": 6.0
+    },
+    "S4": {
+      "type": "still",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/cuts/_prep/K06-shot4-canvas.png",
+      "move": {
+        "zoom": [
+          1.0817,
+          1.2054
+        ],
+        "src": [
+          1075,
+          1148
+        ],
+        "out": [
+          540,
+          652.7
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S5a": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-test/5a-ALLPLENX-sd55-omniflash.mp4",
+      "in_s": 1.4,
+      "out_s": 5.6
+    },
+    "S5b": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-5b.mp4",
+      "in_s": 0.0,
+      "out_s": 3.8,
+      "move": {
+        "zoom": [
+          1.3,
+          1.42
+        ],
+        "src": [
+          [
+            540,
+            960
+          ],
+          [
+            540,
+            1075
+          ]
+        ],
+        "out": [
+          540,
+          740
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S5c": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-5c.mp4",
+      "in_s": 0.0,
+      "out_s": 3.4
+    },
+    "S5d": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-5d.mp4",
+      "in_s": 3.0,
+      "out_s": 7.1
+    },
+    "S6": {
+      "type": "endcard"
+    },
+    "H04": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-H04-1080sharp.mp4",
+      "in_s": 0.3,
+      "out_s": 2.5
+    }
+  },
+  "endcard": {
+    "render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+  },
+  "arms": [
+    {
+      "id": "A",
+      "ad_key": "MJ4U-003_C0_K06X1-H50_E0_v01",
+      "timeline": [
+        {
+          "seg": "H50",
+          "start_s": 0.0,
+          "end_s": 2.2
+        }
+      ],
+      "captions": [
+        {
+          "lines": [
+            "He noticed Mom never took",
+            "Bear's collar off its hook."
+          ],
+          "start_s": 0.2,
+          "end_s": 6.6,
+          "size": 70
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "ad_key": "MJ4U-003_C0_K06X1-H04_E0_v01",
+      "timeline": [
+        {
+          "seg": "H04",
+          "start_s": 0.0,
+          "end_s": 2.2
+        }
+      ],
+      "captions": [
+        {
+          "lines": [
+            "Mom always kept Bear's",
+            "collar on its hook."
+          ],
+          "start_s": 0.2,
+          "end_s": 6.6,
+          "size": 76
+        }
+      ]
+    }
+  ],
+  "body_timeline": [
+    {
+      "seg": "S2a",
+      "start_s": 2.2,
+      "end_s": 6.6
+    },
+    {
+      "seg": "S2b",
+      "start_s": 6.6,
+      "end_s": 9.0
+    },
+    {
+      "seg": "S3",
+      "start_s": 9.0,
+      "end_s": 13.4
+    },
+    {
+      "seg": "S4",
+      "start_s": 13.4,
+      "end_s": 17.0
+    },
+    {
+      "seg": "S5a",
+      "start_s": 17.0,
+      "end_s": 21.2
+    },
+    {
+      "seg": "S5b",
+      "start_s": 21.2,
+      "end_s": 25.0
+    },
+    {
+      "seg": "S5c",
+      "start_s": 25.0,
+      "end_s": 28.4
+    },
+    {
+      "seg": "S5d",
+      "start_s": 28.4,
+      "end_s": 32.5
+    },
+    {
+      "seg": "S6",
+      "start_s": 32.5,
+      "end_s": 35.0
+    }
+  ],
+  "body_captions": [
+    {
+      "lines": [
+        "Her son picked Bear's",
+        "breed from over 100,"
+      ],
+      "start_s": 9.0,
+      "end_s": 13.4,
+      "size": 76
+    },
+    {
+      "lines": [
+        "and added Bear's",
+        "name for Mom."
+      ],
+      "start_s": 13.4,
+      "end_s": 17.0,
+      "size": 76
+    },
+    {
+      "lines": [
+        "Mom finally took",
+        "the collar down,"
+      ],
+      "start_s": 17.0,
+      "end_s": 21.2,
+      "size": 76
+    },
+    {
+      "lines": [
+        "and held it up",
+        "to Bear's suncatcher."
+      ],
+      "start_s": 21.2,
+      "end_s": 25.0,
+      "size": 76
+    },
+    {
+      "lines": [
+        "They hung Bear's",
+        "suncatcher by the collar."
+      ],
+      "start_s": 25.0,
+      "end_s": 28.4,
+      "size": 76
+    }
+  ]
+}

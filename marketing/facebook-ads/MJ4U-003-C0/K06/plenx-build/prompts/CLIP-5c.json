@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Slow, smooth pull-back that reveals the door, the hook and both of them. Over the first three seconds he presses the suction cup firmly to the glass, then slowly lowers his left hand, and the suncatcher hangs on its chain, resting flat on the glass, front to the room. He steps half a step back and looks at it. She breathes, her hand stays on the collar on its hook, her eyes move from the collar to the suncatcher and a small sad smile forms. Both are alive the whole time, never frozen. Quiet, settled mood, soft overcast daylight. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; no lettering appears. The collar stays on its hook; it hangs still and never spins.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FF-5c.png"
+}
