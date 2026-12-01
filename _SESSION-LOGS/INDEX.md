@@ -12,7 +12,7 @@ _SESSION-LOGS/
 
 ## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-11-29)
 
-**READ FIRST: `sessions/2026-12-01-video-route-tests-handoff.md`** — full, self-contained state of MJ4U-003 C0, the video-model tests (Muse dropped), the PlenxAI Seedance 2.5 Flash pricing and plenx MCP setup, and the next steps.
+**NEXT TASK: build K06 arm A fully on PlenxAI per `marketing/facebook-ads/MJ4U-003-C0/K06/plenx-build/PLAN.md` (shot 5a already done).** **READ FIRST: `sessions/2026-12-01-video-route-tests-handoff.md`** (all of it, incl. the PlenxAI bullets at the end) — full, self-contained state of MJ4U-003 C0, the video-model tests (Muse dropped), the PlenxAI Seedance 2.5 Flash pricing and plenx MCP setup, and the next steps.
 
 _Worktrees (2026-11-30): **ad production** (items 1–3 below, MJ4U-003 C0, MJ4U-133, Muse/H3 tests, FB-ads engine) lives in the `video-ads` worktree; **product research** (items 4–5) in `product-research`; support tickets in `customer-support`. Each worktree's INDEX carries on its own items._
 
