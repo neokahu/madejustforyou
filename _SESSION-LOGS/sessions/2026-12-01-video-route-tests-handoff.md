@@ -50,3 +50,18 @@ Read this whole file before doing any MJ4U-003 video work. It is self-contained.
 - Worktrees: `video-ads` = all ad production; `product-research` = product research. This file lives in video-ads.
 - Daily ads sync LaunchAgent repointed to video-ads and working (stderr `~/Library/Logs/mj4u-ads-daily-sync.err`; /bin/bash has Full Disk Access). It synced 0 ads on 2026-11-30: check whether any ads are live.
 - ffmpeg reinstalled (no drawtext: use PIL for text overlays).
+
+## 8. PlenxAI: how to actually use it (checked 2026-12-01, docs https://plenxai.com/docs, raw https://plenxai.com/docs.md)
+- **MCP (`https://plenxai.com/mcp`) does NOT work with Claude Code:** it is OAuth-only (no API keys), and its OAuth dynamic client registration returns 405. Header keys get 403. Don't retry it.
+- **Use the REST API instead:** base `https://api.plenxai.com/api/v1/developer`, header `X-API-Key: pk_...` (key in `~/.global-keys.env` as `PLENXAI_API_KEY`; checked valid and the plan has API access: a status call returns 404, not 403). Needs a Pro/Ultimate plan.
+  - Video: `POST /generate/video-omni` {prompt, model, input_image_url, reference_images[], duration, aspect_ratio, resolution, generate_audio, server} → `task_id`; poll `GET /status/{task_id}` every 3–5 s → `result_url`. Rejected jobs come back HTTP 200 with `success:false`.
+  - Upload refs: `POST /media-upload/direct` (base64, ≤10/min) or presign → PUT → confirm.
+  - Public model + price list (no auth): `GET /models` (snapshot `research/reference/plenxai-models-2026-12-01.json`).
+- **Prices (credits; owner pack 149,000 VND = 2,000 cr → 74.5 VND ≈ $0.0028 per credit):**
+  | model (server) | 720p | 5 s clip ≈ | vs kie |
+  |---|---|---|---|
+  | **MiniMax H3 (enhance)** | **10 cr PER GENERATION** (durations 5/10/15; modes t2v, i2v, i2v_fl first+last, r2v) | **≈ 745 VND ≈ $0.03** | kie $0.20 / 5 s → ~7× cheaper (verify per_gen holds for 10 s) |
+  | Seedance 2.5 Flash (nova, default) | 8 cr/s (480p 5, 1080p 12); 5/8/10/12/15/30 s | 40 cr ≈ $0.11 | kie ≈ $1.03 |
+  | Seedance 2.5 full (mango) | 8 cr/s (≤9 images + 3 videos + 3 audio) | 40 cr ≈ $0.11 | kie ≈ $0.95 |
+  | Seedance 2.5 full (nova, default) | 12 cr/s | 60 cr ≈ $0.17 | |
+- **Prompt guard:** `research/scripts/generation-prompt-guard.py` covers kie/Atlas/TopView/Unifically, not PlenxAI; extend it to `api.plenxai.com/.../generate/` before any batch (CLAUDE.md hard rule).
