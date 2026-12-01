@@ -1,0 +1,10 @@
+{
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Very slow push-in. For the first two seconds nothing moves except a slow breath: she looks at the red collar on the brass hook. Then, over about three seconds, her right hand slowly lifts the collar up and off the hook and brings it gently down to her chest. For the last three seconds she holds it still against her chest, eyes on it, a slow breath out,  The son is alive and present the whole time, never frozen: he breathes slowly, his eyes move from the collar to his mother's face, he swallows, his brow softens and a small, sad smile forms; as she brings the collar to her chest he leans a little toward her and gently raises the suncatcher a few centimetres toward her, keeping it flat and facing the camera, his thumbs shifting slightly on its frame. Soft, hushed hallway daylight. Clean, sharp digital video, natural even skin tones, no colour shift. Constraint: faces, hands, the hook and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; she has two hands only; one collar only, and the hook stays empty afterwards; no lettering appears.",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/ff/FF-5a-onepass-v2.png",
+ "model": "omni-flash-12-video",
+ "server": "flow"
+}
