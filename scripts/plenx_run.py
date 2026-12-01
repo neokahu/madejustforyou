@@ -45,7 +45,29 @@ def call(method, path, body=None, auth=True, timeout=120):
         sys.exit(f"HTTP {e.code} on {path}: {e.read()[:400]!r}")
 
 
+UPCACHE = os.path.join(ROOT, ".cache", "plenx-uploads.json")
+
+
 def upload(path):
+    """Upload once per file version (cache 20 h): the direct upload allows only 10 requests a minute."""
+    full = os.path.join(ROOT, path)
+    st = os.stat(full)
+    k = f"{path}|{int(st.st_mtime)}|{st.st_size}"
+    try:
+        cache = json.load(open(UPCACHE))
+    except Exception:
+        cache = {}
+    if k in cache and time.time() - cache[k]["t"] < 20 * 3600:
+        return cache[k]["url"]
+    url = _upload(path)
+    cache[k] = {"url": url, "t": time.time()}
+    os.makedirs(os.path.dirname(UPCACHE), exist_ok=True)
+    json.dump(cache, open(UPCACHE, "w"))
+    time.sleep(7)
+    return url
+
+
+def _upload(path):
     im = Image.open(os.path.join(ROOT, path)).convert("RGB")
     buf = io.BytesIO()
     im.save(buf, "JPEG", quality=92)
