@@ -17,7 +17,7 @@
 | 2. Enter Your Custom Quote | bat buoc | True | True | khop |
 | 2. Enter Your Custom Quote | toi da ky tu | 35 | 35 | khop |
 | 2. Enter Your Custom Quote | mac dinh | (trong) | (trong) | khop |
-| 2. Enter Your Custom Quote | chu goi y | Please INPUT BLANK SPACES between the texts to ensure the best look. | Please INPUT BLANK SPACES between the texts to ensure the best look. | khop |
+| 2. Enter Your Custom Quote | chu goi y | Please INPUT BLANK SPACES between the texts to ensure the best look. | Up to 35 characters on 2 lines. Put spaces between words so your quote fits nicely. | khop |
 | 3. Choose Anniversary Date ( Start with Year > Month > Day ) | nhan | Choose Anniversary Date ( Start with Year > Month > Day ) | Choose Your Special Date (Year > Month > Day) | LECH |
 | 3. Choose Anniversary Date ( Start with Year > Month > Day ) | loai o | date_picker | moon-phase | LECH |
 | 3. Choose Anniversary Date ( Start with Year > Month > Day ) | bat buoc | True | True | khop |

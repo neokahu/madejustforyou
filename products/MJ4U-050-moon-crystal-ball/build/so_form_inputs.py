@@ -47,33 +47,19 @@ for i in thu_tu:
                         values=[]))
 json.dump({'data': {'customizationForm': {'elements': els}}}, open(os.path.join(RA, 'mau_form.json'), 'w'), indent=1)
 
-# ---------- ours (artwork 1487523 v3533011, template MM.DD.YYYY) ----------
-HINT = "Please use standard English only and exclude emojis. If you don't want to include text, please hit a space bar."
+# ---------- ours (live artwork, saved from get-artwork-tool to build/artwork_live_<ver>.json) ----------
+import glob
+AW = json.load(open(sorted(glob.glob(os.path.join(GOC, 'build', 'artwork_live_*.json')))[-1]))
 U = 'users/47729/cliparts/2880813/261129_%s'
-layers = [
-    dict(id='layer-282499', type='clipart-category', name='Choose The Quote', form_label='Choose The Quote', required=True,
-         clipart=2880813, default_value=U % 'KNSOg9sDsVzr6Edb_large.webp', customization_type='normal'),
-    dict(id='layer-956244', type='paragraph', name='Enter Your Custom Quote', required=True, max_length=35,
-         input_hint='Please INPUT BLANK SPACES between the texts to ensure the best look.', form_placeholder='Type here',
-         customization_type='normal'),
-    dict(id='layer-818141', type='moon-phase', name='Choose Your Special Date (Year > Month > Day)', required=True,
-         input_hint='Select the date to display the moon phase', customization_type='normal'),
-    dict(id='layer-879170', type='text', name='Date', customization_type='no_customization'),
-    dict(id='layer-666991', type='text', name="Person's Name #1", form_label="Person's Name #1", required=True, max_length=12,
-         input_hint=HINT, form_placeholder='Type here', customization_type='normal'),
-    dict(id='layer-994603', type='text', name="Person's Name #2", form_label="Person's Name #2", required=True, max_length=12,
-         input_hint=HINT, form_placeholder='Type here', customization_type='normal'),
-    dict(id='layer-157179', type='text', name='Add a Family Line (optional)', form_label='Add a Family Line (optional)',
-         required=False, max_length=34, form_placeholder='With love, Anna, Ben & Cara', customization_type='normal'),
-]
+layers = [dict(id=i, **AW['layers'][i]) for i in AW['positions'] if i != 'template-layer']
 opts = [('The Beginning of Our Forever', 'bC85enTUOGBHVDDV'), ('The Night We Got Married', 'qiBZZvxBJWVk2UDH'),
         ('The Night You & I Became Us', 'KNSOg9sDsVzr6Edb'), ('The Night You Became My Mom', 'AGiHuuKjG2ZQoU63'),
         ('Your Custom Quote', '6j6u7NF45JhHVenM')]
 cat = dict(id=2880813, name='MJ4U-050 Quote', display_type='text', placeholder='Please select an option',
            show_clipart_name=True,
            options=[dict(name=n, url=U % (k + '_large.webp'), thumbnail=U % (k + '_thumbnail.webp')) for n, k in opts])
-minh = dict(_note='PRE-LAUNCH stand-in built by build/so_form_inputs.py; replace with storefront JSON after draft launch',
-            artworks=[dict(id=1487523, data=[dict(id='template-511204', layers=layers, positions=[l['id'] for l in layers])])],
+minh = dict(_note='PRE-LAUNCH stand-in from artwork version %s, built by build/so_form_inputs.py;' % AW['version'] + ' replace with storefront JSON after draft launch',
+            artworks=[dict(id=AW['id'], data=[dict(id=AW['template'], layers=layers, positions=AW['positions'])])],
             clipart_categories=[cat])
 json.dump(minh, open(os.path.join(RA, 'minh.json'), 'w'), indent=1)
 print('wrote', RA)

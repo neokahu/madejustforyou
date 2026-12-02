@@ -7,3 +7,5 @@ Reason: the quote cliparts are white engraving text on a transparent background,
 so_thumb_mau.py does not apply: the reference is Customall (no Teeinblue `campaign_raw.json`) and has no image fields besides the date-format tiles.
 
 Re-run on the real storefront JSON after the draft launch and sync.
+
+Re-run 2026-12-02 on artwork version 3543267: same 5 TRONG rows, nothing new. Sheet `bang_thumb_0.png` opened.

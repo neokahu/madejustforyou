@@ -1,5 +1,5 @@
 {
- "_note": "PRE-LAUNCH stand-in built by build/so_form_inputs.py; replace with storefront JSON after draft launch",
+ "_note": "PRE-LAUNCH stand-in from artwork version 3543267, built by build/so_form_inputs.py; replace with storefront JSON after draft launch",
  "artworks": [
   {
    "id": 1487523,
@@ -23,9 +23,22 @@
        "name": "Enter Your Custom Quote",
        "required": true,
        "max_length": 35,
-       "input_hint": "Please INPUT BLANK SPACES between the texts to ensure the best look.",
+       "max_lines": 2,
+       "input_hint": "Up to 35 characters on 2 lines. Put spaces between words so your quote fits nicely.",
        "form_placeholder": "Type here",
-       "customization_type": "normal"
+       "customization_type": "normal",
+       "dependency": {
+        "action": "show",
+        "dependencies": [
+         {
+          "value": [
+           "users/47729/cliparts/2880813/261129_6j6u7NF45JhHVenM_large.webp"
+          ],
+          "element": "layer-282499"
+         }
+        ],
+        "show_by_default": false
+       }
       },
       {
        "id": "layer-818141",
@@ -77,6 +90,7 @@
      "positions": [
       "layer-282499",
       "layer-956244",
+      "template-layer",
       "layer-818141",
       "layer-879170",
       "layer-666991",
