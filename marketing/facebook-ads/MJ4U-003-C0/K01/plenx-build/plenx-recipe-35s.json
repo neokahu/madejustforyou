@@ -6,7 +6,7 @@
   "band_center_y": 1140,
   "caption_box": null,
   "hook_window_s": 4.6,
-  "notes": "Arm A (HA) dropped by owner 2026-12-02: no hook, not built. 2a = CLIP-2a-v2-memory-bw2 (no panel, B&W memory of Maple). 25 s script times x~1.444 to 32.5 s + 2.5 s end card (K06 35 s method). Every push-in is done here (clips are locked camera). 5a/5b reframed (base zoom 1.06/1.20, then a <=1.06 push) so the fixed caption band clears Sam's and Mom's faces.",
+  "notes": "Arm A (HA) dropped by owner 2026-12-02: no hook, not built. 2a = CLIP-2a-v2-memory-bw2 (no panel, B&W memory of Maple). 25 s script times x~1.444 to 32.5 s + 2.5 s end card (K06 35 s method). Every push-in is done here (clips are locked camera). 5a/5b back to natural framing with a gentle centred 1.00->1.05 push (2026-12-03: their 1.06/1.20 base zooms only existed to clear the old fixed mid caption band; captions are now placed per card by caption_zones.py). S2b push anchored at the top edge (1.00->1.08) so Maple's framed photo drifts down, away from the TOP caption.",
   "segments": {
     "HB": {
       "type": "clip",
@@ -23,21 +23,7 @@
     "S2b": {
       "type": "still",
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/ST-2b.png",
-      "move": {
-        "zoom": [
-          1.0,
-          1.08
-        ],
-        "src": [
-          768,
-          1750
-        ],
-        "out": [
-          540,
-          1240
-        ],
-        "ease": "smooth"
-      }
+      "move": {"zoom": [1.0, 1.08], "src": [768, 0], "out": [540, 0], "ease": "smooth"}
     },
     "S3": {
       "type": "clip",
@@ -84,42 +70,14 @@
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-5a.mp4",
       "in_s": 0.5,
       "out_s": 6.5,
-      "move": {
-        "zoom": [
-          1.06,
-          1.12
-        ],
-        "src": [
-          540,
-          1920
-        ],
-        "out": [
-          540,
-          1920
-        ],
-        "ease": "smooth"
-      }
+      "move": {"zoom": [1.0, 1.05], "ease": "smooth"}
     },
     "S5b": {
       "type": "clip",
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-5b.mp4",
       "in_s": 0.0,
       "out_s": 6.9,
-      "move": {
-        "zoom": [
-          1.2,
-          1.25
-        ],
-        "src": [
-          540,
-          0
-        ],
-        "out": [
-          540,
-          0
-        ],
-        "ease": "smooth"
-      }
+      "move": {"zoom": [1.0, 1.05], "ease": "smooth"}
     },
     "S6": {
       "type": "endcard"

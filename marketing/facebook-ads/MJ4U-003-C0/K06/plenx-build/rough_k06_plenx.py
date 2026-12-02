@@ -17,6 +17,9 @@ K = R.K
 # PLENX_RECIPE=plenx-recipe-35s.json selects the 35 s re-time (owner, 2026-12-01: "scenes change too fast")
 RECIPE = HERE / os.environ.get("PLENX_RECIPE", "plenx-recipe.json")
 K.out_name = lambda r, arm: R.CUTS / f"K06-{arm['id']}-{r['version']}.mp4"
+# per-card caption zones (TOP / LOWER, never over a face or the suncatcher), owner 2026-12-03
+_cz = importlib.util.spec_from_file_location("caption_zones", R.ROOT / "marketing/facebook-ads/MJ4U-003-C0/caption_zones.py")
+CZ = importlib.util.module_from_spec(_cz); _cz.loader.exec_module(CZ); CZ.install(K)
 
 
 def music_path(dur):

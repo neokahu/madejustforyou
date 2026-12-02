@@ -38,6 +38,9 @@ R.EC = dict(R.EC, panel_c_src=[1025, 1043])      # K11 panel frame x 215-1835, y
 K.SHARED["out_dir"] = str(CUTS)
 K.OUT_DIR, K.KIT_DIR = CUTS, PREP
 K.out_name = lambda r, arm: CUTS / f"K11-{arm['id']}-{r['version']}.mp4"
+# per-card caption zones (TOP / LOWER, never over a face or the suncatcher), owner 2026-12-03
+_cz = importlib.util.spec_from_file_location("caption_zones", ROOT / "marketing/facebook-ads/MJ4U-003-C0/caption_zones.py")
+CZ = importlib.util.module_from_spec(_cz); _cz.loader.exec_module(CZ); CZ.install(K)
 
 
 def endcard_file():

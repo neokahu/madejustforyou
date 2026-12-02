@@ -378,7 +378,7 @@
       993,
       468
      ],
-     "status": "FLAG: no clear zone; least overlap"
+     "status": "clear"
     },
     {
      "lines": [
@@ -499,7 +499,7 @@
       993,
       468
      ],
-     "status": "FLAG: no clear zone; least overlap"
+     "status": "clear"
     },
     {
      "lines": [

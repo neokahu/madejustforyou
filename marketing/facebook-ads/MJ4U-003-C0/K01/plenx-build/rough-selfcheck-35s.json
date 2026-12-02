@@ -2,8 +2,8 @@
  "arms": {
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/cuts/K01-B-plenx-35s.mp4",
-   "bytes": 49747950,
-   "sha256": "416fc606a6d3321e663750dd78ce9e4158e048ce8da6514f4d38badb36c67cbf",
+   "bytes": 48809516,
+   "sha256": "3f4305e1ab62e342f43c2d76fc8a33190dbba2a2236757beaf6e7f7d54b9a656",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -112,65 +112,172 @@
  },
  "planned_cuts": {},
  "caption_layout": {
-  "Mom held it up / in Maple's sun.": {
+  "Mom held it up / in Maple's sun. @y360": {
    "bbox": [
     261,
-    1055,
+    275,
     818,
-    1246
+    466
    ],
    "size": 76,
    "inside_safe": true
   },
-  "Their boy Sam still walks / around Maple's spot.": {
+  "Their boy Sam still walks / around Maple's spot. @y360": {
    "bbox": [
     78,
-    1054,
+    274,
     1001,
-    1246
+    466
    ],
    "size": 76,
    "inside_safe": true
   },
-  "So they hung a / suncatcher right above it.": {
+  "So they hung a / suncatcher right above it. @y1410": {
    "bbox": [
     68,
-    1054,
+    1324,
     1008,
-    1247
+    1517
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "Mom chose the breed / and added Maple's name.": {
+  "Mom chose the breed / and added Maple's name. @y1410": {
    "bbox": [
     73,
-    1055,
+    1325,
     1005,
-    1246
+    1516
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "Next morning, Sam sat / where Maple slept.": {
+  "Next morning, Sam sat / where Maple slept. @y1410": {
    "bbox": [
     119,
-    1054,
+    1324,
     962,
-    1246
+    1516
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "Mom sat down beside / him in Maple's sun. @y360": {
+   "bbox": [
+    137,
+    275,
+    944,
+    466
    ],
    "size": 76,
    "inside_safe": true
   },
-  "Mom sat down beside / him in Maple's sun.": {
-   "bbox": [
-    137,
-    1055,
-    944,
-    1246
-   ],
-   "size": 76,
-   "inside_safe": true
-  }
+  "_zones": {
+   "B": [
+    {
+     "lines": [
+      "Mom held it up",
+      "in Maple's sun."
+     ],
+     "start_s": 0.2,
+     "end_s": 4.6,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      255,
+      269,
+      824,
+      472
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Their boy Sam still walks",
+      "around Maple's spot."
+     ],
+     "start_s": 4.6,
+     "end_s": 9.8,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      72,
+      268,
+      1007,
+      472
+     ],
+     "status": "FLAG: no clear zone; least overlap"
+    },
+    {
+     "lines": [
+      "So they hung a",
+      "suncatcher right above it."
+     ],
+     "start_s": 9.8,
+     "end_s": 14.7,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      62,
+      1318,
+      1014,
+      1523
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Mom chose the breed",
+      "and added Maple's name."
+     ],
+     "start_s": 14.7,
+     "end_s": 19.4,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      67,
+      1319,
+      1011,
+      1522
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Next morning, Sam sat",
+      "where Maple slept."
+     ],
+     "start_s": 20.1,
+     "end_s": 24.8,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      113,
+      1318,
+      968,
+      1522
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Mom sat down beside",
+      "him in Maple's sun."
+     ],
+     "start_s": 26.0,
+     "end_s": 31.2,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      131,
+      269,
+      950,
+      472
+     ],
+     "status": "clear"
+    }
+   ]
+  },
+  "_zones_detail": "plenx-recipe-35s.caption-zones.json (per-zone overlap stats per card)"
  }
 }

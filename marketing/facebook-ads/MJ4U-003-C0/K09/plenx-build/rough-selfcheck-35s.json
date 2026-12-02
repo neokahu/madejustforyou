@@ -2,8 +2,8 @@
  "arms": {
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/cuts/K09-B-plenx-35s.mp4",
-   "bytes": 70210535,
-   "sha256": "66a28d1447e610f0d7b89efb57d67da3b223afbfbd29e0c96cf2fe7926939a28",
+   "bytes": 71728840,
+   "sha256": "41c50e28fd208c2558e5e07e2a414af96dc5620168ba6329860ce8ff8f1f8334",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -124,75 +124,199 @@
  },
  "planned_cuts": {},
  "caption_layout": {
-  "They pooled their / allowance for Grandpa.": {
+  "They pooled their / allowance for Grandpa. @y1410": {
    "bbox": [
     111,
-    1055,
+    1325,
     967,
-    1246
+    1516
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "He'd gone quiet since / his Boxer died.": {
+  "He'd gone quiet since / his Boxer died. @y1410": {
    "bbox": [
     141,
-    1055,
+    1325,
     940,
-    1232
+    1502
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "So his grandkids chose / a Boxer suncatcher": {
+  "So his grandkids chose / a Boxer suncatcher @y1410": {
    "bbox": [
     106,
-    1054,
+    1324,
     976,
-    1232
+    1502
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "and added / Duke's name.": {
+  "and added / Duke's name. @y1410": {
    "bbox": [
     287,
-    1055,
+    1325,
     791,
-    1232
+    1502
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "He read it / and laughed out loud.": {
+  "He read it / and laughed out loud. @y1410": {
    "bbox": [
     137,
-    1055,
+    1325,
     940,
-    1247
+    1517
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "His granddaughter / hung it in his window,": {
+  "His granddaughter / hung it in his window, @y360": {
    "bbox": [
     136,
-    1055,
+    275,
     943,
-    1247
+    467
    ],
    "size": 76,
    "inside_safe": true
   },
-  "and Grandpa pulled both / kids close.": {
+  "and Grandpa pulled both / kids close. @y1410": {
    "bbox": [
     82,
-    1054,
+    1324,
     997,
-    1232
+    1502
    ],
    "size": 76,
-   "inside_safe": true
-  }
+   "inside_safe": false
+  },
+  "_zones": {
+   "B": [
+    {
+     "lines": [
+      "They pooled their",
+      "allowance for Grandpa."
+     ],
+     "start_s": 0.2,
+     "end_s": 4.3,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      105,
+      1319,
+      973,
+      1522
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "He'd gone quiet since",
+      "his Boxer died."
+     ],
+     "start_s": 4.3,
+     "end_s": 8.0,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      135,
+      1319,
+      946,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "So his grandkids chose",
+      "a Boxer suncatcher"
+     ],
+     "start_s": 8.0,
+     "end_s": 11.9,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      100,
+      1318,
+      982,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "and added",
+      "Duke's name."
+     ],
+     "start_s": 14.6,
+     "end_s": 18.1,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      281,
+      1319,
+      797,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "He read it",
+      "and laughed out loud."
+     ],
+     "start_s": 18.1,
+     "end_s": 21.6,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      131,
+      1319,
+      946,
+      1523
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "His granddaughter",
+      "hung it in his window,"
+     ],
+     "start_s": 25.0,
+     "end_s": 28.9,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      130,
+      269,
+      949,
+      473
+     ],
+     "status": "FLAG: no clear zone; least overlap"
+    },
+    {
+     "lines": [
+      "and Grandpa pulled both",
+      "kids close."
+     ],
+     "start_s": 28.9,
+     "end_s": 32.5,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      76,
+      1318,
+      1003,
+      1508
+     ],
+     "status": "clear"
+    }
+   ]
+  },
+  "_zones_detail": "plenx-recipe-35s.caption-zones.json (per-zone overlap stats per card)"
  }
 }

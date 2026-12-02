@@ -1,0 +1,726 @@
+{
+ "rule": "Rule: every caption card sits in one of two zones on 1080x1920, never the middle:\n  TOP    centre y 360  (box ~ y 270-450)\n  LOWER  centre y 1410 (box ~ y 1320-1500; owner-approved exception to the Meta bottom-35 % rule of thumb)\nFor each card the composed frames it covers are rendered WITHOUT captions (every 6 frames = 0.25 s, plus first and\nlast), faces are found with OpenCV YuNet (box grown by 25 % of face height, 35 % above for hair) and the suncatcher /\nartwork, the suncatcher on generated shots (SIFT match of the real design, designs/<concept>.png) and every\ndog/cat (OpenCV YOLOX-s, COCO) are protected (segment \"caption_protect\": [[x0,y0,x1,y1],...] in source pixels, moved with the segment's\nmove; real-artwork close-ups (shot-4 / names canvases, full-frame artwork clips) protect the dog\nsilhouette(s) + name line found in the design export automatically). The zone whose caption box\ntouches nothing across all samples wins; if both are clear, the one over emptier picture (lower edge density) wins,\nwith a small bonus for keeping the previous card's zone. If neither is clear, the zone with least overlap that keeps\noff every eye/mouth (YuNet landmarks + inner 60 % of the face box) is used and flagged.",
+ "zones": {
+  "TOP": 360,
+  "LOWER": 1410
+ },
+ "step_frames": 6,
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "Mom and Dad's new window",
+     "holds every family dog."
+    ],
+    "start_s": 0.2,
+    "end_s": 5.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     89,
+     1332,
+     991,
+     1509
+    ],
+    "status": "FLAG: no clear zone; least overlap, TOUCHES EYES/MOUTH",
+    "samples": 22,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       89,
+       282,
+       991,
+       459
+      ],
+      "face_overlap_px": 1005034,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 1,
+      "edge_density": 0.0565,
+      "overlap_times_s": [
+       2.21,
+       2.46,
+       2.71,
+       2.96,
+       3.21,
+       3.46,
+       3.71,
+       3.96,
+       4.21,
+       4.46,
+       4.71,
+       4.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       89,
+       1332,
+       991,
+       1509
+      ],
+      "face_overlap_px": 1734,
+      "protect_overlap_px": 985813,
+      "eye_mouth_hits": 1,
+      "edge_density": 0.126,
+      "overlap_times_s": [
+       2.46,
+       2.71,
+       2.96,
+       3.21,
+       3.46,
+       3.71,
+       3.96,
+       4.21,
+       4.46,
+       4.71,
+       4.96,
+       5.21
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "All four dogs they lost",
+     "grew up there."
+    ],
+    "start_s": 5.4,
+    "end_s": 9.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     123,
+     1318,
+     956,
+     1523
+    ],
+    "status": "FLAG: no clear zone; least overlap",
+    "samples": 18,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       123,
+       268,
+       956,
+       473
+      ],
+      "face_overlap_px": 785344,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 12,
+      "edge_density": 0.0528,
+      "overlap_times_s": [
+       5.92,
+       6.17,
+       6.42,
+       6.67,
+       6.92,
+       7.17,
+       7.42,
+       7.67,
+       7.92,
+       8.17,
+       8.42,
+       8.67
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       123,
+       1318,
+       956,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 223079,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0899,
+      "overlap_times_s": [
+       8.92,
+       9.17,
+       9.42,
+       9.54
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Their kids picked",
+     "each breed and name:"
+    ],
+    "start_s": 9.6,
+    "end_s": 14.8,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     123,
+     269,
+     952,
+     458
+    ],
+    "status": "clear",
+    "samples": 22,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       123,
+       269,
+       952,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0061,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       123,
+       1319,
+       952,
+       1508
+      ],
+      "face_overlap_px": 2029,
+      "protect_overlap_px": 523016,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.111,
+      "overlap_times_s": [
+       9.58,
+       9.83,
+       10.08,
+       10.33,
+       10.58,
+       10.83,
+       11.08,
+       11.33,
+       11.58,
+       11.83
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Lady, Buster,",
+     "Rosie and Finn."
+    ],
+    "start_s": 14.8,
+    "end_s": 19.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     243,
+     1319,
+     836,
+     1508
+    ],
+    "status": "clear",
+    "samples": 18,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       243,
+       269,
+       836,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1102,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       243,
+       1319,
+       836,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0162,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "Dad hung it in",
+     "the new window first,"
+    ],
+    "start_s": 19.0,
+    "end_s": 23.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     139,
+     1319,
+     937,
+     1517
+    ],
+    "status": "clear",
+    "samples": 18,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       139,
+       269,
+       937,
+       467
+      ],
+      "face_overlap_px": 420733,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 18,
+      "edge_density": 0.0286,
+      "overlap_times_s": [
+       19.0,
+       19.25,
+       19.5,
+       19.75,
+       20.0,
+       20.25,
+       20.5,
+       20.75,
+       21.0,
+       21.25,
+       21.5,
+       21.75
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       139,
+       1319,
+       937,
+       1517
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1414,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "before a single box",
+     "was unpacked."
+    ],
+    "start_s": 23.2,
+    "end_s": 27.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     180,
+     1318,
+     901,
+     1522
+    ],
+    "status": "clear",
+    "samples": 17,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       180,
+       268,
+       901,
+       472
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0065,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       180,
+       1318,
+       901,
+       1522
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0003,
+      "overlap_times_s": []
+     }
+    }
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "She's holding every",
+     "dog they ever had."
+    ],
+    "start_s": 0.2,
+    "end_s": 5.4,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     168,
+     268,
+     913,
+     473
+    ],
+    "status": "FLAG: no clear zone; least overlap",
+    "samples": 22,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       168,
+       268,
+       913,
+       473
+      ],
+      "face_overlap_px": 1093943,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0887,
+      "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       1.96,
+       2.21,
+       2.46,
+       2.71,
+       2.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       168,
+       1318,
+       913,
+       1523
+      ],
+      "face_overlap_px": 1687,
+      "protect_overlap_px": 1471777,
+      "eye_mouth_hits": 1,
+      "edge_density": 0.1928,
+      "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       1.96,
+       2.21,
+       2.46,
+       2.71,
+       2.96
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "All four dogs they lost",
+     "grew up there."
+    ],
+    "start_s": 5.4,
+    "end_s": 9.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     123,
+     1318,
+     956,
+     1523
+    ],
+    "status": "FLAG: no clear zone; least overlap",
+    "samples": 18,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       123,
+       268,
+       956,
+       473
+      ],
+      "face_overlap_px": 785344,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 12,
+      "edge_density": 0.0528,
+      "overlap_times_s": [
+       5.92,
+       6.17,
+       6.42,
+       6.67,
+       6.92,
+       7.17,
+       7.42,
+       7.67,
+       7.92,
+       8.17,
+       8.42,
+       8.67
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       123,
+       1318,
+       956,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 223079,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0899,
+      "overlap_times_s": [
+       8.92,
+       9.17,
+       9.42,
+       9.54
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Their kids picked",
+     "each breed and name:"
+    ],
+    "start_s": 9.6,
+    "end_s": 14.8,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     123,
+     269,
+     952,
+     458
+    ],
+    "status": "clear",
+    "samples": 22,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       123,
+       269,
+       952,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0061,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       123,
+       1319,
+       952,
+       1508
+      ],
+      "face_overlap_px": 2029,
+      "protect_overlap_px": 523016,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.111,
+      "overlap_times_s": [
+       9.58,
+       9.83,
+       10.08,
+       10.33,
+       10.58,
+       10.83,
+       11.08,
+       11.33,
+       11.58,
+       11.83
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Lady, Buster,",
+     "Rosie and Finn."
+    ],
+    "start_s": 14.8,
+    "end_s": 19.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     243,
+     1319,
+     836,
+     1508
+    ],
+    "status": "clear",
+    "samples": 18,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       243,
+       269,
+       836,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1102,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       243,
+       1319,
+       836,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0162,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "Dad hung it in",
+     "the new window first,"
+    ],
+    "start_s": 19.0,
+    "end_s": 23.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     139,
+     1319,
+     937,
+     1517
+    ],
+    "status": "clear",
+    "samples": 18,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       139,
+       269,
+       937,
+       467
+      ],
+      "face_overlap_px": 420733,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 18,
+      "edge_density": 0.0286,
+      "overlap_times_s": [
+       19.0,
+       19.25,
+       19.5,
+       19.75,
+       20.0,
+       20.25,
+       20.5,
+       20.75,
+       21.0,
+       21.25,
+       21.5,
+       21.75
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       139,
+       1319,
+       937,
+       1517
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1414,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "before a single box",
+     "was unpacked."
+    ],
+    "start_s": 23.2,
+    "end_s": 27.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     180,
+     1318,
+     901,
+     1522
+    ],
+    "status": "clear",
+    "samples": 17,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       180,
+       268,
+       901,
+       472
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0065,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       180,
+       1318,
+       901,
+       1522
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0003,
+      "overlap_times_s": []
+     }
+    }
+   }
+  ]
+ }
+}

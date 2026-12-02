@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/K03-A-plenx-35s.mp4",
-   "bytes": 71004032,
-   "sha256": "0c02cd3f314e92604fe3e166cddc8da57721bf3a57d9cc026df67e826182d009",
+   "bytes": 70160486,
+   "sha256": "c6cd2da35b6fba49d4f88eb5b90d23144b7603f9f88130db98adbaf9bbbb62a9",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -59,8 +59,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/K03-B-plenx-35s.mp4",
-   "bytes": 72908835,
-   "sha256": "8b7055d12b6abe81fe796afb7e6014357f5d7fc3af824ed171b5adcdd67a0275",
+   "bytes": 72703000,
+   "sha256": "069ab321e7754eace04a4cc60dfe3b2db9b48338441d6452ed30b1e9452dc85d",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -189,75 +189,286 @@
   "hook_window_s": 5.4
  },
  "caption_layout": {
-  "Mom and Dad's new window / holds every family dog.": {
+  "Mom and Dad's new window / holds every family dog. @y1410": {
    "bbox": [
     95,
-    303,
+    1338,
     985,
-    468
+    1503
    ],
    "size": 64,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "All four dogs they lost / grew up there.": {
+  "All four dogs they lost / grew up there. @y1410": {
    "bbox": [
     129,
-    289,
+    1324,
     950,
-    482
+    1517
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "Their kids picked / each breed and name:": {
+  "Their kids picked / each breed and name: @y360": {
    "bbox": [
     129,
-    290,
+    275,
     946,
-    467
+    452
    ],
    "size": 76,
    "inside_safe": true
   },
-  "Lady, Buster, / Rosie and Finn.": {
+  "Lady, Buster, / Rosie and Finn. @y1410": {
    "bbox": [
     249,
-    290,
+    1325,
     830,
+    1502
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "Dad hung it in / the new window first, @y1410": {
+   "bbox": [
+    145,
+    1325,
+    931,
+    1511
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "before a single box / was unpacked. @y1410": {
+   "bbox": [
+    186,
+    1324,
+    895,
+    1516
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "She's holding every / dog they ever had. @y360": {
+   "bbox": [
+    174,
+    274,
+    907,
     467
    ],
    "size": 76,
    "inside_safe": true
   },
-  "Dad hung it in / the new window first,": {
-   "bbox": [
-    145,
-    290,
-    931,
-    476
+  "_zones": {
+   "A": [
+    {
+     "lines": [
+      "Mom and Dad's new window",
+      "holds every family dog."
+     ],
+     "start_s": 0.2,
+     "end_s": 5.4,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      89,
+      1332,
+      991,
+      1509
+     ],
+     "status": "FLAG: no clear zone; least overlap, TOUCHES EYES/MOUTH"
+    },
+    {
+     "lines": [
+      "All four dogs they lost",
+      "grew up there."
+     ],
+     "start_s": 5.4,
+     "end_s": 9.6,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      123,
+      1318,
+      956,
+      1523
+     ],
+     "status": "FLAG: no clear zone; least overlap"
+    },
+    {
+     "lines": [
+      "Their kids picked",
+      "each breed and name:"
+     ],
+     "start_s": 9.6,
+     "end_s": 14.8,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      123,
+      269,
+      952,
+      458
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Lady, Buster,",
+      "Rosie and Finn."
+     ],
+     "start_s": 14.8,
+     "end_s": 19.0,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      243,
+      1319,
+      836,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Dad hung it in",
+      "the new window first,"
+     ],
+     "start_s": 19.0,
+     "end_s": 23.2,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      139,
+      1319,
+      937,
+      1517
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "before a single box",
+      "was unpacked."
+     ],
+     "start_s": 23.2,
+     "end_s": 27.2,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      180,
+      1318,
+      901,
+      1522
+     ],
+     "status": "clear"
+    }
    ],
-   "size": 76,
-   "inside_safe": true
+   "B": [
+    {
+     "lines": [
+      "She's holding every",
+      "dog they ever had."
+     ],
+     "start_s": 0.2,
+     "end_s": 5.4,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      168,
+      268,
+      913,
+      473
+     ],
+     "status": "FLAG: no clear zone; least overlap"
+    },
+    {
+     "lines": [
+      "All four dogs they lost",
+      "grew up there."
+     ],
+     "start_s": 5.4,
+     "end_s": 9.6,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      123,
+      1318,
+      956,
+      1523
+     ],
+     "status": "FLAG: no clear zone; least overlap"
+    },
+    {
+     "lines": [
+      "Their kids picked",
+      "each breed and name:"
+     ],
+     "start_s": 9.6,
+     "end_s": 14.8,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      123,
+      269,
+      952,
+      458
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Lady, Buster,",
+      "Rosie and Finn."
+     ],
+     "start_s": 14.8,
+     "end_s": 19.0,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      243,
+      1319,
+      836,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Dad hung it in",
+      "the new window first,"
+     ],
+     "start_s": 19.0,
+     "end_s": 23.2,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      139,
+      1319,
+      937,
+      1517
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "before a single box",
+      "was unpacked."
+     ],
+     "start_s": 23.2,
+     "end_s": 27.2,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      180,
+      1318,
+      901,
+      1522
+     ],
+     "status": "clear"
+    }
+   ]
   },
-  "before a single box / was unpacked.": {
-   "bbox": [
-    186,
-    289,
-    895,
-    481
-   ],
-   "size": 76,
-   "inside_safe": true
-  },
-  "She's holding every / dog they ever had.": {
-   "bbox": [
-    174,
-    289,
-    907,
-    482
-   ],
-   "size": 76,
-   "inside_safe": true
-  }
+  "_zones_detail": "plenx-recipe-35s.caption-zones.json (per-zone overlap stats per card)"
  }
 }

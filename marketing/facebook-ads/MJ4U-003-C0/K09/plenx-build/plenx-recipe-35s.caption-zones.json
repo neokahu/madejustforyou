@@ -1,0 +1,401 @@
+{
+ "rule": "Rule: every caption card sits in one of two zones on 1080x1920, never the middle:\n  TOP    centre y 360  (box ~ y 270-450)\n  LOWER  centre y 1410 (box ~ y 1320-1500; owner-approved exception to the Meta bottom-35 % rule of thumb)\nFor each card the composed frames it covers are rendered WITHOUT captions (every 6 frames = 0.25 s, plus first and\nlast), faces are found with OpenCV YuNet (box grown by 25 % of face height, 35 % above for hair) and the suncatcher /\nartwork, the suncatcher on generated shots (SIFT match of the real design, designs/<concept>.png) and every\ndog/cat (OpenCV YOLOX-s, COCO) are protected (segment \"caption_protect\": [[x0,y0,x1,y1],...] in source pixels, moved with the segment's\nmove; real-artwork close-ups (shot-4 / names canvases, full-frame artwork clips) protect the dog\nsilhouette(s) + name line found in the design export automatically). The zone whose caption box\ntouches nothing across all samples wins; if both are clear, the one over emptier picture (lower edge density) wins,\nwith a small bonus for keeping the previous card's zone. If neither is clear, the zone with least overlap that keeps\noff every eye/mouth (YuNet landmarks + inner 60 % of the face box) is used and flagged.",
+ "zones": {
+  "TOP": 360,
+  "LOWER": 1410
+ },
+ "step_frames": 6,
+ "arms": {
+  "B": [
+   {
+    "lines": [
+     "They pooled their",
+     "allowance for Grandpa."
+    ],
+    "start_s": 0.2,
+    "end_s": 4.3,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     105,
+     1319,
+     973,
+     1522
+    ],
+    "status": "clear",
+    "samples": 18,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       105,
+       269,
+       973,
+       472
+      ],
+      "face_overlap_px": 14651,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0368,
+      "overlap_times_s": [
+       3.21
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       105,
+       1319,
+       973,
+       1522
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0492,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "He'd gone quiet since",
+     "his Boxer died."
+    ],
+    "start_s": 4.3,
+    "end_s": 8.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     135,
+     1319,
+     946,
+     1508
+    ],
+    "status": "clear",
+    "samples": 16,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       135,
+       269,
+       946,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0342,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       135,
+       1319,
+       946,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0308,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "So his grandkids chose",
+     "a Boxer suncatcher"
+    ],
+    "start_s": 8.0,
+    "end_s": 11.9,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     100,
+     1318,
+     982,
+     1508
+    ],
+    "status": "clear",
+    "samples": 17,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       100,
+       268,
+       982,
+       458
+      ],
+      "face_overlap_px": 479631,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 6,
+      "edge_density": 0.0528,
+      "overlap_times_s": [
+       11.5,
+       11.75,
+       11.88
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       100,
+       1318,
+       982,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0752,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "and added",
+     "Duke's name."
+    ],
+    "start_s": 14.6,
+    "end_s": 18.1,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     281,
+     1319,
+     797,
+     1508
+    ],
+    "status": "clear",
+    "samples": 15,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       281,
+       269,
+       797,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 673788,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1875,
+      "overlap_times_s": [
+       14.58,
+       14.83,
+       15.08,
+       15.33,
+       15.58,
+       15.83,
+       16.08,
+       16.33,
+       16.58,
+       16.83,
+       17.08,
+       17.33
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       281,
+       1319,
+       797,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "He read it",
+     "and laughed out loud."
+    ],
+    "start_s": 18.1,
+    "end_s": 21.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     131,
+     1319,
+     946,
+     1523
+    ],
+    "status": "clear",
+    "samples": 15,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       131,
+       269,
+       946,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 887520,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1983,
+      "overlap_times_s": [
+       18.08,
+       18.33,
+       18.58,
+       18.83,
+       19.08,
+       19.33,
+       19.58,
+       19.83,
+       20.08,
+       20.33,
+       20.58,
+       20.83
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       131,
+       1319,
+       946,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "His granddaughter",
+     "hung it in his window,"
+    ],
+    "start_s": 25.0,
+    "end_s": 28.9,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     130,
+     269,
+     949,
+     473
+    ],
+    "status": "FLAG: no clear zone; least overlap",
+    "samples": 17,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       130,
+       269,
+       949,
+       473
+      ],
+      "face_overlap_px": 60000,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0584,
+      "overlap_times_s": [
+       25.0,
+       25.25,
+       25.5,
+       28.0,
+       28.25,
+       28.5,
+       28.75,
+       28.88
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       130,
+       1319,
+       949,
+       1523
+      ],
+      "face_overlap_px": 414837,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 11,
+      "edge_density": 0.0508,
+      "overlap_times_s": [
+       27.0,
+       27.25,
+       27.5,
+       27.75,
+       28.0,
+       28.25,
+       28.5,
+       28.75,
+       28.88
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "and Grandpa pulled both",
+     "kids close."
+    ],
+    "start_s": 28.9,
+    "end_s": 32.5,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     76,
+     1318,
+     1003,
+     1508
+    ],
+    "status": "clear",
+    "samples": 16,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       76,
+       268,
+       1003,
+       458
+      ],
+      "face_overlap_px": 1712,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 1,
+      "edge_density": 0.056,
+      "overlap_times_s": [
+       31.17
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       76,
+       1318,
+       1003,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0874,
+      "overlap_times_s": []
+     }
+    }
+   }
+  ]
+ }
+}

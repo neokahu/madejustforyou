@@ -36,7 +36,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 1504663,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0375,
+      "edge_density": 0.0348,
       "overlap_times_s": [
        0.0,
        1.0,
@@ -60,7 +60,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 983739,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0568,
+      "edge_density": 0.0545,
       "overlap_times_s": [
        0.0,
        0.25,
@@ -107,7 +107,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0398,
+      "edge_density": 0.0201,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -121,7 +121,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0292,
+      "edge_density": 0.0138,
       "overlap_times_s": []
      }
     }
@@ -155,7 +155,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0155,
+      "edge_density": 0.0086,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -169,7 +169,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1243,
+      "edge_density": 0.0641,
       "overlap_times_s": []
      }
     }
@@ -203,7 +203,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0132,
+      "edge_density": 0.0135,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -214,15 +214,14 @@
        1006,
        1508
       ],
-      "face_overlap_px": 4571,
+      "face_overlap_px": 1466,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0337,
+      "edge_density": 0.0331,
       "overlap_times_s": [
-       21.08,
-       21.33,
        21.58,
-       21.83
+       21.83,
+       21.96
       ]
      }
     }
@@ -256,7 +255,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0135,
+      "edge_density": 0.0136,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -267,16 +266,14 @@
        901,
        1517
       ],
-      "face_overlap_px": 102859,
+      "face_overlap_px": 66302,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 5,
-      "edge_density": 0.047,
+      "eye_mouth_hits": 3,
+      "edge_density": 0.0861,
       "overlap_times_s": [
-       23.0,
-       24.0,
-       25.25,
-       25.5,
-       26.25
+       24.25,
+       25.0,
+       25.25
       ]
      }
     }
@@ -310,7 +307,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0217,
+      "edge_density": 0.0135,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -324,7 +321,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1352,
+      "edge_density": 0.027,
       "overlap_times_s": []
      }
     }
@@ -360,7 +357,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 150130,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0881,
+      "edge_density": 0.0853,
       "overlap_times_s": [
        1.0,
        1.25,
@@ -383,7 +380,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 74160,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0751,
+      "edge_density": 0.0729,
       "overlap_times_s": [
        2.0,
        2.25,
@@ -422,7 +419,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0398,
+      "edge_density": 0.0201,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -436,7 +433,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0292,
+      "edge_density": 0.0138,
       "overlap_times_s": []
      }
     }
@@ -470,7 +467,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0155,
+      "edge_density": 0.0086,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -484,7 +481,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1243,
+      "edge_density": 0.0641,
       "overlap_times_s": []
      }
     }
@@ -518,7 +515,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0132,
+      "edge_density": 0.0135,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -529,15 +526,14 @@
        1006,
        1508
       ],
-      "face_overlap_px": 4571,
+      "face_overlap_px": 1466,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0337,
+      "edge_density": 0.0331,
       "overlap_times_s": [
-       21.08,
-       21.33,
        21.58,
-       21.83
+       21.83,
+       21.96
       ]
      }
     }
@@ -571,7 +567,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0135,
+      "edge_density": 0.0136,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -582,16 +578,14 @@
        901,
        1517
       ],
-      "face_overlap_px": 102859,
+      "face_overlap_px": 66302,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 5,
-      "edge_density": 0.047,
+      "eye_mouth_hits": 3,
+      "edge_density": 0.0861,
       "overlap_times_s": [
-       23.0,
-       24.0,
-       25.25,
-       25.5,
-       26.25
+       24.25,
+       25.0,
+       25.25
       ]
      }
     }
@@ -625,7 +619,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0217,
+      "edge_density": 0.0135,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -639,7 +633,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1352,
+      "edge_density": 0.027,
       "overlap_times_s": []
      }
     }

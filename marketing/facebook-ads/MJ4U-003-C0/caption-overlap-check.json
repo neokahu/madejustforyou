@@ -1,0 +1,1027 @@
+{
+ "rule": "For every caption card of every arm it samples the encoded mp4 every 6 frames (0.25 s) plus the card's first and last\nframe, re-renders the same frames WITHOUT captions through the edit kit, and takes the caption's real position from the\npixel difference (encoded vs caption-free), so a wrong zone in the build would show up here. On the caption-free\nframe it detects faces (YuNet, looser threshold 0.5 than the placer's 0.6, with landmarks), dogs (YOLOX) and the\nsuncatcher (SIFT match of the real design / the art canvas rect) and reports per card:\n  eye_mouth  caption box touches a landmark (eyes, nose, mouth corners) or the inner 60 % of a face box  -> must be 0\n  face_box   caption box touches a face box grown by 25 % of its height (35 % above)                      -> reported\n  protect    caption box touches the suncatcher / artwork / a dog box                                    -> reported\n  zone       measured caption centre is in TOP (y 250-470) or LOWER (y 1300-1520)                         -> must hold",
+ "cuts": {
+  "K01-B": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/cuts/K01-B-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "Mom held it up / in Maple's sun.",
+     "start_s": 0.2,
+     "end_s": 4.6,
+     "placed_zone_y": 360,
+     "samples": 19,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Their boy Sam still walks / around Maple's spot.",
+     "start_s": 4.6,
+     "end_s": 9.8,
+     "placed_zone_y": 360,
+     "samples": 22,
+     "eye_mouth": [],
+     "face_box": [
+      7.58,
+      7.83,
+      8.08,
+      8.33,
+      8.58,
+      8.83,
+      9.08
+     ],
+     "protect": [
+      7.58
+     ],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "So they hung a / suncatcher right above it.",
+     "start_s": 9.8,
+     "end_s": 14.7,
+     "placed_zone_y": 1410,
+     "samples": 21,
+     "eye_mouth": [
+      9.79,
+      10.04
+     ],
+     "face_box": [
+      9.79,
+      10.04
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Mom chose the breed / and added Maple's name.",
+     "start_s": 14.7,
+     "end_s": 19.4,
+     "placed_zone_y": 1410,
+     "samples": 20,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Next morning, Sam sat / where Maple slept.",
+     "start_s": 20.1,
+     "end_s": 24.8,
+     "placed_zone_y": 1410,
+     "samples": 20,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Mom sat down beside / him in Maple's sun.",
+     "start_s": 26.0,
+     "end_s": 31.2,
+     "placed_zone_y": 360,
+     "samples": 22,
+     "eye_mouth": [
+      30.75
+     ],
+     "face_box": [
+      30.75
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  },
+  "K03-A": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/K03-A-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "Mom and Dad's new window / holds every family dog.",
+     "start_s": 0.2,
+     "end_s": 5.4,
+     "placed_zone_y": 1410,
+     "samples": 22,
+     "eye_mouth": [
+      0.46,
+      0.71,
+      2.21,
+      2.46,
+      4.96
+     ],
+     "face_box": [
+      0.46,
+      0.71,
+      2.21,
+      2.46,
+      4.96
+     ],
+     "protect": [
+      2.71,
+      2.96,
+      3.21,
+      3.46,
+      3.71,
+      3.96,
+      4.21,
+      4.46,
+      4.71,
+      4.96,
+      5.21,
+      5.38
+     ],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "All four dogs they lost / grew up there.",
+     "start_s": 5.4,
+     "end_s": 9.6,
+     "placed_zone_y": 1410,
+     "samples": 18,
+     "eye_mouth": [
+      8.17
+     ],
+     "face_box": [
+      8.17,
+      9.17
+     ],
+     "protect": [
+      8.92,
+      9.17,
+      9.42,
+      9.54
+     ],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Their kids picked / each breed and name:",
+     "start_s": 9.6,
+     "end_s": 14.8,
+     "placed_zone_y": 360,
+     "samples": 22,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Lady, Buster, / Rosie and Finn.",
+     "start_s": 14.8,
+     "end_s": 19.0,
+     "placed_zone_y": 1410,
+     "samples": 18,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Dad hung it in / the new window first,",
+     "start_s": 19.0,
+     "end_s": 23.2,
+     "placed_zone_y": 1410,
+     "samples": 18,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "before a single box / was unpacked.",
+     "start_s": 23.2,
+     "end_s": 27.2,
+     "placed_zone_y": 1410,
+     "samples": 17,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  },
+  "K03-B": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/K03-B-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "She's holding every / dog they ever had.",
+     "start_s": 0.2,
+     "end_s": 5.4,
+     "placed_zone_y": 360,
+     "samples": 22,
+     "eye_mouth": [],
+     "face_box": [
+      0.21,
+      0.46,
+      0.71,
+      0.96,
+      1.21,
+      1.46,
+      1.71,
+      1.96,
+      2.21,
+      2.46,
+      2.71,
+      2.96,
+      3.21,
+      3.46,
+      3.71,
+      3.96,
+      4.21,
+      4.46,
+      4.71,
+      4.96,
+      5.21,
+      5.38
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "All four dogs they lost / grew up there.",
+     "start_s": 5.4,
+     "end_s": 9.6,
+     "placed_zone_y": 1410,
+     "samples": 18,
+     "eye_mouth": [
+      8.17
+     ],
+     "face_box": [
+      8.17,
+      9.17
+     ],
+     "protect": [
+      8.92,
+      9.17,
+      9.42,
+      9.54
+     ],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Their kids picked / each breed and name:",
+     "start_s": 9.6,
+     "end_s": 14.8,
+     "placed_zone_y": 360,
+     "samples": 22,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Lady, Buster, / Rosie and Finn.",
+     "start_s": 14.8,
+     "end_s": 19.0,
+     "placed_zone_y": 1410,
+     "samples": 18,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Dad hung it in / the new window first,",
+     "start_s": 19.0,
+     "end_s": 23.2,
+     "placed_zone_y": 1410,
+     "samples": 18,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "before a single box / was unpacked.",
+     "start_s": 23.2,
+     "end_s": 27.2,
+     "placed_zone_y": 1410,
+     "samples": 17,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  },
+  "K06-A": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/cuts/K06-A-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "He noticed Mom never took / Bear's collar off its hook.",
+     "start_s": 0.2,
+     "end_s": 6.6,
+     "placed_zone_y": 1410,
+     "samples": 27,
+     "eye_mouth": [
+      0.21
+     ],
+     "face_box": [
+      0.21
+     ],
+     "protect": [
+      0.21,
+      0.46,
+      0.71,
+      0.96,
+      1.21,
+      1.46,
+      1.71,
+      1.96
+     ],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Her son picked Bear's / breed from over 100,",
+     "start_s": 9.0,
+     "end_s": 13.4,
+     "placed_zone_y": 1410,
+     "samples": 19,
+     "eye_mouth": [
+      11.25,
+      13.25,
+      13.38
+     ],
+     "face_box": [
+      11.25,
+      13.25,
+      13.38
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "and added Bear's / name for Mom.",
+     "start_s": 13.4,
+     "end_s": 17.0,
+     "placed_zone_y": 1410,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Mom finally took / the collar down,",
+     "start_s": 17.0,
+     "end_s": 21.2,
+     "placed_zone_y": 1410,
+     "samples": 18,
+     "eye_mouth": [
+      18.75
+     ],
+     "face_box": [
+      18.75
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "and held it up / to Bear's suncatcher.",
+     "start_s": 21.2,
+     "end_s": 25.0,
+     "placed_zone_y": 1410,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [
+      22.96,
+      23.46,
+      23.96,
+      24.21,
+      24.46,
+      24.71
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "They hung Bear's / suncatcher by the collar.",
+     "start_s": 25.0,
+     "end_s": 28.4,
+     "placed_zone_y": 360,
+     "samples": 15,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  },
+  "K06-B": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/cuts/K06-B-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "Mom always kept Bear's / collar on its hook.",
+     "start_s": 0.2,
+     "end_s": 6.6,
+     "placed_zone_y": 1410,
+     "samples": 27,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Her son picked Bear's / breed from over 100,",
+     "start_s": 9.0,
+     "end_s": 13.4,
+     "placed_zone_y": 1410,
+     "samples": 19,
+     "eye_mouth": [
+      11.25,
+      13.25,
+      13.38
+     ],
+     "face_box": [
+      11.25,
+      13.25,
+      13.38
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "and added Bear's / name for Mom.",
+     "start_s": 13.4,
+     "end_s": 17.0,
+     "placed_zone_y": 1410,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Mom finally took / the collar down,",
+     "start_s": 17.0,
+     "end_s": 21.2,
+     "placed_zone_y": 1410,
+     "samples": 18,
+     "eye_mouth": [
+      18.75
+     ],
+     "face_box": [
+      18.75
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "and held it up / to Bear's suncatcher.",
+     "start_s": 21.2,
+     "end_s": 25.0,
+     "placed_zone_y": 1410,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [
+      22.96,
+      23.46,
+      23.96,
+      24.21,
+      24.46,
+      24.71
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "They hung Bear's / suncatcher by the collar.",
+     "start_s": 25.0,
+     "end_s": 28.4,
+     "placed_zone_y": 360,
+     "samples": 15,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  },
+  "K09-B": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/cuts/K09-B-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "They pooled their / allowance for Grandpa.",
+     "start_s": 0.2,
+     "end_s": 4.3,
+     "placed_zone_y": 1410,
+     "samples": 18,
+     "eye_mouth": [
+      0.96
+     ],
+     "face_box": [
+      0.96
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "He'd gone quiet since / his Boxer died.",
+     "start_s": 4.3,
+     "end_s": 8.0,
+     "placed_zone_y": 1410,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [
+      6.29
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "So his grandkids chose / a Boxer suncatcher",
+     "start_s": 8.0,
+     "end_s": 11.9,
+     "placed_zone_y": 1410,
+     "samples": 17,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "and added / Duke's name.",
+     "start_s": 14.6,
+     "end_s": 18.1,
+     "placed_zone_y": 1410,
+     "samples": 15,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "He read it / and laughed out loud.",
+     "start_s": 18.1,
+     "end_s": 21.6,
+     "placed_zone_y": 1410,
+     "samples": 15,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "His granddaughter / hung it in his window,",
+     "start_s": 25.0,
+     "end_s": 28.9,
+     "placed_zone_y": 360,
+     "samples": 17,
+     "eye_mouth": [],
+     "face_box": [
+      25.25,
+      25.5,
+      27.25,
+      27.5,
+      27.75,
+      28.0,
+      28.25,
+      28.75,
+      28.88
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "and Grandpa pulled both / kids close.",
+     "start_s": 28.9,
+     "end_s": 32.5,
+     "placed_zone_y": 1410,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  },
+  "K11-A": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/K11-A-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "Only one Daisy ever / slept on this windowsill.",
+     "start_s": 0.0,
+     "end_s": 3.2,
+     "placed_zone_y": 1410,
+     "samples": 14,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75
+     ],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Ruth and her husband / kept Daisy's cushion.",
+     "start_s": 3.7,
+     "end_s": 10.1,
+     "placed_zone_y": 1410,
+     "samples": 27,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "The sun came through / Daisy's suncatcher.",
+     "start_s": 10.9,
+     "end_s": 15.7,
+     "placed_zone_y": 360,
+     "samples": 20,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "They had chosen Daisy's / breed and name.",
+     "start_s": 16.6,
+     "end_s": 22.0,
+     "placed_zone_y": 360,
+     "samples": 23,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Her husband stood / beside her,",
+     "start_s": 23.0,
+     "end_s": 26.6,
+     "placed_zone_y": 360,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "and now they share / Daisy's sunny spot.",
+     "start_s": 26.6,
+     "end_s": 31.8,
+     "placed_zone_y": 360,
+     "samples": 22,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  },
+  "K11-B": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/K11-B-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "Daisy's spot caught the / sun again this morning.",
+     "start_s": 0.0,
+     "end_s": 3.2,
+     "placed_zone_y": 1410,
+     "samples": 14,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [
+      2.0,
+      2.25,
+      2.5,
+      2.75
+     ],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Ruth and her husband / kept Daisy's cushion.",
+     "start_s": 3.7,
+     "end_s": 10.1,
+     "placed_zone_y": 1410,
+     "samples": 27,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "The sun came through / Daisy's suncatcher.",
+     "start_s": 10.9,
+     "end_s": 15.7,
+     "placed_zone_y": 360,
+     "samples": 20,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "They had chosen Daisy's / breed and name.",
+     "start_s": 16.6,
+     "end_s": 22.0,
+     "placed_zone_y": 360,
+     "samples": 23,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Her husband stood / beside her,",
+     "start_s": 23.0,
+     "end_s": 26.6,
+     "placed_zone_y": 360,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "and now they share / Daisy's sunny spot.",
+     "start_s": 26.6,
+     "end_s": 31.8,
+     "placed_zone_y": 360,
+     "samples": 22,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  },
+  "K21-A": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/cuts/K21-A-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "His neighbor still / watches the empty porch.",
+     "start_s": 0.1,
+     "end_s": 3.2,
+     "placed_zone_y": 360,
+     "samples": 14,
+     "eye_mouth": [],
+     "face_box": [
+      1.33,
+      1.58,
+      1.83,
+      2.08,
+      2.33,
+      2.58,
+      2.83,
+      3.08,
+      3.17
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "He hopes / she'll smile today.",
+     "start_s": 3.2,
+     "end_s": 5.8,
+     "placed_zone_y": 1410,
+     "samples": 12,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Bailey's bowl was still / by her door.",
+     "start_s": 5.8,
+     "end_s": 9.8,
+     "placed_zone_y": 1410,
+     "samples": 17,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "She knew / Bailey at once.",
+     "start_s": 9.8,
+     "end_s": 13.6,
+     "placed_zone_y": 360,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "He'd chosen her Beagle / and added Bailey's name.",
+     "start_s": 13.6,
+     "end_s": 18.0,
+     "placed_zone_y": 360,
+     "samples": 19,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Bailey greeted him / every morning.",
+     "start_s": 18.0,
+     "end_s": 21.6,
+     "placed_zone_y": 360,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "They hung it together / in her window.",
+     "start_s": 22.1,
+     "end_s": 26.0,
+     "placed_zone_y": 360,
+     "samples": 17,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "That morning, she smiled / at him again.",
+     "start_s": 26.0,
+     "end_s": 30.5,
+     "placed_zone_y": 360,
+     "samples": 19,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  },
+  "K21-B": {
+   "file": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/cuts/K21-B-plenx-35s.mp4",
+   "cards": [
+    {
+     "text": "He knew her Beagle's name / long before he learned hers.",
+     "start_s": 0.1,
+     "end_s": 5.8,
+     "placed_zone_y": 360,
+     "samples": 24,
+     "eye_mouth": [],
+     "face_box": [
+      0.08,
+      0.33,
+      0.58,
+      0.83,
+      1.08,
+      1.33,
+      1.58,
+      1.83,
+      2.08,
+      2.33,
+      2.58
+     ],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Bailey's bowl was still / by her door.",
+     "start_s": 5.8,
+     "end_s": 9.8,
+     "placed_zone_y": 1410,
+     "samples": 17,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "She knew / Bailey at once.",
+     "start_s": 9.8,
+     "end_s": 13.6,
+     "placed_zone_y": 360,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "He'd chosen her Beagle / and added Bailey's name.",
+     "start_s": 13.6,
+     "end_s": 18.0,
+     "placed_zone_y": 360,
+     "samples": 19,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "Bailey greeted him / every morning.",
+     "start_s": 18.0,
+     "end_s": 21.6,
+     "placed_zone_y": 360,
+     "samples": 16,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "They hung it together / in her window.",
+     "start_s": 22.1,
+     "end_s": 26.0,
+     "placed_zone_y": 360,
+     "samples": 17,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    },
+    {
+     "text": "That morning, she smiled / at him again.",
+     "start_s": 26.0,
+     "end_s": 30.5,
+     "placed_zone_y": 360,
+     "samples": 19,
+     "eye_mouth": [],
+     "face_box": [],
+     "protect": [],
+     "zone_bad": [],
+     "no_caption_found": []
+    }
+   ]
+  }
+ },
+ "totals": {
+  "cards": 64,
+  "samples": 1192,
+  "eye_mouth": 11,
+  "face_box": 19,
+  "protect": 7,
+  "zone_bad": 0,
+  "no_caption_found": 0
+ }
+}

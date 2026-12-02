@@ -33,6 +33,9 @@ K.OUT_DIR = R.CUTS
 K.KIT_DIR = R.PREP
 K.SHARED["out_dir"] = str(R.CUTS)
 K.out_name = lambda r, arm: R.CUTS / f"{CONCEPT}-{arm['id']}-{r['version']}.mp4"
+# per-card caption zones (TOP / LOWER, never over a face or the suncatcher), owner 2026-12-03
+_cz = importlib.util.spec_from_file_location("caption_zones", ROOT / "marketing/facebook-ads/MJ4U-003-C0/caption_zones.py")
+CZ = importlib.util.module_from_spec(_cz); _cz.loader.exec_module(CZ); CZ.install(K)
 
 
 def endcard_file():

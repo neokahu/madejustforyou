@@ -7,6 +7,8 @@
  "caption_box": null,
  "hook_window_s": 5.4,
  "notes": [
+  "S2 reframed 2026-12-03: 1.06->1.08 push anchored at the top-left corner (was 1.00->1.06 top-centre) so Dad's face at the right edge clears arm B's TOP hook caption (caption_zones.py + caption_overlap_check.py).",
+  "1A push re-anchored lower (y 1150 -> 1700) on 2026-12-03 so the face clears the LOWER caption of arm A's hook card (caption_zones.py).",
   "25 s script re-timed to 35 s (owner 2026-12-01, K06 method): every shot held longer, beat order and every caption word unchanged.",
   "Arm A hook sentence joined on one card (owner: hook sentence on one card); 64 px so both lines fit 950 px.",
   "All camera moves done in the edit (clips generated with a locked camera), zoom <=1.08 on clips/stills; the name close-up is a slow L->R slide on the real artwork at 1.15-1.18 of cover (script allows <=1.3).",
@@ -18,21 +20,7 @@
    "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-1A-t2.mp4",
    "in_s": 0.3,
    "out_s": 2.9,
-   "move": {
-    "zoom": [
-     1.0,
-     1.08
-    ],
-    "src": [
-     590,
-     1150
-    ],
-    "ease": "smooth",
-    "out": [
-     590,
-     1150
-    ]
-   }
+   "move": {"zoom": [1.0, 1.08], "src": [590, 1700], "out": [590, 1700], "ease": "smooth"}
   },
   "1B": {
    "type": "clip",
@@ -60,21 +48,7 @@
    "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-S2.mp4",
    "in_s": 0.5,
    "out_s": 3.3,
-   "move": {
-    "zoom": [
-     1.0,
-     1.06
-    ],
-    "src": [
-     540,
-     0
-    ],
-    "out": [
-     540,
-     0
-    ],
-    "ease": "smooth"
-   }
+   "move": {"zoom": [1.06, 1.08], "src": [0, 0], "out": [0, 0], "ease": "smooth"}
   },
   "B3": {
    "type": "clip",

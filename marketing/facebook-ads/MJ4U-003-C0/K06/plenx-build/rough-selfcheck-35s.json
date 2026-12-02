@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/cuts/K06-A-plenx-35s.mp4",
-   "bytes": 54248367,
-   "sha256": "89c9c87f77902e1d0591b0b85fd873bcf7408d1578951aa4ce29618072256bbd",
+   "bytes": 54951687,
+   "sha256": "4ec98d4a875f3f678c8ac53613b2db51af8bab6c71a37c1655f7309e51cfdaed",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -59,8 +59,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/cuts/K06-B-plenx-35s.mp4",
-   "bytes": 53025849,
-   "sha256": "d9748c5784d4f46f3b17b48aa068c9df1f04a84e53fa79bb23ad27336f54709e",
+   "bytes": 53871495,
+   "sha256": "38061c9b31e83e2fd3f27135a5e8d88fd203b204919429bc0a5ed31facdb9f78",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -189,75 +189,286 @@
   "hook_window_s": 6.6
  },
  "caption_layout": {
-  "He noticed Mom never took / Bear's collar off its hook.": {
+  "He noticed Mom never took / Bear's collar off its hook. @y1410": {
    "bbox": [
     73,
-    1063,
+    1333,
     1007,
-    1227
+    1497
    ],
    "size": 70,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "Her son picked Bear's / breed from over 100,": {
+  "Her son picked Bear's / breed from over 100, @y1410": {
    "bbox": [
     134,
-    1055,
+    1325,
     947,
-    1241
+    1511
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "and added Bear's / name for Mom.": {
+  "and added Bear's / name for Mom. @y1410": {
    "bbox": [
     215,
-    1055,
+    1325,
     864,
-    1232
+    1502
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "Mom finally took / the collar down,": {
+  "Mom finally took / the collar down, @y1410": {
    "bbox": [
     232,
-    1054,
+    1324,
     849,
-    1241
+    1511
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "and held it up / to Bear's suncatcher.": {
+  "and held it up / to Bear's suncatcher. @y1410": {
    "bbox": [
     144,
-    1055,
+    1325,
     932,
-    1232
+    1502
    ],
    "size": 76,
-   "inside_safe": true
+   "inside_safe": false
   },
-  "They hung Bear's / suncatcher by the collar.": {
+  "They hung Bear's / suncatcher by the collar. @y360": {
    "bbox": [
     83,
-    1055,
+    275,
     994,
-    1247
+    467
    ],
    "size": 76,
    "inside_safe": true
   },
-  "Mom always kept Bear's / collar on its hook.": {
+  "Mom always kept Bear's / collar on its hook. @y1410": {
    "bbox": [
     94,
-    1055,
+    1325,
     987,
-    1232
+    1502
    ],
    "size": 76,
-   "inside_safe": true
-  }
+   "inside_safe": false
+  },
+  "_zones": {
+   "A": [
+    {
+     "lines": [
+      "He noticed Mom never took",
+      "Bear's collar off its hook."
+     ],
+     "start_s": 0.2,
+     "end_s": 6.6,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      67,
+      1327,
+      1013,
+      1503
+     ],
+     "status": "FLAG: no clear zone; least overlap"
+    },
+    {
+     "lines": [
+      "Her son picked Bear's",
+      "breed from over 100,"
+     ],
+     "start_s": 9.0,
+     "end_s": 13.4,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      128,
+      1319,
+      953,
+      1517
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "and added Bear's",
+      "name for Mom."
+     ],
+     "start_s": 13.4,
+     "end_s": 17.0,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      209,
+      1319,
+      870,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Mom finally took",
+      "the collar down,"
+     ],
+     "start_s": 17.0,
+     "end_s": 21.2,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      226,
+      1318,
+      855,
+      1517
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "and held it up",
+      "to Bear's suncatcher."
+     ],
+     "start_s": 21.2,
+     "end_s": 25.0,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      138,
+      1319,
+      938,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "They hung Bear's",
+      "suncatcher by the collar."
+     ],
+     "start_s": 25.0,
+     "end_s": 28.4,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      77,
+      269,
+      1000,
+      473
+     ],
+     "status": "clear"
+    }
+   ],
+   "B": [
+    {
+     "lines": [
+      "Mom always kept Bear's",
+      "collar on its hook."
+     ],
+     "start_s": 0.2,
+     "end_s": 6.6,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      88,
+      1319,
+      993,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Her son picked Bear's",
+      "breed from over 100,"
+     ],
+     "start_s": 9.0,
+     "end_s": 13.4,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      128,
+      1319,
+      953,
+      1517
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "and added Bear's",
+      "name for Mom."
+     ],
+     "start_s": 13.4,
+     "end_s": 17.0,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      209,
+      1319,
+      870,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Mom finally took",
+      "the collar down,"
+     ],
+     "start_s": 17.0,
+     "end_s": 21.2,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      226,
+      1318,
+      855,
+      1517
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "and held it up",
+      "to Bear's suncatcher."
+     ],
+     "start_s": 21.2,
+     "end_s": 25.0,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      138,
+      1319,
+      938,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "They hung Bear's",
+      "suncatcher by the collar."
+     ],
+     "start_s": 25.0,
+     "end_s": 28.4,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      77,
+      269,
+      1000,
+      473
+     ],
+     "status": "clear"
+    }
+   ]
+  },
+  "_zones_detail": "plenx-recipe-35s.caption-zones.json (per-zone overlap stats per card)"
  }
 }

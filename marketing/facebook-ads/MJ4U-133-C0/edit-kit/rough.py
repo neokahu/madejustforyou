@@ -527,14 +527,22 @@ def seg_lengths(r):
     return n
 
 
+def cap_key(c):
+    """layer key of a caption card. A card may carry its own "zone_center_y" (per-card placement, MJ4U-003
+    2026-12-03); cards without one keep the old (lines, size) key and render at the recipe band, as before."""
+    k = (tuple(c["lines"]), c.get("size", SHARED["caption"]["size"]))
+    return k + (c["zone_center_y"],) if c.get("zone_center_y") is not None else k
+
+
 def caption_layers(r):
-    band = r.get("band_center_y", 380)
+    band0 = r.get("band_center_y", 380)
     layers, report = {}, {}
     for arm in r["_arms"].values():
         for c in arm["caps"]:
-            key = (tuple(c["lines"]), c.get("size", SHARED["caption"]["size"]))
+            key = cap_key(c)
             if key in layers:
                 continue
+            band = key[2] if len(key) > 2 else band0
             box = r.get("caption_box", SHARED["caption"].get("box"))
             if box:   # owner ruling 2026-11-26: white text on a semi-transparent rounded box
                 px, py = box.get("pad_x", 30), box.get("pad_y", 18)
@@ -558,7 +566,8 @@ def caption_layers(r):
             sx, sy = SHARED["caption"]["safe_x"], SHARED["caption"]["safe_y"]
             ok = bb[0] >= sx[0] and bb[2] <= sx[1] and bb[1] >= sy[0] and bb[3] <= sy[1]
             layers[key] = lay
-            report[" / ".join(c["lines"])] = {"bbox": bb, "size": key_size, "inside_safe": ok}
+            rk = " / ".join(c["lines"]) + (f" @y{key[2]}" if len(key) > 2 else "")
+            report[rk] = {"bbox": bb, "size": key_size, "inside_safe": ok}
     return layers, report
 
 
@@ -609,7 +618,7 @@ def build(recipe_path, arms_sel=None, frames_sel=None, preview_dir=None):
         groups = {}
         for a in arms:
             e = next(e for e in a["tl"] if e["f0"] <= n < e["f1"])
-            act = tuple(sorted((tuple(c["lines"]), c.get("size", SHARED["caption"]["size"])) for c in a["caps"] if c["f0"] <= n < c["f1"]))
+            act = tuple(sorted(cap_key(c) for c in a["caps"] if c["f0"] <= n < c["f1"]))
             groups.setdefault((e["seg"], n - e["f0"], act), []).append(a)
         for (sid, li, act), garms in groups.items():
             seg = segs[sid]
