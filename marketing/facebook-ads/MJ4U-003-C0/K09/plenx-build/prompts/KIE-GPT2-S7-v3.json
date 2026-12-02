@@ -1,0 +1,10 @@
+{
+ "prompt": "Use Image 1 as the exact base image for the room, the window, the suncatcher on the glass, the girl, the boy and the framing. Use Images 2 and 3 as the character reference for the grandfather. Change only the grandfather: he is East Asian, about 75, white hair, brown sweater vest over a blue shirt, exactly the man in Images 2 and 3. He stands at the window beside the girl, turned three-quarter toward the camera so his face is clearly visible, both his hands up at the suction cup with hers, smiling down at her. Keep everything else identical to Image 1. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

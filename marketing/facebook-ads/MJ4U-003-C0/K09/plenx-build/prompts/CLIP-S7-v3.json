@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Locked-off camera: it does not move at all. For the first two seconds the girl and her grandfather press the suction cup flat to the glass together with their fingertips; then both slide their hands off and lower them, and the suncatcher hangs flat on the glass from its chain in a V to the cup. He smiles down at her, his face toward the camera; the boy looks up at them, delighted. All three breathe and are never frozen. Soft daylight through the window. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the grandfather's face and identity remain exactly as in the first frame: an East Asian man, about 75, white hair; the children's faces stay the same; the suncatcher keeps the same size and spot on the glass and never grows, spins or flips; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/KIE-GPT2-S7-v3.png"
+}

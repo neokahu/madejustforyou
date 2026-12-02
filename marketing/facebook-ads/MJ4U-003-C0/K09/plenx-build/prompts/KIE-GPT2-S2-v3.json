@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Image 1 as the composition and background reference (the living room, the armchair, the window, the rug, the framing), Images 2 and 3 as the character reference for the grandfather, Image 4 for the girl, Image 5 for the boy, and Image 6 for the dog lead. The grandfather is East Asian, about 75, white hair, brown sweater vest over a blue shirt, exactly as in Images 2 and 3. He sits alone in the armchair by the window, face three-quarter to the camera and clearly visible, head bowed, eyes on the dog lead lying over the chair arm, fingertips resting on it, a quiet, sad face. The girl and the boy have just come into the room from the right and stand three steps from his chair, side by side, smiling at each other; the boy holds a flat wrapped gift behind his back with both hands. The grandfather has not seen them yet. Same framing and camera as Image 1. Warm afternoon light. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-lead.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

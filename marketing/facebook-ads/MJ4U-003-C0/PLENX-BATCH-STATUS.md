@@ -77,6 +77,8 @@ New CLAUDE.md hard rule: the panel appears only where the story gives it a reaso
 - K11 (sheet `K11/gatec/plenx-build/clips/K11-CLIPS-sheet.jpg`): pass HB1-t2 (take 1 rejected: model drew a floating flame-like streak of colour), B2, B3 (faint pink flare on her sleeve ~3 s), B4 (720p), B6; B5a usable 0-3 s only (he takes his arm back, 720p).
 - **Rule: never ask the video model for coloured light on surfaces** ("wash of colour on the cushion"); it invents floating streaks. Prompt only overall warming; add any colour wash in the edit.
 
+- **K09 owner rejections (2026-12-03):** S2 and S7 — grandpa drifts to a Western man in the clip (his face was small or turned away in the start frame); S2→S3 jump abrupt (kids at the door, then the girl kneeling at his chair). Fix: new frames on GPT Image 2 with GR-1/GR-2 refs and his face clearly visible (`KIE-GPT2-S2-v3.png`: kids by his chair, matching S3; `KIE-GPT2-S7-v3.png`: three-quarter to camera), clips `CLIP-S2-v3` (girl kneels beside him, he looks up) and `CLIP-S7-v3`. **Rule: a main character's face must be clearly visible in every start frame, or the video model re-invents him.** K09 cuts on hold until these pass.
+
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
 
