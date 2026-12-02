@@ -63,6 +63,13 @@ Omni Flash 1.2 (flow, 8 s, 1080p), ~48 cr each; files `products/.../K03/gatec/pl
 - K01: camera locked on all 6. Clips `products/.../K01/gatec/plenx-build/clips/`, sheet `K01-CLIPS-sheet.jpg`. Pass (my check): HA, HB (sun wash early, ~1.5 s), 3 (720p), 5a, 5b, 2a-t2 (720p; he stops, looks down, turns back toward the door instead of a clear curve). 2a take 1 rejected (walked at camera, blocked her, no avoidance beat).
 - PlenxAI often returns 720p for Omni Flash (charges 32 instead of 48 cr). Fine for window layers; for main clips it is softer than 1080p takes.
 
+## Update 2026-12-02 (night 4): product-placement review (owner: "product should only appear where suitable")
+New CLAUDE.md hard rule: the panel appears only where the story gives it a reason; the "product in frame by 6 s" target (CRITERIA Q5 / 03 §6) never beats story sense. Review of every shot in K01, K03, K06, K09, K11, K21:
+- **Fails:** K01 2a (Mom stands holding it while Sam walks around Maple's spot). K01 HA (Mom kneels holding it down behind the bowl: staged).
+- **Borderline:** K09 S1A (grandpa already has the wrapped parcel in the hook, before the kids bring it: reads as a time jump with no cue). K03 B3 (Mom carries it at her hip while looking at the old yard: plausible as "taking it with them").
+- **OK (panel has a reason):** K01 HB, 3, 5a, 5b · K03 1A, 1B, S2, B4, B6a-c · K06 all · K09 S1B-S8 · K11 all (hung) · K21 all.
+- Fixes go through the script editor (plan-page rule), owner picks first. Not started.
+
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
 
