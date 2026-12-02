@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Locked-off camera: it does not move at all. She looks at the empty cushion for a moment, holding the dog's small empty steel bowl in both hands, then takes one slow step to the ledge and gently sets the bowl down on the ledge right next to the cushion, her fingers resting on its rim for a moment; then she straightens and breathes out softly. At the round table he looks up at her, his brow softening, his own mug in his hand. The window ledge stays bare except for the empty cushion and the bowl she places: no vase, no plant, no mug, no other object ever appears on it; the cushion stays empty and untouched. The bowl stays the same small plain steel bowl the whole time; it never grows. Both are alive the whole time, never frozen. Cool, quiet light before sunrise, no direct sun. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size and same spot, flat against the glass, its chain in the same V to the one suction cup; it never grows, slides, spins, flips or narrows. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/KIE-GPT2-B2-bowl.png"
+}

@@ -23,6 +23,8 @@ Self-contained. Detailed state: `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-
 2. **K21 natural hold** (agent): new frames `K21/gatec/plenx-build/KIE-GPT2-<A1|A2|B1|B2|S2>-hold.png`, clips `clips/CLIP-<shot>-hold.mp4`, window neighbour redone, K21 cuts rebuilt. Budget capped at 120 kie + 500 PlenxAI credits. Verify the hold is natural in every shot.
 3. **K11 B2 → owner 2026-12-03: no cups; she carries Daisy's empty dog bowl (or a toy) and sets it next to the cushion.** Agent started: frame `KIE-GPT2-B2-bowl.png`, clip `clips/CLIP-B2-bowl.mp4`, then K11-A/B re-cut. Older note: `clips/CLIP-B2-t3.mp4` has the right action (mug to husband) but a jug and cup pop onto the ledge's left end at ~2.5–5.0 s. Options: (a) retake with a first+last frame pair of the bare ledge, (b) a careful roto patch, (c) use only 5.0–7.8 s. Then rebuild K11-A/B with it (the caption agent may have used the old B2 = rejected: mug by the cushion).
 
+4. **K11 B2 bowl: DONE** (2026-12-03): `KIE-GPT2-B2-bowl.png` + `clips/CLIP-B2-bowl.mp4` (bowl lands at the cushion's left corner), K11-A/B rebuilt; details in PLENX-BATCH-STATUS.md.
+
 ## 4. Next
 - Finish section 3; then open every final cut for the owner (`open`), no review lists.
 - K09 arm A hook: owner to pick (recommended: open on S6, grandpa laughing with it held up, so "Grandpa knew those ears right away" matches the screen).

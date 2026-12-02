@@ -1,72 +1,283 @@
 {
- "Only one Daisy ever / slept on this windowsill.": {
+ "Only one Daisy ever / slept on this windowsill. @y1410": {
   "bbox": [
    94,
-   294,
+   1324,
    983,
-   486
+   1516
   ],
   "size": 76,
-  "inside_safe": true
+  "inside_safe": false
  },
- "Ruth and her husband / kept Daisy's cushion.": {
+ "Ruth and her husband / kept Daisy's cushion. @y1410": {
   "bbox": [
    129,
-   295,
+   1325,
    951,
-   487
+   1517
   ],
   "size": 76,
-  "inside_safe": true
+  "inside_safe": false
  },
- "The sun came through / Daisy's suncatcher.": {
+ "The sun came through / Daisy's suncatcher. @y360": {
   "bbox": [
    123,
-   295,
+   275,
    956,
-   487
+   467
   ],
   "size": 76,
   "inside_safe": true
  },
- "They had chosen Daisy's / breed and name.": {
+ "They had chosen Daisy's / breed and name. @y360": {
   "bbox": [
    78,
-   295,
+   275,
    1000,
-   472
+   452
   ],
   "size": 76,
   "inside_safe": true
  },
- "Her husband stood / beside her,": {
+ "Her husband stood / beside her, @y360": {
   "bbox": [
    186,
-   295,
+   275,
    895,
-   481
+   461
   ],
   "size": 76,
   "inside_safe": true
  },
- "and now they share / Daisy's sunny spot.": {
+ "and now they share / Daisy's sunny spot. @y360": {
   "bbox": [
    176,
-   295,
+   275,
    904,
-   487
+   467
   ],
   "size": 76,
   "inside_safe": true
  },
- "Daisy's spot caught the / sun again this morning.": {
+ "Daisy's spot caught the / sun again this morning. @y1410": {
   "bbox": [
    102,
-   295,
+   1325,
    975,
-   487
+   1517
   ],
   "size": 76,
-  "inside_safe": true
- }
+  "inside_safe": false
+ },
+ "_zones": {
+  "A": [
+   {
+    "lines": [
+     "Only one Daisy ever",
+     "slept on this windowsill."
+    ],
+    "start_s": 0.0,
+    "end_s": 3.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     88,
+     1318,
+     989,
+     1522
+    ],
+    "status": "FLAG: no clear zone; least overlap"
+   },
+   {
+    "lines": [
+     "Ruth and her husband",
+     "kept Daisy's cushion."
+    ],
+    "start_s": 3.7,
+    "end_s": 10.1,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     123,
+     1319,
+     957,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "The sun came through",
+     "Daisy's suncatcher."
+    ],
+    "start_s": 10.9,
+    "end_s": 15.7,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     117,
+     269,
+     962,
+     473
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "They had chosen Daisy's",
+     "breed and name."
+    ],
+    "start_s": 16.6,
+    "end_s": 22.0,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     72,
+     269,
+     1006,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Her husband stood",
+     "beside her,"
+    ],
+    "start_s": 23.0,
+    "end_s": 26.6,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     180,
+     269,
+     901,
+     467
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "and now they share",
+     "Daisy's sunny spot."
+    ],
+    "start_s": 26.6,
+    "end_s": 31.8,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     170,
+     269,
+     910,
+     473
+    ],
+    "status": "clear"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "Daisy's spot caught the",
+     "sun again this morning."
+    ],
+    "start_s": 0.0,
+    "end_s": 3.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     96,
+     1319,
+     981,
+     1523
+    ],
+    "status": "FLAG: no clear zone; least overlap"
+   },
+   {
+    "lines": [
+     "Ruth and her husband",
+     "kept Daisy's cushion."
+    ],
+    "start_s": 3.7,
+    "end_s": 10.1,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     123,
+     1319,
+     957,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "The sun came through",
+     "Daisy's suncatcher."
+    ],
+    "start_s": 10.9,
+    "end_s": 15.7,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     117,
+     269,
+     962,
+     473
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "They had chosen Daisy's",
+     "breed and name."
+    ],
+    "start_s": 16.6,
+    "end_s": 22.0,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     72,
+     269,
+     1006,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Her husband stood",
+     "beside her,"
+    ],
+    "start_s": 23.0,
+    "end_s": 26.6,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     180,
+     269,
+     901,
+     467
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "and now they share",
+     "Daisy's sunny spot."
+    ],
+    "start_s": 26.6,
+    "end_s": 31.8,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     170,
+     269,
+     910,
+     473
+    ],
+    "status": "clear"
+   }
+  ]
+ },
+ "_zones_detail": "plenx-recipe-35s.caption-zones.json (per-zone overlap stats per card)"
 }

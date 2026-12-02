@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit Image 1 and keep everything else in it identical: the same view, the window, the deep white ledge, the faded blue cushion, the man at the round table with his own white mug, the room and the light. Images 2 and 3 are the character reference for the woman, Images 4 and 5 the character reference for the man: keep both faces and outfits exactly. Image 6 is the structure and texture reference for the suncatcher; keep it exactly as in Image 1: same size, same spot centred on the lower pane, flat on the inside of the glass, its black chain in a V to one clear suction cup. The only change: the woman no longer holds any mugs. Instead she holds the dog's small empty stainless-steel food bowl in both hands at her waist, a plain worn bowl about the width of her two palms side by side, no food in it, no lettering. She stands at the ledge left of the cushion, half-turned to camera, eyes on the empty cushion, her face clearly visible. The ledge stays bare except for the empty cushion: no mug, no cup, no vase, no plant, no other object on it. Early morning before sunrise: cool blue-grey skylight, no direct sun, no coloured light on the ledge. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/P-SCENE.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

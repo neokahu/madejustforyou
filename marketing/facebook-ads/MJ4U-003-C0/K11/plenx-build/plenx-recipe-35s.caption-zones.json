@@ -1,0 +1,649 @@
+{
+ "rule": "Rule: every caption card sits in one of two zones on 1080x1920, never the middle:\n  TOP    centre y 360  (box ~ y 270-450)\n  LOWER  centre y 1410 (box ~ y 1320-1500; owner-approved exception to the Meta bottom-35 % rule of thumb)\nFor each card the composed frames it covers are rendered WITHOUT captions (every 6 frames = 0.25 s, plus first and\nlast), faces are found with OpenCV YuNet (box grown by 25 % of face height, 35 % above for hair) and the suncatcher /\nartwork, the suncatcher on generated shots (SIFT match of the real design, designs/<concept>.png) and every\ndog/cat (OpenCV YOLOX-s, COCO) are protected (segment \"caption_protect\": [[x0,y0,x1,y1],...] in source pixels, moved with the segment's\nmove; real-artwork close-ups (shot-4 / names canvases, full-frame artwork clips) protect the dog\nsilhouette(s) + name line found in the design export automatically). The zone whose caption box\ntouches nothing across all samples wins; if both are clear, the one over emptier picture (lower edge density) wins,\nwith a small bonus for keeping the previous card's zone. If neither is clear, the zone with least overlap that keeps\noff every eye/mouth (YuNet landmarks + inner 60 % of the face box) is used and flagged.",
+ "zones": {
+  "TOP": 360,
+  "LOWER": 1410
+ },
+ "step_frames": 6,
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "Only one Daisy ever",
+     "slept on this windowsill."
+    ],
+    "start_s": 0.0,
+    "end_s": 3.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     88,
+     1318,
+     989,
+     1522
+    ],
+    "status": "FLAG: no clear zone; least overlap",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       88,
+       268,
+       989,
+       472
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 1504663,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0375,
+      "overlap_times_s": [
+       0.0,
+       1.0,
+       1.25,
+       1.5,
+       1.75,
+       2.0,
+       2.25,
+       2.5,
+       2.75
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       88,
+       1318,
+       989,
+       1522
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 983739,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0568,
+      "overlap_times_s": [
+       0.0,
+       0.25,
+       0.5,
+       0.75,
+       1.0,
+       1.25,
+       1.5,
+       1.75,
+       2.0,
+       2.25,
+       2.5,
+       2.75
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Ruth and her husband",
+     "kept Daisy's cushion."
+    ],
+    "start_s": 3.7,
+    "end_s": 10.1,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     123,
+     1319,
+     957,
+     1523
+    ],
+    "status": "clear",
+    "samples": 27,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       123,
+       269,
+       957,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0398,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       123,
+       1319,
+       957,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0292,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "The sun came through",
+     "Daisy's suncatcher."
+    ],
+    "start_s": 10.9,
+    "end_s": 15.7,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     117,
+     269,
+     962,
+     473
+    ],
+    "status": "clear",
+    "samples": 20,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       117,
+       269,
+       962,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0155,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       117,
+       1319,
+       962,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1243,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "They had chosen Daisy's",
+     "breed and name."
+    ],
+    "start_s": 16.6,
+    "end_s": 22.0,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     72,
+     269,
+     1006,
+     458
+    ],
+    "status": "clear",
+    "samples": 23,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       72,
+       269,
+       1006,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0132,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       72,
+       1319,
+       1006,
+       1508
+      ],
+      "face_overlap_px": 4571,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0337,
+      "overlap_times_s": [
+       21.08,
+       21.33,
+       21.58,
+       21.83
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Her husband stood",
+     "beside her,"
+    ],
+    "start_s": 23.0,
+    "end_s": 26.6,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     180,
+     269,
+     901,
+     467
+    ],
+    "status": "clear",
+    "samples": 16,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       180,
+       269,
+       901,
+       467
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0135,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       180,
+       1319,
+       901,
+       1517
+      ],
+      "face_overlap_px": 102859,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 5,
+      "edge_density": 0.047,
+      "overlap_times_s": [
+       23.0,
+       24.0,
+       25.25,
+       25.5,
+       26.25
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "and now they share",
+     "Daisy's sunny spot."
+    ],
+    "start_s": 26.6,
+    "end_s": 31.8,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     170,
+     269,
+     910,
+     473
+    ],
+    "status": "clear",
+    "samples": 22,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       170,
+       269,
+       910,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0217,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       170,
+       1319,
+       910,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1352,
+      "overlap_times_s": []
+     }
+    }
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "Daisy's spot caught the",
+     "sun again this morning."
+    ],
+    "start_s": 0.0,
+    "end_s": 3.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     96,
+     1319,
+     981,
+     1523
+    ],
+    "status": "FLAG: no clear zone; least overlap",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       96,
+       269,
+       981,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 150130,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0881,
+      "overlap_times_s": [
+       1.0,
+       1.25,
+       1.5,
+       1.75,
+       2.0,
+       2.25,
+       2.5,
+       2.75
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       96,
+       1319,
+       981,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 74160,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0751,
+      "overlap_times_s": [
+       2.0,
+       2.25,
+       2.5,
+       2.75
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Ruth and her husband",
+     "kept Daisy's cushion."
+    ],
+    "start_s": 3.7,
+    "end_s": 10.1,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     123,
+     1319,
+     957,
+     1523
+    ],
+    "status": "clear",
+    "samples": 27,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       123,
+       269,
+       957,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0398,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       123,
+       1319,
+       957,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0292,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "The sun came through",
+     "Daisy's suncatcher."
+    ],
+    "start_s": 10.9,
+    "end_s": 15.7,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     117,
+     269,
+     962,
+     473
+    ],
+    "status": "clear",
+    "samples": 20,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       117,
+       269,
+       962,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0155,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       117,
+       1319,
+       962,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1243,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "They had chosen Daisy's",
+     "breed and name."
+    ],
+    "start_s": 16.6,
+    "end_s": 22.0,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     72,
+     269,
+     1006,
+     458
+    ],
+    "status": "clear",
+    "samples": 23,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       72,
+       269,
+       1006,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0132,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       72,
+       1319,
+       1006,
+       1508
+      ],
+      "face_overlap_px": 4571,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0337,
+      "overlap_times_s": [
+       21.08,
+       21.33,
+       21.58,
+       21.83
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Her husband stood",
+     "beside her,"
+    ],
+    "start_s": 23.0,
+    "end_s": 26.6,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     180,
+     269,
+     901,
+     467
+    ],
+    "status": "clear",
+    "samples": 16,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       180,
+       269,
+       901,
+       467
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0135,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       180,
+       1319,
+       901,
+       1517
+      ],
+      "face_overlap_px": 102859,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 5,
+      "edge_density": 0.047,
+      "overlap_times_s": [
+       23.0,
+       24.0,
+       25.25,
+       25.5,
+       26.25
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "and now they share",
+     "Daisy's sunny spot."
+    ],
+    "start_s": 26.6,
+    "end_s": 31.8,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     170,
+     269,
+     910,
+     473
+    ],
+    "status": "clear",
+    "samples": 22,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       170,
+       269,
+       910,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0217,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       170,
+       1319,
+       910,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1352,
+      "overlap_times_s": []
+     }
+    }
+   }
+  ]
+ }
+}

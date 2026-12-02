@@ -89,6 +89,11 @@ All in `products/.../<K>/gatec/cuts/`, built by `marketing/facebook-ads/MJ4U-003
 - K06: done earlier (`K06-A/B-plenx-35s.mp4`).
 Open: music licence (placeholder bed), 4:5 versions, K09 arm A, upload/launch steps.
 
+## Update 2026-12-03: K11 B2 rebuilt with Daisy's bowl (owner: no cups)
+- Frame `K11/gatec/plenx-build/KIE-GPT2-B2-bowl.png` (GPT Image 2 edit of FINAL/FF-B2, 10 kie cr): she holds Daisy's small empty steel bowl at her waist, he keeps his mug, ledge bare, panel same size and spot.
+- Clip `clips/CLIP-B2-bowl.mp4` (Omni Flash 1.2, 48 cr): she sets the bowl down at the cushion's left corner (partly on it, not quite beside it), fingers on the rim, straightens; he looks up. Nothing else appears on the ledge; panel stable; same woman throughout. Retake `CLIP-B2-bowl-t2` (asked "beside, never on the cushion") rejected: bowl in the middle of the cushion. Earlier B2-t3 rejected (jug and cup pop onto the ledge).
+- K11-A/B 35 s cuts rebuilt with B2 = CLIP-B2-bowl 0.2-7.8 s. Caption zones recomputed by `caption_zones.py`: body cards clear; both hook cards (full-frame artwork HA1/HB1-HB2) flagged "no clear zone", the fallback puts them LOWER over the panel's bottom edge/flowers, off the dog and name.
+
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
 
