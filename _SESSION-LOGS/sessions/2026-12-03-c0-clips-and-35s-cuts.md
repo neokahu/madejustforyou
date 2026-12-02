@@ -33,3 +33,6 @@ Self-contained. Detailed state: `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-
 
 ## 5. Spend (ledger is authoritative)
 Roughly 2,000 PlenxAI credits and ~150 kie credits this session, including rejected takes (all logged with reasons).
+
+## 6. Late owner ruling: no stock sighs, varied emotion (2026-12-03)
+Every final clip prompt in K01/K03/K09/K21 contains breath/sigh wording and the same "emotional pacing" opener, so people sigh in every shot. K11 is being redone first as the test (agent; `*-nosigh.json` prompts, clips `*-nosigh.mp4`). **Next:** once K11 passes, rewrite the other ~26 final clip prompts (list = `products/.../_FINAL-CLIPS/`) with one beat-appropriate emotion each and no breath wording, regenerate (~1,250 PlenxAI cr), check, rebuild all cuts, refresh `_FINAL-CLIPS`, open the cuts. Rule now in CLAUDE.md.
