@@ -11,9 +11,9 @@ K06 is done (both arms, 35 s, committed `360ed56`; see `K06/plenx-build/PLAN.md`
 | K | caption band | frames |
 |---|---|---|
 | K01 | low (1048–1248) | FF-HA (needs top-anchored push-in in the edit), FF-HB, FF-2a, ST-2b, FF-3, FF-5a, FF-5b |
-| K03 | top (270–480) | FF-1A, **1B: redo**, **S2: redo**, FF-B4-t3, ST-B4b, ST-B6a, FF-B6b, ST-B6c-t2, KIE-GPT2-B3-sz (B3) |
+| K03 | top (270–480) | FF-1A, FF-1B-v7, FF-S2-v7, FF-B4-v6, ST-B4b, ST-B6a, FF-B6b, ST-B6c-t2, KIE-GPT2-B3-sz (B3) |
 | K09 | low | FF-S1A, FF-S1B, FF-S2, FF-S3, FF-S4, FF-S6, FF-S7, FF-S8 |
-| K11 | upper (285–475) | FF-B2-t2, FF-B3, FF-B4-t2, FF-B5a, FF-B6; **HB1 not made** (an outage attempt may have charged 3 cr: check PlenxAI history for a Nano Banana Pro −3 and download it, else run `FF-HB1.json`) |
+| K11 | upper (285–475) | FF-B2-t2, FF-B3, FF-B4-t2, FF-B5a, FF-B6, KIE-GPT2-HB1 (an earlier outage NBP attempt may have charged 3 cr: reconcile in the dashboard) |
 | K21 | top (270–480) | FF-A1-t3, FF-A2-t3, FF-B1-t2 (**size anchor**), FF-B2-t3, FF-S2-t3, FF-S3, ST-S5a, FF-S5b (**window anchor**), KIE-GPT2-S6 (S6) |
 
 ## Update 2026-12-02 (later): owner-requested redo on kie GPT Image 2
@@ -35,7 +35,8 @@ Same prompt on Seedream 5.5 (PlenxAI) and GPT Image 2 (kie); size + hold referen
 - **K03 B4:** pick `FF-B4-v6.png` (Seedream; Mom and Dad standing, panel ~Dad's face width, her fingertip on the glass, kids soft behind; minor: the kids look at camera, not at Mom). GPT Image 2 take rejected (panel ~1.5x face). This shot now differs from the shot list (was a CU at ~70 % frame width): the owner's size ruling wins.
 - **K11 HB1:** `KIE-GPT2-HB1.png` (B3-v3's window with nobody in it, pre-sunrise cool light, same hang spot and size). Replaces the old `FF-HB1.json` (NBP, old window), which is not run.
 - Model score so far on held size: Seedream won 1B, B4; GPT Image 2 won K21 B1/S6, K03 B3, S2. Keep running both.
-- After owner OK: copy picks into `FINAL/` (replace the rejected `FINAL/FF-B4.png`), set ledger rows to `kept`/`rejected`, then Next step 3 (clip prompts).
+- **Owner verdict (2026-12-02):** S2 GPT2 rejected ("panel too dark"); **S2 = Seedream `FF-S2-v7`** (chain stub acceptable); **B4 = Seedream `FF-B4-v6`**; GPT2 B4 rejected; **HB1 OK**. All three copied into `FINAL/`, ledger set. **All frames for the 5 concepts are now approved.** Seedream won 1B, S2, B4 in K03.
+- (done) After owner OK: copy picks into `FINAL/` (replace the rejected `FINAL/FF-B4.png`), set ledger rows to `kept`/`rejected`, then Next step 3 (clip prompts).
 
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
