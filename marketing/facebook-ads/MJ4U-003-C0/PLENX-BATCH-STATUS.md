@@ -43,6 +43,7 @@ K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06'
 - kie run: `scripts/resolve_refs.py` → `kie-cli.mjs run <model> --input "$(cat file)" --max-credits N` → `scripts/kie_fetch_log.sh` (logs to ledger).
 
 ## Next
+0. Run every size test and risky held shot on **both Seedream 5.5 and GPT Image 2**, same prompt and refs, pick per shot (K03 1B: Seedream won; K21 B1/S6, K03 B3: GPT Image 2 won). Check whether GenScale covers Seedream.
 1. Owner: K03 6 in vs 8 in → redo 1B, S2.
 2. K11 HB1.
 3. Update every `CLIP-*.json` with the panel lock (size, hold, chain, hang spot) per concept.

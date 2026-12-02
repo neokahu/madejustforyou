@@ -88,6 +88,8 @@ Replace the size sentences (from "real size anchored to the body" through "compa
 
 ---
 
+**Model note (owner 2026-12-02: "why only research on gpt, not seedream?"):** the shortlist below leaned on GPT Image 2 because published benchmarks cover GPT Image 2 and Nano Banana, and our early tests (K21 B1, S6, K03 B3) favoured it. The later K03 1B 3-model test went the other way: Seedream 5.5 held a real 6 in size; GPT Image 2 and Nano Banana Pro oversized it (`K03/gatec/plenx-build/COMPARE-1B-3models.jpg`). No model wins every shot. **Run every size test on both Seedream 5.5 and GPT Image 2** (same prompt and refs), pick per shot, and check whether GenScale or any other published test covers Seedream.
+
 ## 4. Methods already tested: evidence table
 
 The owner asked: "why not search for all methods been tested already, not just the causes?" This section lists every size, placement, hold and consistency method we have tried (4.1), then methods others tested with published numbers (4.2), then what to try next (4.3).
