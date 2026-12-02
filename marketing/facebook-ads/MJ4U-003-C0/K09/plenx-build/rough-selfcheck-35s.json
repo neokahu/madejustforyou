@@ -1,0 +1,198 @@
+{
+ "arms": {
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/cuts/K09-B-plenx-35s.mp4",
+   "bytes": 70210535,
+   "sha256": "66a28d1447e610f0d7b89efb57d67da3b223afbfbd29e0c96cf2fe7926939a28",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 192080,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.0,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    104,
+    275,
+    347,
+    519,
+    601,
+    695,
+    781
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    103,
+    182,
+    274,
+    346,
+    518,
+    600,
+    694,
+    780
+   ],
+   "cuts_missing": [
+    182
+   ],
+   "cuts_extra": []
+  }
+ },
+ "captions_vs_script": {
+  "They pooled their / allowance for Grandpa.": {
+   "verbatim_in_script": true,
+   "on_s": 0.20833333333333334,
+   "off_s": 4.291666666666667,
+   "words": 6,
+   "w_per_s": 1.47,
+   "hook": true,
+   "pace_ok": true
+  },
+  "He'd gone quiet since / his Boxer died.": {
+   "verbatim_in_script": true,
+   "on_s": 4.291666666666667,
+   "off_s": 8.0,
+   "words": 7,
+   "w_per_s": 1.89,
+   "hook": false,
+   "pace_ok": true
+  },
+  "So his grandkids chose / a Boxer suncatcher": {
+   "verbatim_in_script": true,
+   "on_s": 8.0,
+   "off_s": 11.916666666666666,
+   "words": 7,
+   "w_per_s": 1.79,
+   "hook": false,
+   "pace_ok": true
+  },
+  "and added / Duke's name.": {
+   "verbatim_in_script": true,
+   "on_s": 14.583333333333334,
+   "off_s": 18.083333333333332,
+   "words": 4,
+   "w_per_s": 1.14,
+   "hook": false,
+   "pace_ok": true
+  },
+  "He read it / and laughed out loud.": {
+   "verbatim_in_script": true,
+   "on_s": 18.083333333333332,
+   "off_s": 21.583333333333332,
+   "words": 7,
+   "w_per_s": 2.0,
+   "hook": false,
+   "pace_ok": true
+  },
+  "His granddaughter / hung it in his window,": {
+   "verbatim_in_script": true,
+   "on_s": 25.0,
+   "off_s": 28.916666666666668,
+   "words": 7,
+   "w_per_s": 1.79,
+   "hook": false,
+   "pace_ok": true
+  },
+  "and Grandpa pulled both / kids close.": {
+   "verbatim_in_script": true,
+   "on_s": 28.916666666666668,
+   "off_s": 32.5,
+   "words": 6,
+   "w_per_s": 1.67,
+   "hook": false,
+   "pace_ok": true
+  }
+ },
+ "planned_cuts": {},
+ "caption_layout": {
+  "They pooled their / allowance for Grandpa.": {
+   "bbox": [
+    111,
+    1055,
+    967,
+    1246
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "He'd gone quiet since / his Boxer died.": {
+   "bbox": [
+    141,
+    1055,
+    940,
+    1232
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "So his grandkids chose / a Boxer suncatcher": {
+   "bbox": [
+    106,
+    1054,
+    976,
+    1232
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "and added / Duke's name.": {
+   "bbox": [
+    287,
+    1055,
+    791,
+    1232
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "He read it / and laughed out loud.": {
+   "bbox": [
+    137,
+    1055,
+    940,
+    1247
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "His granddaughter / hung it in his window,": {
+   "bbox": [
+    136,
+    1055,
+    943,
+    1247
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "and Grandpa pulled both / kids close.": {
+   "bbox": [
+    82,
+    1054,
+    997,
+    1232
+   ],
+   "size": 76,
+   "inside_safe": true
+  }
+ }
+}
