@@ -46,6 +46,13 @@ All 34 `CLIP-*.json` (K01 6, K03 6, K09 8, K11 6, K21 8) rewritten against their
 - Fixed to match the approved frames: K21 A1/A2/B2/S2 no longer "carried flat and face-up" (now upright at chest; S2 no longer climbs the steps; B1 no longer steps toward camera); K03 S2 (front two-shot, not over-shoulder), B4 (standing two-shot; kids turn their eyes to Mom), B6b (no hand); K01 5b (already sitting with mugs), HA (no lowering move); K09 S3 (already on his knees), S7 (both press the cup); K11 B6 (his hand on her back).
 - Guard dry run: all 34 pass except the usual LENGTH + SHOTS flags on paced Omni Flash prompts → run with `ACK-LENGTH ACK-SHOTS` in the command, as for K06.
 
+## Update 2026-12-02 (night): K03 clips, waiting for owner
+Omni Flash 1.2 (flow, 8 s, 1080p), ~48 cr each; files `products/.../K03/gatec/plenx-build/clips/`, sheet `K03-CLIPS-sheet.jpg`.
+- Pass (my check, panel size steady across 0.2-7.5 s): 1A (tear at 1.5-3 s: start the edit on the tear), 1B, S2, B3, B4 (kids look at camera, as in the frame), B6b-t2.
+- **B6b take 1 rejected:** "very slow push-in" became ~2x zoom; boxes left frame by 4.5 s; artwork redrawn. **Lesson: lock the camera on hung shots too; every push-in goes in the edit.** Other concepts' hung clips (K01 5a/5b, K09 S8, K11 all, K21 S6) still ask for a slow move: lock them before running.
+- PlenxAI queue was slow (some jobs waited 50+ min queued); `plenx_run.py` now waits 60 min. Timeouts: resume with `--resume <task>`, never resubmit.
+- Run generation commands from the repo root: the guard resolves job paths from the shell cwd (from a subfolder it blocks with a misleading "kie UNREADABLE").
+
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
 
