@@ -79,6 +79,16 @@ New CLAUDE.md hard rule: the panel appears only where the story gives it a reaso
 
 - **K09 owner rejections (2026-12-03):** S2 and S7 — grandpa drifts to a Western man in the clip (his face was small or turned away in the start frame); S2→S3 jump abrupt (kids at the door, then the girl kneeling at his chair). Fix: new frames on GPT Image 2 with GR-1/GR-2 refs and his face clearly visible (`KIE-GPT2-S2-v3.png`: kids by his chair, matching S3; `KIE-GPT2-S7-v3.png`: three-quarter to camera), clips `CLIP-S2-v3` (girl kneels beside him, he looks up) and `CLIP-S7-v3`. **Rule: a main character's face must be clearly visible in every start frame, or the video model re-invents him.** K09 cuts on hold until these pass.
 
+## Update 2026-12-03: 35 s cuts built (rough, 9:16, placeholder music)
+All in `products/.../<K>/gatec/cuts/`, built by `marketing/facebook-ads/MJ4U-003-C0/<K>/plenx-build/rough_<k>_plenx.py` (K06 method; K03/K21 wrappers need `~/.local/share/rea-video/.venv/bin/python3` for OpenCV):
+- K01: `K01-B-plenx-35s.mp4` only (arm A hook dropped by owner). 5a/5b reframed past 1.08x to keep faces off the band.
+- K03: `K03-A-` and `K03-B-plenx-35s.mp4`.
+- K09: `K09-B-plenx-35s.mp4` only. **Arm A on hold: owner to pick the hook** (its caption "Grandpa knew those ears right away" needs Grandpa on screen; recommended: open on S6, him laughing with it held up).
+- K11: `K11-A-` and `K11-B-plenx-35s.mp4` (soft cushion glow added in the edit in B3).
+- K21: `K21-A-` and `K21-B-plenx-35s.mp4` (S2 caption grazes his hair; a lower framing needs a new frame).
+- K06: done earlier (`K06-A/B-plenx-35s.mp4`).
+Open: music licence (placeholder bed), 4:5 versions, K09 arm A, upload/launch steps.
+
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
 
