@@ -164,7 +164,7 @@ def main():
             break
         if s.get("status") == "error":
             sys.exit(f"{label}: error {s.get('error_message')}")
-        if time.time() - t0 > 1500:
+        if time.time() - t0 > 3600:  # 2026-12-02: queue waits of 25+ min seen
             sys.exit(f"{label}: timeout, task {tid}")
     out = os.path.join(ROOT, dest)
     os.makedirs(os.path.dirname(out), exist_ok=True)
