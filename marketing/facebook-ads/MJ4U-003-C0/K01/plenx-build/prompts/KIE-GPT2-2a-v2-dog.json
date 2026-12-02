@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the exact base image: keep the mother, the son, the kitchen, the door, the light, the bowl and the framing identical, pixel for pixel where possible. Use Image 2 as the character reference for the dog. Add only one thing: the golden retriever from Image 2 lies asleep in the middle of the gold patch of sun on the floor, curled on her side, head resting on her front paws, right beside the steel bowl, glowing warm in the sunlight. Her size is true to life next to the son's feet and the bowl. Nothing else changes. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/KIE-GPT2-2a-v2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/D1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

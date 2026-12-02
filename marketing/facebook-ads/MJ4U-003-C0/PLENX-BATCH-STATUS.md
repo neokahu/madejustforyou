@@ -70,6 +70,8 @@ New CLAUDE.md hard rule: the panel appears only where the story gives it a reaso
 - **OK (panel has a reason):** K01 HB, 3, 5a, 5b · K03 1A, 1B, S2, B4, B6a-c · K06 all · K09 S1B-S8 · K11 all (hung) · K21 all.
 - Fixes go through the script editor (plan-page rule), owner picks first. Not started.
 
+- **Owner rulings on the review (2026-12-02):** (1) K01 2a: no panel; Mom empty-handed watching; Sam steps around the empty sun patch; **Maple appears as a faint memory (see-through, asleep in the sun by the bowl)**. Built as layers: clean frame `KIE-GPT2-2a-v2.png` + dog frame `KIE-GPT2-2a-v2-dog.png`; matte `memory/mask-dog.png` (diff of the two in Maple's area, bowl and Mom's legs cut out, 6 px feather); previews `memory/PREVIEW-40/55/70.png`, sheet `memory/MEMORY-PREVIEW-sheet.jpg`. Waiting for the owner to pick a strength; then a locked-camera clip of the clean frame (Sam's step) with the ghost faded in/out in the edit. (2) K01 hook A (HA): **dropped**. (3) K09 hook A: **open on the kids in the car (S1B)** instead of grandpa holding the parcel (S1A dropped); arms A and B then share frame 1, so they differ only in caption.
+
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
 

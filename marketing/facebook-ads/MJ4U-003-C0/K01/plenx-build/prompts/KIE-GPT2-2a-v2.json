@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the base image and the character reference for the mother and the teenage son: keep their faces, hair, clothes, the kitchen, the glass back door, the warm morning light and the framing. Use Image 2 as the location reference for where the gold patch of sun lies on the floor. Change the scene so: the gold patch of morning sun lies on the wooden floor in the middle of the frame, just inside the glass back door, with a plain steel dog bowl at its near edge; the patch is clearly empty. The son, in the grey sweatshirt, is mid-step at the right edge of the patch, his eyes down on it, taking one long step around its far side so his socks stay on the shaded boards. The mother stands by the counter at the left, empty-handed, arms loosely folded, watching him with a soft, sad face. Nothing in her hands; no suncatcher anywhere in the room. Medium-wide shot, camera locked at chest height, the whole sun patch, the bowl and both of them in frame. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-2a.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/LOC-K.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}
