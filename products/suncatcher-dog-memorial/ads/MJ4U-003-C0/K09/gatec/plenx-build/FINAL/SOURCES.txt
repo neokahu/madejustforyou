@@ -1,0 +1,8 @@
+FF-S1A.png <- FF-S1A.png
+FF-S1B.png <- FF-S1B.png
+FF-S2.png <- FF-S2.png
+FF-S3.png <- FF-S3.png
+FF-S4.png <- FF-S4.png
+FF-S6.png <- KIE-GPT2-S6-v4.png
+FF-S7.png <- FF-S7.png
+FF-S8.png <- FF-S8.png

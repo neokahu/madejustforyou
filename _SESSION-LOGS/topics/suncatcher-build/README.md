@@ -32,3 +32,6 @@ Script v2 = `PHASE1-SUNCATCHER-shooting-scripts.md` (council-shaped). `ads/build
 ## Detail
 - `marketing/facebook-ads/PHASE1-SUNCATCHER-video-build-plan.md` · `PHASE1-SUNCATCHER-shooting-scripts.md`
 - Sessions: [2026-09-25](../../sessions/2026-09-25-topview-evaluated-seedance-method.md) · [2026-09-26](../../sessions/2026-09-26-testing-complete-both-products.md) · [2026-10-08](../../sessions/2026-10-08-research-consolidated-handoff.md) · [2026-10-08b](../../sessions/2026-10-08b-suncatcher-ads-built.md)
+
+## 2026-12-02
+K06 built on PlenxAI (both arms, 35 s: `products/.../K06/gatec/cuts/K06-{A,B}-plenx-35s.mp4`). Ads now 35 s (owner). Frames for K01/K03/K09/K11/K21 approved into `<K>/gatec/plenx-build/FINAL/`; open items in `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md`. Log: `sessions/2026-12-02-plenx-k06-and-5-concept-frames.md`.

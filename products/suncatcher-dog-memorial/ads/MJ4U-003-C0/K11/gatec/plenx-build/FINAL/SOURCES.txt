@@ -1,0 +1,5 @@
+FF-B2.png <- KIE-GPT2-B2-v3.png
+FF-B3.png <- KIE-GPT2-B3-v3.png
+FF-B4.png <- KIE-GPT2-B4-v2.png
+FF-B5a.png <- KIE-GPT2-B5a-v2.png
+FF-B6.png <- KIE-GPT2-B6-v2.png
