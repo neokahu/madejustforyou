@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Locked-off camera: it does not move at all. He stands on the path at the foot of the porch steps, the suncatcher held low at his waist in both hands. He glances down at it, then looks up at her door, breathes in, his shoulders rise and settle, a quiet, hopeful look; he stays on the path. The bowl stays in the corner of the frame the whole time. Sunny morning. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: his hold stays exactly as in the first frame: the small suncatcher stays low at his waist in both hands, held loosely by its side edges, tilted a little back toward him, his elbows soft and dropped; it stays the same size, shape, black frame and artwork; it never rises to his chest, grows, spins, flips or tips flat; nothing new appears on it or in his hands. His face stays the same man; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/KIE-GPT2-S2-hold.png"
+}

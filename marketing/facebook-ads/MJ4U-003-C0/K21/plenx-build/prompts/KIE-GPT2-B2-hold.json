@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the exact base image and composition reference: keep everything in it identical: the man's face, head, beard, clothes and body position, the suncatcher's design and its small size, the house, the hedge, the light, the background and the framing. Image 2 is the character reference for the man: he stays exactly this man. Change only how he carries the suncatcher and his arms: he carries it relaxed down at his side in ONE hand, the hand nearer the camera, his fingers curled around the top edge of its black frame, his arm hanging naturally straight at his side, the panel resting against the side of his thigh, its front turned slightly outward so part of its coloured glass shows; his other arm swings loosely at his other side mid-stride. The panel is bare: just its black frame and coloured glass, its two top corner holes empty. It is the same small 6-inch panel as in Image 1: about as wide as his hand is long. A natural walking gait, as a man carries a small framed picture down the street. Photorealistic, same photo.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-B2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

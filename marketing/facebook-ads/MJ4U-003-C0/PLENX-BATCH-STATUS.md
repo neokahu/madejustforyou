@@ -109,3 +109,9 @@ K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06'
 3. ~~Update every `CLIP-*.json` with the panel lock~~ done 2026-12-02 (see update above).
 4. Top up PlenxAI (~1,630 cr for ~34 clips; balance ≈ 690 before this batch's kie spend), then clips concept by concept, each checked, then 35 s cuts per arm (wrapper pattern `K06/plenx-build/rough_k06_plenx.py`).
 5. Reconcile the PlenxAI dashboard once for this batch (orphaned/outage jobs).
+
+## Update 2026-12-03: K21 opening hold fixed (owner: "no one would hold the suncatcher like a baby and walk like that")
+- New frames (GPT Image 2 i2i on kie, 10 cr each, one take each, all kept): `KIE-GPT2-<A1|A2|B1|B2|S2>-hold.png` (jobs `K21/plenx-build/prompts/KIE-GPT2-*-hold.json`). Standing A1/B1/S2: low at the waist in both hands by the side edges, tilted back, glancing down. Walking A2/B2: one hand on the top edge, arm hanging, panel against the thigh, bare panel. Same man, same 6-inch size.
+- Clips (Omni Flash 1.2, `CLIP-*-hold.json` → `clips/CLIP-*-hold.mp4`): all five pass on hold, size and identity. A1, A2, B2 came back 720p (fallback). A2 t1 walks 0-2.5 s then pauses (cut uses 0-3 s); A2 t2 ("keep walking") rejected: the camera tracked him, which breaks the window patch.
+- Window woman: A1 window sits at the same pixels as v5 (577,675) and A2 moved +14,-33 (now 532,527, same scale; measured by template match), so the approved `CLIP-WIN-A1-sad` / `-A2-sad` animations and masks were reused, $0 → `clips/CLIP-A1-hold-live.mp4` (gblur 2.5), `clips/CLIP-A2-hold-live.mp4`. Lesson: an i2i edit that only touches the foreground can keep the background pixel-aligned; measure before re-animating.
+- Recipe `plenx-recipe-35s.json` points A1/A2/B1/B2/S2 at the new clips; cuts rebuilt.

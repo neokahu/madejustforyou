@@ -17,7 +17,7 @@
  "segments": {
   "A1": {
    "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-A1-t6-sad.mp4",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-A1-hold-live.mp4",
    "in_s": 0.0,
    "out_s": 2.8,
    "move": {
@@ -38,7 +38,7 @@
   },
   "A2": {
    "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-A2-t4-sad.mp4",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-A2-hold-live.mp4",
    "in_s": 0.0,
    "out_s": 3.0,
    "move": {
@@ -59,7 +59,7 @@
   },
   "B1": {
    "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-B1.mp4",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-B1-hold.mp4",
    "in_s": 0.0,
    "out_s": 2.8,
    "move": {
@@ -80,7 +80,7 @@
   },
   "B2": {
    "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-B2.mp4",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-B2-hold.mp4",
    "in_s": 0.5,
    "out_s": 3.5,
    "move": {
@@ -107,7 +107,7 @@
   },
   "S2": {
    "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-S2.mp4",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-S2-hold.mp4",
    "in_s": 0.5,
    "out_s": 4.5,
    "move": {
