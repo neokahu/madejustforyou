@@ -1,0 +1,10 @@
+{
+ "prompt": "Use Image 1 as the exact base image: keep the window, the siding, the soft focus, the light and the framing identical. Replace only the woman with the woman from Images 2 and 3 (character reference): the same face, a Black woman about 40, dark brown skin, shoulder-length dark locs tied back, sage green crew-neck sweater. Same place and pose as the woman in Image 1: behind the open window, both hands resting together on the sill, looking out, a quiet, curious face. Same size in the frame and the same soft focus as in Image 1. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/window-anim/WIN-A1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/window-anim/WIN-A2.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}
