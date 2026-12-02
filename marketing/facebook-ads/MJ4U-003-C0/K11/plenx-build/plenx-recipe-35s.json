@@ -1,0 +1,54 @@
+{
+  "concept": "K11",
+  "version": "plenx-35s",
+  "script": "marketing/facebook-ads/MJ4U-003-C0/K11/script.md",
+  "duration_s": 35.0,
+  "band_center_y": 380,
+  "caption_box": null,
+  "hook_window_s": 3.2,
+  "tool": "ffmpeg + PIL (MJ4U-133 edit-kit/rough.py via K06/gatec/rough_k06.py; K11/plenx-build/rough_k11_plenx.py)",
+  "segments": {
+    "HA1": {"type": "clip", "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/_prep/K11-HA1-pullback.mkv", "in_s": 0.0, "out_s": 3.0,
+            "note": "real artwork K11.png on CANVAS-916, keyframed pull-back rendered by rough_k11_plenx.py prep"},
+    "HB1": {"type": "clip", "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-HB1-t2.mp4", "in_s": 1.8, "out_s": 2.8,
+            "move": {"zoom": [1.0, 1.05], "src": [552, 1102], "out": [552, 1102], "ease": "smooth"}},
+    "HB2": {"type": "clip", "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/_prep/K11-HB2-pushin.mkv", "in_s": 0.0, "out_s": 2.0,
+            "note": "real artwork K11.png on CANVAS-916, push-in W1100 -> W980 rendered by rough_k11_plenx.py prep"},
+    "B2": {"type": "clip", "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B2.mp4", "in_s": 0.2, "out_s": 7.8,
+           "move": {"zoom": [1.0, 1.08], "src": [420, 1000], "out": [420, 1000], "ease": "smooth"}},
+    "B3": {"type": "clip", "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/_prep/CLIP-B3-glow.mkv", "in_s": 0.0, "out_s": 5.6,
+           "note": "CLIP-B3.mp4 from 0.4 s + soft cushion glow (GLOW in rough_k11_plenx.py)",
+           "move": {"zoom": [1.0, 1.04], "src": [600, 1200], "out": [600, 1200], "ease": "smooth"}},
+    "B4": {"type": "clip", "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B4.mp4", "in_s": 0.3, "out_s": 6.8,
+           "move": {"zoom": [1.0, 1.08], "src": [327, 731], "out": [490, 1097], "ease": "smooth"}},
+    "B5a": {"type": "clip", "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B5a-t2.mp4", "in_s": 0.5, "out_s": 4.1,
+            "move": {"zoom": [1.0, 1.05], "src": [200, 467], "out": [300, 700], "ease": "smooth"}},
+    "B6": {"type": "clip", "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B6.mp4", "in_s": 0.5, "out_s": 6.7,
+           "move": {"zoom": [1.06, 1.0], "src": [540, 900], "out": [540, 900], "ease": "smooth"}},
+    "S7": {"type": "endcard"}
+  },
+  "endcard": {"render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K11.png"},
+  "arms": [
+    {"id": "A", "ad_key": "MJ4U-003_C0_K11X1-H76_E0_v01",
+     "timeline": [{"seg": "HA1", "start_s": 0.0, "end_s": 3.0}],
+     "captions": [{"lines": ["Only one Daisy ever", "slept on this windowsill."], "start_s": 0.0, "end_s": 3.2, "size": 76}]},
+    {"id": "B", "ad_key": "MJ4U-003_C0_K11X1-H78_E0_v01",
+     "timeline": [{"seg": "HB1", "start_s": 0.0, "end_s": 1.0}, {"seg": "HB2", "start_s": 1.0, "end_s": 3.0}],
+     "captions": [{"lines": ["Daisy's spot caught the", "sun again this morning."], "start_s": 0.0, "end_s": 3.2, "size": 76}]}
+  ],
+  "body_timeline": [
+    {"seg": "B2", "start_s": 3.0, "end_s": 10.6},
+    {"seg": "B3", "start_s": 10.6, "end_s": 16.2},
+    {"seg": "B4", "start_s": 16.2, "end_s": 22.7},
+    {"seg": "B5a", "start_s": 22.7, "end_s": 26.3},
+    {"seg": "B6", "start_s": 26.3, "end_s": 32.5},
+    {"seg": "S7", "start_s": 32.5, "end_s": 35.0}
+  ],
+  "body_captions": [
+    {"lines": ["Ruth and her husband", "kept Daisy's cushion."], "start_s": 3.7, "end_s": 10.1, "size": 76},
+    {"lines": ["The sun came through", "Daisy's suncatcher."], "start_s": 10.9, "end_s": 15.7, "size": 76},
+    {"lines": ["They had chosen Daisy's", "breed and name."], "start_s": 16.6, "end_s": 22.0, "size": 76},
+    {"lines": ["Her husband stood", "beside her,"], "start_s": 23.0, "end_s": 26.6, "size": 76},
+    {"lines": ["and now they share", "Daisy's sunny spot."], "start_s": 26.6, "end_s": 31.8, "size": 76}
+  ]
+}

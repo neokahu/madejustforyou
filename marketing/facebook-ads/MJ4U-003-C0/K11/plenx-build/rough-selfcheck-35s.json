@@ -1,0 +1,253 @@
+{
+ "arms": {
+  "A": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/K11-A-plenx-35s.mp4",
+   "bytes": 52333028,
+   "sha256": "1015e4b6ae2d3711a093372f25c51410bab9f2806fc96f0505fa18ad2d18e879",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 192080,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.0,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    73,
+    255,
+    390,
+    546,
+    632,
+    781
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    72,
+    254,
+    389,
+    545,
+    631,
+    780
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  },
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/K11-B-plenx-35s.mp4",
+   "bytes": 48900047,
+   "sha256": "9ffcb38bc8a9d0595ca5fec31545dd0d49364b89f2dd747f6d21f66d5983d3d1",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 192080,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -16.0,
+    "true_peak_dBTP": -1.5
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    25,
+    73,
+    255,
+    390,
+    546,
+    632,
+    781
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    24,
+    72,
+    254,
+    389,
+    545,
+    631,
+    780
+   ],
+   "cuts_missing": [],
+   "cuts_extra": []
+  }
+ },
+ "captions_vs_script": {
+  "Only one Daisy ever / slept on this windowsill.": {
+   "verbatim_in_script": true,
+   "on_s": 0.0,
+   "off_s": 3.2083333333333335,
+   "words": 8,
+   "w_per_s": 2.49,
+   "hook": true,
+   "pace_ok": true
+  },
+  "Ruth and her husband / kept Daisy's cushion.": {
+   "verbatim_in_script": true,
+   "on_s": 3.7083333333333335,
+   "off_s": 10.083333333333334,
+   "words": 7,
+   "w_per_s": 1.1,
+   "hook": false,
+   "pace_ok": true
+  },
+  "The sun came through / Daisy's suncatcher.": {
+   "verbatim_in_script": true,
+   "on_s": 10.916666666666666,
+   "off_s": 15.708333333333334,
+   "words": 6,
+   "w_per_s": 1.25,
+   "hook": false,
+   "pace_ok": true
+  },
+  "They had chosen Daisy's / breed and name.": {
+   "verbatim_in_script": true,
+   "on_s": 16.583333333333332,
+   "off_s": 22.0,
+   "words": 7,
+   "w_per_s": 1.29,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Her husband stood / beside her,": {
+   "verbatim_in_script": true,
+   "on_s": 23.0,
+   "off_s": 26.583333333333332,
+   "words": 5,
+   "w_per_s": 1.4,
+   "hook": false,
+   "pace_ok": true
+  },
+  "and now they share / Daisy's sunny spot.": {
+   "verbatim_in_script": true,
+   "on_s": 26.583333333333332,
+   "off_s": 31.791666666666668,
+   "words": 7,
+   "w_per_s": 1.34,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Daisy's spot caught the / sun again this morning.": {
+   "verbatim_in_script": true,
+   "on_s": 0.0,
+   "off_s": 3.2083333333333335,
+   "words": 8,
+   "w_per_s": 2.49,
+   "hook": true,
+   "pace_ok": true
+  }
+ },
+ "planned_cuts": {},
+ "framediff_A_vs_B": {
+  "differing_frames": 77,
+  "first": 0,
+  "last": 76,
+  "last_s": 3.2083333333333335,
+  "hook_window_s": 3.2
+ },
+ "caption_layout": {
+  "Only one Daisy ever / slept on this windowsill.": {
+   "bbox": [
+    94,
+    294,
+    983,
+    486
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "Ruth and her husband / kept Daisy's cushion.": {
+   "bbox": [
+    129,
+    295,
+    951,
+    487
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "The sun came through / Daisy's suncatcher.": {
+   "bbox": [
+    123,
+    295,
+    956,
+    487
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "They had chosen Daisy's / breed and name.": {
+   "bbox": [
+    78,
+    295,
+    1000,
+    472
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "Her husband stood / beside her,": {
+   "bbox": [
+    186,
+    295,
+    895,
+    481
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "and now they share / Daisy's sunny spot.": {
+   "bbox": [
+    176,
+    295,
+    904,
+    487
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "Daisy's spot caught the / sun again this morning.": {
+   "bbox": [
+    102,
+    295,
+    975,
+    487
+   ],
+   "size": 76,
+   "inside_safe": true
+  }
+ }
+}

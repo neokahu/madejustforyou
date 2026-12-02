@@ -1,0 +1,72 @@
+{
+ "Only one Daisy ever / slept on this windowsill.": {
+  "bbox": [
+   94,
+   294,
+   983,
+   486
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Ruth and her husband / kept Daisy's cushion.": {
+  "bbox": [
+   129,
+   295,
+   951,
+   487
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "The sun came through / Daisy's suncatcher.": {
+  "bbox": [
+   123,
+   295,
+   956,
+   487
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "They had chosen Daisy's / breed and name.": {
+  "bbox": [
+   78,
+   295,
+   1000,
+   472
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Her husband stood / beside her,": {
+  "bbox": [
+   186,
+   295,
+   895,
+   481
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "and now they share / Daisy's sunny spot.": {
+  "bbox": [
+   176,
+   295,
+   904,
+   487
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Daisy's spot caught the / sun again this morning.": {
+  "bbox": [
+   102,
+   295,
+   975,
+   487
+  ],
+  "size": 76,
+  "inside_safe": true
+ }
+}
