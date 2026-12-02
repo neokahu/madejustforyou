@@ -1,0 +1,62 @@
+{
+ "Mom held it up / in Maple's sun.": {
+  "bbox": [
+   261,
+   1055,
+   818,
+   1246
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Their boy Sam still walks / around Maple's spot.": {
+  "bbox": [
+   78,
+   1054,
+   1001,
+   1246
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "So they hung a / suncatcher right above it.": {
+  "bbox": [
+   68,
+   1054,
+   1008,
+   1247
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Mom chose the breed / and added Maple's name.": {
+  "bbox": [
+   73,
+   1055,
+   1005,
+   1246
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Next morning, Sam sat / where Maple slept.": {
+  "bbox": [
+   119,
+   1054,
+   962,
+   1246
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Mom sat down beside / him in Maple's sun.": {
+  "bbox": [
+   137,
+   1055,
+   944,
+   1246
+  ],
+  "size": 76,
+  "inside_safe": true
+ }
+}

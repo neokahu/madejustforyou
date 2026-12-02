@@ -1,0 +1,239 @@
+{
+  "concept": "K01",
+  "version": "plenx-35s",
+  "script": "marketing/facebook-ads/MJ4U-003-C0/K01/script.md",
+  "duration_s": 35.0,
+  "band_center_y": 1140,
+  "caption_box": null,
+  "hook_window_s": 4.6,
+  "notes": "Arm A (HA) dropped by owner 2026-12-02: no hook, not built. 2a = CLIP-2a-v2-memory-bw2 (no panel, B&W memory of Maple). 25 s script times x~1.444 to 32.5 s + 2.5 s end card (K06 35 s method). Every push-in is done here (clips are locked camera). 5a/5b reframed (base zoom 1.06/1.20, then a <=1.06 push) so the fixed caption band clears Sam's and Mom's faces.",
+  "segments": {
+    "HB": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-HB.mp4",
+      "in_s": 0.0,
+      "out_s": 3.4
+    },
+    "S2a": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-2a-v2-memory-bw2.mp4",
+      "in_s": 0.0,
+      "out_s": 4.0
+    },
+    "S2b": {
+      "type": "still",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/ST-2b.png",
+      "move": {
+        "zoom": [
+          1.0,
+          1.08
+        ],
+        "src": [
+          768,
+          1750
+        ],
+        "out": [
+          540,
+          1240
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S3": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-3.mp4",
+      "in_s": 0.0,
+      "out_s": 4.8,
+      "move": {
+        "zoom": [
+          1.0,
+          1.06
+        ],
+        "src": [
+          400,
+          420
+        ],
+        "out": [
+          600,
+          630
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S4": {
+      "type": "still",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/cuts/_prep/K01-shot4-canvas.png",
+      "move": {
+        "zoom": [
+          1.0817,
+          1.2054
+        ],
+        "src": [
+          1075,
+          1148
+        ],
+        "out": [
+          540,
+          652.7
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S5a": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-5a.mp4",
+      "in_s": 0.5,
+      "out_s": 6.5,
+      "move": {
+        "zoom": [
+          1.06,
+          1.12
+        ],
+        "src": [
+          540,
+          1920
+        ],
+        "out": [
+          540,
+          1920
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S5b": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-5b.mp4",
+      "in_s": 0.0,
+      "out_s": 6.9,
+      "move": {
+        "zoom": [
+          1.2,
+          1.25
+        ],
+        "src": [
+          540,
+          0
+        ],
+        "out": [
+          540,
+          0
+        ],
+        "ease": "smooth"
+      }
+    },
+    "S6": {
+      "type": "endcard"
+    }
+  },
+  "endcard": {
+    "render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K01.png"
+  },
+  "arms": [
+    {
+      "id": "B",
+      "ad_key": "MJ4U-003_C0_K01X1-H12_E0_v01",
+      "timeline": [
+        {
+          "seg": "HB",
+          "start_s": 0.0,
+          "end_s": 3.4
+        }
+      ],
+      "captions": [
+        {
+          "lines": [
+            "Mom held it up",
+            "in Maple's sun."
+          ],
+          "start_s": 0.2,
+          "end_s": 4.6,
+          "size": 76
+        }
+      ]
+    }
+  ],
+  "body_timeline": [
+    {
+      "seg": "S2a",
+      "start_s": 3.4,
+      "end_s": 7.4
+    },
+    {
+      "seg": "S2b",
+      "start_s": 7.4,
+      "end_s": 10.2
+    },
+    {
+      "seg": "S3",
+      "start_s": 10.2,
+      "end_s": 15.0
+    },
+    {
+      "seg": "S4",
+      "start_s": 15.0,
+      "end_s": 19.6
+    },
+    {
+      "seg": "S5a",
+      "start_s": 19.6,
+      "end_s": 25.6
+    },
+    {
+      "seg": "S5b",
+      "start_s": 25.6,
+      "end_s": 32.5
+    },
+    {
+      "seg": "S6",
+      "start_s": 32.5,
+      "end_s": 35.0
+    }
+  ],
+  "body_captions": [
+    {
+      "lines": [
+        "Their boy Sam still walks",
+        "around Maple's spot."
+      ],
+      "start_s": 4.6,
+      "end_s": 9.8,
+      "size": 76
+    },
+    {
+      "lines": [
+        "So they hung a",
+        "suncatcher right above it."
+      ],
+      "start_s": 9.8,
+      "end_s": 14.7,
+      "size": 76
+    },
+    {
+      "lines": [
+        "Mom chose the breed",
+        "and added Maple's name."
+      ],
+      "start_s": 14.7,
+      "end_s": 19.4,
+      "size": 76
+    },
+    {
+      "lines": [
+        "Next morning, Sam sat",
+        "where Maple slept."
+      ],
+      "start_s": 20.1,
+      "end_s": 24.8,
+      "size": 76
+    },
+    {
+      "lines": [
+        "Mom sat down beside",
+        "him in Maple's sun."
+      ],
+      "start_s": 26.0,
+      "end_s": 31.2,
+      "size": 76
+    }
+  ]
+}
