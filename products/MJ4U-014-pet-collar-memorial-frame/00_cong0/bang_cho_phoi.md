@@ -36,4 +36,6 @@ Source: Printbelle's public template folders on Google Drive (linked from each p
 - The Big Collar Drive folder has a "Combined template" that overlays UPMS (small slot), UBPMS (5 cm slot) and a 7.6 cm slot on one 2740 px layout. The overlaid titles read "...SIGN V2-DARK GRAY FRAME", so the 7.6 cm slot is most likely UPMSV2-Dark Gray Frame (Teeinblue catalog id `UPMSV2-Dark Gray Frame`). The V2 product page links an older UPMS template, so this is not confirmed. Ask Printbelle support before building.
 - Every sign uses the same 2740 x 2740 px print file with the slots in the bottom corners, so one artwork can serve all three slot sizes with only the slot-area mask changing.
 
-Phoi chot: NOT YET. Nearest = Merchize MPCSVN for the 1.3 in slot; Printbelle UBPMS-Dark Gray Frame likely for 2 in / 3 in. Slot sizes now measured (section above). Waiting on owner: whether to sell one slot size or split across two suppliers.
+Owner decision 2026-12-03: sell all three slot sizes. Plan: 1.3 in = Merchize MPCSVN (exact slot), 2 in = Printbelle UBPMS-Dark Gray Frame, 3 in = Printbelle UPMSV2-Dark Gray Frame once support confirms its slot (question in `cau_hoi_printbelle.md`).
+
+Phoi chot: NOT YET (waiting on Printbelle's answer). Nearest = Merchize MPCSVN for the 1.3 in slot; Printbelle UBPMS-Dark Gray Frame likely for 2 in / 3 in. Slot sizes now measured (section above). Waiting on owner: whether to sell one slot size or split across two suppliers.
