@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, quiet pacing. Locked-off camera: it does not move at all. The woman stands still behind the open window, both hands resting quietly together on the sill. Over the first second her eyes lower and stay down on her empty porch below the window, where her dog used to wait; she is sad and lost in thought, no smile at any moment. She is alive the whole time: she breathes slowly, her shoulders rising and settling; she blinks naturally every few seconds; once, she takes a slightly deeper breath and lets it out. Her head barely moves; her hands do not lift or gesture; she never looks up and never waves. Soft, steady daylight. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: her face and identity remain exactly as in the first frame: she keeps her face, dark brown skin, dark locs and sage green sweater; the window frame, the siding and the light never move or change; nothing new appears; every hand keeps five fingers.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/window-anim/WIN-A2.png"
+}
