@@ -91,10 +91,12 @@ Dien o: Product Base 389261 > Variants (names already set 2026-12-01 per `00_con
 
 - Option name: **Size** (Teeinblue fixed column, label already fits). No Color option, because the engraving is monochrome and the LED is the one warm-white style; the color vocabulary does not apply.
 
-| Value (exact, from bang_ten.md) | Variant ID | Price | Cost per item |
-|---|---|---|---|
-| 3.2 Inches (8 cm) | 9557612 | $39.95 | $18.74 |
-| 4 Inches (10 cm) | 9557611 | $64.95 | $26.74 |
+| Value (exact, from bang_ten.md) | Variant ID | Price | Compare-at | Cost per item |
+|---|---|---|---|---|
+| 3.2 Inches (8 cm) | 9557612 | $39.95 | $59.95 | $18.74 |
+| 4 Inches (10 cm) | 9557611 | $64.95 | $89.95 | $26.74 |
+
+- Compare-at set by owner 2026-12-02, written to Product Base 389261 variants the same day. Launch carries it to Shopify; check it there after Launch.
 
 - Form labels (from bang_ten.md, already in the artwork): "Choose Your Special Date (Year > Month > Day)", "Choose Date Format", "Person's Name #1", "Person's Name #2", "Choose The Quote", "Enter Your Custom Quote", "Add a Family Line (optional)".
 - **After Launch, rename `platform_title`** from "Crystal Ball Night Light - MONOCHROME LED LIGHT - CN" to the short blank name **`Crystal Ball Night Light`** AND set the Shopify `Product` option value to the same text (`productOptionUpdate`, `variantStrategy: LEAVE_AS_IS`). This text shows in the cart. Do not paste the long title there.
