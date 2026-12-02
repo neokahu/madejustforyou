@@ -53,6 +53,10 @@ Omni Flash 1.2 (flow, 8 s, 1080p), ~48 cr each; files `products/.../K03/gatec/pl
 - PlenxAI queue was slow (some jobs waited 50+ min queued); `plenx_run.py` now waits 60 min. Timeouts: resume with `--resume <task>`, never resubmit.
 - Run generation commands from the repo root: the guard resolves job paths from the shell cwd (from a subfolder it blocks with a misleading "kie UNREADABLE").
 
+## Update 2026-12-02 (night 2): K03 clips approved; K21 clips run, waiting for owner
+- K03: owner OK on 1A-t2, 1B, S2, B3, B4, B6b-t2 (ledger `kept`). 1A take 1 rejected (owner: when the wrap fully opens the design changes; the model invents hidden artwork) → **rule: a wrapped/covered panel never fully opens in a clip; only what the start frame shows may appear.** Apply to K09 S1A/S1B/S3/S4 before running.
+- K21: all 8 prompts locked camera (A2/B2 walk inside a still frame). Clips in `products/.../K21/gatec/plenx-build/clips/`, sheet `K21-CLIPS-sheet.jpg`. My check: A1, B1, S2, S3, S5b, S6 pass; B2 pass for 0-4.5 s (turns to camera after); A2 usable 0-3 s, came back 720p (PlenxAI fallback, 32 cr) and the panel goes edge-on as he turns to profile.
+
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
 
