@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the exact base image: keep everything in it identical: the man, his pose, his face and clothes, the suncatcher in his hands, the house, the hedge, the light and the framing. Change only the woman in the front window of the house: she is the woman from Image 2: a Black woman, about 40, dark brown skin, shoulder-length dark locs tied back, sage green crew-neck sweater. She stands close behind the glass, the window partly open, softly lit by daylight so her face, dark skin and locs are clearly readable even at this small size; she looks out toward the man with a quiet, curious face; her hands rest on the sill. Same size in the frame as the woman in Image 1. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-A2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}
