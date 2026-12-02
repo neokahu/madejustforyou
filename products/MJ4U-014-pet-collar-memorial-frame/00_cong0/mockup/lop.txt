@@ -1,0 +1,52 @@
+# Mockup evidence, MJ4U-014 (2026-12-03)
+
+## Merchize MPCSVN 9x9 mockup PSD (phoi/merchize_MPCSVN/MPCS_9x9_mockup.psd, 427 MB, Drive folder Mockup/Size 9x9)
+CANVAS (2000, 2000)
+
+== LỚP CHỮ (nguyên văn) ==
+
+== CÂY LỚP ==
+  'Color Fill 2'                                                   solidcolorfill (0, 0, 2000, 2000) hien
+  '4'                                                              group        (0, 0, 0, 0) AN
+  '4'                                                              pixel        (-6, 179, 1995, 2568) hien
+  'Design'                                                         group        (0, 0, 0, 0) hien
+  'Design'                                                         smartobject  (206, 161, 1754, 1696) hien
+  'fx'                                                             group        (0, 0, 0, 0) hien
+  'fx'                                                             pixel        (314, 271, 1643, 1588) hien
+  'fx'                                                             pixel        (0, 0, 2000, 2000) hien
+  '3'                                                              group        (-703, -736, 3401, 2000) hien
+  'BG'                                                             pixel        (-703, -736, 3401, 2000) hien
+  'Shadow 1'                                                       pixel        (215, 200, 1733, 1695) AN
+  'Shadow 2'                                                       pixel        (0, 1491, 1739, 1690) hien
+  '3'                                                              pixel        (284, 221, 1717, 1646) hien
+  'Design'                                                         group        (268, 202, 1737, 1663) hien
+  'Design'                                                         smartobject  (268, 202, 1737, 1663) hien
+  'fx'                                                             group        (0, 0, 2000, 2000) hien
+  'fx'                                                             pixel        (366, 301, 1635, 1561) hien
+  'fx'                                                             pixel        (0, 0, 2000, 2000) hien
+  '2'                                                              group        (0, 0, 0, 0) AN
+  '2'                                                              pixel        (-37, 220, 1717, 2121) hien
+  'Design'                                                         group        (0, 0, 0, 0) hien
+  'Design'                                                         smartobject  (267, 204, 1734, 1656) hien
+  'fx'                                                             group        (0, 0, 0, 0) hien
+  'fx'                                                             pixel        (367, 302, 1631, 1559) hien
+  'fx'                                                             pixel        (0, 0, 2000, 2000) hien
+  '1'                                                              group        (0, 0, 0, 0) AN
+  'BG'                                                             pixel        (-659, -1280, 2760, 3841) hien
+  '1'                                                              pixel        (-10, 220, 1711, 1790) hien
+  'Design'                                                         group        (0, 0, 0, 0) hien
+  'Design'                                                         smartobject  (272, 204, 1726, 1658) hien
+  'fx'                                                             group        (0, 0, 0, 0) hien
+  'fx'                                                             pixel        (367, 303, 1627, 1561) hien
+  'fx'                                                             pixel        (0, 0, 2000, 2000) hien
+  'Collar Sign'                                                    group        (497, 1251, 1492, 1584) hien
+  'Collar'                                                         smartobject  (497, 1251, 1492, 1584) hien
+  'Change Collar Color'                                            huesaturation (0, 0, 0, 0) hien
+  'Pet name'                                                       smartobject  (737, 1506, 935, 1534) hien
+  'PLACE YOUR DESIGN HERE'                                         smartobject  (279, 206, 1720, 1647) AN
+
+Đã lưu ảnh từng lớp vào mockup/MPCSVN -> MỞ XEM từng ảnh, đừng chỉ đọc chữ.
+
+Read: 4 scene groups (1-4, scene 3 visible), each with a 'Design' smart object (about 1470 x 1460 px inside the frame) plus 'fx' texture layers; frame layer '3' is dark gray woodgrain with the two slots bottom left and right; 'Collar Sign' group = collar smart object + hue/sat layer 'Change Collar Color' + 'Pet name' tag smart object.
+
+## Printbelle: no mockup PSD in the Drive folders. Folders hold 1=Correct sample.png, 2=Preview.png, 3=Template preview, 4=Template.tif. Printbelle's site has a 'Start designing' designer (login on printbelle.com).

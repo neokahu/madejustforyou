@@ -1,0 +1,64 @@
+CANVAS (2740, 2740)
+
+== LỚP CHỮ (nguyên văn) ==
+--- [SAFE PRINT AREA] bbox=(1191, 2494, 1549, 2525)
+SAFE PRINT AREA
+
+--- [SAFE PRINT AREA copy] bbox=(212, 1190, 243, 1549)
+SAFE PRINT AREA
+
+--- [SAFE PRINT AREA copy 2] bbox=(2494, 1190, 2525, 1549)
+SAFE PRINT AREA
+
+--- [This area might be hidden by the frame. ( Vùng có ] bbox=(556, 54, 2185, 108)
+This area might be hidden by the frame. ( Vùng có thể bị che bởi viền gỗ )
+
+--- [This area might be hidden by the frame. ( Vùng có ] bbox=(556, 2633, 2185, 2687)
+This area might be hidden by the frame. ( Vùng có thể bị che bởi viền gỗ )
+
+--- [Collar insert slot.  ( Lỗ treo vòng cổ )] bbox=(353, 1985, 430, 2297)
+Collar insert slot. 
+( Lỗ treo vòng cổ )
+
+--- [Collar insert slot.  ( Lỗ treo vòng cổ )] bbox=(2317, 1985, 2394, 2298)
+Collar insert slot. 
+( Lỗ treo vòng cổ )
+
+--- [( ĐẢM BẢO ARTWORK CỦA BẠN PHẢI PHỦ TOÀN BỘ 2740 x ] bbox=(612, 1368, 2127, 1517)
+( ĐẢM BẢO ARTWORK CỦA BẠN PHẢI PHỦ TOÀN BỘ
+2740 x 2740px Hệ màu CMYK )
+
+--- [YOUR ARTWORK MUST COVER THE ENTIRE 2740 x 2740px C] bbox=(520, 1174, 2221, 1346)
+YOUR ARTWORK MUST COVER THE ENTIRE
+2740 x 2740px CMYK Format.
+
+--- [Memorial Pet Collar Sign  SKU: MPCS ] bbox=(549, 435, 2191, 679)
+Memorial Pet Collar Sign 
+SKU: MPCS 
+
+
+== CÂY LỚP ==
+  'Guide'                                                          group        (-6, -6, 2746, 2746) hien
+  'Layer 3'                                                        pixel        (0, 0, 2740, 2740) hien
+  'Pattern Fill 1'                                                 patternfill  (0, 0, 2740, 2740) hien
+  'Rectangle 3'                                                    shape        (-6, -6, 2746, 2746) hien
+  'Rectangle 2'                                                    shape        (186, 186, 2553, 2554) hien
+  'Rectangle 1 copy'                                               shape        (290, 1937, 484, 2346) hien
+  'Rectangle 1 copy'                                               shape        (2255, 1937, 2449, 2346) hien
+  'Rectangle 1'                                                    shape        (286, 1933, 488, 2350) hien
+  'Rectangle 1'                                                    shape        (2251, 1933, 2453, 2350) hien
+  'Layer 4'                                                        pixel        (916, 1627, 1825, 1736) hien
+  'Rectangle 2'                                                    shape        (486, 1104, 2255, 1590) hien
+  'Group 1'                                                        group        (212, 54, 2525, 2687) hien
+  'SAFE PRINT AREA'                                                type         (1191, 2494, 1549, 2525) hien
+  'SAFE PRINT AREA copy'                                           type         (212, 1190, 243, 1549) hien
+  'SAFE PRINT AREA copy 2'                                         type         (2494, 1190, 2525, 1549) hien
+  'This area might be hidden by the frame. ( Vùng có thể bị che'   type         (556, 54, 2185, 108) hien
+  'This area might be hidden by the frame. ( Vùng có thể bị che'   type         (556, 2633, 2185, 2687) hien
+  'Collar insert slot.  ( Lỗ treo vòng cổ )'                       type         (353, 1985, 430, 2297) hien
+  'Collar insert slot.  ( Lỗ treo vòng cổ )'                       type         (2317, 1985, 2394, 2298) hien
+  '( ĐẢM BẢO ARTWORK CỦA BẠN PHẢI PHỦ TOÀN BỘ 2740 x 2740px Hệ '   type         (612, 1368, 2127, 1517) hien
+  'YOUR ARTWORK MUST COVER THE ENTIRE 2740 x 2740px CMYK Format'   type         (520, 1174, 2221, 1346) hien
+  'Memorial Pet Collar Sign  SKU: MPCS '                           type         (549, 435, 2191, 679) hien
+
+Đã lưu ảnh từng lớp vào template/MPCSVN -> MỞ XEM từng ảnh, đừng chỉ đọc chữ.

@@ -1,0 +1,17 @@
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+
+== LỚP TRONG TIF (số | tên lớp, tối đa ~30 ký tự | cỡ+vị trí) ==
+0||2740x2740+0+0
+1|design here|2740x2740+0+0
+2|ʸ�����ܶ���|2764x2764-12-12
+3|V=2�߿� ����|2764x2264-12+488
+4|V=2�߿�|2764x2264-12-12
+5|ʸ�����ܶ���|2764x2764-12-12
+6|V=2�߿� ���� 2|2264x2764-12-12
+7|V=2�߿� ���� 3|2264x2764+488-12
+8|ͼ�� 1|2740x2740+0+0
+9|text2|1523x1471+609+635
+
+CANVAS (2740, 2740)
+
+Đã tách lớp vào template/UBPMS -> MỞ XEM template_tong_tren/duoi.jpg để đọc chữ hướng dẫn, và lớp thiết kế mẫu (tên 'des' hoặc 'Design') đặt trên nền xám để thấy chỗ nền trong.

@@ -1,0 +1,92 @@
+# Template evidence, MJ4U-014 (3 blanks, 2026-12-03)
+
+## Merchize MPCSVN 9x9 (phoi/merchize_MPCSVN/MPCS_9x9_template.psd, Drive folder 1Vsb5cY7-ivP8M5CC6_6GmT_863PV84FZ)
+CANVAS (2740, 2740)
+
+== LỚP CHỮ (nguyên văn) ==
+--- [SAFE PRINT AREA] bbox=(1191, 2494, 1549, 2525)
+SAFE PRINT AREA
+
+--- [SAFE PRINT AREA copy] bbox=(212, 1190, 243, 1549)
+SAFE PRINT AREA
+
+--- [SAFE PRINT AREA copy 2] bbox=(2494, 1190, 2525, 1549)
+SAFE PRINT AREA
+
+--- [This area might be hidden by the frame. ( Vùng có ] bbox=(556, 54, 2185, 108)
+This area might be hidden by the frame. ( Vùng có thể bị che bởi viền gỗ )
+
+--- [This area might be hidden by the frame. ( Vùng có ] bbox=(556, 2633, 2185, 2687)
+This area might be hidden by the frame. ( Vùng có thể bị che bởi viền gỗ )
+
+--- [Collar insert slot.  ( Lỗ treo vòng cổ )] bbox=(353, 1985, 430, 2297)
+Collar insert slot. 
+( Lỗ treo vòng cổ )
+
+--- [Collar insert slot.  ( Lỗ treo vòng cổ )] bbox=(2317, 1985, 2394, 2298)
+Collar insert slot. 
+( Lỗ treo vòng cổ )
+
+--- [( ĐẢM BẢO ARTWORK CỦA BẠN PHẢI PHỦ TOÀN BỘ 2740 x ] bbox=(612, 1368, 2127, 1517)
+( ĐẢM BẢO ARTWORK CỦA BẠN PHẢI PHỦ TOÀN BỘ
+2740 x 2740px Hệ màu CMYK )
+
+--- [YOUR ARTWORK MUST COVER THE ENTIRE 2740 x 2740px C] bbox=(520, 1174, 2221, 1346)
+YOUR ARTWORK MUST COVER THE ENTIRE
+2740 x 2740px CMYK Format.
+
+--- [Memorial Pet Collar Sign  SKU: MPCS ] bbox=(549, 435, 2191, 679)
+Memorial Pet Collar Sign 
+SKU: MPCS 
+
+
+== CÂY LỚP ==
+  'Guide'                                                          group        (-6, -6, 2746, 2746) hien
+  'Layer 3'                                                        pixel        (0, 0, 2740, 2740) hien
+  'Pattern Fill 1'                                                 patternfill  (0, 0, 2740, 2740) hien
+  'Rectangle 3'                                                    shape        (-6, -6, 2746, 2746) hien
+  'Rectangle 2'                                                    shape        (186, 186, 2553, 2554) hien
+  'Rectangle 1 copy'                                               shape        (290, 1937, 484, 2346) hien
+  'Rectangle 1 copy'                                               shape        (2255, 1937, 2449, 2346) hien
+  'Rectangle 1'                                                    shape        (286, 1933, 488, 2350) hien
+  'Rectangle 1'                                                    shape        (2251, 1933, 2453, 2350) hien
+  'Layer 4'                                                        pixel        (916, 1627, 1825, 1736) hien
+  'Rectangle 2'                                                    shape        (486, 1104, 2255, 1590) hien
+  'Group 1'                                                        group        (212, 54, 2525, 2687) hien
+  'SAFE PRINT AREA'                                                type         (1191, 2494, 1549, 2525) hien
+  'SAFE PRINT AREA copy'                                           type         (212, 1190, 243, 1549) hien
+  'SAFE PRINT AREA copy 2'                                         type         (2494, 1190, 2525, 1549) hien
+  'This area might be hidden by the frame. ( Vùng có thể bị che'   type         (556, 54, 2185, 108) hien
+  'This area might be hidden by the frame. ( Vùng có thể bị che'   type         (556, 2633, 2185, 2687) hien
+  'Collar insert slot.  ( Lỗ treo vòng cổ )'                       type         (353, 1985, 430, 2297) hien
+  'Collar insert slot.  ( Lỗ treo vòng cổ )'                       type         (2317, 1985, 2394, 2298) hien
+  '( ĐẢM BẢO ARTWORK CỦA BẠN PHẢI PHỦ TOÀN BỘ 2740 x 2740px Hệ '   type         (612, 1368, 2127, 1517) hien
+  'YOUR ARTWORK MUST COVER THE ENTIRE 2740 x 2740px CMYK Format'   type         (520, 1174, 2221, 1346) hien
+  'Memorial Pet Collar Sign  SKU: MPCS '                           type         (549, 435, 2191, 679) hien
+
+Đã lưu ảnh từng lớp vào template/MPCSVN -> MỞ XEM từng ảnh, đừng chỉ đọc chữ.
+
+Slot cut (Rectangle 1 copy): x 290-484, y 1937-2346 = 194 x 409 px = 0.64 x 1.34 in = 1.62 x 3.41 cm (2740 px = 9 in). Right slot x 2255-2449. Safe print area (Rectangle 2): 186-2553 px.
+
+## Printbelle UBPMS-Dark Gray Frame 23x23 (phoi/printbelle_UBPMS/single_23x23_template.tif, Drive folder 1sIyQ5CmQcA3ZTeDNk1JgmxgKH1OYv4ep)
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+
+== LỚP TRONG TIF (số | tên lớp, tối đa ~30 ký tự | cỡ+vị trí) ==
+0||2740x2740+0+0
+1|design here|2740x2740+0+0
+2|ʸ�����ܶ���|2764x2764-12-12
+3|V=2�߿� ����|2764x2264-12+488
+4|V=2�߿�|2764x2264-12-12
+5|ʸ�����ܶ���|2764x2764-12-12
+6|V=2�߿� ���� 2|2264x2764-12-12
+7|V=2�߿� ���� 3|2264x2764+488-12
+8|ͼ�� 1|2740x2740+0+0
+9|text2|1523x1471+609+635
+
+CANVAS (2740, 2740)
+
+Đã tách lớp vào template/UBPMS -> MỞ XEM template_tong_tren/duoi.jpg để đọc chữ hướng dẫn, và lớp thiết kế mẫu (tên 'des' hoặc 'Design') đặt trên nền xám để thấy chỗ nền trong.
+
+Slot cut (solid line, measured on 3=Template preview): x 284-460, y 1879-2468 = 177 x 590 px = 1.50 x 5.00 cm at 300 dpi. Safe area dashed line about 182 px in from each edge (read from preview, 128 px at 1932 display x 1.42).
+
+## Printbelle UPMSV2-Dark Gray Frame: template NOT confirmed (support question in cau_hoi_printbelle.md). Combined template blue layer: x 284-460, y 1595-~2492 = 1.50 x ~7.6 cm.
