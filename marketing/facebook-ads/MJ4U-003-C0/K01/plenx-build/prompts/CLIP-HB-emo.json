@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: tender wonder; she is quietly moved as the light comes through, hands still. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. Her hands hold the suncatcher flat against the glass, still, its chain in a V above it. After half a second, warm low sun spreads slowly across the glass from the upper left and shines through the suncatcher from behind, so its colours light up softly; the light stays on the glass and the suncatcher only. Her fingertips press gently. Quiet, hopeful mood. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size, shape, frame and artwork, upright in the same hands at the same height; it never grows, spins, flips, tips flat or narrows; nothing new appears on it. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-HB.png"
+}

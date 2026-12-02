@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: nervous hope with resolve; he walks on despite his nerves. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. He walks three slow, natural paces in profile toward her house, staying in frame, feet planted with each step, the suncatcher carried relaxed at his side in one hand, his other arm swinging loosely with his stride. Ahead, the woman stays at her window. Sunny, hopeful mood. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: his hold stays exactly as in the first frame: the small suncatcher hangs at his side in one hand, his fingers around its top edge, the panel swinging gently against his thigh with his stride; it stays the same size, shape, black frame and artwork; it never rises to his chest, grows, spins or flips; nothing new appears on it or in his hands. His face stays the same man; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/KIE-GPT2-A2-hold.png"
+}

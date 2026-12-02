@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: warm contentment; a close, easy hug, soft smiles. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. For the first second they smile. Then over about three seconds the grandfather's arms close around both children and draw them in against him; the boy leans back into him, the girl rests her head against his shoulder; all three smile, eyes soft. For the last seconds they stay close. The suncatcher stays still on the window glass behind them. Warm low sun. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size and same spot, flat against the glass, its chain in the same V to the one suction cup; it never grows, slides, spins, flips or narrows. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S8.png"
+}

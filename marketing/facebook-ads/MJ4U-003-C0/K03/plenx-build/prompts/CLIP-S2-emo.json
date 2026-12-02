@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: proud tenderness; she shows it off gently, he watches her, pleased. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. Mom holds the suncatcher still and upright on her knees in both hands, front to the camera, her soft smile growing. Dad leans in a little more toward it, his smile softens and widens, his eyes move from the suncatcher to Mom's face and back; he blinks, never frozen. The daughter's hand on Mom's shoulder squeezes gently once. Soft bright daylight. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size, shape, frame and artwork, upright in the same hands at the same height; it never grows, spins, flips, tips flat or narrows; nothing new appears on it. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-S2.png"
+}

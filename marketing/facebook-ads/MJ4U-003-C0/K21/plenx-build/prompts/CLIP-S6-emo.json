@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: warm and easy; a relaxed, friendly shared smile. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. For the first two seconds they both look at the suncatcher in the window. Then she slowly turns her head to him and smiles, lips parted, eyes creased, and rests her right hand on his arm. He turns his head to her and smiles back. For the last seconds they hold that, warm and neighbourly. The suncatcher stays in frame on the glass. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size and same spot, flat against the glass, its chain in the same V to the one suction cup; it never grows, slides, spins, flips or narrows. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-S6.png"
+}

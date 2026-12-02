@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: quiet sadness, shown by stillness alone, then gentle curiosity when the girl kneels beside him. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. For the first two seconds the grandfather sits with his head bowed over the dog lead on the chair arm, sad. The girl takes one quiet step closer and kneels down beside his chair; the boy stays at her shoulder, the wrapped gift still hidden behind his back. The grandfather slowly lifts his head and turns to them; his face softens into a small, surprised smile. All three alive, never frozen. Warm afternoon light. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the grandfather's face and identity remain exactly as in the first frame: an East Asian man, about 75, white hair; the children's faces stay the same; the wrapped gift stays behind the boy's back; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/KIE-GPT2-S2-v3.png"
+}

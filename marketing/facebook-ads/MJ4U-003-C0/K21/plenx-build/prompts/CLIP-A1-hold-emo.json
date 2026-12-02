@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: nervous hope; he is unsure, gathering courage, small fidgety glances. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. For the first second he looks down at the suncatcher held low at his waist in both hands. Then he lifts his head slowly and turns it toward her house, looking at her window with a small nervous smile; his hands and the suncatcher stay where they are. In her window across the yard the woman stands still. Sunny morning, birdsong mood. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: his hold stays exactly as in the first frame: the small suncatcher stays low at his waist in both hands, held loosely by its side edges, tilted a little back toward him, his elbows soft and dropped; it stays the same size, shape, black frame and artwork; it never rises to his chest, grows, spins, flips or tips flat; nothing new appears on it or in his hands. His face stays the same man; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/KIE-GPT2-A1-hold.png"
+}

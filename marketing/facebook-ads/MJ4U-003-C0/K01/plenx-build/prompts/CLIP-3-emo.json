@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: gentle shared delight; small proud smiles as it hangs. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. For the first second they hold still. Then the boy slowly slides his left hand off the suncatcher's edge and lowers it to his side, and it hangs flat against the glass from its chain in a V to the suction cup. The woman keeps her right hand pressed on the cup a moment, then lowers it to her chest. Both look at it; he glances at her and a small smile forms; she nods slightly. Soft morning sun through the glass. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size and same spot, flat against the glass, its chain in the same V to the one suction cup; it never grows, slides, spins, flips or narrows. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-3.png"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: wistful; a fond, quiet look at the old place, a faint smile. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. They stand still at the bare window; Mom's head turns slowly a little further down toward the suncatcher at her hip; Dad's hand on her shoulder gives one small slow rub. The suncatcher stays at her hip in the same hands, front toward the camera. The yard outside stays empty and still. Quiet, wistful mood, overcast light. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size, shape, frame and artwork, upright in the same hands at the same height; it never grows, spins, flips, tips flat or narrows; nothing new appears on it. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-B3.png"
+}

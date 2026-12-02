@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: full joy; a real, open laugh shared with the kids. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. He holds the suncatcher up in both hands and laughs out loud, head tipping back a little, shoulders shaking gently, eyes on it, then looks to the children, still laughing. The girl and the boy grin and laugh with him. All three are alive and never frozen. The suncatcher stays upright in his hands at the same height; faces keep their natural warm light. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size, shape, frame and artwork, upright in the same hands at the same height; it never grows, spins, flips, tips flat or narrows; nothing new appears on it. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S6.png"
+}

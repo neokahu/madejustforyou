@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: laughing through tears; a soft wet-eyed laugh, then a warm smile. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. In the first half second her right hand rises slowly from the suncatcher's edge to cover her mouth, fingertips at her upper lip, never crossing its face. Her eyes glisten, her cheeks lift and her shoulders give one small shake of a laugh through tears; then stays looking down at it. Her left hand keeps holding its edge on her knees. Her daughter's hand stays on her shoulder, fingers squeezing gently once. Soft daylight. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size, shape, frame and artwork, upright in the same hands at the same height; it never grows, spins, flips, tips flat or narrows; nothing new appears on it. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-1B.png"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Acting note: surprise and delight; her face lights up, his smile grows proud. Restrained, natural acting: no sighs, no deep breaths; chest and shoulders stay still except for the action. Locked-off camera: it does not move at all. Within the first half second Mom starts tearing the paper flap slowly along the top edge toward the right; the tear stops after a short strip, uncovering only a little more of the glass that already shows, and the rest of the suncatcher stays wrapped in the paper the whole time; the paper never opens fully and never passes through a hand. Her lips part and her eyebrows lift; her son blinks, his closed-lip smile widens, his eyes move from her hands to her face. For the last seconds both look at it, still. Soft daylight. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size, shape, frame and artwork, upright in the same hands at the same height; it never grows, spins, flips, tips flat or narrows; nothing new appears on it; no part of it that is still covered is ever shown. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-1A.png"
+}
