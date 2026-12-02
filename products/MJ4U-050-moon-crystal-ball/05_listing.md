@@ -4,12 +4,13 @@ Mode: FULL, Description template SHORT. Draft only, nothing written to Shopify o
 Platform: Teeinblue, NOT launched. Campaign 1127363, campaign product 1995177, artwork 1487523 (version 3536327), Product Base 389261.
 Written 2026-12-02.
 
-## NEEDS OWNER APPROVAL (read first)
+## Owner decisions (2026-12-02)
 
-1. **Product Type.** `Crystal Ball Night Light` is not in the skill vocabulary. Proposal: **`Night Light`** (Home & Living, tag `cat-homeliving`). Needs approval, then add `Night Light` to the vocabulary table in the skill, tag-convention.md and the SOP. Do not launch with `Customizer`. The campaign currently has product_type "Crystal Ball Night Light"; change it in Listing info before Launch once approved.
-2. **Family line spec differs from the brief.** Live artwork (version 3536327) has the family line as a plain optional text field, max 34 characters, no "with love, " prefix, placeholder "With love, Anna, Ben & Cara". The brief said prefix plus 30 characters. The Description below follows the live artwork. If the owner wants the auto prefix, the artwork must change first.
-3. **Care lines are [UNVERIFIED]** (no care text in product_base.md or ghi_chu_in.md).
-4. **Recipient tags** `recipient-male` and `recipient-female` both proposed (wife, husband, mom). See Section 6.
+1. **Product Type `Night Light`** approved (Home & Living, `cat-homeliving`). Added to the vocabulary in the mj4u-listing skill (SKILL.md and tag-convention.md, v0.7.1). Set on campaign 1127363 Listing info 2026-12-02. The online SOP (FireTasks page 518) still needs the same row.
+2. **Family line** follows the live artwork (plain optional field, 34 characters, no prefix).
+3. **Care lines** approved as written (the two lines below, markers removed).
+4. **Tags** approved as proposed, including `recipient-male` and `recipient-female`; no `occasion-valentine`. Set on campaign 1127363 2026-12-02.
+5. **Unit cost** approved: Cost per item per variant $18.74 and $26.74; metafield `sourcing.unit_cost` as text "3.2 in 18.74, 4 in 26.74".
 
 ---
 
@@ -44,14 +45,14 @@ Dien o: Shopify, after Launch (Listing info of the campaign has no description b
 </ul>
 <h4>Care</h4>
 <ul>
-<li>[UNVERIFIED: no official care text in source] Wipe the glass with a soft, dry cloth</li>
-<li>[UNVERIFIED] Keep the base and USB plug dry</li>
+<li>Wipe the glass with a soft, dry cloth</li>
+<li>Keep the base and USB plug dry</li>
 </ul>
 ```
 
 Notes:
 - About 150 words without the markers. The four ready-made quotes (The Beginning of Our Forever, The Night We Got Married, The Night You & I Became Us, The Night You Became My Mom) and the fixed "OUR MOON" title are left out for length; they are visible on the form and in the images.
-- Remove the `[UNVERIFIED ...]` markers before pasting once care is confirmed. Do NOT publish with the markers.
+- Care lines approved by the owner 2026-12-02.
 - Origin: last Details bullet is "Made to order", no country claim (blank is imported, made in China by Printway, not printed in the US). No shipping, return or days promises (the theme's Shipping & Returns block covers them).
 - Sources: product_base.md (K5 crystal, laser engraving "will not fade", USB plug, sizes), ghi_chu_in.md, 00_phan-tich-mau.md (base 2.75 in x 0.79 in from the Printway mockup base diagram, shown in image 12), live artwork 1487523 (fields and limits).
 
@@ -74,7 +75,7 @@ Dien o: BOTH places right after Launch, before turning the product Active: Shopi
 Dien o: Listing info of campaign 1127363 (gear icon), BEFORE Launch. After Launch they live on Shopify.
 
 - **Vendor:** `MadeJustForYou` (already set on the campaign; the skill spells it "Made Just For You", the campaign value is `MadeJustForYou`, keep what the store uses).
-- **Product Type (proposal, NEEDS OWNER APPROVAL):** `Night Light`
+- **Product Type:** `Night Light` (approved, set on the campaign 2026-12-02)
 - **Tags:** `cat-homeliving`, `recipient-couple`, `recipient-mom`, `recipient-female`, `recipient-male`, `custom-name`
 
 Reasoning:
@@ -127,7 +128,7 @@ Dien o: Shopify product metafields group `sourcing` and each variant's Cost per 
 | Supplier name | `sourcing.supplier_name` | Printway |
 | Supplier URL | `sourcing.supplier_url` | https://printway.io/en/product/crystal-ball-night-light-cbnl |
 | Supplier SKU | `sourcing.supplier_sku` | CBNL |
-| Unit cost (USD) | `sourcing.unit_cost` | 3.2 in: 18.74. 4 in: 26.74 (see note) |
+| Unit cost (USD) | `sourcing.unit_cost` | 3.2 in 18.74, 4 in 26.74 (text, owner approved) |
 | MOQ | `sourcing.moq` | blank (not a bulk buy) |
 
 - Unit cost note: `product_base.md` lists Titanium cost as a RANGE across the two LED styles ($18.74 to $19.24 and $26.74 to $27.24). The exact per-variant numbers $18.74 and $26.74 come from the imported Teeinblue variants (`00_phan-tich-mau.md`, Gate 2, monochrome style). Metafield is one value per product, so store as text "3.2 in 18.74, 4 in 26.74" or leave blank if the owner prefers; Cost per item per variant takes the exact number. Shipping from CN to the US is $0.00 for the first item on the Printway CN Standard rate and is not part of unit cost.
@@ -140,7 +141,7 @@ Dien o: Shopify product metafields group `sourcing` and each variant's Cost per 
 | Item | Result |
 |---|---|
 | Platform and state identified (Teeinblue, not launched); every section has "Dien o" | Pass |
-| Spec verified from source (K5 crystal, laser engraving, sizes, base, USB, LED) | Pass for product_base.md and 00_phan-tich-mau.md items; care [UNVERIFIED] |
+| Spec verified from source (K5 crystal, laser engraving, sizes, base, USB, LED) | Pass for product_base.md and 00_phan-tich-mau.md items; care approved by owner |
 | Design and artwork checked in the artwork itself (not campaign preview), `get-artwork-tool` v3536327 | Pass |
 | Personalization tells exactly what the buyer types, uses the form's field wording | Pass (family line follows live artwork, 34 characters, no prefix) |
 | Origin: "Made to order", no country, no "Printed in the US" | Pass |
@@ -150,8 +151,8 @@ Dien o: Shopify product metafields group `sourcing` and each variant's Cost per 
 | Description structure SHORT (strong opener, Personalization, Details, Care, no CTA) | Pass (about 150 words) |
 | SEO title 60 or less with brand tail; SEO description 140 to 158 | Pass (53 and 155) |
 | Handle kebab-case, keyword first, 70 or less, no year, no season | Pass (46) |
-| Tags follow the 5-step rule | Pass, with owner choice on male and female |
-| Product Type from the vocabulary | NOT passed: no vocabulary match, proposal `Night Light` awaits owner |
+| Tags follow the 5-step rule | Pass (owner approved) |
+| Product Type from the vocabulary | Pass (`Night Light`, added to vocabulary 2026-12-02) |
 | Variant names exact from bang_ten.md, option name semantic | Pass |
 | Alt text for all 12 images, no "Image of", under 125 characters | Pass (longest 124, re-check on paste) |
 | Sourcing fields, cost per item, vendor | Pass, unit cost source noted |
