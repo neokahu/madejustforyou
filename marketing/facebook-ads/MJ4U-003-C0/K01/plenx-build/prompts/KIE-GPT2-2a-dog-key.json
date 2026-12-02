@@ -1,0 +1,8 @@
+{
+ "prompt": "Use Image 1 as the exact base image. Keep the golden retriever lying on the floor exactly as she is: same pose, position, size, fur and every edge of her body, head, ears, paws and tail. Replace everything else in the image, every pixel that is not part of the dog (the people, their legs and feet, the bowl, the floor, the door, the walls, the light), with one flat, pure solid green colour #00FF00, with no shading, no shadow and no texture. Only the dog remains, on a flat green background.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/KIE-GPT2-2a-v2-dog.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}
