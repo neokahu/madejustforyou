@@ -22,4 +22,18 @@ Sources: Merchize public page + size guide (`phoi/merchize_MPCSVN_size_guide.png
 
 Reading: no single blank sells all 3 slot sizes. Merchize matches the competitor's small slot to the millimetre and the 2 x 5 mm build, frame color unconfirmed. The 2 in and 3 in slots most likely map to Printbelle Big Collar (dark gray, same as the competitor's SKU), size unconfirmed.
 
-Phoi chot: NOT YET. Nearest = Merchize MPCSVN for the 1.3 in slot; Printbelle UBPMS-Dark Gray Frame likely for 2 in / 3 in. Waiting on owner: Printbelle login to read slot sizes, and whether to sell one slot size or split across two suppliers.
+## Printbelle slot sizes, measured 2026-12-03
+
+Source: Printbelle's public template folders on Google Drive (linked from each product's File Guidelines tab), saved in `phoi/printbelle_*/`. Measured on the 23x23 cm, 2740 x 2740 px, 300 dpi templates, outer edge of the solid cut line, so +/- 1 mm.
+
+| Printbelle SKU | Frame | Slot (W x H) | Competitor slot it matches |
+|---|---|---|---|
+| USPMS Small Collar | black | 1.30 x 3.10 cm (153 x 366 px) | 0.6 x 1.3 in = 1.5 x 3.3 cm: 2 mm narrower, 2 mm shorter |
+| UBPMS-Dark Gray Frame Big Collar | dark gray | 1.50 x 5.00 cm (177 x 590 px) | 0.6 x 2 in = 1.5 x 5.1 cm: match |
+| third slot in Printbelle's "Combined template" (blue layer) | not confirmed | 1.50 x ~7.6 cm (177 x ~897 px; bottom edge hidden under another layer, read from the safe-zone margin) | 0.6 x 3 in = 1.5 x 7.6 cm: match |
+
+- UPMS (Pet Memorial Sign) uses the same small slot as USPMS (1.30 x 3.10 cm).
+- The Big Collar Drive folder has a "Combined template" that overlays UPMS (small slot), UBPMS (5 cm slot) and a 7.6 cm slot on one 2740 px layout. The overlaid titles read "...SIGN V2-DARK GRAY FRAME", so the 7.6 cm slot is most likely UPMSV2-Dark Gray Frame (Teeinblue catalog id `UPMSV2-Dark Gray Frame`). The V2 product page links an older UPMS template, so this is not confirmed. Ask Printbelle support before building.
+- Every sign uses the same 2740 x 2740 px print file with the slots in the bottom corners, so one artwork can serve all three slot sizes with only the slot-area mask changing.
+
+Phoi chot: NOT YET. Nearest = Merchize MPCSVN for the 1.3 in slot; Printbelle UBPMS-Dark Gray Frame likely for 2 in / 3 in. Slot sizes now measured (section above). Waiting on owner: whether to sell one slot size or split across two suppliers.
