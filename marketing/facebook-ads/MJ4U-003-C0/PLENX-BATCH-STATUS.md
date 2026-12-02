@@ -29,6 +29,14 @@ K06 is done (both arms, 35 s, committed `360ed56`; see `K06/plenx-build/PLAN.md`
 - **Research:** `research/reference/product-scale-consistency-2026-12.md` (causes + recommended method + size-check outline; section 4 = inventory of methods already tested, added by an agent that may still have been writing at commit time: re-read it).
 - **Still open in K03:** S2 and B4 (too big; reframe medium/wide, B3 or 1B-v7 as size ref, try Seedream + GPT Image 2). `FINAL/FF-B4.png` is a rejected take: replace.
 
+## Update 2026-12-02 (evening): last three frames, waiting for owner
+Same prompt on Seedream 5.5 (PlenxAI) and GPT Image 2 (kie); size + hold reference = approved `FF-1B-v7.png`; framing reframed to medium/wide with camera distance ("85 mm, about 2.5-3 m away"). Sheet: `products/.../K03/gatec/plenx-build/RETAKES-2026-12-02b-sheet.jpg`.
+- **K03 S2:** pick `KIE-GPT2-S2-v7.png` (front two-shot on the sofa, panel ~1x Mom's face, no chain, daughter's hand on Mom's shoulder). Alt `FF-S2-v7.png` (Seedream; short chain stub at the right corner).
+- **K03 B4:** pick `FF-B4-v6.png` (Seedream; Mom and Dad standing, panel ~Dad's face width, her fingertip on the glass, kids soft behind; minor: the kids look at camera, not at Mom). GPT Image 2 take rejected (panel ~1.5x face). This shot now differs from the shot list (was a CU at ~70 % frame width): the owner's size ruling wins.
+- **K11 HB1:** `KIE-GPT2-HB1.png` (B3-v3's window with nobody in it, pre-sunrise cool light, same hang spot and size). Replaces the old `FF-HB1.json` (NBP, old window), which is not run.
+- Model score so far on held size: Seedream won 1B, B4; GPT Image 2 won K21 B1/S6, K03 B3, S2. Keep running both.
+- After owner OK: copy picks into `FINAL/` (replace the rejected `FINAL/FF-B4.png`), set ledger rows to `kept`/`rejected`, then Next step 3 (clip prompts).
+
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
 

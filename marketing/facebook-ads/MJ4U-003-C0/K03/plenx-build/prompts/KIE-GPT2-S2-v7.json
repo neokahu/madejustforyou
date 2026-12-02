@@ -1,0 +1,14 @@
+{
+ "prompt": "Image 1: background (room, low grey sofa, boxes). Image 2: Mom. Images 3-4: Dad. Image 5: the daughter's hand and mustard sleeve. Image 6: suncatcher structure; keep it exactly. Image 7: size and hold reference: the suncatcher is exactly as big relative to Mom's face and hands as in Image 7. Medium-wide shot from the front, a little to Mom's left, seated eye height, 85 mm lens, camera about 3 metres away; both of them in frame from the knees up. Mom sits on the left of the sofa, three-quarter to camera, eyes down on the suncatcher, soft smile. She holds it upright on her knees, front to camera: fingers behind its frame, thumbs on the black front border at its left and right edges. It is small, a 6-inch suncatcher: about the width of her face, narrower than her shoulders, about a fifth of the frame width, lower-middle of the frame. A bare panel: just the black-framed glass, nothing attached to its top edge. Dad sits at her right, shoulder against hers, leaning toward it, eyes on it, softening smile, face three-quarter to camera; his left hand rests on his own knee. The daughter stands behind the sofa at the left frame edge; only her right hand, wrist and sleeve in frame, the hand resting on Mom's left shoulder. Mom about 65, silver curls, rust cardigan. Dad about 68, glasses, grey beard, olive quarter-zip. Soft daylight from camera left. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-S2-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FF-1B-v7.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

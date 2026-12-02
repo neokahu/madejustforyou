@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the exact reference for the window, the deep white ledge, the faded blue cushion, and the suncatcher's hanging spot, size and chain: keep all of them identical to Image 1. Image 2 is the structure and texture reference for the suncatcher; keep it exactly as Image 2. The same view as Image 1: medium shot of the window, head-on to the glass, eye level, the whole window and ledge in frame. The room is empty: no people anywhere; the woman in Image 1 is not there, only plain wall where she stood. The suncatcher hangs flat on the inside of the glass in the same spot as Image 1, front to the room, its black chain in a V to one clear suction cup. The cushion lies empty on the ledge below it with a soft dent in its middle. Early morning before sunrise: cool blue-grey skylight, no direct sun, no hard shadows, the suncatcher's colours soft and muted, no coloured light on the ledge. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/KIE-GPT2-B3-v3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/P-SCENE.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}
