@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Locked-off camera: it does not move at all. She looks at the empty cushion for a moment, breathing out softly, then turns and walks slowly to the small round table and sets one of the mugs down in front of her husband; he looks up at her, his brow softening, and his hand comes to rest on the mug. Nothing is ever placed on the window ledge or next to the cushion; the cushion stays empty and untouched. Both are alive the whole time, never frozen. Cool, quiet light before sunrise, no direct sun. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size and same spot, flat against the glass, its chain in the same V to the one suction cup; it never grows, slides, spins, flips or narrows. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B2.png"
+}

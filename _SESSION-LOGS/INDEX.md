@@ -10,7 +10,11 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-02)
+## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-03)
+
+**NEXT: finish MJ4U-003 C0 cuts. Read `sessions/2026-12-03-c0-clips-and-35s-cuts.md` first (self-contained: what is built, owner rulings, three items that were in flight), then the newest "Update" sections of `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md`.** 35 s cuts exist for K01-B, K03-A/B, K06-A/B, K09-B, K11-A/B, K21-A/B. Open: caption re-placement check, K21 natural-hold rebuild check, K11 B2 jug fix + K11 rebuild, K09 arm A hook (owner pick), music licence, 4:5. Show the owner finished video only.
+
+_Older (2026-12-02) below:_
 
 **NEXT (2026-12-02): MJ4U-003 C0 frames for K01/K03/K09/K11/K21. Read `sessions/2026-12-02-plenx-k06-and-5-concept-frames.md` (full log: rulings, corrections, platform lessons) and `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md` first (self-contained: approved frames in `<K>/gatec/plenx-build/FINAL/`, open items, models, rules), then `research/reference/product-scale-consistency-2026-12.md`.** K06 is built (both arms, 35 s, PlenxAI). Ads now run 35 s (owner ruling, BRIEF/CRITERIA). New CLAUDE.md rule: lock the product (size anchored by an approved frame, natural hold, no chain when held, one hang spot).
 
@@ -32,7 +36,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Area | State (1–2 lines) |
 |---|---|
-| Suncatcher MJ4U-003 | C0: K06 rough cuts built (one-pass NBP + H3); Muse dropped; owner review next |
+| Suncatcher MJ4U-003 | C0: 35 s cuts for all 6 concepts (K01/K09 arm B only); captions, K21 hold, K11 B2 being fixed |
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
 | Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |
@@ -77,6 +81,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-12-03 | [c0-clips-and-35s-cuts](sessions/2026-12-03-c0-clips-and-35s-cuts.md) | suncatcher, video-prompting |
 | 2026-12-02 | [plenx-k06-and-5-concept-frames](sessions/2026-12-02-plenx-k06-and-5-concept-frames.md) | suncatcher, platforms, video-prompting |
 | 2026-12-01 | [video-route-tests-handoff](sessions/2026-12-01-video-route-tests-handoff.md) | suncatcher, platforms, muse-test |
 | 2026-11-30 | [k06-end-to-end-muse-split](sessions/2026-11-30b-k06-end-to-end-muse-split.md) | suncatcher, video-prompting, platforms |
