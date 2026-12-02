@@ -138,7 +138,7 @@ def hb2_rects(n=48):
     return out
 
 
-GLOW = {"clip": "CLIP-B3.mp4", "in_s": 0.4, "n": 135, "center": [600, 1390], "radius": [330, 150],
+GLOW = {"clip": "CLIP-B3-nosigh.mp4", "in_s": 0.4, "n": 135, "center": [600, 1390], "radius": [330, 150],
         "rgb": [255, 196, 140], "alpha": 0.16, "fade": [2.0, 3.6]}
 
 

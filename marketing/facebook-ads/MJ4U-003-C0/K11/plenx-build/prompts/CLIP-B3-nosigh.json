@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Locked-off camera: it does not move at all. Her left hand rests still on the cushion. After a moment, morning sun reaches the window and the room grows gently brighter and warmer overall. She notices the warmth on her fingers, then lifts her eyes to the suncatcher; her lips part slightly. Quiet, restrained acting: no sighs, no deep breaths, chest and shoulders stay still; life shows only in a blink, a small movement of the eyes and, where natural, a faint smile. No coloured light, glow, flare, streak or shape appears anywhere in the room or on any surface; nothing floats or moves through the air. The sun itself stays out of frame. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size and same spot, flat against the glass, its chain in the same V to the one suction cup; it never grows, slides, spins, flips or narrows. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B3.png"
+}
