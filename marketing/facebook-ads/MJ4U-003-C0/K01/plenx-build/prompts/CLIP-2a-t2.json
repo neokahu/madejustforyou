@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Locked-off camera: it does not move at all. The boy walks slowly in from the right, heading toward the counter at the back left, staying in the background between the woman and the glass door. At the near edge of the gold sun patch on the floor he stops, looks down at the light for a moment, then steps around its far side, close to the door, so his socks never touch the light, and keeps walking slowly toward the counter behind her. He never walks toward the camera and never passes in front of the woman. The woman stands still by the door holding the suncatcher upright at her chest in both hands, front to the camera; her eyes follow him, she breathes, her brow softens. Warm morning light. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size, shape, frame and artwork, upright in the same hands at the same height; it never grows, spins, flips, tips flat or narrows; nothing new appears on it. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-2a.png"
+}
