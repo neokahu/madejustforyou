@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Locked-off camera: it does not move at all. His hands rest still on the parcel the whole time; his thumbs do not push or move the paper; the part of the suncatcher already showing above the paper stays exactly as it is. He takes one slow, deep breath and his hands tremble very slightly. Beyond, the two children lean in a little, watching his face, their smiles growing slowly; the girl's eyes shine. Warm afternoon sun. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the parcel and the part of the suncatcher showing stay exactly as in the first frame: same size, shape and artwork; it never grows, spins or flips; the paper moves only where a hand moves it and never opens fully; no part of the suncatcher that is still covered is ever shown. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S4.png"
+}

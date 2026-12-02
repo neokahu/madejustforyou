@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Locked-off camera: it does not move at all. For the first second the ledge is in cool shade. Then low morning sun slowly reaches the window from beyond the glass: the sky outside warms, the suncatcher's colours brighten from behind, and the ledge and the empty cushion grow gently brighter and warmer. For the last seconds the light rests, still. The room stays empty. No coloured light, glow, flare, streak or shape appears anywhere in the room or on any surface; the light change is only overall: the window and the room grow brighter and warmer; nothing floats or moves through the air. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: the suncatcher stays exactly as in the first frame: same size and same spot, flat against the glass, its chain in the same V to the one suction cup; it never grows, slides, spins, flips or narrows. Faces stay the same; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-HB1.png"
+}
