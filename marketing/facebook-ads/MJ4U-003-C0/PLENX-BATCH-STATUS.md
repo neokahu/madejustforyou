@@ -38,6 +38,14 @@ Same prompt on Seedream 5.5 (PlenxAI) and GPT Image 2 (kie); size + hold referen
 - **Owner verdict (2026-12-02):** S2 GPT2 rejected ("panel too dark"); **S2 = Seedream `FF-S2-v7`** (chain stub acceptable); **B4 = Seedream `FF-B4-v6`**; GPT2 B4 rejected; **HB1 OK**. All three copied into `FINAL/`, ledger set. **All frames for the 5 concepts are now approved.** Seedream won 1B, S2, B4 in K03.
 - (done) After owner OK: copy picks into `FINAL/` (replace the rejected `FINAL/FF-B4.png`), set ledger rows to `kept`/`rejected`, then Next step 3 (clip prompts).
 
+## Update 2026-12-02 (late): clip prompts locked (Next step 3 done)
+All 34 `CLIP-*.json` (K01 6, K03 6, K09 8, K11 6, K21 8) rewritten against their approved `FINAL/` frame:
+- `input_image` now points at `FINAL/FF-<shot>.png` (was the old take names).
+- Every prompt ends with a lock: **held** = same size, shape and artwork, upright in the same hands at the same height, never grows/spins/flips/tips flat, nothing new appears on it; **hung** = same size and spot, flat on the glass, same chain V to the one cup; **wrapped** (K09 S1A/S1B/S2/S3/S4) = parcel stays the same, paper moves only where a hand moves it.
+- **Held shots now use a locked-off camera** (research: camera moves on held shots go in the edit): K01 2a/3/HA/HB, K03 1A/1B/B3/B4/S2, K09 S1A/S1B/S2/S3/S4/S6/S7, K21 A1/B1/S2/S3/S5b. **The edit adds the push-in/dolly the shot list asks for** (crop in ffmpeg on the clip). Hung-only shots keep their slow camera move; K21 A2/B2 keep a slow pan (constant distance).
+- Fixed to match the approved frames: K21 A1/A2/B2/S2 no longer "carried flat and face-up" (now upright at chest; S2 no longer climbs the steps; B1 no longer steps toward camera); K03 S2 (front two-shot, not over-shoulder), B4 (standing two-shot; kids turn their eyes to Mom), B6b (no hand); K01 5b (already sitting with mugs), HA (no lowering move); K09 S3 (already on his knees), S7 (both press the cup); K11 B6 (his hand on her back).
+- Guard dry run: all 34 pass except the usual LENGTH + SHOTS flags on paced Omni Flash prompts → run with `ACK-LENGTH ACK-SHOTS` in the command, as for K06.
+
 ## Open decision
 K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
 
@@ -55,6 +63,6 @@ K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06'
 0. Run every size test and risky held shot on **both Seedream 5.5 and GPT Image 2**, same prompt and refs, pick per shot (K03 1B: Seedream won; K21 B1/S6, K03 B3: GPT Image 2 won). Check whether GenScale covers Seedream.
 1. Owner: K03 6 in vs 8 in → redo 1B, S2.
 2. K11 HB1.
-3. Update every `CLIP-*.json` with the panel lock (size, hold, chain, hang spot) per concept.
+3. ~~Update every `CLIP-*.json` with the panel lock~~ done 2026-12-02 (see update above).
 4. Top up PlenxAI (~1,630 cr for ~34 clips; balance ≈ 690 before this batch's kie spend), then clips concept by concept, each checked, then 35 s cuts per arm (wrapper pattern `K06/plenx-build/rough_k06_plenx.py`).
 5. Reconcile the PlenxAI dashboard once for this batch (orphaned/outage jobs).
