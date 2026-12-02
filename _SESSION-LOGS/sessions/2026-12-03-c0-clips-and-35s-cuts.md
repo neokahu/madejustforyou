@@ -21,7 +21,7 @@ Self-contained. Detailed state: `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-
 ## 3. In flight at handoff (background agents in the ended session; their files may or may not exist)
 1. **Caption re-placement in all 10 cuts** (editor agent). Check `<K>/plenx-build/rough-captions-layout.json` for per-card zones and the cuts' timestamps. If not done, redo it from the CLAUDE.md caption rule.
 2. **K21 natural hold** (agent): new frames `K21/gatec/plenx-build/KIE-GPT2-<A1|A2|B1|B2|S2>-hold.png`, clips `clips/CLIP-<shot>-hold.mp4`, window neighbour redone, K21 cuts rebuilt. Budget capped at 120 kie + 500 PlenxAI credits. Verify the hold is natural in every shot.
-3. **K11 B2:** `clips/CLIP-B2-t3.mp4` has the right action (mug to husband) but a jug and cup pop onto the ledge's left end at ~2.5–5.0 s. Options: (a) retake with a first+last frame pair of the bare ledge, (b) a careful roto patch, (c) use only 5.0–7.8 s. Then rebuild K11-A/B with it (the caption agent may have used the old B2 = rejected: mug by the cushion).
+3. **K11 B2 → owner 2026-12-03: no cups; she carries Daisy's empty dog bowl (or a toy) and sets it next to the cushion.** Agent started: frame `KIE-GPT2-B2-bowl.png`, clip `clips/CLIP-B2-bowl.mp4`, then K11-A/B re-cut. Older note: `clips/CLIP-B2-t3.mp4` has the right action (mug to husband) but a jug and cup pop onto the ledge's left end at ~2.5–5.0 s. Options: (a) retake with a first+last frame pair of the bare ledge, (b) a careful roto patch, (c) use only 5.0–7.8 s. Then rebuild K11-A/B with it (the caption agent may have used the old B2 = rejected: mug by the cushion).
 
 ## 4. Next
 - Finish section 3; then open every final cut for the owner (`open`), no review lists.
