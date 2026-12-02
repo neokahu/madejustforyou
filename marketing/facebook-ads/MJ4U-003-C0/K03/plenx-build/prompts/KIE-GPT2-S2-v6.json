@@ -1,0 +1,14 @@
+{
+ "prompt": "Use Image 1 as the background reference, Image 2 as the character reference for Mom, Images 3 and 4 for Dad, Image 5 as the character reference for their daughter's hand and sleeve, Image 6 as the structure reference for the suncatcher, and Image 7 as the size reference: the suncatcher is exactly as big relative to the hands and chest as the one in Image 7. Keep the suncatcher exactly as its reference. Over-the-shoulder medium shot, camera behind Mom's left shoulder, slightly high. Mom sits on a low grey sofa holding the suncatcher upright on her lap, front to the camera, in the middle of the frame, its centre about 40 percent down from the top: fingers behind the frame, thumbs on the black front border at its left and right edges. It is small, a 6-inch suncatcher exactly as big as the one in the size reference image: about the width of her face, no wider. It is a bare panel: just the black-framed glass, nothing attached to its top edge. Dad sits at her right, shoulder against hers, leaning toward the suncatcher, eyes on it, softening smile, face three-quarter in the right third of the frame, left hand on his own knee. The daughter's right hand rests on Mom's left shoulder from behind the sofa. Mom: about 65, silver curls, rust cardigan. Dad: about 68, glasses, grey beard, olive quarter-zip. Soft bright daylight from camera left, Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-S2-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/SP1-hands-v6.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Slow push-in on Mom's fingertip. Over about three seconds her right index fingertip slowly traces the first dog's pointed ear upward, touching the surface lightly, never sinking in. Dad's hands hold the suncatcher still, thumbs shifting slightly. In the soft background the son and daughter watch her, breathing; the daughter smiles, the son nods once slowly. Tender mood, soft daylight. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FF-B4.png"
+}

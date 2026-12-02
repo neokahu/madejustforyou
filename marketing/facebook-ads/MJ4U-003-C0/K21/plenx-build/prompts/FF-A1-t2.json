@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Images 2 and 3 as the character reference for the older man, Image 4 as the character reference for the woman, Image 5 as the structure and texture reference for the suncatcher and Image 6 as the style reference for its size. Keep the suncatcher exactly as Image 5: its black frame with spiral corners, slightly wider than tall. Keep Image 1's framing: from just behind his right shoulder, facing the gap in the waist-high boxwood hedge. In both hands, lower right of centre, he carries the suncatcher. It rests upright on his two cupped palms in front of his chest, tilted back toward him as he looks down at it, so its front faces up past his shoulder toward the camera; his thumbs lightly against its side edges. Its black chain falls loose behind it, never above its top edge. It is small: about as wide as his head, the size of a paperback book. Beyond the hedge gap, her grey-blue house: the empty porch, a slate-blue dog bowl by the white door, and in her front window, upper-left third, the woman inside the glass looking out at the porch. He: white man about 70, bald crown, short silver-white fringe, white beard, oatmeal cardigan; hands bare, no ring, no watch. She: Black woman about 40, long dark locs tied back low, sage-green sweater; hands bare. Sunny late-spring morning. 50mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/ff/A1-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/PS1-hands-v3.png"
+ ]
+}

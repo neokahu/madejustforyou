@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Very slow push-in on his face. For the first second he looks down at the suncatcher, quiet, breathing. Then his eyebrows lift, and over about three seconds a slow closed-mouth grin spreads, cheeks rising, eyes crinkling; by the end his head tips back a little and his eyes shine. His hands stay still on its edges, thumbs shifting slightly. He breathes the whole time and is never frozen. Warm low afternoon sun. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; no lettering appears. The kraft paper stays over the lower half of the panel.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FF-S1A.png"
+}

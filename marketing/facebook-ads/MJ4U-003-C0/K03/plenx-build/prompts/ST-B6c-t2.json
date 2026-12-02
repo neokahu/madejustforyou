@@ -1,0 +1,18 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background reference for the room and the four people, Image 2 as the character reference for Mom, Image 3 for the daughter, Image 4 for Dad, Image 5 for the son, Image 6 as the structure and texture reference for the suncatcher seen at an angle, Image 7 as the scale reference for it hanging in a window, and Image 8 as the composition reference for exactly where it hangs and how big it is. Keep the suncatcher exactly as Image 6. Medium shot inside the room, eye level, the tall white sash window at frame right. The suncatcher hangs in exactly the same place and at the same size as in Image 8: flat on the inside of the upper pane near its top, its black chain in a V from its two top corner holes to one clear suction cup; small, about as wide as Mom's head, a quarter of the pane's width, its front facing the room. Below and left of it the four stand close together looking up at it: Mom in the centre, smiling with wet eyes, right arm around her daughter's waist; the daughter at her right, head tilted toward her shoulder; Dad at her left, right hand on his son's shoulder; the son at the far left. Mom: about 65, silver curls, rust cardigan. Dad: about 68, glasses, grey beard, olive quarter-zip. White walls, boxes behind, morning sun. 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/STILL-B6c.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-34L.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SP2-window-v3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/ST-B6a.png"
+ ]
+}

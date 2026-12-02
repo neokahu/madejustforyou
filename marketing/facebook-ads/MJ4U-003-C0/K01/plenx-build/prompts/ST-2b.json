@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference and Image 2 as the character reference for the dog in the photograph: a Golden Retriever with a gold feathered coat, broad head and drop ears. Keep Image 1's framing: a low close-up along light-oak floorboards in a warm kitchen, the plain brushed-steel dog bowl sharp at the edge of a gold patch of morning sun in the lower centre, the boards inside the patch empty. On a low pale-wood shelf against the side wall, small and soft in the background at the upper right, one framed photo in a plain light-wood frame of this Golden Retriever sitting, about a tenth of the frame width. Clean, well-kept home. Natural light, shallow depth of field, photorealistic, plain surfaces with no lettering.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/ff/ST-2b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/D1.png"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the grandfather laughing, Images 3 and 4 as the character references for the girl and the boy, Image 5 as the structure and texture reference for the suncatcher and Image 6 as the size reference in hands. Keep the suncatcher exactly as Image 5, a little wider than tall, with no paper. Vertical medium shot, three-quarters front, seated eye height, window behind him at frame left. The grandfather sits in the tan leather armchair and holds the suncatcher up toward the window at his eye height, at frame left, each hand on one side of its black frame, front toward the camera, the window glass behind it; it is small, about as wide as his head. He laughs out loud, head tipped back a little, eyes on it. The girl stands behind his shoulder, the boy kneels at the chair arm; both grin at him. Its black chain hangs loose from its two top corner holes and falls down behind the panel; none of it rises above the top edge. Sun behind it makes its colours glow softly. Grandpa: East Asian-American, looks 75, white side-parted hair, clean-shaven, rust-brown sweater vest over a light-blue chambray shirt; no ring, no watch, no glasses. Girl: East Asian-American, about 15, shoulder-length black hair with a blunt fringe, coral-pink hoodie. Boy: East Asian-American, about 8, short black hair, teal sweatshirt. Faces in the upper half. Photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-8.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-hands-v4.png"
+ ]
+}

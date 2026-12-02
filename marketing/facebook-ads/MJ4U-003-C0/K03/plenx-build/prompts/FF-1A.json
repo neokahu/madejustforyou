@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the style and background reference for the emptied room and its light, Image 2 as the character reference for Mom, Image 3 for her hands, Image 4 for her son, Image 5 for his hands, and Image 6 as the structure and texture reference for the suncatcher. Medium close-up at eye level. A taped brown moving box stands in the lower half of the frame, its top edge just below the middle of the frame. Standing upright on the box top between them is a flat package wrapped in plain brown kraft paper, front to the camera, about as wide as two and a half of Mom's palms, filling the middle of the frame. Its top-left corner is torn open, a paper flap curling forward: through the tear show the panel's black spiral frame corner, the first dog's head with pointed ears, and the tips of the second dog's drop ears beside it, exactly as in Image 6. Mom kneels at frame left, face in the top-left third, lips parted, eyebrows lifted, her left hand flat on the package's left edge, her right fingers pinching the torn flap. Her son kneels at frame right, face in the top-right third, closed-lip smile, eyes on her hands, both hands holding the package's right side, thumbs on the paper front. Mom: about 65, silver curls, rust cardigan, cream tee, gold band on her left ring finger. Son: about 35, gingham shirt rolled, fingers bare. Soft daylight, 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-S2-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SCENE.png"
+ ]
+}

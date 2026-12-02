@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the grandfather's hands and cuffs, Images 3 and 4 as the character references for the girl and the boy, Image 5 as the structure and texture reference for the wrapped suncatcher and Image 6 as the size reference in hands. Keep the wrapped suncatcher exactly as Image 5, a little wider than tall; above its kraft paper show the sunset sky and the dog's head and ears. Vertical close shot over the grandfather's right shoulder, camera high, looking down at his lap. The wrapped suncatcher stands upright on his knees, tilted back toward him, front to camera, in the middle of the frame: his two hands hold the paper at its left and right sides, both thumbs resting on the paper's top edge. Chambray cuffs at his wrists; no ring. Beyond, soft, in the upper part of the frame: the girl on the left and the boy on the right lean in, eyes on his face. Its black chain hangs loose from its two top corner holes and falls down behind the panel; none of it rises above the top edge. Girl: East Asian-American, about 15, shoulder-length black hair with a blunt fringe, coral-pink hoodie. Boy: East Asian-American, about 8, short black hair, teal sweatshirt. Warm sun, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-gift-W1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-hands-v4.png"
+ ]
+}

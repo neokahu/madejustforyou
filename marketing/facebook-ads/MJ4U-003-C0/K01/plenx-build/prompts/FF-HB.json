@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the woman's hands, Image 3 as the structure and texture reference for the suncatcher, and Image 4 as the style reference for its size on the door glass. Keep the suncatcher exactly as Image 3: a landscape rectangle a little wider than tall. Vertical close-up at eye level inside a warm kitchen, facing the tall glass pane of a pale-oak back door, framed as Image 1. A woman's two hands press the suncatcher flat against the inside of the glass at her eye height, front to the room and the camera: fingertips on the left and right edges of its black frame, palms open, thumbs on the front border. It fills about 45 % of the frame width, its centre about one third down from the top of the frame. Its black chain hangs in a loose loop above its top edge, not yet fixed to the glass. Her rust-orange sleeves enter from the lower corners; her face is out of frame. Her hands: bare, no rings, no watch, rust-orange sweater cuffs at the wrists. The glass is in cool morning shade, the garden behind it soft and green; the suncatcher's colours read soft and matte, not lit. Photorealistic, 50mm.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/ff/FF-HB-empty-clean.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/SP1-door.png"
+ ]
+}

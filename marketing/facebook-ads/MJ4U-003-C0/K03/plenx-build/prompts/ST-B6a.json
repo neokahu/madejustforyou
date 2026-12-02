@@ -1,0 +1,17 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for Dad, Image 3 for Mom, Image 4 for the son, Image 5 for the daughter, Image 6 as the structure and texture reference for the suncatcher, and Image 7 as the scale reference for it hanging in a window. Keep the suncatcher exactly as its reference, about 1.2 times wider than tall. Wide shot of a bright new apartment on moving day, camera at 45 degrees to the window wall: white walls, a large bare white-framed window right of centre, taped boxes stacked under it. Dad stands on a two-step stool facing the window in profile, glasses on, right palm pressing one small clear suction cup onto the glass at head height, left hand on the window frame. The suncatcher hangs from that cup on its black chain, the chain in a V from the cup to its two top corner holes, its top edge about one panel width below the cup, front facing into the room, about as wide as Dad's head is tall plus a third. The son stands on the near side of the stool, back three-quarter to camera, hands on its near rail; the daughter on the far side, three-quarter toward camera, left hand on the far rail, looking up; Mom one step behind them, hands clasped at her chest, looking up. Morning sun from the upper left outside, sun out of frame. 28mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/STILL-B6a-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SP2-window-v3.png"
+ ]
+}

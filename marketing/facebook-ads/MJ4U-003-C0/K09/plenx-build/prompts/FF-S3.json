@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference , Images 2, 3, 4 as the grandfather, girl and boy character references, Image 5 as the structure and texture reference for the wrapped suncatcher and Image 6 as the size reference in hands. Keep the wrapped suncatcher exactly as Image 5, a little wider than tall; above its kraft paper show the sunset sky and the dog's head and ears. Vertical medium shot, seated eye height. The grandfather sits in the tan leather armchair, face in the upper third, eyes on the girl's face. The girl kneels on the rug at his left knee, holding the wrapped suncatcher by its two sides at his knee height, front turned to him and the camera, offering it. The boy stands behind her, a hand on her shoulder, grinning. The suncatcher is about as wide as the grandfather's head. Its black chain hangs loose from its two top corner holes and falls down behind the panel; none of it rises above the top edge. Grandpa: East Asian-American, looks 75, white side-parted hair, clean-shaven, rust-brown sweater vest over a light-blue chambray shirt; no ring, no watch, no glasses. Girl: East Asian-American, about 15, shoulder-length black hair with a blunt fringe, coral-pink hoodie. Boy: East Asian-American, about 8, short black hair, teal sweatshirt. Warm afternoon sun, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-gift-W1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-hands-v4.png"
+ ]
+}

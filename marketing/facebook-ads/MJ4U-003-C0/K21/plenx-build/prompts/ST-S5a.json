@@ -1,0 +1,17 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Images 1 and 2 as the character reference for the older man, Image 3 as the character reference for the woman, Images 4 and 5 as the character reference for the Beagle, and Images 6 and 7 as the background reference for her house and street, photograph a wide shot at eye level from the sidewalk on a bright sunny morning, years ago. A low white picket fence runs along the street front of her yard. At the right of the frame the man stands on the sidewalk and leans on that fence, both forearms on its top rail, his right hand raised at shoulder height in a small wave, looking down at the dog and smiling, face in three-quarter view. At centre-left, inside her yard on the grass, the tricolour Beagle stands square on all four paws, head tipped up toward him, tail up, a plain brown leather collar. Behind, on her porch steps, the woman sits with a plain white mug in both hands on her knees, laughing, in soft focus. A waist-high boxwood hedge runs between her yard and the next one. Sky and her roofline in the top quarter. He: white man about 70, bald crown, short silver-white fringe, white beard, oatmeal cardigan; hands bare, no ring, no watch. She: Black woman about 40, long dark locs tied back low, sage-green sweater; hands bare. Graded as a warm memory: warm tones, lifted blacks, soft grain, gentle vignette, slightly faded colour. 50mm, realistic photograph.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/D1-B.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/D1-A.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/PS2-window-sd2.png"
+ ]
+}

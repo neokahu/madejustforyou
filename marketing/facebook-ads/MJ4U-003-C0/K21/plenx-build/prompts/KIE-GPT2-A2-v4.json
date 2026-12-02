@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Images 1 and 2 as the character reference for the older man, Image 3 for the woman, Image 4 as the structure and texture reference for the suncatcher, Image 5 as the reference for exactly how he holds it and how big it is, and Image 6 as the location reference for her grey-blue house. He holds the suncatcher exactly as in Image 5: upright against the front of his chest, both hands on its left and right edges, its front facing out toward the camera, its black chain falling loose behind it; it is small, about the width of his face. He: white, about 70, bald crown, white beard, oatmeal cardigan, light blue shirt; hands bare. Sunny late-spring morning. Photorealistic. Medium-wide shot from the side, eye level: he steps through the gap in the waist-high boxwood hedge into her front yard, walking toward her porch, the suncatcher held against his chest, his face in three-quarter profile. Ahead: her grey-blue house with the white door and porch; in her front window the woman watches.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FF-B1-t2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/L1.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

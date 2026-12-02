@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference for the car's back seat, Image 2 as the character reference for the girl, Image 3 as the character reference for the boy, Image 4 as the structure and texture reference for the wrapped suncatcher, and Image 5 as the style reference for its size in hands. Keep the suncatcher exactly as Image 4, a little wider than tall; the plain kraft paper sleeve with its pale-blue satin ribbon covers the lower part of the panel exactly as in that image; above the paper show the sunset sky and the dog's head and ears. Vertical medium shot from between the front seats, eye level. The boy sits upright on the right; the wrapped suncatcher stands upright on his knees, front to camera, both his hands flat on the lower half of the paper. The girl, on the left, leans in so her head is close to his, fingertips under the paper's top edge. Both grin down at it. The suncatcher sits just below their faces, about as wide as a head. Its black chain hangs loose from its two top corner holes and falls down behind the panel; none of it rises above the top edge. Girl: East Asian-American, about 15, shoulder-length black hair with a blunt fringe, coral-pink hoodie. Boy: East Asian-American, about 8, short black hair, teal sweatshirt. Soft daylight, a hedge beyond. Faces and the suncatcher stay in the upper half of the frame. 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/ff/K09-S1B-empty-a.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-gift-W1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-hands-v4.png"
+ ]
+}

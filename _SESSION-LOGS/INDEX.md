@@ -10,7 +10,11 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-11-29)
+## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-02)
+
+**NEXT (2026-12-02): MJ4U-003 C0 frames for K01/K03/K09/K11/K21. Read `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md` first (self-contained: approved frames in `<K>/gatec/plenx-build/FINAL/`, open items, models, rules), then `research/reference/product-scale-consistency-2026-12.md`.** K06 is built (both arms, 35 s, PlenxAI). Ads now run 35 s (owner ruling, BRIEF/CRITERIA). New CLAUDE.md rule: lock the product (size anchored by an approved frame, natural hold, no chain when held, one hang spot).
+
+_Older (2026-11-29/12-01) below:_
 
 **NEXT TASK: build K06 arm A fully on PlenxAI per `marketing/facebook-ads/MJ4U-003-C0/K06/plenx-build/PLAN.md` (shot 5a already done).** **READ FIRST: `sessions/2026-12-01-video-route-tests-handoff.md`** (all of it, incl. the PlenxAI bullets at the end) — full, self-contained state of MJ4U-003 C0, the video-model tests (Muse dropped), the PlenxAI Seedance 2.5 Flash pricing and plenx MCP setup, and the next steps.
 

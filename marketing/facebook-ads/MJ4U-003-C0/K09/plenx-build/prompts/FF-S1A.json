@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the grandfather, Image 3 as the structure and texture reference for the wrapped suncatcher, and Image 4 as the style reference for its size in an adult's hands. Keep the suncatcher exactly as Image 3, a little wider than tall; the plain kraft paper sleeve with its pale-blue satin ribbon covers the lower part of the panel exactly as in that image; above the paper show the sunset sky and the dog's head and ears. Vertical close-up, camera slightly above his eyeline. He sits in the tan leather armchair, face three-quarters to camera in the upper third, eyes down on the suncatcher, mouth soft and closed, a quiet face. The suncatcher rests upright on his knees just under his chin, tilted back toward him, front to camera: each hand holds one side of its black frame, thumbs on the front border, fingers behind it. It is about as wide as his head. Its black chain hangs loose from its two top corner holes and falls down behind the panel; none of it rises above the top edge. Warm low afternoon sun from the window behind him at frame left. Grandpa: East Asian-American, looks 75, white side-parted hair, clean-shaven, rust-brown sweater vest over a light-blue chambray shirt; no ring, no watch, no glasses. Faces and the suncatcher stay in the upper half of the frame. 50mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/ff/K09-S1A-empty-a.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-gift-W2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-hands-v4.png"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference, Images 2 and 3 as the character reference for the older man, Image 4 as the structure and texture reference for the suncatcher, and Image 5 as the size reference: the suncatcher is exactly as big relative to his hands and chest as the one in Image 5. Keep the suncatcher exactly as Image 4: its black frame with spiral corners, slightly wider than tall. Keep Image 1's framing: a frontal medium shot, eye level, the man standing at the open gate of a low white picket fence, top rail at his hip, facing the camera, his eyes looking just past the lens. He holds the suncatcher in the middle of the frame. It stands upright on his two cupped palms in front of his chest, its front facing the camera, his thumbs lightly against its side edges. Its black chain falls loose behind it, never above its top edge. It is small, a real 8-inch suncatcher: about as wide as two of his palms side by side, roughly the width of his face, much narrower than his chest. His elbows are bent against his ribs. Behind him, soft: his own green lawn and the side of his house. He: white man about 70, bald crown with a short silver-white fringe and a short white beard, oatmeal shawl-collar cardigan over a light blue shirt, charcoal trousers; hands bare: no ring, no watch. Sunny late-spring morning. Realistic photograph, 50mm.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/ff/B1-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/SP1-hands-v6.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

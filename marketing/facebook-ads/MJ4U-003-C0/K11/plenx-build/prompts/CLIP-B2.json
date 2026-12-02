@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Slow push-in toward the window. She slowly lowers the mug in her right hand onto the ledge just left of the cushion, her fingers staying curled round its handle; the other mug stays at her waist in her left hand; her eyes rest on the cushion, she breathes out softly. Behind her he lifts his head from his mug and looks at her, breathing, his brow softening. Both are alive the whole time, never frozen. Cool, quiet light before sunrise, no direct sun. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands, rings and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it stays flat on the glass and never spins, flips or narrows; every hand keeps five fingers; no lettering appears. The mug never passes through the cushion.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FF-B2.png"
+}

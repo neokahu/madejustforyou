@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the woman, Image 3 as the character reference for the boy, Image 4 as the structure and texture reference for the suncatcher and Image 5 as the size reference. Keep the suncatcher exactly as Image 4, a little wider than tall. Vertical medium-wide shot at eye level of a warm pale-wood kitchen, framed as Image 1: the pale-oak back door with its tall glass pane right of centre, a gold patch of morning sun on the floor in front of it, the plain steel dog bowl at the patch's near-left edge. The woman stands left of the door facing the room, holding the suncatcher at chest height in both hands, front to camera: each hand holds one side of its black frame, thumbs on the front border, fingers behind it. It is about one and a half times as wide as her face. Its black chain falls loose behind it. She watches the boy. The boy walks across the room toward the counter at frame-left, mid-stride on the shaded boards beside the sun patch, his socks outside the gold light, eyes on the patch. She: Latina, about 45, dark wavy hair, rust-orange sweater, olive trousers, hands bare, no rings. He: Latino boy, exactly 15 and looks it, slim, short dark hair, light grey crew-neck sweatshirt, grey joggers, white socks. Clean, lived-in home. Natural documentary photo, 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/ff/FF-2a-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V1-ear2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/SP2-hands-v4.png"
+ ]
+}

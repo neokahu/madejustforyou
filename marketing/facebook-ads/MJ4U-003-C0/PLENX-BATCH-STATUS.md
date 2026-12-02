@@ -1,0 +1,50 @@
+# MJ4U-003 C0 · K01/K03/K09/K11/K21 frames on PlenxAI + kie (status 2026-12-02)
+
+K06 is done (both arms, 35 s, committed `360ed56`; see `K06/plenx-build/PLAN.md`). This file covers the other 5 concepts. **Frames only so far; no clips run.** Owner reviews every frame before animating.
+
+## Where things are
+- Job files: `marketing/facebook-ads/MJ4U-003-C0/<K>/plenx-build/prompts/` (PlenxAI `FF-*.json` / `ST-*.json`, retakes `-t2/-t3`; kie jobs `KIE-*.json`). Clip jobs `CLIP-*.json` written, not run, and **not yet updated with the panel lock** (do that before running them).
+- Media: `products/suncatcher-dog-memorial/ads/MJ4U-003-C0/<K>/gatec/plenx-build/`. Contact sheets: `FRAMES-sheet.jpg` per concept (shows that concept's caption band), `K21-ORIGINAL-vs-FIXED.jpg`, `K03-SIZE-FIX.jpg`, `RETAKES-2026-12-02-sheet.jpg`.
+- Cost: `marketing/facebook-ads/media-cost-ledger.csv`. Status per row is `generated` (unreviewed) → `kept` / `rejected` + reason (owner rule 2026-12-02: waste must show).
+
+## Approved frames (use these files; clean copies in `<K>/gatec/plenx-build/FINAL/`, one per shot, with SOURCES.txt)
+| K | caption band | frames |
+|---|---|---|
+| K01 | low (1048–1248) | FF-HA (needs top-anchored push-in in the edit), FF-HB, FF-2a, ST-2b, FF-3, FF-5a, FF-5b |
+| K03 | top (270–480) | FF-1A, **1B: redo**, **S2: redo**, FF-B4-t3, ST-B4b, ST-B6a, FF-B6b, ST-B6c-t2, KIE-GPT2-B3-sz (B3) |
+| K09 | low | FF-S1A, FF-S1B, FF-S2, FF-S3, FF-S4, FF-S6, FF-S7, FF-S8 |
+| K11 | upper (285–475) | FF-B2-t2, FF-B3, FF-B4-t2, FF-B5a, FF-B6; **HB1 not made** (an outage attempt may have charged 3 cr: check PlenxAI history for a Nano Banana Pro −3 and download it, else run `FF-HB1.json`) |
+| K21 | top (270–480) | FF-A1-t3, FF-A2-t3, FF-B1-t2 (**size anchor**), FF-B2-t3, FF-S2-t3, FF-S3, ST-S5a, FF-S5b (**window anchor**), KIE-GPT2-S6 (S6) |
+
+## Update 2026-12-02 (later): owner-requested redo on kie GPT Image 2
+- K21 A1/A2 reshot from his front three-quarter (owner: never the cradled/baby hold), hold+size from FF-B1-t2.
+- K11 all B-shots redone: clean single window, empty cushion, panel at eye height; anchor `KIE-GPT2-B2-v3`; B3 v3 (alone), B4/B5a/B6 v2.
+- K09 S6 v2 (full-size armchair), K03 B6b v2 (no hand). `FINAL/` folders updated; `SOURCES.txt` lists each take.
+
+- **Chain rule (owner 2026-12-02):** held shots show the panel bare, no chain; only hung shots show the chain (V to one suction cup). Prompt wording for held: "a bare panel: just the framed glass, nothing attached to it". Clip prompts must follow this too.
+
+- **K03 size (owner 2026-12-02: "too big"):** K03 goes to the 6 in panel. 1B, S2, B4 still fail at 6 in on GPT Image 2 (close framing ignored; S2 turns Mom's back). Next: reframe all three as medium/wide like approved B3, and pass **B3 (`KIE-GPT2-B3-sz.png`) as the size reference** (same couple, approved size). B4 in `FINAL/` is the rejected v4: replace.
+
+- **K03 1B done (owner pick):** Seedream 5.5 take `FF-1B-v7.png` (3-model test, same prompt: Seedream held a real 6 in size, Nano Banana Pro and GPT Image 2 oversized it; `COMPARE-1B-3models.jpg`). No single model wins every shot: run risky held shots on 2 models and pick.
+- **Research:** `research/reference/product-scale-consistency-2026-12.md` (causes + recommended method + size-check outline; section 4 = inventory of methods already tested, added by an agent that may still have been writing at commit time: re-read it).
+- **Still open in K03:** S2 and B4 (too big; reframe medium/wide, B3 or 1B-v7 as size ref, try Seedream + GPT Image 2). `FINAL/FF-B4.png` is a rejected take: replace.
+
+## Open decision
+K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06's approved look is 6 in. Recommendation: switch K03 to the 6 in panel (brief allows 6 or 8 per ad with a reason), redo 1B and S2 on GPT Image 2 (kie) with the K06 plate `K06/refs/SP1-hands-v6.png` as size reference. Waiting for the owner.
+
+## Lessons (owner corrections this batch; rule in CLAUDE.md "Lock the product")
+- Size by text drifts per frame; anchor with an approved frame and compare sizes **across frames side by side** before showing.
+- Never the tray hold; upright on cupped palms at the chest, or tilted back toward the holder for over-the-shoulder shots. Chain stated every time.
+- One hanging spot per concept, passed as a position reference image.
+
+## Models (2026-12-02)
+- PlenxAI Seedream 5.5: 12 cr, server `nova` works; `cheap`/`cheap-2` often in maintenance; uploads and gateway go down for long stretches (504/520/522/525). Queues: scratch `queue3.sh`/`retakes.sh` pattern (server fallback; never resubmit after a 5xx on submit; a 504 on submit can still charge).
+- kie GPT Image 2 image-to-image: 10 kie cr ($0.05) at 2K, `input_urls`, held product size best of all tested (K21 B1, S6, K03 B3). Nano Banana Pro on kie 18 cr, drew panels bigger. GPT Image 2.6 is billed per token (blocked by `--max-credits`).
+- kie run: `scripts/resolve_refs.py` → `kie-cli.mjs run <model> --input "$(cat file)" --max-credits N` → `scripts/kie_fetch_log.sh` (logs to ledger).
+
+## Next
+1. Owner: K03 6 in vs 8 in → redo 1B, S2.
+2. K11 HB1.
+3. Update every `CLIP-*.json` with the panel lock (size, hold, chain, hang spot) per concept.
+4. Top up PlenxAI (~1,630 cr for ~34 clips; balance ≈ 690 before this batch's kie spend), then clips concept by concept, each checked, then 35 s cuts per arm (wrapper pattern `K06/plenx-build/rough_k06_plenx.py`).
+5. Reconcile the PlenxAI dashboard once for this batch (orphaned/outage jobs).

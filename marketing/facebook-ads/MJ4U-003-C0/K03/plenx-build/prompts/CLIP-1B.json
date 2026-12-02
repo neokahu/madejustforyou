@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Slow push-in on Mom's face. In the first half second her right hand rises slowly from the suncatcher's top edge to cover her mouth, fingertips at her upper lip, never crossing the suncatcher's face. Her eyes glisten, her cheeks lift and her shoulders give one small shake of a laugh through tears; then a slow breath out, still looking down at it. Her left hand keeps holding its edge. Her daughter's hand stays on her shoulder, fingers squeezing gently once. Soft daylight. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; no lettering appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FF-1B.png"
+}

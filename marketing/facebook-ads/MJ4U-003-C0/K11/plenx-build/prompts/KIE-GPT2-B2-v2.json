@@ -1,0 +1,12 @@
+{
+ "prompt": "Use Images 1 and 2 as the character reference for the woman, Images 3 and 4 as the character reference for the man, and Image 5 as the structure and texture reference for the suncatcher; keep it exactly as Image 5. A simple, uncluttered kitchen corner: one wide white-framed window with a deep white ledge, plain pale walls, nothing else in view: no cabinets, no shelves, no plants, no clutter. On the ledge, a small faded blue dog cushion. The suncatcher hangs centred on the window's lower pane at standing eye height, flat on the inside of the glass, front to the room, its black chain in a V to one clear suction cup; it is small, about as wide as her face. Wide shot from the room, eye level, square to the window, the whole window and ledge in frame, generous empty wall around it. She stands at the ledge left of the cushion, half-turned to camera, a white mug in each hand at her waist, eyes on the cushion. He sits at a small round table to the right, a mug in his hand, looking at her. She: South Asian-American, early 60s, silver-streaked black low bun, mustard cardigan, white tee. He: South Asian-American, mid-60s, grey hair, grey moustache, navy crew-neck. Cool blue-grey light before sunrise. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/P-SCENE.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

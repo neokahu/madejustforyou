@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Slow dolly-in from behind the children toward the grandfather across the room. He sits alone, head bowed, eyes on the dog lead on the chair arm, fingertips resting on it; he takes one slow breath and his shoulders drop a little. The children stand still, the boy holding the parcel behind his back. Quiet, a little sad, warm low sun. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; no lettering appears. The grandfather does not look up.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FF-S2.png"
+}

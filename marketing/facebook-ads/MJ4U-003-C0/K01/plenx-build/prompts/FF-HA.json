@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the woman's hands, Image 3 as the structure and texture reference for the suncatcher, and Image 4 as the style reference for its size beside the steel dog bowl. Keep the suncatcher exactly as Image 3: a landscape rectangle a little wider than tall. Vertical low close-up, camera on the light-oak floor at bowl-rim height, framed as Image 1. In the lower part of the frame the plain brushed-steel dog bowl sits empty in a warm patch of morning sun. Just behind the bowl a kneeling woman's two hands hold the suncatcher upright about 25 cm above the floor, front to camera: each hand holds one side of its black frame, thumbs on the front border, fingers behind it. It is as wide as the bowl's rim. Its black chain hangs loose from its two top corner holes and falls behind the panel; no part of the chain rises above its top edge. Above it her rust-orange sweater and lower torso fill the top of the frame; the frame's top edge cuts at her chest. Her hands: bare, no rings, no watch, rust-orange sweater cuffs at the wrists. Warm, clean, well-kept kitchen. Soft low morning sun from behind the camera, natural photo, 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/ff/FF-HA-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/SP3-bowl-v4.png"
+ ]
+}

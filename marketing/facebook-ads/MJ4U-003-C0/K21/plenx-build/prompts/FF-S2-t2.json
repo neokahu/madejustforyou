@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Images 2 and 3 as the character reference for the older man, Image 4 as the structure and texture reference for the suncatcher and Image 5 as the style reference for its size. Keep the suncatcher exactly as Image 4: its black frame with spiral corners, slightly wider than tall. Keep Image 1's framing: from her porch at door-handle height looking down the three wooden front steps; in the lower-left foreground, beside the white door frame, a speckled slate-blue ceramic dog water bowl with water in it on the porch boards, a plain brown doormat. He stands at the foot of the steps, right foot on the first step, looking up toward the door, his face in three-quarter view in the upper-middle of the frame. He carries the suncatcher. It stands upright on his two cupped palms in front of his chest, its front facing the camera, his thumbs lightly against its side edges. Its black chain falls loose behind it, never above its top edge. It is small: about as wide as his head, the size of a paperback book. He: white man about 70, bald crown, short silver-white fringe, white beard, oatmeal cardigan; hands bare, no ring, no watch. Morning sun from behind the camera's left; porch-roof shade on the boards. Realistic photograph, 50mm.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/ff/S2-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/PS1-hands-v3.png"
+ ]
+}

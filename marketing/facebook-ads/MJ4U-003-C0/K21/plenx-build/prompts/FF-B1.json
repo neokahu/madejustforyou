@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Images 2 and 3 as the character reference for the older man, Image 4 as the structure and texture reference for the suncatcher, and Image 5 as the style reference for its size in his hands. Keep the suncatcher exactly as Image 4: its black frame with spiral corners, slightly wider than tall. Keep Image 1's framing: a frontal medium shot, eye level, the man standing at the open gate of a low white picket fence, top rail at his hip, facing the camera, his eyes looking just past the lens. At chest height, in the middle of the frame, he holds it upright, its front to the camera: each hand holds one side of its black frame, thumbs on the front border at mid-height, fingers behind it. Its black chain hangs loose from its two top corner holes and falls behind the panel; no part of the chain rises above its top edge. It is about as wide as two and a half of his palms, a little wider than his head. His elbows are bent against his ribs. Behind him, soft: his own green lawn and the side of his house. He: white man about 70, bald crown with a short silver-white fringe and a short white beard, oatmeal shawl-collar cardigan over a light blue shirt, charcoal trousers; hands bare: no ring, no wedding band, no watch. Sunny late-spring morning, soft front light. Realistic photograph, 50mm.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/ff/B1-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/PS1-hands-v3.png"
+ ]
+}

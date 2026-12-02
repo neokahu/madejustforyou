@@ -1,0 +1,17 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Images 1, 2, 3 and 4 as the composition and texture reference for four printed photographs, each kept exactly as it is, Image 5 as the character reference for the son's right hand and gingham cuff, Image 6 as the character reference for the daughter's left hand and mustard sleeve, and Image 7 as the composition reference for the box lid. Top-down photograph of the lid of a taped brown cardboard moving box, a strip of clear packing tape across it. The four prints lie in a loose row across the upper middle of the frame, about a third of the way down, left to right Image 1, Image 2, Image 3, Image 4, slightly overlapping, each turned at a different small angle, flat with faint shadows. The son's right hand rests flat on the lid at frame left, fingertips just touching the first print, gingham sleeve rolled, fingers bare. The daughter's left hand rests at frame right, index and middle fingers on the corner of the fourth print as if she has just set it down, sleeve pushed up, fingers bare. Plain print borders and plain cardboard; the scene has no suncatcher and no writing. Soft daylight from frame left, 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/D1-SNAP.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/D2-SNAP.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/D3-SNAP.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/D4-SNAP.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/STILL-B4b.png"
+ ]
+}

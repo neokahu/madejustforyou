@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference for the living room and its white sash window, Images 2, 3, 4 as the grandfather, girl and boy character references, Image 5 as the structure and texture reference for the suncatcher, and Image 6 as the style reference for how it hangs on a window and its size against the pane. Keep the suncatcher exactly as Image 5, a little wider than tall. Vertical medium shot from the room side at the sash window, standing eye height. The grandfather stands at frame right and holds the suncatcher flat against the inside of the glass at his eye height, one hand on each lower corner of its black frame, front to the room. The girl, at frame left, on her toes, presses one small clear suction cup onto the glass with her right thumb a hand's width above it; the black chain runs in a V from the cup down to its two top corner holes. The boy stands at the grandfather's left hip, head tilted up, watching. It is about a quarter of the pane's width. Sun outside behind the glass, its colours glow softly. Grandpa: East Asian-American, looks 75, white side-parted hair, clean-shaven, rust-brown sweater vest over a light-blue chambray shirt; no ring, no watch, no glasses. Girl: East Asian-American, about 15, shoulder-length black hair with a blunt fringe, coral-pink hoodie. Boy: East Asian-American, about 8, short black hair, teal sweatshirt. Faces in the upper half. 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-window-sd.png"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the boy, Image 3 as the character reference for the woman, Image 4 as the structure and texture reference for the suncatcher and Image 5 as the size reference. Keep the suncatcher exactly as Image 4, a little wider than tall. Vertical medium-wide shot from slightly low, facing the pale-oak back door, framed as Image 1. In the door's tall glass pane, in the upper third of the frame, the suncatcher: It hangs flat against the inside of the door glass, front to the room, its black chain rising in a V from its two top corner holes to one small clear suction cup on the glass above it. It is the only suncatcher. It is about a third of the pane's width, lit softly from behind by low morning sun. The boy sits cross-legged on the light-oak boards inside the gold sun patch in front of the door, in the lower part of the frame, hands resting on his knees, the plain steel dog bowl at his left knee, looking down. The woman stands at the counter at frame-left, soft, pouring from a carafe into one of two plain mugs. He: Latino boy, exactly 15 and looks it, slim, short dark hair, navy long-sleeve tee, grey joggers, white socks. She: Latina, about 45, dark wavy hair, rust-orange sweater, olive trousers, hands bare, no rings. Warm, clean, lived-in kitchen. Photorealistic, 35mm.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/ff/FF-5a-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V9.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V1-ear2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/SP1-door.png"
+ ]
+}

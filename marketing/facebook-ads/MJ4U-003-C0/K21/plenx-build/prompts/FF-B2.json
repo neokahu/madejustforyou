@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Images 2 and 3 as the character reference for the older man, Image 4 as the structure and texture reference for the suncatcher, Image 5 as the structure reference for it seen at an angle, and Image 6 as the style reference for its size in his hands. Keep the suncatcher exactly as Image 4: its black frame with spiral corners, slightly wider than tall. Keep Image 1's framing: a wide side-on shot from the lawn, the man walking up her front path left to right in profile, her grey-blue house front with porch, three steps, white door and front window filling the right half; a small slate-blue dog bowl by her door; nobody in her window. In both hands at belly height he carries the suncatcher flat, tilted about 20 degrees toward the camera so its front faces the lens: thumbs on the black frame at its left and right edges, fingers underneath; its black chain hangs loose and falls behind it. It is about as wide as two and a half of his palms. He: white man about 70, bald crown with a short silver-white fringe and a short white beard, oatmeal shawl-collar cardigan over a light blue shirt, charcoal trousers; hands bare: no ring, no wedding band, no watch. Sunny late-spring morning, sun from the street side. Realistic photograph, 35mm.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/ff/B2-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V5.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-34R.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/PS1-hands-v3.png"
+ ]
+}

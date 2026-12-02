@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Slow tilt up from the dog bowl to his face. He climbs the three steps slowly, carrying the suncatcher flat and face-up in both hands, keeping it level, and stops on the porch facing her door. He breathes in, his face in three-quarter view, a quiet, hopeful look. The bowl stays in the corner of the frame the whole time. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips, turns edge-on or narrows; every hand keeps five fingers; no lettering appears. The bowl, mat and door stay plain.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FF-S2.png"
+}

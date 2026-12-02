@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Very slow push-in on his hands. For the first second only a breath. Then over about three seconds his two thumbs slowly push the kraft paper down a few centimetres, uncovering the dog's neck, chest and the small heart, and stop; his hands rest there. Beyond, soft, the two children lean in, watching his face. Warm afternoon sun. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; no lettering appears. The paper stops at the middle of the panel and covers its lower half.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FF-S4.png"
+}

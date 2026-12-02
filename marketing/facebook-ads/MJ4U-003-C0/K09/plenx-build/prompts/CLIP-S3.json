@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Slow lateral move to the right into a balanced three-shot. For the first second only breathing. Then over about three seconds the girl gently sets the wrapped suncatcher down upright on her grandfather's knees, keeping her fingertips on its edges; his eyes move from her face down to it and his hands lift slightly from the chair arms toward it. The boy grins, his hand on her shoulder, shifting his weight. All three are alive and never frozen. Warm afternoon sun. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; no lettering appears. The kraft paper stays over the lower half of the panel.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FF-S3.png"
+}

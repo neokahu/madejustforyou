@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Slight slow push-in on his face. He holds the suncatcher up toward the window and laughs out loud, head tipping back, shoulders shaking gently, eyes on it, then looks to the children, still laughing. The girl and the boy grin and laugh with him, the boy leaning on the chair arm. All three are alive and never frozen. The sun behind the panel makes its colours glow softly; faces keep their natural warm light. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; no lettering appears. His teeth and mouth stay natural.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FF-S6.png"
+}

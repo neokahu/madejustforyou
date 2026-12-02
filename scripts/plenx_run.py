@@ -131,6 +131,7 @@ def main():
     if endpoint == "/generate/video" and "resolution" in body:
         body["quality"] = body.pop("resolution")
     credits = credits_for(job)
+    src = "list price"
     if "--resume" in a:
         # pick up a task already submitted (e.g. the poller died): no second charge
         tid = a[a.index("--resume") + 1]
@@ -147,6 +148,9 @@ def main():
         if not r.get("success"):
             sys.exit(f"rejected: {r}")
         tid = r["task_id"]
+        if r.get("credits") not in (None, ""):
+            # the charge PlenxAI reports on submit beats our list-price estimate
+            credits, src = float(r["credits"]), "api"
     print(f"{label}: queued {tid} (~{credits:g} credits)", flush=True)
     t0 = time.time()
     while True:
@@ -167,20 +171,33 @@ def main():
     dl = urllib.request.Request(s["result_url"], headers={"User-Agent": "mj4u-video-pipeline/1.0"})
     with urllib.request.urlopen(dl, timeout=300, context=CTX) as r, open(out, "wb") as f:
         f.write(r.read())
+    # parallel jobs: hold an exclusive lock over read-append-write so no row is lost
+    import fcntl
+    lockf = open(os.path.join(ROOT, ".cache", "ledger.lock"), "w")
+    fcntl.flock(lockf, fcntl.LOCK_EX)
     rows = ml.read()
     row = {c: "" for c in ml.COLS}
     row.update(ml.infer(out))
     row.update(ml.probe(out))
+    # Known partial refunds (seen in the dashboard 2026-12-01/02), detectable from the delivered file:
+    # Omni Flash 1080p that comes back 720p refunds 1/3; NBP 2K that comes back 1K refunds 1 cr.
+    w = min(int(row.get("width") or 0), int(row.get("height") or 0)) if row.get("width") else 0
+    if src != "api" and w:
+        if kind != "image" and job.get("resolution") == "1080p" and w < 1000:
+            credits, src = credits * 2 / 3, "list price, 720p fallback refund"
+        elif kind == "image" and job.get("model") == "nano-banana-pro" and job.get("resolution") == "2k" and w < 1000:
+            credits, src = credits - 1, "list price, 1K fallback refund"
     now = time.strftime("%Y-%m-%dT%H:%M:%S")
     row.update({"logged_at": now, "created_at": now[:10], "asset_name": label, "provider": "plenxai",
                 "model": f"{job['model']} ({job.get('server', 'default')})", "prediction_id": tid,
                 "charge_status": "charged",
                 "price_usd": round(credits * VND_PER_CREDIT / VND_PER_USD, 4), "purpose": purpose,
-                "status": "kept", "notes": (notes + f" credits={credits:g}").strip(),
+                "status": "generated", "notes": (notes + f" credits={credits:g} ({src})").strip(),
                 "prompt": job.get("prompt", ""), "n_ref_images": len(job.get("reference_images") or []),
                 "request_params": json.dumps({k: v for k, v in job.items() if k != "prompt"})})
     rows.append(row)
     ml.write(rows)
+    fcntl.flock(lockf, fcntl.LOCK_UN)
     print(f"{label}: saved {dest} in {time.time() - t0:.0f}s, ~{credits:g} credits")
 
 

@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Very slow push-in toward the suncatcher on the door glass. For the first second they hold still, breathing. Then the boy slowly slides his hands off its edges and lowers them to his sides, and the suncatcher hangs flat against the glass from its chain in a V to the suction cup. The woman presses the cup flat with her right palm, then lowers that hand to her chest. Both look at it; he glances at her and a small smile forms; she nods slightly. Soft morning sun through the glass. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it never spins, flips or narrows; every hand keeps five fingers; no lettering appears. It hangs still against the glass and never swings.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FF-3.png"
+}

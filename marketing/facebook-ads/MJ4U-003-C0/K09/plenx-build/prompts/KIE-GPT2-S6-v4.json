@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Image 1 as the background reference, Image 2 as the character reference for the grandfather, Images 3 and 4 for the girl and the boy, Image 5 as the structure and texture reference for the suncatcher and Image 6 as the size reference in hands. Keep the suncatcher exactly as Image 5, with no paper. Vertical medium shot, three-quarters front, seated eye height, window behind him at frame left. The grandfather sits in a large, full-size tan leather armchair that fits his adult body in natural proportion, and holds the suncatcher up toward the window at his eye height, each hand on one side of its black frame, front toward the camera; it is small, about as wide as his head. He laughs out loud, eyes on it. The girl stands behind his shoulder, the boy kneels at the chair arm; both grin at him. The chain: one thin black metal chain, 30 cm long, both ends fixed to the two top corner holes. Because he holds the panel upright, gravity pulls the chain straight down behind the glass: from each top hole it drops behind the panel, so from the front it is hidden by the panel, with at most a short slack loop showing just below the bottom edge. Above the panel's top edge there is only air. Grandpa: East Asian-American, looks 75, white side-parted hair, clean-shaven, rust-brown sweater vest over a light-blue shirt. Girl about 15, pink hoodie; boy about 8, teal sweatshirt. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-8.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-hands-v4.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

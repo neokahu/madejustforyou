@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference for the living room, Image 2 as the character reference for the grandfather, Image 3 as the character reference for the girl, Image 4 as the character reference for the boy, Image 5 as the structure and texture reference for the wrapped suncatcher, and Image 6 as the reference for the dog lead. Vertical wide shot from the living-room doorway, behind the two children at chest height. Foreground, soft: the backs of the girl (left) and the boy (right); the boy holds the wrapped suncatcher behind his back at the small of his back in both hands, its front to the camera, kept exactly as Image 5. Across the room, sharp: the grandfather sits alone in the tan leather armchair by the sash window, head bowed, eyes on the tan leather dog lead coiled over the chair's left arm, his left fingertips resting on it. Grandpa: East Asian-American, looks 75, white side-parted hair, clean-shaven, rust-brown sweater vest over a light-blue chambray shirt; no ring, no watch, no glasses. Girl: East Asian-American, about 15, shoulder-length black hair with a blunt fringe, coral-pink hoodie. Boy: East Asian-American, about 8, short black hair, teal sweatshirt. Warm low afternoon sun through the window. Quiet, still, a little sad. 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-gift-W1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-lead.png"
+ ]
+}

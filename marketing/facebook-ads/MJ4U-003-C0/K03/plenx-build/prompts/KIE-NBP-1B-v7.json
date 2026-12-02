@@ -1,0 +1,14 @@
+{
+ "prompt": "Use Image 1 as the background, Images 2 and 3 as the character reference for Mom, Image 4 for the daughter's hand and sleeve, Image 5 as the structure reference for the suncatcher, and Image 6 as the size reference: the suncatcher is exactly as big relative to Mom's face and hands as in Image 6. Medium shot: her head and torso down to the waist in frame. Keep the suncatcher exactly as its reference. Close-up, camera slightly above her eye line. Mom sits among taped moving boxes, her face in the upper-middle third of the frame, eyes down toward the suncatcher, eyes wet, cheeks lifting, about to laugh through tears. The suncatcher stands upright on her knees, front to the camera, and enters from the bottom edge of the frame: the frame shows its top black frame edge, the sun, and the four dog heads and ears with their small hearts, and cuts it just below the hearts; it is small, a 6-inch suncatcher exactly as big as in Image 6: about the width of her face, no wider. Her left hand holds its left frame edge, thumb on the black front border; her right hand rests on its top-right edge. It is a bare panel: just the black-framed glass, nothing attached to its top edge. Her daughter's right hand rests on Mom's right shoulder at the frame edge, mustard sleeve visible. Mom: about 65, silver curls, rust cardigan.Soft daylight from camera left,",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-1B-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/KIE-GPT2-B3-sz.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

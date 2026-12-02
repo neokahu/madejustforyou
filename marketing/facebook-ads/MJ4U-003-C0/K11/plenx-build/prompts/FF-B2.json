@@ -1,0 +1,17 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background reference for the kitchen, window, ledge and cushion, Images 2 and 3 as the character reference for the woman, Images 4 and 5 as the character reference for the man, Image 6 as the structure and texture reference for the suncatcher, and Image 7 as the style reference for its size on the glass. Keep the suncatcher exactly as Image 6. Medium-wide shot, eye level, 40 degrees to the window, which runs up the left side. It hangs flat on the inside of the glass, front to the room, its black chain in an inverted V from its two top corner holes to one clear suction cup above it. It sits in the lower pane above the cushion, about one sixth of the frame width. The empty cushion lies on the ledge. She stands at the ledge right of the cushion, waist-up, three-quarter profile, face readable, a white mug in each hand at waist height, eyes on the cushion. Behind her on the right he sits at a small round table, right hand round his own white mug, looking at her. She: South Asian-American, early 60s, silver-streaked black low bun, open mustard cardigan over a white tee, small gold studs, one thin gold band on her left ring finger. He: South Asian-American, mid-60s, receding grey hair, grey moustache, navy crew-neck over a light-blue collar, one gold band on his left ring finger. Cool blue-grey light before sunrise, no direct sun. 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/SET-SILL-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/SCALE-SILL-sd.png"
+ ]
+}

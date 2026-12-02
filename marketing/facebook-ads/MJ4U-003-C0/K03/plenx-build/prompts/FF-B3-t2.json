@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for Mom, Image 3 as the character reference for Dad, Image 4 as the structure and texture reference for the suncatcher seen at an angle, and Image 5 as the size reference: the suncatcher must be exactly as big relative to Mom's head and hands as in Image 5. Keep the suncatcher exactly as its reference. Medium-wide shot at eye level from three-quarter behind and to the right of the couple, inside the emptied old house. They stand side by side facing a bare back window: through the glass, a worn porch step, a dog-door flap in the back door and bare lawn by a wooden fence; the yard is empty. Mom stands on the right, nearer the camera, head turned slightly down, a sliver of her cheek visible; she holds the suncatcher at her right hip, right hand on its right edge, left hand under its bottom edge, tilted so its front faces back toward the camera. It sits in the right third of the frame, about halfway down, exactly as big as in Image 5, a little wider than her head; its black chain hangs loose and falls behind it. Dad stands on her left, his right arm around her back, hand on her far shoulder. Their backs face the camera. Mom: about 65, silver curls, rust cardigan. Dad: about 68, glasses, grey beard, olive quarter-zip. 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-B3-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-34R.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FF-1B.png"
+ ]
+}

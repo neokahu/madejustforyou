@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Images 1 and 2 as the character reference for the woman, Image 5 as the structure and texture reference for the suncatcher, and Image 6 as the reference for the room, the window, the empty cushion and exactly where and how big the suncatcher hangs. Keep everything as in Image 6: the plain wall, the white window, the empty faded blue cushion on the ledge, the small suncatcher centred on the lower pane at standing eye height. Morning sun now shines through the suncatcher and lays a soft wash of colour on the empty cushion. She is alone in the room. Medium shot from the room at a slight angle, the same single window as Image 6 square in frame: her hand rests on the empty cushion; she stands at the ledge, face in three-quarter profile, eyes level with the suncatcher, looking straight at it. She: South Asian-American, early 60s, silver-streaked black low bun, mustard cardigan, white tee. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/KIE-GPT2-B2-v3.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

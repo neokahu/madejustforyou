@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the woman, Image 3 as the character reference for the man, Image 4 as the structure and texture reference for the suncatcher, and Image 5 as the style reference for its size on the glass. Keep the suncatcher exactly as Image 4, only slightly wider than tall. Medium close-up two-shot, chest-up, from inside at about 35 degrees to the window, window on the left. It hangs flat on the inside of the glass, front to the room, its black chain in an inverted V from its two top corner holes to one clear suction cup above it. It hangs in the upper left of the frame, in the pane above their heads, about the width of her head, low morning sun shining through it from beyond the glass. She stands front-left facing the window, looking up at the suncatcher. He stands just behind her right shoulder, his face beside hers, both readable, also looking up at it; his right hand rests on her shoulder. She: South Asian-American, early 60s, silver-streaked black low bun, open mustard cardigan over a white tee, small gold studs, one thin gold band on her left ring finger. He: South Asian-American, mid-60s, receding grey hair, grey moustache, navy crew-neck over a light-blue collar, one gold band on his left ring finger. Warm low morning sun from beyond the window. Clean, lived-in home. 50mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/ff/FF-B5a-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/SCALE-SILL-sd.png"
+ ]
+}

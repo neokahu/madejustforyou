@@ -1,0 +1,10 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference for the window Image 2 as the structure and texture reference for the suncatcher, and Image 3 as the scale reference for it hanging in a window. Keep the suncatcher exactly as its reference, about 1.2 times wider than tall. Medium close-up straight on to the upper pane of a white sash window: clear glass, a soft green garden beyond, the white meeting rail across the lower third, the tops of taped boxes along the bottom edge. The suncatcher hangs flat and still in the upper-middle of the frame, front to the room, its centre about 35 percent down the frame, about 40 percent of the frame width: its black chain runs in a V from one small clear suction cup on the glass above it to its two top corner holes. It has just been hung and the window and suncatcher are alone in the frame. Direct morning sun from the upper left outside, sun out of frame; daylight comes through the suncatcher. 50mm, photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-B6b-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SP2-window-v3.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

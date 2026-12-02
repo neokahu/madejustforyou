@@ -1,0 +1,17 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference for the living room, armchair and sash window, Images 2, 3, 4 as the grandfather, girl and boy character references, Image 5 as the structure and texture reference for the suncatcher, Image 6 as the style reference for how it hangs flat on the window glass, and Image 7 as the reference for the dog lead. Keep the suncatcher exactly as Image 5. Vertical medium shot, three-quarters front from the grandfather's left, seated eye height. He sits in the tan leather armchair, smiling, his arms beginning to reach round both children. The boy sits on his left knee, back against his side; the girl sits on the chair's right arm, her left arm round his shoulders. Behind them, in the upper left of the frame and in soft focus, the suncatcher hangs flat against the inside of the window glass on its black chain in a V from one small clear suction cup, front to the room, sun behind it, about a quarter of the pane's width. The tan leather dog lead lies coiled on the chair's left arm by the boy's knee. Grandpa: East Asian-American, looks 75, white side-parted hair, clean-shaven, rust-brown sweater vest over a light-blue chambray shirt; no ring, no watch, no glasses. Girl: East Asian-American, about 15, shoulder-length black hair with a blunt fringe, coral-pink hoodie. Boy: East Asian-American, about 8, short black hair, teal sweatshirt. All three faces in the upper half, smiling. Warm sun, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LOC-living.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-window-sd.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-lead.png"
+ ]
+}

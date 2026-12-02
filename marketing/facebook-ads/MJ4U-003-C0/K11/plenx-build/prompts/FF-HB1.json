@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference for the kitchen window, its deep white ledge, the worn blue-grey cushion and the white mug, and Image 2 as the structure and texture reference for the suncatcher. Keep the suncatcher exactly as Image 2, only slightly wider than tall. Keep Image 1's framing: medium shot of the window, head-on to the glass, camera just above the ledge. The suncatcher hangs on the inside of the glass in the middle of the lower pane, centred above the cushion, flat against the glass, front facing the room; its black chain rises in an inverted V from its two top corner holes to one small clear suction cup on the glass a hand's width above it. Its bottom edge sits a little above the ledge. It is small: about a quarter of the pane's width and about twice as wide as the mug. It is the only suncatcher. The cushion lies empty on the ledge below it, with a soft dip in its middle; the white mug stands at the glass side of the ledge. Early morning before sunrise: cool blue-grey skylight, no direct sun, no hard shadows, the suncatcher's colours soft and muted, no coloured light anywhere. The room is empty of people. Clean, well-kept home. 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/SET-SILL-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/P-SCENE.png"
+ ]
+}

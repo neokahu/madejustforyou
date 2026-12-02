@@ -1,0 +1,18 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background reference, Images 2 and 3 as the character reference for the woman, Images 4 and 5 for the man, Image 6 as the structure and texture reference for the suncatcher, Image 7 as the style reference for its size on the glass, and Image 8 as the composition reference for exactly where it hangs on the window. Keep the suncatcher exactly as Image 6. Medium-wide shot, eye level, the window up the left side. It hangs in exactly the same place as in Image 8: on the window's lower pane, centred left to right, flat on the inside of the glass, front to the room; its top edge a hand's width below the window's horizontal middle bar, its black chain in an inverted V from its two top corner holes to one clear suction cup just under that bar. It is small: about as wide as her head, a quarter of the pane's width. The empty cushion lies on the ledge. She stands at the ledge right of the cushion, waist-up, three-quarter profile, face readable, a white mug in each hand at waist height, eyes on the cushion. Behind her on the right he sits at a small table with his mug, looking at her. She: South Asian-American, early 60s, silver-streaked black low bun, mustard cardigan, white tee, thin gold band. He: South Asian-American, mid-60s, grey hair, grey moustache, navy crew-neck, gold band. Cool blue-grey light before sunrise. 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/SET-SILL-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/SCALE-SILL-sd.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FF-B5a.png"
+ ]
+}

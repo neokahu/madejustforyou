@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background reference for the room and the boxes, Image 2 as the character reference for Mom's hand, Image 3 for Dad's hands, Images 4 and 5 as the character reference for the son and daughter, and Image 6 as the structure and texture reference for the suncatcher. Keep the suncatcher exactly as its reference. Eye-level close-up in the emptied living room. Dad's two hands hold the suncatcher at his chest height by its left and right black frame edges, thumbs on the front border. Its black chain hangs loose from its two top corner holes and falls down behind the panel, out of sight; no part of the chain rises above its top edge. Only his forearms and olive cuffs are in frame, from the right. It fills about 70 percent of the frame width, upper half of the frame. Mom's right hand enters from frame left in its rust cardigan cuff: her index fingertip rests on the glass, touching the first dog's pointed ear outline, gold band visible. Two metres behind, soft but recognisable, the son and daughter crouch side by side among taped boxes, about 45 percent down the frame, both turned toward frame left, both watching Mom off frame left with soft, moved smiles; neither looks at the other. Son: about 35, gingham shirt rolled, fingers bare. Daughter: about 32, high puff, mustard sweater, fingers bare. Soft daylight, 50mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/ff/FF-B4-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/P-SCENE.png"
+ ]
+}

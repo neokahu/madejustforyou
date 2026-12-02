@@ -1,0 +1,10 @@
+{
+ "model": "omni-flash-12-video",
+ "server": "flow",
+ "duration": 8,
+ "resolution": "1080p",
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "prompt": "Slow, unhurried, emotional pacing, like a quiet moment in a film; nobody rushes. Very slow push-in toward the suncatcher on the window. For the first second the ledge is in cool shade. Then low morning sun reaches the window from beyond the glass: it comes through the suncatcher, its colours brighten, and a soft wash of warm colour slides slowly from the glass side across the empty cushion. For the last seconds the light rests on the cushion, still. The coloured light is a soft, shapeless wash, never a sharp outline and never brighter than the suncatcher; the sun itself stays out of frame. Clean, sharp digital video like a modern phone camera: no film grain, no noise; natural even skin tones, no colour shift. Constraint: faces, hands, rings and the suncatcher's shape, size, frame and artwork remain exactly as in the first frame; it stays flat on the glass and never spins, flips or narrows; every hand keeps five fingers; no lettering appears. The cushion and the mug stay exactly where they are; nobody appears.",
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FF-HB1.png"
+}

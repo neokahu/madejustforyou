@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Images 1 and 2 as the character reference for the woman, Images 3 and 4 for the man, Image 5 as the structure and texture reference for the suncatcher, and Image 6 as the reference for the room, the window, the empty cushion and exactly where and how big the suncatcher hangs. Keep everything as in Image 6: the plain wall, the white window, the empty faded blue cushion on the ledge, the small suncatcher centred on the lower pane at standing eye height. Medium shot from beside the window, looking back into the room at a 45-degree angle: she stands at the ledge, he has come to stand close beside her, his hand on her shoulder; both look straight across at the suncatcher at their eye level, sunlight on their faces. She: South Asian-American, early 60s, silver-streaked black low bun, mustard cardigan, white tee. He: South Asian-American, mid-60s, grey hair, grey moustache, navy crew-neck. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/KIE-GPT2-B2-v3.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

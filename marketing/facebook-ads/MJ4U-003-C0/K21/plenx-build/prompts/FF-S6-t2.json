@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference, Image 2 as the character reference for the woman, Image 3 as the character reference for the older man, Image 4 as the structure and texture reference for the suncatcher, Image 5 as the structure reference for it seen at an angle, and Image 6 as the reference for exactly where it hangs and how big it is. Keep the suncatcher exactly as Image 4: its black frame with spiral corners, slightly wider than tall. Keep Image 1's framing: inside her front room, a three-quarter two-shot from the room's right side. The suncatcher hangs in exactly the same place and at exactly the same size as in Image 6: centred on the lower pane of the white-sashed window, flat against the inside of the glass, front facing the room, its black chain in a V to one small clear suction cup on the glass just above it. It is small: about a quarter of the pane's width, a little smaller than her head. She stands left-centre, he stands right, side by side about a metre back from the window, both facing it in three-quarter profile, morning light on their faces; his hands loosely clasped at his waist. She: Black woman about 40, long dark locs tied back low, sage-green sweater; hands bare. He: white man about 70, bald crown, short silver-white fringe, white beard, oatmeal cardigan; hands bare, no ring, no watch. Warm mood. 35mm, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/ff/S6-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/P-34R.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FF-S5b.png"
+ ]
+}
