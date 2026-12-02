@@ -1,0 +1,377 @@
+{
+ "concept": "K03",
+ "version": "plenx-35s",
+ "script": "marketing/facebook-ads/MJ4U-003-C0/K03/script.md",
+ "duration_s": 35.0,
+ "band_center_y": 375,
+ "caption_box": null,
+ "hook_window_s": 5.4,
+ "notes": [
+  "25 s script re-timed to 35 s (owner 2026-12-01, K06 method): every shot held longer, beat order and every caption word unchanged.",
+  "Arm A hook sentence joined on one card (owner: hook sentence on one card); 64 px so both lines fit 950 px.",
+  "All camera moves done in the edit (clips generated with a locked camera), zoom <=1.08 on clips/stills; the name close-up is a slow L->R slide on the real artwork at 1.15-1.18 of cover (script allows <=1.3).",
+  "Push-ins on shots with heads near the top caption band are anchored at the top edge, so the picture grows downward, away from the band."
+ ],
+ "segments": {
+  "1A": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-1A-t2.mp4",
+   "in_s": 0.3,
+   "out_s": 2.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "src": [
+     590,
+     1150
+    ],
+    "ease": "smooth",
+    "out": [
+     590,
+     1150
+    ]
+   }
+  },
+  "1B": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-1B.mp4",
+   "in_s": 0.3,
+   "out_s": 2.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     600,
+     560
+    ],
+    "ease": "smooth",
+    "out": [
+     600,
+     560
+    ]
+   }
+  },
+  "S2": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-S2.mp4",
+   "in_s": 0.5,
+   "out_s": 3.3,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     540,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B3": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-B3.mp4",
+   "in_s": 0.5,
+   "out_s": 3.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "src": [
+     700,
+     700
+    ],
+    "ease": "smooth",
+    "out": [
+     700,
+     700
+    ]
+   }
+  },
+  "B4": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-B4.mp4",
+   "in_s": 0.5,
+   "out_s": 3.7,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     540,
+     1150
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     1150
+    ]
+   }
+  },
+  "B4b": {
+   "type": "still",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/ST-B4b.png",
+   "move": {
+    "zoom": [
+     1.02,
+     1.07
+    ],
+    "src": [
+     [
+      620,
+      1100
+     ],
+     [
+      820,
+      1100
+     ]
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     960
+    ]
+   }
+  },
+  "B5": {
+   "type": "still",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/_prep/K03-names-canvas.png",
+   "move": {
+    "zoom": [
+     1.15,
+     1.18
+    ],
+    "src": [
+     [
+      1000,
+      1320
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    "out": [
+     540,
+     1000
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B6a": {
+   "type": "still",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/ST-B6a.png",
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     720,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "B6b": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-B6b-t2.mp4",
+   "in_s": 0.5,
+   "out_s": 4.5,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "src": [
+     540,
+     700
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     700
+    ]
+   }
+  },
+  "B6c": {
+   "type": "still",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/ST-B6c.png",
+   "move": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "src": [
+     720,
+     1700
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     1275
+    ]
+   }
+  },
+  "S7": {
+   "type": "endcard"
+  }
+ },
+ "endcard": {
+  "render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K03.png"
+ },
+ "arms": [
+  {
+   "id": "A",
+   "ad_key": "MJ4U-003_C0_K03X1-H66_E0_v01",
+   "timeline": [
+    {
+     "seg": "1A",
+     "start_s": 0.0,
+     "end_s": 2.6
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "Mom and Dad's new window",
+      "holds every family dog."
+     ],
+     "start_s": 0.2,
+     "end_s": 5.4,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "ad_key": "MJ4U-003_C0_K03X1-H27_E0_v01",
+   "timeline": [
+    {
+     "seg": "1B",
+     "start_s": 0.0,
+     "end_s": 2.6
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "She's holding every",
+      "dog they ever had."
+     ],
+     "start_s": 0.2,
+     "end_s": 5.4,
+     "size": 76
+    }
+   ]
+  }
+ ],
+ "body_timeline": [
+  {
+   "seg": "S2",
+   "start_s": 2.6,
+   "end_s": 5.4
+  },
+  {
+   "seg": "B3",
+   "start_s": 5.4,
+   "end_s": 8.8
+  },
+  {
+   "seg": "B4",
+   "start_s": 8.8,
+   "end_s": 12.0
+  },
+  {
+   "seg": "B4b",
+   "start_s": 12.0,
+   "end_s": 14.8
+  },
+  {
+   "seg": "B5",
+   "start_s": 14.8,
+   "end_s": 19.0
+  },
+  {
+   "seg": "B6a",
+   "start_s": 19.0,
+   "end_s": 23.2
+  },
+  {
+   "seg": "B6b",
+   "start_s": 23.2,
+   "end_s": 27.2
+  },
+  {
+   "seg": "B6c",
+   "start_s": 27.2,
+   "end_s": 32.5
+  },
+  {
+   "seg": "S7",
+   "start_s": 32.5,
+   "end_s": 35.0
+  }
+ ],
+ "body_captions": [
+  {
+   "lines": [
+    "All four dogs they lost",
+    "grew up there."
+   ],
+   "start_s": 5.4,
+   "end_s": 9.6,
+   "size": 76
+  },
+  {
+   "lines": [
+    "Their kids picked",
+    "each breed and name:"
+   ],
+   "start_s": 9.6,
+   "end_s": 14.8,
+   "size": 76
+  },
+  {
+   "lines": [
+    "Lady, Buster,",
+    "Rosie and Finn."
+   ],
+   "start_s": 14.8,
+   "end_s": 19.0,
+   "size": 76
+  },
+  {
+   "lines": [
+    "Dad hung it in",
+    "the new window first,"
+   ],
+   "start_s": 19.0,
+   "end_s": 23.2,
+   "size": 76
+  },
+  {
+   "lines": [
+    "before a single box",
+    "was unpacked."
+   ],
+   "start_s": 23.2,
+   "end_s": 27.2,
+   "size": 76
+  }
+ ]
+}

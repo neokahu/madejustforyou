@@ -1,0 +1,92 @@
+{
+ "His neighbor still / watches the empty porch.": {
+  "bbox": [
+   86,
+   295,
+   991,
+   477
+  ],
+  "size": 72,
+  "inside_safe": true
+ },
+ "He hopes / she'll smile today.": {
+  "bbox": [
+   204,
+   290,
+   873,
+   482
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Bailey's bowl was still / by her door.": {
+  "bbox": [
+   134,
+   290,
+   945,
+   482
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "She knew / Bailey at once.": {
+  "bbox": [
+   265,
+   289,
+   813,
+   482
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "He'd chosen her Beagle / and added Bailey's name.": {
+  "bbox": [
+   90,
+   295,
+   987,
+   477
+  ],
+  "size": 72,
+  "inside_safe": true
+ },
+ "Bailey greeted him / every morning.": {
+  "bbox": [
+   193,
+   290,
+   886,
+   482
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "They hung it together / in her window.": {
+  "bbox": [
+   142,
+   290,
+   938,
+   467
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "That morning, she smiled / at him again.": {
+  "bbox": [
+   79,
+   294,
+   1000,
+   480
+  ],
+  "size": 74,
+  "inside_safe": true
+ },
+ "He knew her Beagle's name / long before he learned hers.": {
+  "bbox": [
+   88,
+   300,
+   990,
+   471
+  ],
+  "size": 66,
+  "inside_safe": true
+ }
+}

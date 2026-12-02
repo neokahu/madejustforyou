@@ -1,0 +1,395 @@
+{
+ "concept": "K21",
+ "version": "plenx-35s",
+ "script": "marketing/facebook-ads/MJ4U-003-C0/K21/script.md",
+ "duration_s": 35.0,
+ "band_center_y": 375,
+ "caption_box": null,
+ "hook_window_s": 5.8,
+ "notes": [
+  "25 s script re-timed to 35 s (owner 2026-12-01, K06 method): every shot held longer, beat order and every caption word unchanged.",
+  "Arm A hook is two sentences, so it stays two cards (one sentence each); arm B's one sentence is on one card at 66 px.",
+  "A2 uses its first 3.0 s; B2 uses 0.5-3.5 s only (he turns to camera after 4.5 s).",
+  "All camera moves done in the edit (locked-camera clips), zoom <=1.08; B2's pan is a 1.06 crop sliding left to right.",
+  "S5a memory still given a past grade in the edit (script: 'clearly past grade'): 55 % desaturated, warm, lifted blacks, soft vignette (prep step).",
+  "Push-ins on shots with heads near the top caption band are anchored at the top edge, so the picture grows downward, away from the band."
+ ],
+ "segments": {
+  "A1": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-A1-t6-sad.mp4",
+   "in_s": 0.0,
+   "out_s": 2.8,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     540,
+     900
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     900
+    ]
+   }
+  },
+  "A2": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-A2-t4-sad.mp4",
+   "in_s": 0.0,
+   "out_s": 3.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     540,
+     900
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     900
+    ]
+   }
+  },
+  "B1": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-B1.mp4",
+   "in_s": 0.0,
+   "out_s": 2.8,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "src": [
+     540,
+     900
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     900
+    ]
+   }
+  },
+  "B2": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-B2.mp4",
+   "in_s": 0.5,
+   "out_s": 3.5,
+   "move": {
+    "zoom": [
+     1.06,
+     1.06
+    ],
+    "src": [
+     [
+      480,
+      1000
+     ],
+     [
+      600,
+      1000
+     ]
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     1000
+    ]
+   }
+  },
+  "S2": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-S2.mp4",
+   "in_s": 0.5,
+   "out_s": 4.5,
+   "move": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "src": [
+     540,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth"
+   }
+  },
+  "S3": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-S3.mp4",
+   "in_s": 0.3,
+   "out_s": 4.1,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "src": [
+     540,
+     1000
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     1000
+    ]
+   }
+  },
+  "S4": {
+   "type": "still",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/cuts/_prep/K21-names-canvas.png",
+   "move": {
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "src": [
+     1092,
+     1184
+    ],
+    "out": [
+     540,
+     960
+    ],
+    "ease": "smooth"
+   }
+  },
+  "S5a": {
+   "type": "still",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/cuts/_prep/ST-S5a-past.png",
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "src": [
+     720,
+     1700
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     1275
+    ]
+   }
+  },
+  "S5b": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-S5b.mp4",
+   "in_s": 0.3,
+   "out_s": 4.5,
+   "move": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "src": [
+     540,
+     1000
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     1000
+    ]
+   }
+  },
+  "S6": {
+   "type": "clip",
+   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/clips/CLIP-S6.mp4",
+   "in_s": 1.0,
+   "out_s": 7.5,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     540,
+     1000
+    ],
+    "ease": "smooth",
+    "out": [
+     540,
+     1000
+    ]
+   }
+  },
+  "S7": {
+   "type": "endcard"
+  }
+ },
+ "endcard": {
+  "render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K21.png"
+ },
+ "arms": [
+  {
+   "id": "A",
+   "ad_key": "MJ4U-003_C0_K21X1-H92_E0_v01",
+   "timeline": [
+    {
+     "seg": "A1",
+     "start_s": 0.0,
+     "end_s": 2.8
+    },
+    {
+     "seg": "A2",
+     "start_s": 2.8,
+     "end_s": 5.8
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "His neighbor still",
+      "watches the empty porch."
+     ],
+     "start_s": 0.1,
+     "end_s": 3.2,
+     "size": 72
+    },
+    {
+     "lines": [
+      "He hopes",
+      "she'll smile today."
+     ],
+     "start_s": 3.2,
+     "end_s": 5.8,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "ad_key": "MJ4U-003_C0_K21X1-H62_E0_v01",
+   "timeline": [
+    {
+     "seg": "B1",
+     "start_s": 0.0,
+     "end_s": 2.8
+    },
+    {
+     "seg": "B2",
+     "start_s": 2.8,
+     "end_s": 5.8
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "He knew her Beagle's name",
+      "long before he learned hers."
+     ],
+     "start_s": 0.1,
+     "end_s": 5.8,
+     "size": 66
+    }
+   ]
+  }
+ ],
+ "body_timeline": [
+  {
+   "seg": "S2",
+   "start_s": 5.8,
+   "end_s": 9.8
+  },
+  {
+   "seg": "S3",
+   "start_s": 9.8,
+   "end_s": 13.6
+  },
+  {
+   "seg": "S4",
+   "start_s": 13.6,
+   "end_s": 18.0
+  },
+  {
+   "seg": "S5a",
+   "start_s": 18.0,
+   "end_s": 21.8
+  },
+  {
+   "seg": "S5b",
+   "start_s": 21.8,
+   "end_s": 26.0
+  },
+  {
+   "seg": "S6",
+   "start_s": 26.0,
+   "end_s": 32.5
+  },
+  {
+   "seg": "S7",
+   "start_s": 32.5,
+   "end_s": 35.0
+  }
+ ],
+ "body_captions": [
+  {
+   "lines": [
+    "Bailey's bowl was still",
+    "by her door."
+   ],
+   "start_s": 5.8,
+   "end_s": 9.8,
+   "size": 76
+  },
+  {
+   "lines": [
+    "She knew",
+    "Bailey at once."
+   ],
+   "start_s": 9.8,
+   "end_s": 13.6,
+   "size": 76
+  },
+  {
+   "lines": [
+    "He'd chosen her Beagle",
+    "and added Bailey's name."
+   ],
+   "start_s": 13.6,
+   "end_s": 18.0,
+   "size": 72
+  },
+  {
+   "lines": [
+    "Bailey greeted him",
+    "every morning."
+   ],
+   "start_s": 18.0,
+   "end_s": 21.6,
+   "size": 76
+  },
+  {
+   "lines": [
+    "They hung it together",
+    "in her window."
+   ],
+   "start_s": 22.1,
+   "end_s": 26.0,
+   "size": 76
+  },
+  {
+   "lines": [
+    "That morning, she smiled",
+    "at him again."
+   ],
+   "start_s": 26.0,
+   "end_s": 30.5,
+   "size": 74
+  }
+ ]
+}
