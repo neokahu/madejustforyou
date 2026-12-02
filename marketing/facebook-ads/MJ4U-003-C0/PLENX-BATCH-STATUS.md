@@ -34,7 +34,7 @@ Same prompt on Seedream 5.5 (PlenxAI) and GPT Image 2 (kie); size + hold referen
 - **K03 S2:** pick `KIE-GPT2-S2-v7.png` (front two-shot on the sofa, panel ~1x Mom's face, no chain, daughter's hand on Mom's shoulder). Alt `FF-S2-v7.png` (Seedream; short chain stub at the right corner).
 - **K03 B4:** pick `FF-B4-v6.png` (Seedream; Mom and Dad standing, panel ~Dad's face width, her fingertip on the glass, kids soft behind; minor: the kids look at camera, not at Mom). GPT Image 2 take rejected (panel ~1.5x face). This shot now differs from the shot list (was a CU at ~70 % frame width): the owner's size ruling wins.
 - **K11 HB1:** `KIE-GPT2-HB1.png` (B3-v3's window with nobody in it, pre-sunrise cool light, same hang spot and size). Replaces the old `FF-HB1.json` (NBP, old window), which is not run.
-- Model score so far on held size: Seedream won 1B, B4; GPT Image 2 won K21 B1/S6, K03 B3, S2. Keep running both.
+- Model score so far on held size: Seedream won K03 1B, S2, B4; GPT Image 2 won K21 B1/S6, K03 B3 (its S2 was "too dark"). Keep running both.
 - **Owner verdict (2026-12-02):** S2 GPT2 rejected ("panel too dark"); **S2 = Seedream `FF-S2-v7`** (chain stub acceptable); **B4 = Seedream `FF-B4-v6`**; GPT2 B4 rejected; **HB1 OK**. All three copied into `FINAL/`, ledger set. **All frames for the 5 concepts are now approved.** Seedream won 1B, S2, B4 in K03.
 - (done) After owner OK: copy picks into `FINAL/` (replace the rejected `FINAL/FF-B4.png`), set ledger rows to `kept`/`rejected`, then Next step 3 (clip prompts).
 
