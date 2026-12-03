@@ -20,3 +20,24 @@ We plan to sell your pet collar memorial signs through Teeinblue and need to con
 4. Is the 23x28 cm version of each one available with the same slot sizes?
 
 Thank you.
+
+---
+
+## Bản tiếng Việt (2026-12-03)
+
+Chào đội ngũ Printbelle,
+
+Bên mình dự định bán khung tưởng niệm thú cưng có khe luồn vòng cổ của Printbelle qua Teeinblue, nên cần xác nhận kích thước khe trước khi làm file in.
+
+1. V2 Pet Memorial Sign - Dark Gray Frame (UPMSV2-Dark Gray Frame), cỡ 23x23 cm:
+   - Mỗi khe luồn vòng cổ có kích thước bao nhiêu (rộng x cao, tính bằng cm)?
+   - Thư mục "Combined template" của mẫu Big Collar có một khe thứ ba, cao hơn, khoảng 1,5 x 7,6 cm. Khe đó có phải của mẫu V2 Dark Gray Frame không?
+   - Template trên trang V2 Dark Gray Frame đang hiện khe nhỏ của mẫu Pet Memorial Sign (UPMS). Link đó còn đúng không? Nếu không, nhờ gửi giúp template đúng.
+
+2. Big Collar Pet Memorial Sign - Dark Gray Frame (UBPMS-Dark Gray Frame): bên mình đo trên template 23x23 cm thì khe là 1,5 x 5,0 cm. Như vậy đúng không?
+
+3. Mẫu V2 Dark Gray Frame và mẫu Big Collar có dùng cùng một loại khung không (cùng màu xám đậm, cùng cấu tạo lớp, cùng chân đế và móc treo)? Bên mình muốn hai cỡ đặt cạnh nhau trông giống nhau.
+
+4. Bản 23x28 cm của mỗi mẫu có cùng kích thước khe không?
+
+Cảm ơn.
