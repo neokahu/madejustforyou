@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S6-cine.png",
+ "prompt": "The grandfather bursts into an open-mouthed laugh at the suncatcher, then turns his laughing face to the children, who laugh with him. The camera pushes forward and right past the blurred fern, medium shot to medium close-up, with slight handheld drift. Warm late sun from the window behind him at frame left backlights them and rims his hair. Natural motion blur on moving hands, shallow depth of field, visible skin pores and texture, shot on 35mm. The suncatcher keeps its exact shape, artwork and size, upright in the same hands; nothing new appears; faces stay the same."
+}
