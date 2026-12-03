@@ -12,7 +12,9 @@ _SESSION-LOGS/
 
 ## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-03)
 
-**NEXT: finish the K09 Grandpa rebuild (all clips made; fix 4 listed issues, build + check the 35 s cut, open it), then the same method for the other ads. Read `sessions/2026-12-03-c0-clips-and-35s-cuts.md` section 8 first (self-contained), then `research/reference/cinematography-for-ai-ads-2026-12.md`.** PlenxAI first, always. Show the owner finished video only. Demo product for the FB-ads screen recording: `products/DEMO-000-sample-suncatcher/`.
+**K09 Grandpa arm B rebuilt (2026-12-03 late), cut opened for the owner: `products/.../K09/gatec/cuts/K09-B-plenx-35s.mp4`; see `sessions/2026-12-03-c0-clips-and-35s-cuts.md` section 9. NEXT: owner verdict, then the same method for K01/K03/K11/K21.**
+
+_Before:_ **NEXT: finish the K09 Grandpa rebuild (all clips made; fix 4 listed issues, build + check the 35 s cut, open it), then the same method for the other ads. Read `sessions/2026-12-03-c0-clips-and-35s-cuts.md` section 8 first (self-contained), then `research/reference/cinematography-for-ai-ads-2026-12.md`.** PlenxAI first, always. Show the owner finished video only. Demo product for the FB-ads screen recording: `products/DEMO-000-sample-suncatcher/`.
 
 _Older (2026-12-02) below:_
 

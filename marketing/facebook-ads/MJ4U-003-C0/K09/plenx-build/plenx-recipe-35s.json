@@ -6,135 +6,130 @@
   "band_center_y": 1140,
   "caption_box": null,
   "hook_window_s": 4.3,
-  "notes": "Arm B only (arm A on hold: hook caption conflict with owner). Opens on S1B (owner 2026-12-02). S2 = CLIP-S2-v3 0-3.3 s (ends on the girl kneeling, cuts into S3 with her already kneeling); S4 = CLIP-S4-t2; S7 = CLIP-S7-v3 0-4.45 s. Old CLIP-S2/CLIP-S7 rejected. 25 s script x~1.444 to 32.5 s + 2.5 s end card. Push-ins done here. Re-timed so every body card is >=3.5 s at <=2.0 w/s and no caption sits on S6 (Grandpa's and the boy's faces fill the band there): name close-up held 7.2 s for 'and added Duke's name' + 'He read it and laughed out loud'; S6 laugh is wordless. S3 and S8 anchored at the bottom so faces rise above the band. S7 pull-out re-anchored at the top edge (was about y 700) on 2026-12-03 so Grandpa's face stays below the TOP caption (caption_zones.py).",
+  "notes": "Arm B. 2026-12-03 cine rebuild per K09/camera-plan.md: all clips PlenxAI Seedance 2.5 nova (cine frames). S1B counter-zoomed to ~18%; S4 chain removed at the frame; S7 cheek dots recoloured; S8 re-framed (hang spot as S7, lead back); 0.4 s dissolve S7->S8 in rough_k09_plenx.py. J/L-cuts in the plan are sound cues: no clip audio and the music is a placeholder, so they wait for the licensed track. Arm B only (arm A on hold: hook caption conflict with owner). Opens on S1B (owner 2026-12-02). S2 = CLIP-S2-v3 0-3.3 s (ends on the girl kneeling, cuts into S3 with her already kneeling); S4 = CLIP-S4-t2; S7 = CLIP-S7-v3 0-4.45 s. Old CLIP-S2/CLIP-S7 rejected. 25 s script x~1.444 to 32.5 s + 2.5 s end card. Push-ins done here. Re-timed so every body card is >=3.5 s at <=2.0 w/s and no caption sits on S6 (Grandpa's and the boy's faces fill the band there): name close-up held 7.2 s for 'and added Duke's name' + 'He read it and laughed out loud'; S6 laugh is wordless. S3 and S8 anchored at the bottom so faces rise above the band. S7 pull-out re-anchored at the top edge (was about y 700) on 2026-12-03 so Grandpa's face stays below the TOP caption (caption_zones.py).",
   "segments": {
     "S1B": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S1B.mp4",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S1B-cine-t2.mp4",
       "in_s": 0.0,
-      "out_s": 4.3
+      "out_s": 4.3,
+      "move": {
+        "zoom": [
+          1.135,
+          1.0
+        ],
+        "src": [
+          243,
+          482
+        ],
+        "out": [
+          364.5,
+          723
+        ],
+        "ease": "linear"
+      },
+      "note": "generated push-through runs ~+34% by 4.3 s (measured, ORB); counter-zoom 1.135->1.0 about the push's fixed point leaves ~+18% (<=5%/s)"
     },
     "S2": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S2-v3.mp4",
-      "in_s": 0.0,
-      "out_s": 3.3
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S2-cine.mp4",
+      "in_s": 0.2,
+      "out_s": 3.5
     },
     "S3": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S3.mp4",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S3-cine.mp4",
       "in_s": 0.5,
       "out_s": 4.3,
       "move": {
         "zoom": [
-          1.06,
-          1.08
+          1.08,
+          1.14
         ],
         "src": [
-          [
-            500,
-            1920
-          ],
-          [
-            580,
-            1920
-          ]
+          540,
+          0
         ],
         "out": [
           540,
-          1920
+          0
         ],
-        "ease": "smooth"
+        "ease": "smooth",
+        "note": "small edit push anchored at the top edge: his head drops below the TOP caption, panel stays fully in frame"
       }
     },
     "S4": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S4-t2.mp4",
-      "in_s": 0.0,
-      "out_s": 3.0,
-      "move": {
-        "zoom": [
-          1.0,
-          1.08
-        ],
-        "src": [
-          540,
-          1450
-        ],
-        "out": [
-          540,
-          1450
-        ],
-        "ease": "smooth"
-      }
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S4-cine-v2.mp4",
+      "in_s": 0.8,
+      "out_s": 3.8,
+      "note": "chain-free frame FF-S4-cine-v2"
     },
     "S5": {
       "type": "still",
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/cuts/_prep/K09-shot4-canvas.png",
       "move": {
         "zoom": [
-          1.0817,
-          1.2054
+          1.15,
+          1.15
         ],
         "src": [
-          1075,
-          1148
+          [
+            1095,
+            1000
+          ],
+          [
+            1092,
+            1175
+          ]
         ],
         "out": [
           540,
-          652.7
+          700
         ],
-        "ease": "smooth"
+        "ease": "smooth",
+        "note": "tilt ears -> name, ~7% of frame height over 7.2 s (camera-plan S5)"
       }
     },
     "S6": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S6.mp4",
-      "in_s": 0.5,
-      "out_s": 3.9,
-      "move": {
-        "zoom": [
-          1.0,
-          1.05
-        ],
-        "src": [
-          324,
-          486
-        ],
-        "out": [
-          486,
-          729
-        ],
-        "ease": "smooth"
-      }
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S6-realprompt.mp4",
+      "in_s": 0.0,
+      "out_s": 3.4,
+      "note": "approved look; generated push, no edit move"
     },
     "S7": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S7-v3.mp4",
-      "in_s": 0.0,
-      "out_s": 3.9,
-      "move": {"zoom": [1.08, 1.0], "src": [540, 0], "out": [540, 0], "ease": "smooth"}
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S7-cine-t2-fix.mp4",
+      "in_s": 0.3,
+      "out_s": 4.3,
+      "note": "magenta cheek dots recoloured (patch/s7_cheek_fix.py); locked"
     },
     "S8": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S8.mp4",
-      "in_s": 0.5,
-      "out_s": 4.1,
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S8-cine-v2.mp4",
+      "in_s": 0.8,
+      "out_s": 4.4,
       "move": {
         "zoom": [
           1.0,
-          1.06
+          1.08
         ],
         "src": [
-          540,
-          1920
+          480,
+          900
         ],
         "out": [
-          540,
-          1920
+          480,
+          900
         ],
         "ease": "smooth"
-      }
+      },
+      "dissolve_from": {
+        "seg": "S7",
+        "frames": 10
+      },
+      "note": "panel at the S7 hang spot + Duke's lead back (FF-S8-cine-v2); locked clip + 8% edit push; 0.4 s dissolve in from S7"
     },
     "S9": {
       "type": "endcard"
@@ -216,17 +211,21 @@
         "his Boxer died."
       ],
       "start_s": 4.3,
-      "end_s": 8.0,
-      "size": 76
+      "end_s": 7.9,
+      "size": 76,
+      "force_zone": "TOP",
+      "force_reason": "S2 top = empty window and wall; LOWER covered the wrapped panel in the 0.3 s it runs into S3"
     },
     {
       "lines": [
         "So his grandkids chose",
         "a Boxer suncatcher"
       ],
-      "start_s": 8.0,
-      "end_s": 11.9,
-      "size": 76
+      "start_s": 7.9,
+      "end_s": 11.4,
+      "size": 76,
+      "force_zone": "TOP",
+      "force_reason": "S3 has his face up top and the panel below; LOWER covered the panel, TOP touches at most his hair edge; ends at the S4 cut (TOP there = the girl's face)"
     },
     {
       "lines": [

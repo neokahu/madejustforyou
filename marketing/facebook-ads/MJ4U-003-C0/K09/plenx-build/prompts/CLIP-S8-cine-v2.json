@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S8-cine-v2.png",
+ "prompt": "Locked camera, perfectly still. The grandfather pulls both children close against him, smiling with warm, quiet joy; the girl rests her head on his shoulder and the boy leans into his chest. Warm sun through the window behind them rims their hair. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher stays fixed flat on the window glass and remains exactly as in the first frame, same size, same chain; the leather lead stays on the armrest; faces stay the same."
+}

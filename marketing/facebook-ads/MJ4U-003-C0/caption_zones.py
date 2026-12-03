@@ -300,7 +300,11 @@ def assign(K, recipe_path, debug_dir=None):
                               eye_mouth_hits=eye_hits, edge_density=round(float(np.mean(edges)), 4),
                               overlap_times_s=sorted(set(worst))[:12])
             clear = [z for z in ZONES if st[z]["face_overlap_px"] == 0 and st[z]["protect_overlap_px"] == 0]
-            if clear:
+            if c.get("force_zone") in ZONES:   # per-card override with a reason (e.g. hair edge beats covering the product)
+                pick = c["force_zone"]
+                status = ("clear" if pick in clear else "FORCED: " + c.get("force_reason", "")) + \
+                         ("" if st[pick]["eye_mouth_hits"] == 0 else ", TOUCHES EYES/MOUTH")
+            elif clear:
                 pick = min(clear, key=lambda z: st[z]["edge_density"] + (0.03 if prev and z != prev else 0))
                 status = "clear"
             else:

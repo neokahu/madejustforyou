@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Edit Image 1 and keep everything else exactly as it is: the three people, their faces, smiles and poses, the armchair, the light, the window, the mug, the fern and the framing. Make only two changes. First, move the hanging suncatcher down: it now hangs on the lower window pane, just below the middle wooden bar of the window, centred in that pane, about a hand's width above the girl's head, the same way it hangs in Image 2: one clear suction cup on the glass just under the bar, its black chain in a V down to the two top corners, the panel flat on the glass. Keep the suncatcher the same size, same artwork and same glow as in Image 1; nothing else hangs in the window and the upper pane is now empty. Second, a tan leather dog lead with a brass clip, the same lead as in Image 3, lies draped over the armrest at frame right, beside the boy, its loop hanging down the side of the chair. Grandfather: East Asian, face unchanged. Photorealistic, same warm late sun.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S8-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S7-cine-t2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S2-cine.png"
+ ]
+}

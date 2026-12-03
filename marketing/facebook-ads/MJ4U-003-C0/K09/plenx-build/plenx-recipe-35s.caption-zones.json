@@ -33,12 +33,23 @@
        973,
        472
       ],
-      "face_overlap_px": 14651,
+      "face_overlap_px": 706214,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0368,
+      "edge_density": 0.0214,
       "overlap_times_s": [
-       3.21
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       1.96,
+       2.21,
+       2.46,
+       2.71,
+       2.96
       ]
      },
      "LOWER": {
@@ -52,7 +63,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0492,
+      "edge_density": 0.0111,
       "overlap_times_s": []
      }
     }
@@ -63,16 +74,16 @@
      "his Boxer died."
     ],
     "start_s": 4.3,
-    "end_s": 8.0,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "end_s": 7.9,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      135,
-     1319,
+     269,
      946,
-     1508
+     458
     ],
-    "status": "clear",
+    "status": "FORCED: S2 top = empty window and wall; LOWER covered the wrapped panel in the 0.3 s it runs into S3",
     "samples": 16,
     "candidates": {
      "TOP": {
@@ -83,11 +94,14 @@
        946,
        458
       ],
-      "face_overlap_px": 0,
+      "face_overlap_px": 74986,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0342,
-      "overlap_times_s": []
+      "edge_density": 0.005,
+      "overlap_times_s": [
+       7.79,
+       7.88
+      ]
      },
      "LOWER": {
       "center_y": 1410,
@@ -97,11 +111,14 @@
        946,
        1508
       ],
-      "face_overlap_px": 0,
+      "face_overlap_px": 72885,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0308,
-      "overlap_times_s": []
+      "edge_density": 0.0305,
+      "overlap_times_s": [
+       7.79,
+       7.88
+      ]
      }
     }
    },
@@ -110,18 +127,18 @@
      "So his grandkids chose",
      "a Boxer suncatcher"
     ],
-    "start_s": 8.0,
-    "end_s": 11.9,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "start_s": 7.9,
+    "end_s": 11.4,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      100,
-     1318,
+     268,
      982,
-     1508
+     458
     ],
-    "status": "clear",
-    "samples": 17,
+    "status": "FORCED: S3 has his face up top and the panel below; LOWER covered the panel, TOP touches at most his hair edge; ends at the S4 cut (TOP there = the girl's face)",
+    "samples": 15,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -131,14 +148,23 @@
        982,
        458
       ],
-      "face_overlap_px": 479631,
+      "face_overlap_px": 359402,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 6,
-      "edge_density": 0.0528,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0152,
       "overlap_times_s": [
-       11.5,
-       11.75,
-       11.88
+       7.92,
+       8.17,
+       8.42,
+       8.67,
+       8.92,
+       9.17,
+       9.42,
+       9.67,
+       9.92,
+       10.17,
+       10.42,
+       10.67
       ]
      },
      "LOWER": {
@@ -149,11 +175,19 @@
        982,
        1508
       ],
-      "face_overlap_px": 0,
+      "face_overlap_px": 227475,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 0,
-      "edge_density": 0.0752,
-      "overlap_times_s": []
+      "eye_mouth_hits": 2,
+      "edge_density": 0.0795,
+      "overlap_times_s": [
+       7.92,
+       8.17,
+       8.42,
+       8.67,
+       9.17,
+       9.42,
+       9.92
+      ]
      }
     }
    },
@@ -184,9 +218,9 @@
        458
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 673788,
+      "protect_overlap_px": 192086,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1875,
+      "edge_density": 0.1547,
       "overlap_times_s": [
        14.58,
        14.83,
@@ -213,7 +247,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0,
+      "edge_density": 0.0049,
       "overlap_times_s": []
      }
     }
@@ -245,9 +279,9 @@
        473
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 887520,
+      "protect_overlap_px": 585918,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1983,
+      "edge_density": 0.183,
       "overlap_times_s": [
        18.08,
        18.33,
@@ -274,7 +308,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0,
+      "edge_density": 0.0009,
       "overlap_times_s": []
      }
     }
@@ -305,19 +339,23 @@
        949,
        473
       ],
-      "face_overlap_px": 60000,
+      "face_overlap_px": 363281,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0584,
+      "edge_density": 0.0355,
       "overlap_times_s": [
        25.0,
        25.25,
        25.5,
-       28.0,
-       28.25,
-       28.5,
-       28.75,
-       28.88
+       25.75,
+       26.0,
+       26.25,
+       26.5,
+       26.75,
+       27.0,
+       27.25,
+       27.5,
+       27.75
       ]
      },
      "LOWER": {
@@ -328,13 +366,14 @@
        949,
        1523
       ],
-      "face_overlap_px": 414837,
+      "face_overlap_px": 318022,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 11,
-      "edge_density": 0.0508,
+      "eye_mouth_hits": 10,
+      "edge_density": 0.0297,
       "overlap_times_s": [
+       25.0,
+       25.25,
        27.0,
-       27.25,
        27.5,
        27.75,
        28.0,
@@ -353,15 +392,15 @@
     ],
     "start_s": 28.9,
     "end_s": 32.5,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      76,
-     1318,
+     268,
      1003,
-     1508
+     458
     ],
-    "status": "clear",
+    "status": "FLAG: no clear zone; least overlap",
     "samples": 16,
     "candidates": {
      "TOP": {
@@ -372,12 +411,23 @@
        1003,
        458
       ],
-      "face_overlap_px": 1712,
-      "protect_overlap_px": 0,
-      "eye_mouth_hits": 1,
-      "edge_density": 0.056,
+      "face_overlap_px": 39777,
+      "protect_overlap_px": 171060,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0107,
       "overlap_times_s": [
-       31.17
+       28.92,
+       29.17,
+       29.42,
+       29.67,
+       29.92,
+       30.17,
+       30.42,
+       30.67,
+       30.92,
+       31.17,
+       31.42,
+       31.67
       ]
      },
      "LOWER": {
@@ -388,11 +438,17 @@
        1003,
        1508
       ],
-      "face_overlap_px": 0,
+      "face_overlap_px": 461386,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 0,
-      "edge_density": 0.0874,
-      "overlap_times_s": []
+      "eye_mouth_hits": 5,
+      "edge_density": 0.0307,
+      "overlap_times_s": [
+       28.92,
+       31.92,
+       32.17,
+       32.42,
+       32.46
+      ]
      }
     }
    }

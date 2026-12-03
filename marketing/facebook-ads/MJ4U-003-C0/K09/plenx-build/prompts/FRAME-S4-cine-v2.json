@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, character and background reference and edit it. Keep everything exactly as it is: the two children, their faces and expressions, the grandfather's hands and how they hold the parcel, the brown paper, the blue ribbon bow, the top of the suncatcher showing above the paper with its artwork and frame, the light and the framing. Make only one change: remove the black metal chain completely. There is no chain anywhere: none along the right edge of the suncatcher, none past his right hand, none lying on his lap. Where the chain was, show what is behind it: the boy's teal sweater, the dark grey trouser fabric and the edge of the brown paper. The two small corner rings on the suncatcher frame stay, empty. Photorealistic, same warm window light.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S4-cine.png"
+ ]
+}
