@@ -1,0 +1,63 @@
+{
+  "_comment": "DEMO ONLY. Sample ad content for screen-recording the full upload flow. Same schema as real products (engine/upload_draft.py). primary_text = array of lines.",
+  "product_id": "DEMO-000",
+  "product_name": "Dog Memorial Suncatcher (demo)",
+  "campaign_suffix": "DEMO do not run",
+  "stage": "validate",
+  "test_variable": "primary_text (angle)",
+  "page_id": "1238844842646884",
+  "product_url": "https://madejustforyou.net/products/personalized-dog-memorial-suncatcher-breed-name",
+  "video": "products/DEMO-000-sample-suncatcher/ads/video/demo-ad-35s.mp4",
+  "cta": "SHOP_NOW",
+  "description": "Personalized dog memorial suncatcher · breed + name · ships worldwide.",
+  "campaign": {
+    "objective": "OUTCOME_SALES"
+  },
+  "adset": {
+    "daily_budget_usd": 20,
+    "countries": [
+      "US"
+    ],
+    "age_min": 25,
+    "age_max": 65,
+    "optimization_goal": "OFFSITE_CONVERSIONS",
+    "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+    "pixel_id": "1565119432072485",
+    "custom_event_type": "PURCHASE"
+  },
+  "ads": [
+    {
+      "label": "grandpa-laugh",
+      "headline": "His Dog, In His Window – Personalized Dog Memorial Suncatcher",
+      "primary_text": [
+        "Grandpa went quiet after Duke passed.",
+        "",
+        "So the grandkids pooled their allowance. 🐾",
+        "",
+        "They picked Duke's breed and added his name to a stained-glass suncatcher.",
+        "",
+        "He laughed out loud the moment he saw it.",
+        "",
+        "☀️ Now Duke greets the sun with him every morning.",
+        "",
+        "Make one for your family 👇"
+      ]
+    },
+    {
+      "label": "window-light",
+      "headline": "Their Spot Still Catches The Sun – Dog Memorial Suncatcher",
+      "primary_text": [
+        "Every family has that sunny spot their dog loved.",
+        "",
+        "Now it holds their breed and their name, glowing every morning:",
+        "🐾 Your dog's breed",
+        "🐾 Their name",
+        "🐾 Hangs in any window",
+        "",
+        "A gift that turns missing them into smiling at them.",
+        "",
+        "Personalized just for you 👇"
+      ]
+    }
+  ]
+}
