@@ -199,6 +199,68 @@ Route lock: one ad uses one video route where possible (grade and skin tone matc
 - Speed ramp / slow motion: split with `trim`, `setpts=2.0*PTS` for 0.5x, `minterpolate=fps=60:mi_mode=mci` for blending; check faces for warping.
 - Whip blur: `tblend` plus horizontal `boxblur` on 4-6 frames each side of the cut; for energy cuts only, never in grief beats.
 
+## 1.8 Realism pass (make AI footage read as camera footage)
+
+Owner, 2026-12-03: "research some techniques that make an AI video more realistic, like motion blur, camera blur, camera shaking, etc."
+Script: `marketing/facebook-ads/MJ4U-003-C0/realism_pass.py` (free, local). Demo: `products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S6-realism-vs-plain.mp4`.
+
+### Why AI video reads as fake (what we are fixing)
+
+| Tell | Real camera | Fix where |
+|---|---|---|
+| Everything equally sharp, waxy skin | lens softness, depth of field, pores | prompt (DoF, skin texture); edit: grain, never extra sharpening |
+| Sourceless, even light | one motivated source, falloff | prompt (1.3 lighting) |
+| Weightless, perfectly smooth camera | operator float, small corrections | prompt ("slight handheld"); edit: shake on handheld shots |
+| Moving hands and objects crisp in every frame | motion blur from a 1/48 s shutter at 24 fps | prompt ("natural motion blur"); edit: shutter blend |
+| No noise, flat clean blacks | sensor or film grain, black level, highlight roll-off | edit: grain, grade |
+| Over-saturated, clipped highlights | gentle roll-off, halation on hot edges | edit: grade, halation |
+| No lens character | slight vignette, faint fringing at the edges | edit: vignette, radial CA |
+| Morphing hands, warping faces | none | no post fixes this: regenerate the shot |
+
+### Rules
+
+1. **Prompt the physics, edit the texture.** Ask the model for things it must render into the motion (handheld float, motion blur, shallow depth of field, skin pores, one light source). Add grain, grade, halation, vignette and fringing in the edit, where they are exact, repeatable and free. [J, from E below]
+2. **Realism words in the prompt, max 2-3 per clip, after the move and the light.** Keep the 20-50 word i2v budget. Words with reported effect: `slight handheld drift` (or `subtle micro-jitter` on Veo, which over-stabilises), `natural motion blur`, `shallow depth of field`, `visible skin pores`, `shot on 35mm` / `ARRI Alexa` as a look anchor. [E: vendor and practitioner guides; no controlled A/B found, so test before trusting one]
+3. **Do not prompt grain or film stock on i2v.** Generated grain is baked, crawls and fights the encoder; ours is added once in the edit at a known strength. Exception: t2v plates where the model needs a look anchor. [J]
+4. **Never prompt** `VHS`, `camcorder`, `heavy grain`, `chromatic aberration`, `lens flare` on product shots: models apply them to the whole frame, including the panel and the names. Never write `8k, ultra sharp, hyperdetailed`: that is the AI look. [E: Glif shows Kling applies VHS/CA looks globally; J]
+5. **Order in the edit is fixed:** conform (24 fps, 1080x1920) > shake > shutter blur > halation > chromatic aberration > vignette > grade > grain > encode. Shake before blur so the blur includes it; grain last so it is not blurred or graded. [E: invideo order "blur, grain, grade"; J for the camera-first order]
+6. **Per shot vs whole ad.** Per shot: shake (handheld-style shots only), shutter blur strength (lower when the product moves fast). Whole ad: grade, grain, vignette, halation, CA, so the cut reads as one camera.
+7. **Shake: never on** locked shots, product close-ups, the names close-up, the end card or any shot already moving a lot. Allowed on handheld-style people shots and slow pushes on people.
+8. **Product stays crisp.** CA is radial (zero at the centre), the pass never sharpens or blurs spatially, and the panel is checked at 100% on a still frame before and after. If the panel art softens or the names lose an edge, drop strength to 0.5 on that shot.
+9. **If you can see the grain at phone size, it is too much.** Check at 540x960 on a phone, not at 100% on a monitor. [E: invideo, HolyGrain]
+10. **Morphing, extra fingers, warped faces: regenerate.** No grain or blur hides them. [E: invideo]
+
+### Edit recipe: defaults and limits (at 1080x1920, 24 fps)
+
+| Step | Default (strength 1.0) | Never exceed | Per shot or whole ad |
+|---|---|---|---|
+| Conform | 24 fps, lanczos to 1080x1920 | do not frame-interpolate faces | whole ad |
+| Shake | 3 px peak, 0.12 deg roll, 0.4-1.6 Hz sum of sines, 1.2% overscan | 10 px (1% of width), 0.4 deg, above 3 Hz reads as jitter | per shot |
+| Shutter blur | blend 22% of the previous frame | 50% (full smear, ghosting) | per shot |
+| Halation | luma above 0.80, 18 px glow, 10%, warm | 25%, threshold under 0.70 | whole ad |
+| Chromatic aberration | radial, about 1 px at the corners, 0 at the centre | 3 px at the corners; never a flat `rgbashift` over the product | whole ad |
+| Vignette | 18% corner darkening | 35% | whole ad |
+| Grade | lift blacks 2.5%, highlight roll-off above 0.88, saturation -7% | lift 6%, saturation -20% | whole ad |
+| Grain | luma std 1.6% of range, 0.7 px grain size, fresh every frame, peaks in mid-tones | 4%; grain size 1.2 px | whole ad, last |
+| Encode | H.264 High, CRF 16, yuv420p | do not upload below ~15 Mbps at 1080x1920 | whole ad |
+
+Script use: `~/.local/share/rea-video/.venv/bin/python marketing/facebook-ads/MJ4U-003-C0/realism_pass.py IN.mp4 OUT.mp4 [--shake] [--strength 0.5-1.5] [--duration 4.5] [--no-halation] [--no-ca]`. Run it per clip before assembly (then captions go on top, clean), or on the whole cut without `--shake` and with per-shot shake applied first.
+
+Pure ffmpeg equivalents (checked to run):
+- Shake: `scale=1123:1997:flags=lanczos,crop=1080:1920:x='(in_w-out_w)/2+4*sin(2*PI*0.43*t)+2*sin(2*PI*1.13*t+1)':y='(in_h-out_h)/2+4*sin(2*PI*0.71*t+2)+2*sin(2*PI*1.59*t)'` (whole-pixel steps; the script is smoother).
+- Shutter blur: `tmix=frames=2:weights='0.22 0.78'`. Heavier blur on fast action: `minterpolate=fps=96:mi_mode=mci,tmix=frames=2,fps=24` (check faces for warping).
+- Halation: `split[m][h];[h]curves=all='0/0 0.8/0 1/1',gblur=sigma=18,colorchannelmixer=rr=1:gg=0.8:bb=0.55[g];[m][g]blend=all_mode=screen:all_opacity=0.10`.
+- Vignette, grade, grain: `vignette=angle=PI/6,curves=all='0/0.025 0.5/0.5 0.88/0.86 1/0.95',eq=saturation=0.93,noise=c0s=5:c0f=t+u`.
+- A film-emulation LUT goes in place of curves with `lut3d=file.cube` at reduced mix; we have none licensed, so the curves above are the default.
+
+### Meta compression: what survives
+
+Meta re-encodes every upload. Fine, low-contrast grain survives better than coarse heavy grain; heavy grain turns into blocky mush in dark areas and costs bitrate that the faces and the panel need. Upload a high-bitrate master (CRF 16 or about 20 Mbps at 1080x1920) so the second encode has room. [E: grainzilla, HolyGrain, Harkawik via grainzilla]
+
+### Demo result (K09 S6, 2026-12-03)
+
+Kling 3.0 push-in, grandpa laughing with the panel, first 4.5 s, pass at strength 1.0 with shake on (slow push on people, panel not in close-up). Seen frame by frame: warmer, softer highlights on the window and hair, lifted blacks, faint grain on skin and walls, hands blur when they move, gentle float. Panel art and its black lead lines stay crisp on a still frame (centre of the frame, no CA there). First try at grain 2.2% and blur 30% was visible at 100% and ghosted the moving panel; the defaults were lowered to 1.6% and 22%. Not yet judged by the owner or on a phone after a Meta upload.
+
 ---
 
 # PART 2. EVIDENCE
@@ -262,3 +324,17 @@ Route lock: one ad uses one video route where possible (grade and skin tone matc
 - [E, own] H3: pull-backs, dolly-outs and orbits weak; Mini follows big moves; Mini orbit 20-30° in 2-3 s. `video-team/adapters/README.md`.
 - [J] Omni Flash (PlenxAI): no outside camera test found; treat like H3 until tested.
 - [J] Seedance 2.5 is referenced by vendors (up to 30 references, 30 s); our own Test E found 2.0 better on people. No camera-move evidence specific to 2.5 found here.
+
+## 2.6 Realism pass
+
+- [E] AI footage reads fake from over-sharpness, waxy skin, no sensor noise, no motion blur, too much saturation. Post fix in production use: light softening, grain at about 2-3% (or an overlay at 20-40% in soft light), then a grade that cuts saturation 10-15% and lifts blacks; "if you can see grain consciously, it's too much"; grain and blur fix texture, not motion or anatomy. https://invideo.io/faq/does-adding-film-grain-and-blur-to-ai-generated-video , https://invideo.io/faq/how-do-you-make-ai-generated-video-look-more-realistic , https://invideo.io/blog/ai-video-post-production-pipeline
+- [E] Seedance 2.0 gives ultra-sharp, waxy skin by default; prompt handheld, one soft source, motion blur, shallow DoF, visible pores and stubble. Same invideo FAQ.
+- [E] Render look vs camera look table (everything sharp vs depth of field; even light vs real shadows; no noise vs fine grain; smooth camera path vs slight handheld with motion blur), with Kling/Veo/Seedance prompts using "35mm lens, handheld gimbal with subtle sway, natural motion blur, natural film grain". https://plan7architect.com/kling-vs-veo-vs-seedance-architecture-video-faq1
+- [E] Kling 3.0 reads capture-medium words as a whole-frame look: "shot on 35mm film" warm grain; "VHS camcorder aesthetic with heavy grain and chromatic aberration" changes the entire treatment. https://web.archive.org/web/20260311013353/https://glif.app/use-cases/kling-3-prompting-guide
+- [E] Veo 3.1 over-stabilises handheld unless a "micro-jitter" cue is added; film-grain wording works across five models. https://aivideobootcamp.com/blog/cinematic-ai-video-prompts-2026
+- [E] Film texture words with strong meaning: "fine 35mm film grain", "soft halation around highlights", "slight gate weave"; film-stock names act as look shorthand. https://promptwise.com/blog/cinematic-ai-video-prompts
+- [J] Practitioner prompt checklists (35mm, handheld shake, 24 fps, pores, film grain, "no AI gloss"); popular but no controlled test. https://www.facebook.com/groups/222484933698926/posts/1106276028653141 , https://dreamprompts.net/posts/cinematic-ai-video-prompt-expert
+- [E] Compression vs grain: heavy grain adds information that turns into artifacts on platform re-encode; use finer, lower-contrast grain for social; export the master at high bitrate; check grain at delivery size on the target device. https://grainzilla.com/best-film-grain-for-youtube-vs-streaming-what-actually-survives-compression , https://www.holygrain.com/blog/film-grain-and-video-compression , https://www.holygrain.com/blog/what-is-film-grain-intensity
+- [J] 180-degree shutter (1/48 s at 24 fps) is the standard film motion blur; the previous-frame blend at 22% approximates it on 24 fps generations that have near-zero blur. Anything near 360 degrees ghosts on fast hands and on the panel (seen in our first demo try).
+- [J] Shake amplitude and frequency: a calm operator float is a few pixels at 0.5-2 Hz; jitter above about 3 Hz or more than 1% of frame width reads as a filter or a phone in the wind. Chosen by eye on the demo; no outside measurement found.
+- [E, own] Demo K09 S6 (2026-12-03): panel crisp at 100% after the pass; grain 2.2% and blur 30% were too visible at 100% and were lowered. Owner verdict pending.
