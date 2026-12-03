@@ -89,4 +89,5 @@ CANVAS (2740, 2740)
 
 Slot cut (solid line, measured on 3=Template preview): x 284-460, y 1879-2468 = 177 x 590 px = 1.50 x 5.00 cm at 300 dpi. Safe area dashed line about 182 px in from each edge (read from preview, 128 px at 1932 display x 1.42).
 
-## Printbelle UPMSV2-Dark Gray Frame: template NOT confirmed (support question in cau_hoi_printbelle.md). Combined template blue layer: x 284-460, y 1595-~2492 = 1.50 x ~7.6 cm.
+## Printbelle UPMSV2 (V2 page template, measured 2026-12-03): slot 1.30 x 3.10 cm, x 283-436 and 2303-2456, y 1972-2338 (= 1.3 in, same as USPMS). The 7.6 cm slot below is some OTHER product.
+## (old note) Printbelle UPMSV2-Dark Gray Frame: template NOT confirmed (support question in cau_hoi_printbelle.md). Combined template blue layer: x 284-460, y 1595-~2492 = 1.50 x ~7.6 cm.
