@@ -1,5 +1,7 @@
 # Camera moves and scene transitions for emotional short ads (2026-12)
 
+> **Fuller rulebook:** `cinematography-for-ai-ads-2026-12.md` (lighting setups, angles, stronger moves such as arc and push-through, transitions tied to camera, model routing per move). Use it first; this doc still sets the move count per ad and the edit-push resolution limits.
+
 Scope: MJ4U-003 C0 style films (Thai-style emotional dog-memorial gift, 25-35 s, 9:16, 8-9 shots, no VO, captions + music).
 Problem: every clip came out with a locked camera, edit pushes were capped at 1.08x, and every join was a hard cut, so the films read as static.
 Owner, 2026-12-03: "Do not make camera movement dramatic for every single scene. What scene camera moves, what scene not, how to transition between scenes."

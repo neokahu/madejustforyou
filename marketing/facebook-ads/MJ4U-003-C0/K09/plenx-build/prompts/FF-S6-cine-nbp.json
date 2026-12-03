@@ -1,0 +1,10 @@
+{
+ "prompt": "Use Image 1 as the composition, character and background reference, and Image 2 as the character reference for the grandfather's face. Keep every person, pose, hand, the suncatcher's size, shape and artwork, the chair, the fern and the framing exactly as Image 1; change only the light. New light: late-afternoon sun, low and warm (about 3200K), coming through the window behind him at frame left. It puts a bright golden rim along his white hair, his left ear and shoulder, and along the girl's hair; the sun shines through the stained-glass suncatcher from behind, so its purple and orange glass glows. Soft warm bounce from the cream wall at frame right fills the three faces gently, about two stops darker than the rim, with a small catchlight in each eye and natural skin texture with pores and fine wrinkles. The garden outside is brighter and slightly cooler green. Faint dust in the sunbeam near the window. Shadows fall toward the camera and frame right. Photorealistic, shot on a 35mm lens at f/2.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S6.jpg",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.jpg"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}
