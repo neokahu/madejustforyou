@@ -6,7 +6,7 @@
   "band_center_y": 1140,
   "caption_box": null,
   "hook_window_s": 4.3,
-  "notes": "Arm B. 2026-12-03 cine rebuild per K09/camera-plan.md: all clips PlenxAI Seedance 2.5 nova (cine frames). S1B counter-zoomed to ~18%; S4 chain removed at the frame; S7 cheek dots recoloured; S8 re-framed (hang spot as S7, lead back); 0.4 s dissolve S7->S8 in rough_k09_plenx.py. J/L-cuts in the plan are sound cues: no clip audio and the music is a placeholder, so they wait for the licensed track. Arm B only (arm A on hold: hook caption conflict with owner). Opens on S1B (owner 2026-12-02). S2 = CLIP-S2-v3 0-3.3 s (ends on the girl kneeling, cuts into S3 with her already kneeling); S4 = CLIP-S4-t2; S7 = CLIP-S7-v3 0-4.45 s. Old CLIP-S2/CLIP-S7 rejected. 25 s script x~1.444 to 32.5 s + 2.5 s end card. Push-ins done here. Re-timed so every body card is >=3.5 s at <=2.0 w/s and no caption sits on S6 (Grandpa's and the boy's faces fill the band there): name close-up held 7.2 s for 'and added Duke's name' + 'He read it and laughed out loud'; S6 laugh is wordless. S3 and S8 anchored at the bottom so faces rise above the band. S7 pull-out re-anchored at the top edge (was about y 700) on 2026-12-03 so Grandpa's face stays below the TOP caption (caption_zones.py).",
+  "notes": "2026-12-03 owner: 'the caption not quite match the scene' -> every card now plays over the shot that shows it (laugh card on the laugh shot S6; name close-up shortened to 4.4 s). Arm B. 2026-12-03 cine rebuild per K09/camera-plan.md: all clips PlenxAI Seedance 2.5 nova (cine frames). S1B counter-zoomed to ~18%; S4 chain removed at the frame; S7 cheek dots recoloured; S8 re-framed (hang spot as S7, lead back); 0.4 s dissolve S7->S8 in rough_k09_plenx.py. J/L-cuts in the plan are sound cues: no clip audio and the music is a placeholder, so they wait for the licensed track. Arm B only (arm A on hold: hook caption conflict with owner). Opens on S1B (owner 2026-12-02). S2 = CLIP-S2-v3 0-3.3 s (ends on the girl kneeling, cuts into S3 with her already kneeling); S4 = CLIP-S4-t2; S7 = CLIP-S7-v3 0-4.45 s. Old CLIP-S2/CLIP-S7 rejected. 25 s script x~1.444 to 32.5 s + 2.5 s end card. Push-ins done here. Re-timed so every body card is >=3.5 s at <=2.0 w/s and no caption sits on S6 (Grandpa's and the boy's faces fill the band there): name close-up held 7.2 s for 'and added Duke's name' + 'He read it and laughed out loud'; S6 laugh is wordless. S3 and S8 anchored at the bottom so faces rise above the band. S7 pull-out re-anchored at the top edge (was about y 700) on 2026-12-03 so Grandpa's face stays below the TOP caption (caption_zones.py).",
   "segments": {
     "S1B": {
       "type": "clip",
@@ -62,7 +62,7 @@
       "type": "clip",
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S4-cine-v2.mp4",
       "in_s": 0.8,
-      "out_s": 3.8,
+      "out_s": 4.4,
       "note": "chain-free frame FF-S4-cine-v2"
     },
     "S5": {
@@ -94,22 +94,22 @@
     "S6": {
       "type": "clip",
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S6-realprompt.mp4",
-      "in_s": 0.0,
-      "out_s": 3.4,
-      "note": "approved look; generated push, no edit move"
+      "in_s": 0.3,
+      "out_s": 4.3,
+      "note": "laugh shot; card 'He read it / and laughed out loud' plays here (owner 2026-12-03: captions must match the scene); fern covers him after ~4.4 s"
     },
     "S7": {
       "type": "clip",
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S7-cine-t2-fix.mp4",
       "in_s": 0.3,
-      "out_s": 4.3,
+      "out_s": 4.6,
       "note": "magenta cheek dots recoloured (patch/s7_cheek_fix.py); locked"
     },
     "S8": {
       "type": "clip",
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S8-cine-v2.mp4",
-      "in_s": 0.8,
-      "out_s": 4.4,
+      "in_s": 0.2,
+      "out_s": 5.0,
       "move": {
         "zoom": [
           1.0,
@@ -176,26 +176,26 @@
     {
       "seg": "S4",
       "start_s": 11.4,
-      "end_s": 14.4
+      "end_s": 15.0
     },
     {
       "seg": "S5",
-      "start_s": 14.4,
-      "end_s": 21.6
+      "start_s": 15.0,
+      "end_s": 19.4
     },
     {
       "seg": "S6",
-      "start_s": 21.6,
-      "end_s": 25.0
+      "start_s": 19.4,
+      "end_s": 23.4
     },
     {
       "seg": "S7",
-      "start_s": 25.0,
-      "end_s": 28.9
+      "start_s": 23.4,
+      "end_s": 27.7
     },
     {
       "seg": "S8",
-      "start_s": 28.9,
+      "start_s": 27.7,
       "end_s": 32.5
     },
     {
@@ -211,17 +211,17 @@
         "his Boxer died."
       ],
       "start_s": 4.3,
-      "end_s": 7.9,
+      "end_s": 7.6,
       "size": 76,
       "force_zone": "TOP",
-      "force_reason": "S2 top = empty window and wall; LOWER covered the wrapped panel in the 0.3 s it runs into S3"
+      "force_reason": "S2 top = empty window and wall"
     },
     {
       "lines": [
         "So his grandkids chose",
         "a Boxer suncatcher"
       ],
-      "start_s": 7.9,
+      "start_s": 7.6,
       "end_s": 11.4,
       "size": 76,
       "force_zone": "TOP",
@@ -232,8 +232,8 @@
         "and added",
         "Duke's name."
       ],
-      "start_s": 14.6,
-      "end_s": 18.1,
+      "start_s": 15.2,
+      "end_s": 19.4,
       "size": 76
     },
     {
@@ -241,8 +241,8 @@
         "He read it",
         "and laughed out loud."
       ],
-      "start_s": 18.1,
-      "end_s": 21.6,
+      "start_s": 19.4,
+      "end_s": 23.4,
       "size": 76
     },
     {
@@ -250,8 +250,8 @@
         "His granddaughter",
         "hung it in his window,"
       ],
-      "start_s": 25.0,
-      "end_s": 28.9,
+      "start_s": 23.4,
+      "end_s": 27.7,
       "size": 76
     },
     {
@@ -259,7 +259,7 @@
         "and Grandpa pulled both",
         "kids close."
       ],
-      "start_s": 28.9,
+      "start_s": 27.7,
       "end_s": 32.5,
       "size": 76
     }

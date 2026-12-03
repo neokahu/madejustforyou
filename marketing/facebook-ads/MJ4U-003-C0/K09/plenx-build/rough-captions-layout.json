@@ -94,7 +94,7 @@
      "his Boxer died."
     ],
     "start_s": 4.3,
-    "end_s": 7.9,
+    "end_s": 7.6,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -103,14 +103,14 @@
      946,
      458
     ],
-    "status": "FORCED: S2 top = empty window and wall; LOWER covered the wrapped panel in the 0.3 s it runs into S3"
+    "status": "clear"
    },
    {
     "lines": [
      "So his grandkids chose",
      "a Boxer suncatcher"
     ],
-    "start_s": 7.9,
+    "start_s": 7.6,
     "end_s": 11.4,
     "zone": "TOP",
     "zone_center_y": 360,
@@ -127,8 +127,8 @@
      "and added",
      "Duke's name."
     ],
-    "start_s": 14.6,
-    "end_s": 18.1,
+    "start_s": 15.2,
+    "end_s": 19.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -144,8 +144,8 @@
      "He read it",
      "and laughed out loud."
     ],
-    "start_s": 18.1,
-    "end_s": 21.6,
+    "start_s": 19.4,
+    "end_s": 23.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -161,8 +161,8 @@
      "His granddaughter",
      "hung it in his window,"
     ],
-    "start_s": 25.0,
-    "end_s": 28.9,
+    "start_s": 23.4,
+    "end_s": 27.7,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -178,7 +178,7 @@
      "and Grandpa pulled both",
      "kids close."
     ],
-    "start_s": 28.9,
+    "start_s": 27.7,
     "end_s": 32.5,
     "zone": "TOP",
     "zone_center_y": 360,

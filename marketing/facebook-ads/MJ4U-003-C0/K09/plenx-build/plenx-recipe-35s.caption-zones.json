@@ -74,7 +74,7 @@
      "his Boxer died."
     ],
     "start_s": 4.3,
-    "end_s": 7.9,
+    "end_s": 7.6,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -83,8 +83,8 @@
      946,
      458
     ],
-    "status": "FORCED: S2 top = empty window and wall; LOWER covered the wrapped panel in the 0.3 s it runs into S3",
-    "samples": 16,
+    "status": "clear",
+    "samples": 14,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -94,14 +94,11 @@
        946,
        458
       ],
-      "face_overlap_px": 74986,
+      "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.005,
-      "overlap_times_s": [
-       7.79,
-       7.88
-      ]
+      "edge_density": 0.0029,
+      "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
@@ -111,14 +108,11 @@
        946,
        1508
       ],
-      "face_overlap_px": 72885,
+      "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0305,
-      "overlap_times_s": [
-       7.79,
-       7.88
-      ]
+      "edge_density": 0.0234,
+      "overlap_times_s": []
      }
     }
    },
@@ -127,7 +121,7 @@
      "So his grandkids chose",
      "a Boxer suncatcher"
     ],
-    "start_s": 7.9,
+    "start_s": 7.6,
     "end_s": 11.4,
     "zone": "TOP",
     "zone_center_y": 360,
@@ -138,7 +132,7 @@
      458
     ],
     "status": "FORCED: S3 has his face up top and the panel below; LOWER covered the panel, TOP touches at most his hair edge; ends at the S4 cut (TOP there = the girl's face)",
-    "samples": 15,
+    "samples": 17,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -148,23 +142,23 @@
        982,
        458
       ],
-      "face_overlap_px": 359402,
+      "face_overlap_px": 414284,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0152,
+      "edge_density": 0.0154,
       "overlap_times_s": [
-       7.92,
-       8.17,
-       8.42,
-       8.67,
-       8.92,
-       9.17,
-       9.42,
-       9.67,
-       9.92,
-       10.17,
-       10.42,
-       10.67
+       7.58,
+       7.83,
+       8.08,
+       8.33,
+       8.58,
+       8.83,
+       9.08,
+       9.33,
+       9.58,
+       9.83,
+       10.08,
+       10.33
       ]
      },
      "LOWER": {
@@ -175,18 +169,18 @@
        982,
        1508
       ],
-      "face_overlap_px": 227475,
+      "face_overlap_px": 237041,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 2,
-      "edge_density": 0.0795,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0803,
       "overlap_times_s": [
-       7.92,
-       8.17,
-       8.42,
-       8.67,
-       9.17,
-       9.42,
-       9.92
+       7.58,
+       7.83,
+       8.08,
+       8.33,
+       8.58,
+       8.83,
+       9.33
       ]
      }
     }
@@ -196,8 +190,8 @@
      "and added",
      "Duke's name."
     ],
-    "start_s": 14.6,
-    "end_s": 18.1,
+    "start_s": 15.2,
+    "end_s": 19.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -207,7 +201,7 @@
      1508
     ],
     "status": "clear",
-    "samples": 15,
+    "samples": 18,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -218,22 +212,22 @@
        458
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 192086,
+      "protect_overlap_px": 439324,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1547,
+      "edge_density": 0.1642,
       "overlap_times_s": [
-       14.58,
-       14.83,
-       15.08,
-       15.33,
-       15.58,
-       15.83,
-       16.08,
-       16.33,
-       16.58,
-       16.83,
-       17.08,
-       17.33
+       15.21,
+       15.46,
+       15.71,
+       15.96,
+       16.21,
+       16.46,
+       16.71,
+       16.96,
+       17.21,
+       17.46,
+       17.71,
+       17.96
       ]
      },
      "LOWER": {
@@ -247,7 +241,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0049,
+      "edge_density": 0.003,
       "overlap_times_s": []
      }
     }
@@ -257,8 +251,8 @@
      "He read it",
      "and laughed out loud."
     ],
-    "start_s": 18.1,
-    "end_s": 21.6,
+    "start_s": 19.4,
+    "end_s": 23.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -268,7 +262,7 @@
      1523
     ],
     "status": "clear",
-    "samples": 15,
+    "samples": 17,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -278,23 +272,23 @@
        946,
        473
       ],
-      "face_overlap_px": 0,
-      "protect_overlap_px": 585918,
-      "eye_mouth_hits": 0,
-      "edge_density": 0.183,
+      "face_overlap_px": 969207,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 17,
+      "edge_density": 0.0372,
       "overlap_times_s": [
-       18.08,
-       18.33,
-       18.58,
-       18.83,
-       19.08,
-       19.33,
-       19.58,
-       19.83,
-       20.08,
-       20.33,
-       20.58,
-       20.83
+       19.42,
+       19.67,
+       19.92,
+       20.17,
+       20.42,
+       20.67,
+       20.92,
+       21.17,
+       21.42,
+       21.67,
+       21.92,
+       22.17
       ]
      },
      "LOWER": {
@@ -308,7 +302,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0009,
+      "edge_density": 0.0238,
       "overlap_times_s": []
      }
     }
@@ -318,8 +312,8 @@
      "His granddaughter",
      "hung it in his window,"
     ],
-    "start_s": 25.0,
-    "end_s": 28.9,
+    "start_s": 23.4,
+    "end_s": 27.7,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -329,7 +323,7 @@
      473
     ],
     "status": "FLAG: no clear zone; least overlap",
-    "samples": 17,
+    "samples": 18,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -339,23 +333,23 @@
        949,
        473
       ],
-      "face_overlap_px": 363281,
+      "face_overlap_px": 389238,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0355,
+      "edge_density": 0.0356,
       "overlap_times_s": [
-       25.0,
-       25.25,
-       25.5,
-       25.75,
-       26.0,
-       26.25,
-       26.5,
-       26.75,
-       27.0,
-       27.25,
-       27.5,
-       27.75
+       23.42,
+       23.67,
+       23.92,
+       24.17,
+       24.42,
+       24.67,
+       24.92,
+       25.17,
+       25.42,
+       25.67,
+       25.92,
+       26.17
       ]
      },
      "LOWER": {
@@ -366,21 +360,22 @@
        949,
        1523
       ],
-      "face_overlap_px": 318022,
+      "face_overlap_px": 354277,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 10,
-      "edge_density": 0.0297,
+      "eye_mouth_hits": 11,
+      "edge_density": 0.0299,
       "overlap_times_s": [
-       25.0,
-       25.25,
-       27.0,
-       27.5,
-       27.75,
-       28.0,
-       28.25,
-       28.5,
-       28.75,
-       28.88
+       23.42,
+       23.67,
+       25.42,
+       25.92,
+       26.17,
+       26.42,
+       26.67,
+       26.92,
+       27.17,
+       27.42,
+       27.67
       ]
      }
     }
@@ -390,7 +385,7 @@
      "and Grandpa pulled both",
      "kids close."
     ],
-    "start_s": 28.9,
+    "start_s": 27.7,
     "end_s": 32.5,
     "zone": "TOP",
     "zone_center_y": 360,
@@ -401,7 +396,7 @@
      458
     ],
     "status": "FLAG: no clear zone; least overlap",
-    "samples": 16,
+    "samples": 20,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -411,23 +406,23 @@
        1003,
        458
       ],
-      "face_overlap_px": 39777,
-      "protect_overlap_px": 171060,
+      "face_overlap_px": 48243,
+      "protect_overlap_px": 199042,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0107,
+      "edge_density": 0.0103,
       "overlap_times_s": [
-       28.92,
-       29.17,
-       29.42,
-       29.67,
-       29.92,
-       30.17,
-       30.42,
-       30.67,
-       30.92,
-       31.17,
-       31.42,
-       31.67
+       27.71,
+       27.96,
+       28.21,
+       28.46,
+       28.71,
+       29.21,
+       29.46,
+       29.71,
+       29.96,
+       30.21,
+       30.46,
+       30.71
       ]
      },
      "LOWER": {
@@ -438,16 +433,14 @@
        1003,
        1508
       ],
-      "face_overlap_px": 461386,
+      "face_overlap_px": 249689,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 5,
-      "edge_density": 0.0307,
+      "eye_mouth_hits": 3,
+      "edge_density": 0.0312,
       "overlap_times_s": [
-       28.92,
-       31.92,
-       32.17,
-       32.42,
-       32.46
+       27.71,
+       31.46,
+       31.71
       ]
      }
     }
