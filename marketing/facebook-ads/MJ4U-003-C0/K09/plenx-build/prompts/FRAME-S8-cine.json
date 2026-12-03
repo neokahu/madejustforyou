@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, character and background reference, Images 2 and 3 as the character reference for the grandfather's face, and Image 4 as the style reference for the light and skin. Keep the framing, the room, the armchair, every person's position, the tan leather lead on the chair arm and the suncatcher exactly as Image 1: same artwork, same size, same spot flat on the window glass, its black chain in a V to one clear suction cup. Redraw it as a sharp, detailed photograph. Change the light: warm low late sun comes through the window behind them at frame left, shines through the suncatcher so its glass glows, and puts a thin golden rim on all three heads and shoulders; soft warm bounce fill from camera-left lights their faces at gentle 2:1; the right side of the room falls into warm shadow. Change the expressions: all three smile warmly, the grandfather's eyes creased with joy; his right arm rests around the girl's back and his left hand rests on the boy's side. Grandfather: East Asian, face as Images 2 and 3, clearly visible. Small catchlights in their eyes, natural skin texture with visible pores, fine lines around his eyes. 35mm lens at f/2.8, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/_build/FF-S8-crop-mws.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S6-cine.png"
+ ]
+}

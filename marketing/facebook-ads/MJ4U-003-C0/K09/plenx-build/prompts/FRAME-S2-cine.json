@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, camera, room and character reference, Images 2 and 3 as the grandfather's face and identity reference. Keep the camera angle, framing, armchair, doorframe edge, the grandfather's pose with his fingertips on the leather lead, and the boy exactly as Image 1. Change only three things. First, the girl: she has stepped right up beside his chair and is lowering herself, one knee bending toward the rug, her face turned to him with gentle concern; both her hands are behind her back, hidden, nothing in her hands visible. Second, the grandfather's face: turned a little more toward the camera, clearly visible, eyes lowered to the lead, quiet and sad. Third, the light: a single soft cool daylight from the window at frame right, overcast blue-grey tone, falling across his face and the children; the side of his face away from the window and the whole left half of the room fall into deep shadow, about 6:1, no fill; the wall behind him is dim; faint dust floating in the beam. Natural skin texture with visible pores, fine lines around his eyes, small catchlights in both eyes. Photorealistic photograph, cool muted colour.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S2-cine-t1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png"
+ ]
+}

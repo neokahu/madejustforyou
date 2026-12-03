@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S1B-cine.png",
+ "prompt": "Very slow, subtle push forward between the soft front seat edges at both sides; the camera travels only a little and eases to a stop with the gift and both children's hands still in frame, slight handheld drift. The girl's fingertips lift the wrapped gift a little off the boy's lap as both lean in, grinning with giddy, secret excitement. Warm low sun from camera-left stays on their faces. Natural motion blur, shallow depth of field, visible skin texture. The wrapped suncatcher remains exactly as in the first frame, same size, paper closed; faces stay the same."
+}

@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the room, armchair and wardrobe reference, Images 2 and 3 as the grandfather's face and identity reference, Image 4 as the girl's character reference, Image 5 as the wrapped gift reference and Image 6 as the size reference in hands. Vertical over-the-shoulder shot at eye level, 85mm lens, shallow depth of field. In the soft-focus foreground at frame left, the back of the kneeling girl's head and her left shoulder in the coral-pink hoodie fill the left third. Beyond her, sharp, the grandfather sits in the tan leather armchair, his face toward the camera and clearly visible in the upper third, eyes on her face, lips slightly parted, curious and moved. The girl holds the flat wrapped gift by its two sides at his knee height, offering it to him; its kraft-paper back and light-blue ribbon face the camera, the gift about as wide as his head, upright, no chain. His hands rest on the chair arms. Light: warm late-afternoon window light from camera-left as the key on his face, soft bounce fill from the cream wall, about 3:1, a warm table lamp glowing softly behind him at frame right, a thin warm rim on his white hair. Natural skin texture with visible pores, fine lines around his eyes, small catchlights in both eyes. Grandpa: East Asian, about 75, white side-parted hair, clean-shaven, rust-brown sweater vest over a light-blue chambray shirt. Girl: shoulder-length black hair. Photorealistic photograph.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/PROP-gift-W1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/SCALE-hands-v4.png"
+ ]
+}

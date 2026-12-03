@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S2-cine.png",
+ "prompt": "Locked camera, perfectly still. The girl takes one step to the grandfather's chair and kneels down beside it, her knee landing on the rug by the third second; she stays kneeling, looking up at him. He keeps his eyes on the dog lead, quietly grieving,, lifting them to her only at the end. Soft cool daylight from the window at frame right stays steady. Natural motion blur, shallow depth of field, visible skin texture. The wrapped gift in her hands keeps its exact size, paper and ribbon and remains exactly as in the first frame; faces stay the same."
+}

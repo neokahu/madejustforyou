@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S7-cine.png",
+ "prompt": "Locked camera, perfectly still. The girl and her grandfather press the suction cup to the glass together, then lower their hands, and the suncatcher hangs flat on the glass from its chain. He smiles down at her with quiet pride; the boy looks up at them, delighted. Sunlight through the suncatcher keeps casting soft coloured light on their hands and faces. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame: same size, artwork and spot on the glass; his face stays the same."
+}

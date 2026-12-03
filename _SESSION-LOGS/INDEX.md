@@ -12,7 +12,7 @@ _SESSION-LOGS/
 
 ## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-03)
 
-**NEXT: finish MJ4U-003 C0 cuts. Read `sessions/2026-12-03-c0-clips-and-35s-cuts.md` first (self-contained: what is built, owner rulings, three items that were in flight), then the newest "Update" sections of `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md`.** 35 s cuts exist for K01-B, K03-A/B, K06-A/B, K09-B, K11-A/B, K21-A/B. Open: caption re-placement check, K21 natural-hold rebuild check, K11 B2 jug fix + K11 rebuild, K09 arm A hook (owner pick), music licence, 4:5. Show the owner finished video only.
+**NEXT: finish the K09 Grandpa rebuild (all clips made; fix 4 listed issues, build + check the 35 s cut, open it), then the same method for the other ads. Read `sessions/2026-12-03-c0-clips-and-35s-cuts.md` section 8 first (self-contained), then `research/reference/cinematography-for-ai-ads-2026-12.md`.** PlenxAI first, always. Show the owner finished video only. Demo product for the FB-ads screen recording: `products/DEMO-000-sample-suncatcher/`.
 
 _Older (2026-12-02) below:_
 

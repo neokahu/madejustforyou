@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition and background reference and the exact base image: keep the white sash window, the suncatcher flat on the glass at the same spot and size, its black chain in a V from its two top corner holes to one clear suction cup, the girl and the grandfather pressing that cup together with their fingertips, the boy looking up, and the same framing. Use Images 2 and 3 as the character reference for the grandfather: East Asian, about 75, white side-parted hair, brown sweater vest over a blue shirt, his face three-quarter to the camera, smiling down at her. Use Image 4 as the character reference for the girl. Camera a little lower, at the boy's head height, looking slightly up at the two of them. Change the light: low late-afternoon sun outside shines straight through the stained-glass suncatcher from behind, so its colours glow, and soft patches of violet, amber and green light fall on their raised hands and on his cheek and the girl's face; the window behind them is bright, the room side falls into warm shadow with soft bounce fill, a thin warm rim on his white hair. Natural skin texture with visible pores, fine lines around his eyes, small catchlights in both eyes. 35mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/KIE-GPT2-S7-v3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S3-cine.png",
+ "prompt": "Locked camera, perfectly still. Over the girl's soft shoulder, the grandfather's eyes move slowly from her face down to the wrapped gift she offers, and his hands lift to take its two sides. Curious, moved, quiet. Warm window light from frame left stays steady on his face; the lamp behind him glows softly. Natural motion blur, shallow depth of field, visible skin texture. The wrapped gift keeps its exact size, paper, ribbon and visible artwork, remains exactly as in the first frame and stays closed; faces stay the same."
+}

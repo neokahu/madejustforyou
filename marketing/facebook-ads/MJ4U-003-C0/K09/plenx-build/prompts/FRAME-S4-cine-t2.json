@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition and background reference and the exact base image: keep its framing, high camera angle looking down over the grandfather's right shoulder, his two hands, the wrapped suncatcher, the kraft paper, the ribbon, the girl and the boy exactly as they are. Use Images 2 and 3 as the character reference for the grandfather (East Asian, about 75) for his hands, skin tone and chambray cuffs; use Images 4 and 5 as the character references for the girl and the boy. The suncatcher keeps exactly the size, artwork and shape of Image 1: the sunset sky and the dog's head and ears rise above the kraft paper, the paper stays wrapped around the lower part, and the black metal frame is bare along its top and both sides; below the parcel only his dark trousers and the cushion. Change only the light: warm low late-afternoon sun from a window off-screen at camera-left is the single key, falling across his hands and the parcel; one small bright highlight along the top edge of the kraft paper; the right half of the frame and his right hand fall into deeper warm shadow, about 4:1 contrast; faint bounce fill from the room, no other source; a soft sunlit stripe across the cushion. The children behind are soft and a little darker, small catchlights in their eyes. Natural skin texture on his hands: visible pores, fine wrinkles, faint veins. 35mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S4-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S4-cine.png",
+ "prompt": "Locked camera, perfectly still. His hands rest still on the sides of the parcel, thumbs lying lightly on the paper's top edge; his fingers tremble very slightly. Behind, the two children lean in a little, smiling, moved and hopeful. The warm window light from camera-left stays steady on his hands and the paper edge. Natural motion blur, shallow depth of field, visible skin texture. The parcel and the top of the suncatcher remain exactly as in the first frame: same size, artwork and wrapping."
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, character and gift reference, Image 2 as the character reference for the girl and Image 3 as the character reference for the boy. Keep both children, their clothes, their hands and the wrapped suncatcher exactly as Image 1: the kraft paper sleeve with the pale-blue satin ribbon covers its lower part, the top edge of the glass peeks out above the paper, it lies on the boy's lap with both his hands flat on the paper and the girl's fingertips resting on the paper's edge. New camera: medium close-up two-shot from just behind the front seats, slightly low, looking past the soft, out-of-focus edge of the driver's grey headrest, which fills the right edge of the frame from top to bottom in the near foreground. Both faces large in the upper half of the frame, the gift in the lower half. New light: low late-afternoon sun through the car's side window just off-screen at camera-left, warm amber, falling across both faces and the paper; the right side of their faces in soft shadow, high contrast, the cabin behind them darker. Small bright catchlights in their eyes, natural skin texture with visible pores, the sun lighting fine hairs along the girl's fringe. Both grin down at the gift with secret excitement. Photorealistic, 35mm lens at f/2, shallow depth of field.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S1B.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png"
+ ]
+}
