@@ -1,0 +1,8 @@
+{
+ "prompt": "Use Image 1 as the composition, character and background reference and edit it. Keep everything exactly as it is: the man, his face, pose and expression, the suncatcher in his hands with its artwork and size, the door frame, the steps, the doormat, the lawn, the light and the framing. Make only one change: remove the tall blue ceramic plant pot at the lower left of the porch and put a dog water bowl in its place: a low, wide, shiny stainless-steel pet bowl sitting flat on the porch boards beside the doormat, about as wide as the mat is deep, with a little still water in it catching the light. It must read at a glance as a dog's water bowl, not a pot. Nothing else on the porch. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-S2-cine-v2.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

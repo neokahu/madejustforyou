@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "16:9",
+ "prompt": "Use Image 1 as the composition and background reference and edit it. Keep everything exactly as it is: the wooden porch boards, the steps, the doormat, the door frame edge, the light and the framing. Make only one change: remove the tall blue ceramic plant pot at the left and put a dog water bowl in its place: a low, wide, shiny stainless-steel pet bowl sitting flat on the boards beside the doormat, with a little still water in it catching the light. It must read at a glance as a dog's water bowl, not a pot. Nothing else added. Photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/_build/S2-porch-crop.png"
+ ]
+}

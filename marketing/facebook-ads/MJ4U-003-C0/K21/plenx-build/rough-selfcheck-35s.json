@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/cuts/K21-A-plenx-35s.mp4",
-   "bytes": 55404801,
-   "sha256": "e74ea0cdf46e6c15d6872e2fb3c0e692b46ec23dc7885992403199eba1c08c90",
+   "bytes": 54858115,
+   "sha256": "977999f9a5c0e5b5270e8f350fc650335722971aa8c2b911aaa0012afe17dcfc",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -58,8 +58,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/cuts/K21-B-plenx-35s.mp4",
-   "bytes": 60041799,
-   "sha256": "df6458c4855fcee3a86a285317a37140c2402f6048da5adbeadfc84b6d7edc03",
+   "bytes": 59495113,
+   "sha256": "d65d3d1d451b0cca6dea2780beb3eae5a7faecf3670eb2e46e817923839b4b92",
    "video": {
     "codec": "h264",
     "profile": "High",

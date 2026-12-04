@@ -151,10 +151,10 @@
        951,
        473
       ],
-      "face_overlap_px": 335195,
+      "face_overlap_px": 549202,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 12,
-      "edge_density": 0.0136,
+      "eye_mouth_hits": 19,
+      "edge_density": 0.0185,
       "overlap_times_s": [
        5.79,
        6.04,
@@ -181,7 +181,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0238,
+      "edge_density": 0.0171,
       "overlap_times_s": []
      }
     }
@@ -547,10 +547,10 @@
        951,
        473
       ],
-      "face_overlap_px": 335195,
+      "face_overlap_px": 549202,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 12,
-      "edge_density": 0.0136,
+      "eye_mouth_hits": 19,
+      "edge_density": 0.0185,
       "overlap_times_s": [
        5.79,
        6.04,
@@ -577,7 +577,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0238,
+      "edge_density": 0.0171,
       "overlap_times_s": []
      }
     }
