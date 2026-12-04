@@ -12,7 +12,7 @@ _SESSION-LOGS/
 
 ## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-03)
 
-**2026-12-04: all MJ4U-003 C0 cuts rebuilt in the approved K09 cine look with owner-approved caption chains (therefore/but): K01-B, K03-A/B, K11-A/B, K21-A/B, K09-B (owner approved). Status + per-concept detail: `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md` (last update), captions `CAPTION-CHAIN-REVIEW-2026-12-04.md`. NEXT: owner verdict on the K01/K03/K11/K21 cuts; then music licence, 4:5 versions, upload per the plan page. New rules: captions one causal chain; never paste real design over a generated panel; show cuts by opening the folder.**
+**2026-12-04: all MJ4U-003 C0 cuts rebuilt in the approved K09 cine look with owner-approved caption chains (therefore/but): K01-B, K03-A/B, K11-A/B, K21-A/B, K09-B (owner approved). Status + per-concept detail: `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md` (last update), captions `CAPTION-CHAIN-REVIEW-2026-12-04.md`. **Owner approved all 9 cuts (2026-12-04).** NEXT: music licence (placeholder bed in every cut), 4:5 versions, upload per the plan page. New rules: captions one causal chain; never paste real design over a generated panel; show cuts by opening the folder.**
 
 _Before:_ **K09 Grandpa arm B rebuilt (2026-12-03 late), cut opened for the owner: `products/.../K09/gatec/cuts/K09-B-plenx-35s.mp4`; see `sessions/2026-12-03-c0-clips-and-35s-cuts.md` section 9. NEXT: owner verdict, then the same method for K01/K03/K11/K21.**
 
