@@ -49,6 +49,8 @@ A further limit applies to all of the above: we only see ads that survived. Stru
 | **R8** | **End with a short on-screen text CTA using a create/customize verb, ideally with "today" or "now". The button is Shop Now.** | NW 3/3 end on a text CTA. GW: 3 of the 4 gift CTAs use create/customize, and 7/8 of all in-video CTAs use today/now. Button: Shop Now in 9 of 12 known. PF CTA1 [A/B]. AUD E12. | **MODERATE** |
 | **R9** | **Offer and proof are optional in the video.** Put the offer in the primary text by default. | GW: offer in video 3/8 gift, proof 3/8. NW: 1/3 has an offer card. AUD E10: evergreen niche winners carry no in-ad discount. PF E2: offers help short-term [B]. | **WEAK** (the sources disagree; see T6) |
 
+**R7b · Captions are one causal chain (therefore / but).** Between every two caption cards the link must be "therefore" (consequence) or "but" (obstacle or turn), never "and then". Early cards name the character's feeling or want and its reason; later cards answer it; the ending pays it off. Test: read only the captions, in order, as a paragraph. If a reader asks "why?" between two cards, the chain is broken. Source: Matt Stone and Trey Parker, NYU Tisch lecture (2011), widely taught as the "but/therefore" rule (https://www.selfstorming.com/tools/libraries/storytelling-techniques/but-therefore, https://csmfiction.substack.com/p/the-therefore-but-rule-of-storytelling) **[MODERATE: craft consensus, no ad A/B]**. Emotional short films share the same engine: a clear want, a real obstacle, a change (https://www.moonb.io/blog/visual-storytelling-examples) **[WEAK]**. House rule since owner 2026-12-04 (K01: "I dont see any connection there").
+
 ### 1c. Length, pacing, audio
 
 | # | Rule | Evidence | Strength |
