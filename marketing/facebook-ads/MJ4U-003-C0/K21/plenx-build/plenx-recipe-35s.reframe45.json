@@ -1,0 +1,182 @@
+{
+ "crop_y0": {
+  "A1": 150,
+  "A2": 210,
+  "S2": 375,
+  "S3": 240,
+  "S4": 240,
+  "S5a": 285,
+  "S5b": 285,
+  "S6": 285,
+  "B1": 460,
+  "B2": 285
+ },
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "His neighbor still",
+     "watches the empty porch."
+    ],
+    "start_s": 0.1,
+    "end_s": 2.8,
+    "zone": "TOP",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "He hopes",
+     "she'll smile today."
+    ],
+    "start_s": 2.8,
+    "end_s": 5.8,
+    "zone": "TOP",
+    "status": "FLAG: overlap 92067 px2"
+   },
+   {
+    "lines": [
+     "But Bailey's bowl",
+     "was still by her door."
+    ],
+    "start_s": 5.8,
+    "end_s": 10.2,
+    "zone": "MID",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "She opened the door,",
+     "and there was Bailey:"
+    ],
+    "start_s": 10.2,
+    "end_s": 14.0,
+    "zone": "TOP",
+    "status": "FLAG: overlap 169779 px2"
+   },
+   {
+    "lines": [
+     "the Beagle and name",
+     "he'd picked just right."
+    ],
+    "start_s": 14.0,
+    "end_s": 19.0,
+    "zone": "TOP",
+    "status": "FLAG: overlap 139676 px2"
+   },
+   {
+    "lines": [
+     "She remembered Bailey",
+     "greeting him each day."
+    ],
+    "start_s": 19.0,
+    "end_s": 23.2,
+    "zone": "TOP",
+    "status": "FLAG: overlap 1569976 px2"
+   },
+   {
+    "lines": [
+     "So they hung it together",
+     "in her window."
+    ],
+    "start_s": 23.4,
+    "end_s": 28.0,
+    "zone": "TOP",
+    "status": "FLAG: overlap 27314 px2"
+   },
+   {
+    "lines": [
+     "That morning, she smiled",
+     "at him again."
+    ],
+    "start_s": 28.0,
+    "end_s": 32.3,
+    "zone": "LOWER",
+    "status": "clear"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "He knew her Beagle's name",
+     "long before he learned hers."
+    ],
+    "start_s": 0.1,
+    "end_s": 5.8,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "But Bailey's bowl",
+     "was still by her door."
+    ],
+    "start_s": 5.8,
+    "end_s": 10.2,
+    "zone": "MID",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "She opened the door,",
+     "and there was Bailey:"
+    ],
+    "start_s": 10.2,
+    "end_s": 14.0,
+    "zone": "TOP",
+    "status": "FLAG: overlap 169779 px2"
+   },
+   {
+    "lines": [
+     "the Beagle and name",
+     "he'd picked just right."
+    ],
+    "start_s": 14.0,
+    "end_s": 19.0,
+    "zone": "TOP",
+    "status": "FLAG: overlap 139676 px2"
+   },
+   {
+    "lines": [
+     "She remembered Bailey",
+     "greeting him each day."
+    ],
+    "start_s": 19.0,
+    "end_s": 23.2,
+    "zone": "TOP",
+    "status": "FLAG: overlap 1569976 px2"
+   },
+   {
+    "lines": [
+     "So they hung it together",
+     "in her window."
+    ],
+    "start_s": 23.4,
+    "end_s": 28.0,
+    "zone": "TOP",
+    "status": "FLAG: overlap 27314 px2"
+   },
+   {
+    "lines": [
+     "That morning, she smiled",
+     "at him again."
+    ],
+    "start_s": 28.0,
+    "end_s": 32.3,
+    "zone": "LOWER",
+    "status": "clear"
+   }
+  ]
+ },
+ "cut": {
+  "A1": 0.0,
+  "A2": 0.003,
+  "S2": 0.23,
+  "S3": 0.0,
+  "S4": 0,
+  "S5a": 0.0,
+  "S5b": 0.0,
+  "S6": 0.0,
+  "B1": 0.412,
+  "B2": 0.0
+ }
+}

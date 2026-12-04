@@ -1,0 +1,148 @@
+{
+ "crop_y0": {
+  "HA1": 420,
+  "B2": 285,
+  "B3": 285,
+  "B4": 285,
+  "B5a": 105,
+  "B6": 285,
+  "HB1": 285,
+  "HB2": 150
+ },
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "Only one Daisy ever",
+     "slept on this windowsill."
+    ],
+    "start_s": 0.0,
+    "end_s": 3.8,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 211061 px2"
+   },
+   {
+    "lines": [
+     "Ruth and her husband",
+     "still missed Daisy."
+    ],
+    "start_s": 4.2,
+    "end_s": 9.8,
+    "zone": "TOP",
+    "status": "FLAG: overlap 46613 px2"
+   },
+   {
+    "lines": [
+     "But then the sun lit up",
+     "Daisy's suncatcher."
+    ],
+    "start_s": 10.2,
+    "end_s": 14.8,
+    "zone": "TOP",
+    "status": "FLAG: overlap 136734 px2"
+   },
+   {
+    "lines": [
+     "Ruth looked up at",
+     "Daisy's breed and name."
+    ],
+    "start_s": 15.2,
+    "end_s": 19.8,
+    "zone": "TOP",
+    "status": "FLAG: overlap 37855 px2"
+   },
+   {
+    "lines": [
+     "Her husband saw",
+     "Ruth smile and held her,"
+    ],
+    "start_s": 20.3,
+    "end_s": 24.5,
+    "zone": "TOP",
+    "status": "FLAG: overlap 532233 px2"
+   },
+   {
+    "lines": [
+     "so now they share",
+     "Daisy's sunny spot."
+    ],
+    "start_s": 24.7,
+    "end_s": 31.9,
+    "zone": "TOP",
+    "status": "clear"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "Daisy's spot caught the",
+     "sun again this morning."
+    ],
+    "start_s": 0.0,
+    "end_s": 4.0,
+    "zone": "TOP",
+    "status": "FLAG: overlap 522066 px2"
+   },
+   {
+    "lines": [
+     "Ruth and her husband",
+     "still missed Daisy."
+    ],
+    "start_s": 4.2,
+    "end_s": 9.8,
+    "zone": "TOP",
+    "status": "FLAG: overlap 46613 px2"
+   },
+   {
+    "lines": [
+     "But then the sun lit up",
+     "Daisy's suncatcher."
+    ],
+    "start_s": 10.2,
+    "end_s": 14.8,
+    "zone": "TOP",
+    "status": "FLAG: overlap 136734 px2"
+   },
+   {
+    "lines": [
+     "Ruth looked up at",
+     "Daisy's breed and name."
+    ],
+    "start_s": 15.2,
+    "end_s": 19.8,
+    "zone": "TOP",
+    "status": "FLAG: overlap 37855 px2"
+   },
+   {
+    "lines": [
+     "Her husband saw",
+     "Ruth smile and held her,"
+    ],
+    "start_s": 20.3,
+    "end_s": 24.5,
+    "zone": "TOP",
+    "status": "FLAG: overlap 532233 px2"
+   },
+   {
+    "lines": [
+     "so now they share",
+     "Daisy's sunny spot."
+    ],
+    "start_s": 24.7,
+    "end_s": 31.9,
+    "zone": "TOP",
+    "status": "clear"
+   }
+  ]
+ },
+ "cut": {
+  "HA1": 0.181,
+  "B2": 0.0,
+  "B3": 0.0,
+  "B4": 0.0,
+  "B5a": 0.0,
+  "B6": 0.0,
+  "HB1": 0.0,
+  "HB2": 0.0
+ }
+}

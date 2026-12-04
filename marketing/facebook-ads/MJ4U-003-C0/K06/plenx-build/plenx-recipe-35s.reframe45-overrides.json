@@ -1,0 +1,12 @@
+{
+ "notes": "set from QA of the 4:5 sheet, 2026-12-05",
+ "move": {
+  "H50": {"zoom": [1.0, 1.04], "src": [600, 0], "out": [540, 0], "ease": "smooth", "note": "4:5: the 9:16 1.28->1.32 push leaves face + panel spanning the full 1920; at ~1.0 the same clip fits face, panel and the card"}
+ },
+ "crop_y0": {"H50": 150, "S5a": 335},
+ "zone": [
+  {"start_s": 0.2, "arm": "A", "zone": "TOP", "seg_center_y": {"H50": 860}, "reason": "H50: card in the shirt gap between chin and panel (as in the 9:16); TOP on S2a over the hall"}
+ ],
+ "protect": {},
+ "_why": {"S5a": "LOWER card grazed the held panel's bottom bar; frame 50 px higher, heads still in"}
+}

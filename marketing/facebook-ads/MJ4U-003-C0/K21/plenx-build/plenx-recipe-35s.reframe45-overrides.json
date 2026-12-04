@@ -1,0 +1,12 @@
+{
+ "notes": "set from QA of the 4:5 sheet, 2026-12-05",
+ "move": {
+  "B1": {"zoom": [1.25, 1.0], "src": [510, 800], "out": [510, 880], "ease": "linear", "note": "4:5: 9:16 pull 1.4->1.1 eased so his face and nearly all the held panel fit 1350 (the 9:16 also cuts the panel's bottom bar at the end)"}
+ },
+ "crop_y0": {"B1": 460, "S2": 375},
+ "zone": [
+  {"start_s": 0.1, "arm": "B", "zone": "LOWER", "seg_center_y": {"B1": 700}, "reason": "B1: face fills the top strip and the panel the bottom; card on his cardigan between beard and panel; on B2 (house) back to LOWER"},
+  {"start_s": 5.8, "zone": "MID", "center_y": 1060, "reason": "S2: man and bowl span ~1400 px; card in the gap between his feet and the bowl, as in the 9:16"}
+ ],
+ "protect": {}
+}

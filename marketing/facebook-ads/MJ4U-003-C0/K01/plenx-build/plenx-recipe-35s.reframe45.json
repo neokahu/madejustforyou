@@ -1,0 +1,94 @@
+{
+ "crop_y0": {
+  "HB": 285,
+  "S2a": 265,
+  "S2b": 90,
+  "S3": 285,
+  "S4": 105,
+  "S5a": 240,
+  "S5b": 315
+ },
+ "arms": {
+  "B": [
+   {
+    "lines": [
+     "Mom held it up",
+     "in Maple's sun."
+    ],
+    "start_s": 0.2,
+    "end_s": 4.0,
+    "zone": "TOP",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Missing Maple, Sam still",
+     "avoided the sunny spot."
+    ],
+    "start_s": 4.2,
+    "end_s": 7.5,
+    "zone": "TOP",
+    "status": "FLAG: overlap 116710 px2"
+   },
+   {
+    "lines": [
+     "Mom wanted him back",
+     "in Maple's sun."
+    ],
+    "start_s": 7.5,
+    "end_s": 10.4,
+    "zone": "TOP",
+    "status": "FLAG: overlap 82632 px2"
+   },
+   {
+    "lines": [
+     "So they hung the",
+     "suncatcher right above it."
+    ],
+    "start_s": 10.8,
+    "end_s": 15.1,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Maple's breed and name",
+     "caught the sun again."
+    ],
+    "start_s": 15.4,
+    "end_s": 20.2,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "By morning, Sam finally",
+     "sat where Maple slept."
+    ],
+    "start_s": 20.7,
+    "end_s": 25.1,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So Mom joined him",
+     "in Maple's sun."
+    ],
+    "start_s": 26.5,
+    "end_s": 31.8,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 213 px2"
+   }
+  ]
+ },
+ "cut": {
+  "HB": 0.0,
+  "S2a": 0.0,
+  "S2b": 0,
+  "S3": 0.0,
+  "S4": 0,
+  "S5a": 0.0,
+  "S5b": 0.286
+ }
+}

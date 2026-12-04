@@ -1,0 +1,96 @@
+{
+ "crop_y0": {
+  "S1B": 285,
+  "S2": 285,
+  "S3": 110,
+  "S4": 165,
+  "S5": 285,
+  "S6": 120,
+  "S7": 240,
+  "S8": 105
+ },
+ "arms": {
+  "B": [
+   {
+    "lines": [
+     "They pooled their",
+     "allowance for Grandpa."
+    ],
+    "start_s": 0.2,
+    "end_s": 4.3,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "He'd gone quiet since",
+     "his Boxer died."
+    ],
+    "start_s": 4.3,
+    "end_s": 7.6,
+    "zone": "TOP",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So his grandkids chose",
+     "a Boxer suncatcher"
+    ],
+    "start_s": 7.6,
+    "end_s": 11.4,
+    "zone": "TOP",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "and added",
+     "Duke's name."
+    ],
+    "start_s": 15.2,
+    "end_s": 19.4,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "He read it",
+     "and laughed out loud."
+    ],
+    "start_s": 19.4,
+    "end_s": 23.4,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 241815 px2"
+   },
+   {
+    "lines": [
+     "His granddaughter",
+     "hung it in his window,"
+    ],
+    "start_s": 23.4,
+    "end_s": 27.7,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 216907 px2"
+   },
+   {
+    "lines": [
+     "and Grandpa pulled both",
+     "kids close."
+    ],
+    "start_s": 27.7,
+    "end_s": 32.5,
+    "zone": "TOP",
+    "status": "FLAG: overlap 608839 px2"
+   }
+  ]
+ },
+ "cut": {
+  "S1B": 0.0,
+  "S2": 0.0,
+  "S3": 0.0,
+  "S4": 0.0,
+  "S5": 0,
+  "S6": 0.0,
+  "S7": 0.0,
+  "S8": 0.0
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "crop_y0": {
+  "H50": 150,
+  "S2a": 0,
+  "S2b": 285,
+  "S3": 240,
+  "S4": 240,
+  "S5a": 335,
+  "S5b": 285,
+  "S5c": 345,
+  "S5d": 285,
+  "H04": 225
+ },
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "He noticed Mom never took",
+     "Bear's collar off its hook."
+    ],
+    "start_s": 0.2,
+    "end_s": 6.6,
+    "zone": "TOP",
+    "status": "FLAG: overlap 533539 px2"
+   },
+   {
+    "lines": [
+     "She still couldn't",
+     "let Bear go."
+    ],
+    "start_s": 6.6,
+    "end_s": 9.4,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So her son picked Bear's",
+     "breed from over 100,"
+    ],
+    "start_s": 9.4,
+    "end_s": 13.6,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 39454 px2"
+   },
+   {
+    "lines": [
+     "and added Bear's name",
+     "just for Mom."
+    ],
+    "start_s": 13.6,
+    "end_s": 17.4,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Seeing Bear, Mom finally",
+     "took the collar down,"
+    ],
+    "start_s": 17.4,
+    "end_s": 21.4,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "and held it up",
+     "to Bear's suncatcher."
+    ],
+    "start_s": 21.4,
+    "end_s": 25.0,
+    "zone": "TOP",
+    "status": "FLAG: overlap 175195 px2"
+   },
+   {
+    "lines": [
+     "So they hung it",
+     "right by Bear's collar,"
+    ],
+    "start_s": 25.0,
+    "end_s": 28.6,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 151056 px2"
+   },
+   {
+    "lines": [
+     "where Mom sees Bear",
+     "every single day."
+    ],
+    "start_s": 29.1,
+    "end_s": 32.3,
+    "zone": "LOWER",
+    "status": "clear"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "Mom always kept Bear's",
+     "collar on its hook."
+    ],
+    "start_s": 0.2,
+    "end_s": 6.6,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "She still couldn't",
+     "let Bear go."
+    ],
+    "start_s": 6.6,
+    "end_s": 9.4,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So her son picked Bear's",
+     "breed from over 100,"
+    ],
+    "start_s": 9.4,
+    "end_s": 13.6,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 39454 px2"
+   },
+   {
+    "lines": [
+     "and added Bear's name",
+     "just for Mom."
+    ],
+    "start_s": 13.6,
+    "end_s": 17.4,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Seeing Bear, Mom finally",
+     "took the collar down,"
+    ],
+    "start_s": 17.4,
+    "end_s": 21.4,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "and held it up",
+     "to Bear's suncatcher."
+    ],
+    "start_s": 21.4,
+    "end_s": 25.0,
+    "zone": "TOP",
+    "status": "FLAG: overlap 175195 px2"
+   },
+   {
+    "lines": [
+     "So they hung it",
+     "right by Bear's collar,"
+    ],
+    "start_s": 25.0,
+    "end_s": 28.6,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 151056 px2"
+   },
+   {
+    "lines": [
+     "where Mom sees Bear",
+     "every single day."
+    ],
+    "start_s": 29.1,
+    "end_s": 32.3,
+    "zone": "LOWER",
+    "status": "clear"
+   }
+  ]
+ },
+ "cut": {
+  "H50": 0.325,
+  "S2a": 0.0,
+  "S2b": 0,
+  "S3": 0.212,
+  "S4": 0,
+  "S5a": 0.0,
+  "S5b": 0.0,
+  "S5c": 0.0,
+  "S5d": 0.0,
+  "H04": 0.0
+ }
+}

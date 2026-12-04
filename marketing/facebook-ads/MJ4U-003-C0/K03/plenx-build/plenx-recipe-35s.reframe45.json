@@ -1,0 +1,152 @@
+{
+ "crop_y0": {
+  "1A": 240,
+  "S2": 125,
+  "B3": 225,
+  "B4": 375,
+  "B4b": 285,
+  "B5": 285,
+  "B6a": 285,
+  "B6b": 285,
+  "B6c": 285,
+  "1B": 470
+ },
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "Mom and Dad's new window",
+     "holds every family dog."
+    ],
+    "start_s": 0.2,
+    "end_s": 5.4,
+    "zone": "TOP",
+    "status": "FLAG: overlap 2295811 px2"
+   },
+   {
+    "lines": [
+     "Leaving their dogs' yard",
+     "was the hardest part."
+    ],
+    "start_s": 5.4,
+    "end_s": 9.2,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So their kids picked",
+     "each breed and name:"
+    ],
+    "start_s": 9.2,
+    "end_s": 14.8,
+    "zone": "TOP",
+    "status": "FLAG: overlap 808145 px2"
+   },
+   {
+    "lines": [
+     "Lady, Buster,",
+     "Rosie and Finn."
+    ],
+    "start_s": 14.8,
+    "end_s": 19.0,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Dad hung them in",
+     "the new window first,"
+    ],
+    "start_s": 19.0,
+    "end_s": 23.2,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "before a single box",
+     "was unpacked."
+    ],
+    "start_s": 23.2,
+    "end_s": 27.6,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 6837 px2"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "She's holding every",
+     "dog they ever had."
+    ],
+    "start_s": 0.2,
+    "end_s": 5.4,
+    "zone": "MID",
+    "status": "FLAG: overlap 2010576 px2"
+   },
+   {
+    "lines": [
+     "Leaving their dogs' yard",
+     "was the hardest part."
+    ],
+    "start_s": 5.4,
+    "end_s": 9.2,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So their kids picked",
+     "each breed and name:"
+    ],
+    "start_s": 9.2,
+    "end_s": 14.8,
+    "zone": "TOP",
+    "status": "FLAG: overlap 808145 px2"
+   },
+   {
+    "lines": [
+     "Lady, Buster,",
+     "Rosie and Finn."
+    ],
+    "start_s": 14.8,
+    "end_s": 19.0,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Dad hung them in",
+     "the new window first,"
+    ],
+    "start_s": 19.0,
+    "end_s": 23.2,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "before a single box",
+     "was unpacked."
+    ],
+    "start_s": 23.2,
+    "end_s": 27.6,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 6837 px2"
+   }
+  ]
+ },
+ "cut": {
+  "1A": 0.0,
+  "S2": 0.116,
+  "B3": 0,
+  "B4": 0.0,
+  "B4b": 0.0,
+  "B5": 0,
+  "B6a": 0.0,
+  "B6b": 0.0,
+  "B6c": 0.0,
+  "1B": 0.203
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "notes": "set from QA of the 4:5 sheet, 2026-12-05",
+ "zone": [{"start_s": 7.6, "zone": "TOP", "reason": "S3: LOWER sat on the half-unwrapped panel (SIFT misses it in the gift); TOP over the lamp/wall like the 9:16"}],
+ "crop_y0": {"S3": 110, "S6": 120},
+ "protect": {}
+}

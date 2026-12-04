@@ -66,3 +66,6 @@ __pycache__/
 *.pyc
 .claude/guard-ack
 .cache/
+
+# reframe_45.py detection cache (regenerable)
+*.reframe45-det.json

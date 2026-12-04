@@ -1,0 +1,63 @@
+{
+ "notes": "set from QA of the 4:5 sheet, 2026-12-05",
+ "move": {
+  "S2": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "src": [
+    540,
+    0
+   ],
+   "out": [
+    540,
+    0
+   ],
+   "ease": "smooth",
+   "note": "4:5: 9:16 push 1.08 dropped so Mom, Dad, the panel and the card fit 1350"
+  },
+  "1B": {
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "src": [
+    540,
+    0
+   ],
+   "out": [
+    540,
+    0
+   ],
+   "ease": "smooth",
+   "note": "4:5: gentler push (9:16 1.04->1.14) so her face and the panel stay in"
+  }
+ },
+ "crop_y0": {
+  "S2": 125,
+  "1B": 470,
+  "1A": 240
+ },
+ "zone": [
+  {
+   "start_s": 0.2,
+   "arm": "A",
+   "zone": "TOP",
+   "top_y": 50,
+   "reason": "S2: card above Mom's hair; touches the top of Dad's head as in the approved 9:16"
+  },
+  {
+   "start_s": 0.2,
+   "arm": "B",
+   "zone": "MID",
+   "center_y": 770,
+   "reason": "1B: her face fills the top strip and the panel the bottom; the only clear band is her cardigan between chin and panel"
+  }
+ ],
+ "protect": {},
+ "_why": {
+  "1A": "card clipped the son's head top; window lower",
+  "1B": "panel was half cut at the bottom; window higher (top of her hair only), card up to 770"
+ }
+}
