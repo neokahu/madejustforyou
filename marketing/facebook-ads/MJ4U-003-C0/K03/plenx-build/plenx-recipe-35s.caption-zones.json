@@ -14,15 +14,15 @@
     ],
     "start_s": 0.2,
     "end_s": 5.4,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      89,
-     1332,
+     282,
      991,
-     1509
+     459
     ],
-    "status": "FLAG: no clear zone; least overlap, TOUCHES EYES/MOUTH",
+    "status": "FORCED: LOWER covers the panel in 1A and S2; TOP is clear on 1A and grazes only Mom's hair top on S2, TOUCHES EYES/MOUTH",
     "samples": 22,
     "candidates": {
      "TOP": {
@@ -33,12 +33,12 @@
        991,
        459
       ],
-      "face_overlap_px": 1005034,
+      "face_overlap_px": 1161024,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 1,
-      "edge_density": 0.0565,
+      "eye_mouth_hits": 3,
+      "edge_density": 0.0418,
       "overlap_times_s": [
-       2.21,
+       1.96,
        2.46,
        2.71,
        2.96,
@@ -60,23 +60,23 @@
        991,
        1509
       ],
-      "face_overlap_px": 1734,
-      "protect_overlap_px": 985813,
-      "eye_mouth_hits": 1,
-      "edge_density": 0.126,
+      "face_overlap_px": 187164,
+      "protect_overlap_px": 2008265,
+      "eye_mouth_hits": 5,
+      "edge_density": 0.0719,
       "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       1.96,
+       2.21,
        2.46,
        2.71,
-       2.96,
-       3.21,
-       3.46,
-       3.71,
-       3.96,
-       4.21,
-       4.46,
-       4.71,
-       4.96,
-       5.21
+       2.96
       ]
      }
     }
@@ -87,7 +87,7 @@
      "grew up there."
     ],
     "start_s": 5.4,
-    "end_s": 9.6,
+    "end_s": 9.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -96,8 +96,8 @@
      956,
      1523
     ],
-    "status": "FLAG: no clear zone; least overlap",
-    "samples": 18,
+    "status": "clear",
+    "samples": 16,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -107,23 +107,17 @@
        956,
        473
       ],
-      "face_overlap_px": 785344,
+      "face_overlap_px": 442715,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 12,
-      "edge_density": 0.0528,
+      "eye_mouth_hits": 10,
+      "edge_density": 0.0279,
       "overlap_times_s": [
-       5.92,
-       6.17,
-       6.42,
-       6.67,
-       6.92,
-       7.17,
-       7.42,
        7.67,
        7.92,
        8.17,
        8.42,
-       8.67
+       8.67,
+       9.17
       ]
      },
      "LOWER": {
@@ -135,15 +129,10 @@
        1523
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 223079,
+      "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0899,
-      "overlap_times_s": [
-       8.92,
-       9.17,
-       9.42,
-       9.54
-      ]
+      "edge_density": 0.0033,
+      "overlap_times_s": []
      }
     }
    },
@@ -152,7 +141,7 @@
      "Their kids picked",
      "each breed and name:"
     ],
-    "start_s": 9.6,
+    "start_s": 9.2,
     "end_s": 14.8,
     "zone": "TOP",
     "zone_center_y": 360,
@@ -163,7 +152,7 @@
      458
     ],
     "status": "clear",
-    "samples": 22,
+    "samples": 24,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -176,7 +165,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0061,
+      "edge_density": 0.0081,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -187,21 +176,23 @@
        952,
        1508
       ],
-      "face_overlap_px": 2029,
-      "protect_overlap_px": 523016,
-      "eye_mouth_hits": 0,
-      "edge_density": 0.111,
+      "face_overlap_px": 110980,
+      "protect_overlap_px": 563064,
+      "eye_mouth_hits": 1,
+      "edge_density": 0.0276,
       "overlap_times_s": [
-       9.58,
-       9.83,
-       10.08,
-       10.33,
-       10.58,
-       10.83,
-       11.08,
-       11.33,
-       11.58,
-       11.83
+       9.21,
+       9.46,
+       9.71,
+       9.96,
+       10.21,
+       10.46,
+       10.71,
+       10.96,
+       11.21,
+       11.46,
+       11.71,
+       11.96
       ]
      }
     }
@@ -280,13 +271,11 @@
        937,
        467
       ],
-      "face_overlap_px": 420733,
+      "face_overlap_px": 370575,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 18,
-      "edge_density": 0.0286,
+      "eye_mouth_hits": 16,
+      "edge_density": 0.025,
       "overlap_times_s": [
-       19.0,
-       19.25,
        19.5,
        19.75,
        20.0,
@@ -296,7 +285,9 @@
        21.0,
        21.25,
        21.5,
-       21.75
+       21.75,
+       22.0,
+       22.25
       ]
      },
      "LOWER": {
@@ -310,7 +301,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1414,
+      "edge_density": 0.0582,
       "overlap_times_s": []
      }
     }
@@ -321,7 +312,7 @@
      "was unpacked."
     ],
     "start_s": 23.2,
-    "end_s": 27.2,
+    "end_s": 27.6,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -331,7 +322,7 @@
      1522
     ],
     "status": "clear",
-    "samples": 17,
+    "samples": 19,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -344,7 +335,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0065,
+      "edge_density": 0.0066,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -358,7 +349,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0003,
+      "edge_density": 0.0004,
       "overlap_times_s": []
      }
     }
@@ -380,7 +371,7 @@
      913,
      473
     ],
-    "status": "FLAG: no clear zone; least overlap",
+    "status": "FORCED: LOWER covers the held panel in 1B and S2; TOP touches only the top of Mom's hair (forehead and eyes clear), TOUCHES EYES/MOUTH",
     "samples": 22,
     "candidates": {
      "TOP": {
@@ -391,23 +382,23 @@
        913,
        473
       ],
-      "face_overlap_px": 1093943,
+      "face_overlap_px": 1085716,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 0,
-      "edge_density": 0.0887,
+      "eye_mouth_hits": 2,
+      "edge_density": 0.0601,
       "overlap_times_s": [
        0.21,
        0.46,
        0.71,
        0.96,
-       1.21,
-       1.46,
        1.71,
-       1.96,
-       2.21,
-       2.46,
        2.71,
-       2.96
+       2.96,
+       3.21,
+       3.46,
+       3.71,
+       3.96,
+       4.21
       ]
      },
      "LOWER": {
@@ -418,23 +409,23 @@
        913,
        1523
       ],
-      "face_overlap_px": 1687,
-      "protect_overlap_px": 1471777,
-      "eye_mouth_hits": 1,
-      "edge_density": 0.1928,
+      "face_overlap_px": 0,
+      "protect_overlap_px": 1105228,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1083,
       "overlap_times_s": [
        0.21,
        0.46,
-       0.71,
-       0.96,
-       1.21,
-       1.46,
-       1.71,
-       1.96,
-       2.21,
-       2.46,
        2.71,
-       2.96
+       2.96,
+       3.21,
+       3.46,
+       3.71,
+       3.96,
+       4.21,
+       4.46,
+       4.71,
+       4.96
       ]
      }
     }
@@ -445,7 +436,7 @@
      "grew up there."
     ],
     "start_s": 5.4,
-    "end_s": 9.6,
+    "end_s": 9.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -454,8 +445,8 @@
      956,
      1523
     ],
-    "status": "FLAG: no clear zone; least overlap",
-    "samples": 18,
+    "status": "clear",
+    "samples": 16,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -465,23 +456,17 @@
        956,
        473
       ],
-      "face_overlap_px": 785344,
+      "face_overlap_px": 442715,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 12,
-      "edge_density": 0.0528,
+      "eye_mouth_hits": 10,
+      "edge_density": 0.0279,
       "overlap_times_s": [
-       5.92,
-       6.17,
-       6.42,
-       6.67,
-       6.92,
-       7.17,
-       7.42,
        7.67,
        7.92,
        8.17,
        8.42,
-       8.67
+       8.67,
+       9.17
       ]
      },
      "LOWER": {
@@ -493,15 +478,10 @@
        1523
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 223079,
+      "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0899,
-      "overlap_times_s": [
-       8.92,
-       9.17,
-       9.42,
-       9.54
-      ]
+      "edge_density": 0.0033,
+      "overlap_times_s": []
      }
     }
    },
@@ -510,7 +490,7 @@
      "Their kids picked",
      "each breed and name:"
     ],
-    "start_s": 9.6,
+    "start_s": 9.2,
     "end_s": 14.8,
     "zone": "TOP",
     "zone_center_y": 360,
@@ -521,7 +501,7 @@
      458
     ],
     "status": "clear",
-    "samples": 22,
+    "samples": 24,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -534,7 +514,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0061,
+      "edge_density": 0.0081,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -545,21 +525,23 @@
        952,
        1508
       ],
-      "face_overlap_px": 2029,
-      "protect_overlap_px": 523016,
-      "eye_mouth_hits": 0,
-      "edge_density": 0.111,
+      "face_overlap_px": 110980,
+      "protect_overlap_px": 563064,
+      "eye_mouth_hits": 1,
+      "edge_density": 0.0276,
       "overlap_times_s": [
-       9.58,
-       9.83,
-       10.08,
-       10.33,
-       10.58,
-       10.83,
-       11.08,
-       11.33,
-       11.58,
-       11.83
+       9.21,
+       9.46,
+       9.71,
+       9.96,
+       10.21,
+       10.46,
+       10.71,
+       10.96,
+       11.21,
+       11.46,
+       11.71,
+       11.96
       ]
      }
     }
@@ -638,13 +620,11 @@
        937,
        467
       ],
-      "face_overlap_px": 420733,
+      "face_overlap_px": 370575,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 18,
-      "edge_density": 0.0286,
+      "eye_mouth_hits": 16,
+      "edge_density": 0.025,
       "overlap_times_s": [
-       19.0,
-       19.25,
        19.5,
        19.75,
        20.0,
@@ -654,7 +634,9 @@
        21.0,
        21.25,
        21.5,
-       21.75
+       21.75,
+       22.0,
+       22.25
       ]
      },
      "LOWER": {
@@ -668,7 +650,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1414,
+      "edge_density": 0.0582,
       "overlap_times_s": []
      }
     }
@@ -679,7 +661,7 @@
      "was unpacked."
     ],
     "start_s": 23.2,
-    "end_s": 27.2,
+    "end_s": 27.6,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -689,7 +671,7 @@
      1522
     ],
     "status": "clear",
-    "samples": 17,
+    "samples": 19,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -702,7 +684,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0065,
+      "edge_density": 0.0066,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -716,7 +698,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0003,
+      "edge_density": 0.0004,
       "overlap_times_s": []
      }
     }

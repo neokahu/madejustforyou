@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-1B-cine.png",
+ "prompt": "Slow push-in toward Mom's face, medium close-up to close-up, easing to a stop with the top of the suncatcher still at the bottom of frame. Her right hand rises from its edge to cover her mouth and she laughs softly through tears, eyes glistening; her daughter's hand on her shoulder squeezes once. Soft warm window light from camera-left stays on her face. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame: same size, artwork and spot on her knees; her face stays the same."
+}

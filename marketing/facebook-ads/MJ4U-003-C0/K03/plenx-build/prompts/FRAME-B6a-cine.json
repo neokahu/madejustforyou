@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, character and background reference and edit it; use Image 2 as the character reference for Mom, Image 3 for Dad, Image 4 for the son and Image 5 for the daughter. Keep the framing, the room, the window, the stool, the boxes, every person's face, pose and hands, Dad's hand on the suction cup, and the suncatcher hanging from its black chain in a V to that one cup at the same spot and size exactly as in Image 1. Change only the light: low warm morning sun outside the window at frame right shines in, laying long warm light across the wall and over Dad's face and raised arm; soft bounce fill lights the son's, daughter's and Mom's faces as they look up, about 3:1; a thin warm rim on their hair; the far side of the room in soft warm shadow. Small bright catchlights in their eyes, natural skin texture with visible pores and fine lines. 35mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/ST-B6a.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V4.png"
+ ]
+}

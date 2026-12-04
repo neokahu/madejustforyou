@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-B4-cine.png",
+ "prompt": "Locked camera, perfectly still. Mom's right fingertip slowly traces the first dog's ear on the glass, touching it lightly, and she smiles, touched; Dad holds it still, watching her fingertip. Behind, the son and daughter smile at Mom. Warm window light from camera-left stays steady. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame: same size, artwork and position in Dad's hands, a bare panel; faces stay the same."
+}

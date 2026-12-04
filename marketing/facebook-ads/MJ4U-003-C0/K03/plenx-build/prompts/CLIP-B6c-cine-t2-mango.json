@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "mango",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-B6c-cine.png",
+ "prompt": "Locked camera, perfectly still. They look up at the suncatcher in the window; Mom smiles through tears and holds her daughter closer, Dad squeezes his son's shoulder, all quietly joyful. Warm sun through the window behind them rims their hair. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame: same size, chain and spot on the window; all four people stay in frame; faces stay the same."
+}

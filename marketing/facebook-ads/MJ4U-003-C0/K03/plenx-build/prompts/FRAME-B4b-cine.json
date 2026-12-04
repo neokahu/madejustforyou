@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition and background reference and edit it. Keep the box lid, the tape, the four old photographs, their positions, and both pairs of hands with their sleeves exactly as in Image 1. Change only the light: warm soft late-afternoon light from a window off-screen at camera-left falls across the box lid from the side, a soft warm glow over the photographs, gentle shadows from the fingers and the photo edges toward camera-right, slightly hazy and low in contrast like a memory, warm amber tone. Natural skin texture on the hands. Photorealistic photograph.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/ST-B4b.png"
+ ]
+}

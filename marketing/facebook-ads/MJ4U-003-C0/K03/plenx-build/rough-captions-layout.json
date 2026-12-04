@@ -1,13 +1,13 @@
 {
- "Mom and Dad's new window / holds every family dog. @y1410": {
+ "Mom and Dad's new window / holds every family dog. @y360": {
   "bbox": [
    95,
-   1338,
+   288,
    985,
-   1503
+   453
   ],
   "size": 64,
-  "inside_safe": false
+  "inside_safe": true
  },
  "All four dogs they lost / grew up there. @y1410": {
   "bbox": [
@@ -78,15 +78,15 @@
     ],
     "start_s": 0.2,
     "end_s": 5.4,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      89,
-     1332,
+     282,
      991,
-     1509
+     459
     ],
-    "status": "FLAG: no clear zone; least overlap, TOUCHES EYES/MOUTH"
+    "status": "FORCED: LOWER covers the panel in 1A and S2; TOP is clear on 1A and grazes only Mom's hair top on S2, TOUCHES EYES/MOUTH"
    },
    {
     "lines": [
@@ -94,7 +94,7 @@
      "grew up there."
     ],
     "start_s": 5.4,
-    "end_s": 9.6,
+    "end_s": 9.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -103,14 +103,14 @@
      956,
      1523
     ],
-    "status": "FLAG: no clear zone; least overlap"
+    "status": "clear"
    },
    {
     "lines": [
      "Their kids picked",
      "each breed and name:"
     ],
-    "start_s": 9.6,
+    "start_s": 9.2,
     "end_s": 14.8,
     "zone": "TOP",
     "zone_center_y": 360,
@@ -162,7 +162,7 @@
      "was unpacked."
     ],
     "start_s": 23.2,
-    "end_s": 27.2,
+    "end_s": 27.6,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -190,7 +190,7 @@
      913,
      473
     ],
-    "status": "FLAG: no clear zone; least overlap"
+    "status": "FORCED: LOWER covers the held panel in 1B and S2; TOP touches only the top of Mom's hair (forehead and eyes clear), TOUCHES EYES/MOUTH"
    },
    {
     "lines": [
@@ -198,7 +198,7 @@
      "grew up there."
     ],
     "start_s": 5.4,
-    "end_s": 9.6,
+    "end_s": 9.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -207,14 +207,14 @@
      956,
      1523
     ],
-    "status": "FLAG: no clear zone; least overlap"
+    "status": "clear"
    },
    {
     "lines": [
      "Their kids picked",
      "each breed and name:"
     ],
-    "start_s": 9.6,
+    "start_s": 9.2,
     "end_s": 14.8,
     "zone": "TOP",
     "zone_center_y": 360,
@@ -266,7 +266,7 @@
      "was unpacked."
     ],
     "start_s": 23.2,
-    "end_s": 27.2,
+    "end_s": 27.6,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [

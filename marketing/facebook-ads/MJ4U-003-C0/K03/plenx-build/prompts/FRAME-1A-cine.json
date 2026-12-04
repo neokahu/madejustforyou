@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, character and background reference and edit it; use Image 2 as the character reference for Mom and Image 3 as the character reference for her son. Keep the framing, the room, the boxes, both people, their faces, poses and hands, the brown paper and the small part of the suncatcher it shows exactly as in Image 1; the paper keeps covering the rest. The soft sofa arm in the near foreground at bottom left stays out of focus. Change only the light: soft warm late-morning light from a window just off-screen at camera-left is the key, falling across both faces, their hands and the paper; gentle bounce fill from the pale walls, about 3:1; the right side of the room sits in soft warm shadow; a thin warm rim of light on Mom's silver curls. Her eyebrows lift in surprise, his closed-lip smile is proud. Small bright catchlights in their eyes, natural skin texture with visible pores and fine lines. 35mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-1A.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C3-V4.png"
+ ]
+}

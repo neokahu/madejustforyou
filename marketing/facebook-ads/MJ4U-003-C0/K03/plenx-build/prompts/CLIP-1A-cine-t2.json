@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-1A-cine.png",
+ "prompt": "Locked camera, perfectly still. Mom tears the paper flap a short strip along the top edge, uncovering only a little more of the glass that already shows, her eyebrows lifting in delighted surprise; her son smiles proudly at her. Warm window light from camera-left stays steady on their faces. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame, same size and artwork; the paper keeps covering the rest; faces stay the same."
+}

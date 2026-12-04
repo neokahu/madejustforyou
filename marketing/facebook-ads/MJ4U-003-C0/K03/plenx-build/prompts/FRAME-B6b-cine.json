@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition and background reference and edit it. Keep the window, the suncatcher's size, artwork and spot on the glass, its black chain in a V to the one suction cup, the green garden outside and the taped boxes below exactly as in Image 1. Change only the light: low warm morning sun from behind the window shines straight through the suncatcher so its coloured glass glows brightly; the garden behind is bright and soft; warm light falls across the window frame and the tops of the boxes; the room side of the frame edges sits in soft warm shadow. Photorealistic photograph, 35mm.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-B6b.png"
+ ]
+}

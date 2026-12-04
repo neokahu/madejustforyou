@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, character and background reference and edit it; use Image 2 as the character reference for Mom and Image 3 for Dad. Keep the framing, the empty room, the bare window, the yard outside, both people seen from behind, Dad's arm around Mom's shoulder, and the suncatcher held at Mom's right hip, its size, artwork and angle exactly as in Image 1. Change only the light: soft cool overcast daylight from the window ahead is the single source; the room around them falls into deep shadow, about 6:1, no fill; a thin cool edge of light along Mom's silver curls, Dad's head and their shoulders; the floorboards catch a pale grey patch of window light; faint dust floats in the light by the glass; the yard outside is pale and grey. Quiet, muted colour. Photorealistic photograph, 35mm.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-B3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C2-V4.png"
+ ]
+}

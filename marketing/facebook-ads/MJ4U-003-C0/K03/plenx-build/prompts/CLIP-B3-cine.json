@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-B3-cine.png",
+ "prompt": "Slow push forward between their shoulders toward the window and the empty yard, easing to a stop with the suncatcher still in frame at Mom's hip. They stand still; Mom's head turns a little down toward it and Dad's hand on her shoulder rubs once, wistful and quiet. The cool overcast window light stays steady, dust drifting in it. Natural motion blur, shallow depth of field. The suncatcher remains exactly as in the first frame: same size, artwork and angle in her hands; the yard stays empty."
+}

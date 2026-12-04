@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-B6b-cine.png",
+ "prompt": "Locked camera, perfectly still. The suncatcher hangs on its chain in the window, swaying a hair and settling; morning sun shines through its glass, which glows warmly, and the leaves in the garden behind stir softly. Natural motion blur, shallow depth of field. The suncatcher remains exactly as in the first frame: same size, artwork, chain and spot on the glass; the taped boxes below stay still."
+}

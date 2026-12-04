@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, character and background reference and edit it; use Image 2 as the character reference for Mom and Image 3 as the character reference for her daughter, whose mustard sleeve and hand rest on Mom's shoulder. Keep the framing, the boxes, Mom's face, pose and hands, and the suncatcher's size, artwork and spot on her knees exactly as in Image 1. Make two changes. First, the light: soft warm window light at three-quarter from camera-left falls across her face, the side of her face toward camera-right in gentle shadow, about 3:1, a thin warm rim on her silver curls, the boxes behind in softer, darker light. Second, the suncatcher is a bare panel: just the black-framed glass held on her knees by her hands at its two side edges; beside its right corner her grey trousers and the rust cardigan continue. Small bright catchlights in their eyes, natural skin texture with visible pores and fine lines. 35mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-1B.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/refs/C4-V4.png"
+ ]
+}

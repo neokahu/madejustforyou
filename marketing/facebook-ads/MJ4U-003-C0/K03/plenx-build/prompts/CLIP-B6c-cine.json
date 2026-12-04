@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/FINAL/FF-B6c-cine.png",
+ "prompt": "Slow push-in toward Mom and her daughter, opening exactly on the first frame's framing and ending only a little closer, with the hung suncatcher still in the upper right of frame. They look up at it; Mom smiles through tears and holds her daughter closer, Dad squeezes his son's shoulder, all quietly joyful. Warm sun through the window behind them rims their hair. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame: same size, chain and spot; faces stay the same."
+}
