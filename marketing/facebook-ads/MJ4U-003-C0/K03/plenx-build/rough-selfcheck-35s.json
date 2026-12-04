@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/K03-A-plenx-35s.mp4",
-   "bytes": 49533844,
-   "sha256": "915c9f2d28b7d634dbbd130ce0f3dce5da48994867f99d7f2debdb2bd1387226",
+   "bytes": 49532805,
+   "sha256": "da45df506d8b718aa059944b3d9c3d08ab2ada86a3a50f4ef46300579e1da695",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -21,7 +21,7 @@
     "codec": "aac",
     "channels": 2,
     "rate": 48000,
-    "bit_rate": 192080,
+    "bit_rate": 191842,
     "duration_s": 35.021333
    },
    "edit_list_box": false,
@@ -60,8 +60,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/K03-B-plenx-35s.mp4",
-   "bytes": 51509417,
-   "sha256": "9b32f7a1db34127dd9ab2d7e84b5a2e1bb5dcdd682eb58754eb49669d2844808",
+   "bytes": 51508378,
+   "sha256": "96f742632306761437f68f89b14538022b45554a6be31266eff99cc36986efd1",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -79,7 +79,7 @@
     "codec": "aac",
     "channels": 2,
     "rate": 48000,
-    "bit_rate": 192080,
+    "bit_rate": 191842,
     "duration_s": 35.021333
    },
    "edit_list_box": false,

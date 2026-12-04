@@ -94,6 +94,9 @@ def music_path(dur):
 
 K.music_path = music_path
 
+_mb = importlib.util.spec_from_file_location("music_bed", ROOT / "marketing/facebook-ads/MJ4U-003-C0/music_bed.py")
+MB = importlib.util.module_from_spec(_mb); _mb.loader.exec_module(MB); MB.install(K, RECIPE, R.PREP)   # Lyria score if the recipe names music_src
+
 
 def prep():
     """name close-up canvas: the real artwork untouched at (0,0) on 2048x2600; rows 2048-2600 = PIL extension of the
