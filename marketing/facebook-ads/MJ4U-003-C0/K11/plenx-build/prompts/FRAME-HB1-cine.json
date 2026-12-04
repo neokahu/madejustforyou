@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, camera and background reference and edit it. Keep the window, the ledge, the blue cushion, the framing and the empty room exactly as Image 1. The suncatcher stays exactly where it hangs in Image 1: flat on the lower window pane, its one clear suction cup on the glass just under the middle wooden bar, its black chain in a V from the cup down to the two top corners; same size, same artwork, same frame. Change only the light: cool blue-grey pre-dawn skylight through the glass, the trees outside soft and dim, a thin warm pale-gold glow low on the horizon behind them; inside, the room falls into soft cool shadow with one soft source, the window, and the wall around the window catches a faint bounce. The cushion sits in quiet cool light, its fabric texture visible. Add depth: the soft out-of-focus edge of the kitchen counter at the very bottom of the frame. Photorealistic photograph, 35mm, shallow depth of field, quiet cool tone.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-HB1.png"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, camera, room and pose reference and edit it. Use Image 2 as the character reference for the woman, Ruth, and Image 3 as the character reference for her husband. Keep the framing, the window at frame left, the blue cushion on the ledge, Ruth standing at the ledge holding the small steel dog bowl at her waist, her husband seated at the round table at frame right with his mug, and both their poses exactly as Image 1. The suncatcher stays exactly where it hangs in Image 1: flat on the lower window pane, its one clear suction cup on the glass just under the middle wooden bar, its black chain in a V from the cup down to the two top corners; same size, same artwork, same frame. Both faces stay clearly visible: Ruth three-quarter toward the window, her eyes on the cushion, quietly sad; her husband looking up at her. Change only the light: soft cool blue-grey early-morning daylight from the window at frame left is the only source, before sunrise; it falls across Ruth's face and the side of her husband's face; the room side behind them falls into soft shadow, about 4:1, no fill; the ledge is cool and evenly lit. Natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes. 35mm photograph, shallow depth of field, photorealistic. Cool, muted colour.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/KIE-GPT2-B2-bowl.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V1.png"
+ ]
+}

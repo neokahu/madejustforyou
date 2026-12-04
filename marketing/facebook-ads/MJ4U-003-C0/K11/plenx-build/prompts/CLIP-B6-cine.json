@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 9,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B6-cine.png",
+ "prompt": "Very slow pull back, easing away from the two of them to a medium wide shot that holds the window, the suncatcher, the ledge and both of them. Ruth's fingertips smooth the cushion flat and rest there; her husband leans his cheek against the side of her head; they smile at each other with warm, shared happiness. Warm sun from the window rims their hair. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame: same size, spot and chain V; nothing new appears on the ledge; faces stay the same."
+}

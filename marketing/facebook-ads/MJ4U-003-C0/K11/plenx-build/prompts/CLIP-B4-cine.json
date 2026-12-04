@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 6,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B4-cine.png",
+ "prompt": "Locked camera, perfectly still. Sunlight glows steadily through the suncatcher on the glass; below it, Ruth's soft out-of-focus head lifts slightly as she gazes up at it in quiet awe. Leaves outside sway gently. Natural motion blur, shallow depth of field. The suncatcher remains exactly as in the first frame: same size, artwork and spot, flat on the glass, its chain in the same V to the one suction cup; it never swings, turns or grows; her face stays the same."
+}

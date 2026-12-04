@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 6,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B3-cine.png",
+ "prompt": "Slow push-in toward Ruth's face, from medium close-up to close-up, easing to a stop. Her hand stays resting on the cushion; she notices the warmth on her fingers, then lifts her eyes to the suncatcher, surprise turning to quiet wonder, a small smile beginning. The warm sunlight on her face brightens a little. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame: same size, spot and chain; the light stays plain warm sunlight; her face stays the same."
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, camera and background reference and edit it. Use Image 2 as the character reference for the woman at the lower edge, Ruth. Keep the framing, the window, the cushion on the ledge, Ruth's head and shoulder soft and out of focus at the lower right, looking up at the suncatcher, exactly as Image 1. The suncatcher stays exactly where it hangs in Image 1: flat on the lower window pane, its one clear suction cup on the glass just under the middle wooden bar, its black chain in a V from the cup down to the two top corners; same size, same artwork, same frame. Change only the light: low morning sun shines through the glass from behind the suncatcher, so its stained-glass colours glow bright and saturated against the bright sky; the black frame and chain stay crisp and dark; the window frame catches warm light; a thin warm rim of sunlight on Ruth's hair and the edge of her cheek, the light on her skin clean warm sunlight; the room side in soft warm shadow. 85mm photograph, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png"
+ ]
+}

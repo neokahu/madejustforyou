@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, camera, room and pose reference and edit it. Use Image 2 as the character reference for the woman, Ruth. Keep the framing, the window at frame left, Ruth standing at the ledge with her left hand resting flat on the front edge of the blue cushion, her cardigan and her pose exactly as Image 1. The suncatcher stays exactly where it hangs in Image 1: flat on the lower window pane, its one clear suction cup on the glass just under the middle wooden bar, its black chain in a V from the cup down to the two top corners; same size, same artwork, same frame. Her face three-quarter toward the window, clearly visible, eyes lowered to the cushion, lips gently parted. Change only the light: the first low morning sun now shines through the window from frame left; warm golden sunlight falls across her face, her hand and the cushion, a thin warm rim on her silver-streaked hair; the suncatcher glows from behind with its own colours; the room side behind her falls into soft warm shadow with gentle bounce fill. The light on her skin is clean warm sunlight. Natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes. 35mm photograph, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png"
+ ]
+}

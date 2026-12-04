@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B5a-cine.png",
+ "prompt": "Locked camera, perfectly still. Her husband's hand rests on Ruth's shoulder and he draws her gently against his side; she leans her head toward him, both looking up at the suncatcher with tender, comforting smiles. Warm morning sun from the window at frame left stays on their faces. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame: same size, spot and chain V to the one cup; her hands stay empty; faces stay the same."
+}

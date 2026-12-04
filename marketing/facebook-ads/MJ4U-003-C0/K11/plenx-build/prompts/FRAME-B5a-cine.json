@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, camera, room and pose reference and edit it. Use Image 2 as the character reference for the woman, Ruth, and Image 3 as the character reference for her husband. Keep the framing, the window at frame left, the cushion on the ledge, her husband standing close behind her right shoulder with his right hand resting on her left shoulder, both looking toward the window, exactly as Image 1. The suncatcher stays exactly where it hangs in Image 1: flat on the lower window pane, its one clear suction cup on the glass just under the middle wooden bar, its black chain in a V from the cup down to the two top corners; same size, same artwork, same frame. Make one change to the people: Ruth's hands rest together at her waist, empty; the mug is gone. Both faces three-quarter toward the window, clearly visible, softly smiling, tender. Change the light: warm low morning sun from the window at frame left is the key on both faces, soft bounce fill from the room, a thin warm rim on their hair, gentle 2:1 contrast; the suncatcher glows from behind; the light on their skin is clean warm sunlight. Natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes. 35mm photograph, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B5a.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/refs/C2-V1.png"
+ ]
+}

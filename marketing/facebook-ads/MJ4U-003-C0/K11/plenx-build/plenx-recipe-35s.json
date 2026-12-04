@@ -1,289 +1,257 @@
 {
- "concept": "K11",
- "version": "plenx-35s",
- "script": "marketing/facebook-ads/MJ4U-003-C0/K11/script.md",
- "duration_s": 35.0,
- "band_center_y": 380,
- "caption_box": null,
- "hook_window_s": 3.2,
- "tool": "ffmpeg + PIL (MJ4U-133 edit-kit/rough.py via K06/gatec/rough_k06.py; K11/plenx-build/rough_k11_plenx.py)",
- "segments": {
-  "HA1": {
-   "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/_prep/K11-HA1-pullback.mkv",
-   "in_s": 0.0,
-   "out_s": 3.0,
-   "note": "real artwork K11.png on CANVAS-916, keyframed pull-back rendered by rough_k11_plenx.py prep"
-  },
-  "HB1": {
-   "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-HB1-t2.mp4",
-   "in_s": 1.8,
-   "out_s": 2.8,
-   "move": {
-    "zoom": [
-     1.0,
-     1.05
-    ],
-    "src": [
-     552,
-     1102
-    ],
-    "out": [
-     552,
-     1102
-    ],
-    "ease": "smooth"
-   }
-  },
-  "HB2": {
-   "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/_prep/K11-HB2-pushin.mkv",
-   "in_s": 0.0,
-   "out_s": 2.0,
-   "note": "real artwork K11.png on CANVAS-916, push-in W1100 -> W980 rendered by rough_k11_plenx.py prep"
-  },
-  "B2": {
-   "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B2-bowl-nosigh.mp4",
-   "in_s": 0.2,
-   "out_s": 7.8,
-   "move": {
-    "zoom": [
-     1.0,
-     1.08
-    ],
-    "src": [
-     280.0,
-     666.7
-    ],
-    "out": [
-     420,
-     1000
-    ],
-    "ease": "smooth"
-   }
-  },
-  "B3": {
-   "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/_prep/CLIP-B3-glow.mkv",
-   "in_s": 0.0,
-   "out_s": 5.6,
-   "note": "CLIP-B3-nosigh.mp4 from 0.4 s + soft cushion glow (GLOW in rough_k11_plenx.py)",
-   "move": {
-    "zoom": [
-     1.0,
-     1.04
-    ],
-    "src": [
-     400.0,
-     800.0
-    ],
-    "out": [
-     600,
-     1200
-    ],
-    "ease": "smooth"
-   }
-  },
-  "B4": {
-   "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B4-nosigh.mp4",
-   "in_s": 0.3,
-   "out_s": 6.8,
-   "move": {
-    "zoom": [
-     1.0,
-     1.08
-    ],
-    "src": [
-     327,
-     731
-    ],
-    "out": [
-     490,
-     1097
-    ],
-    "ease": "smooth"
-   }
-  },
-  "B5a": {
-   "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B5a-t2-nosigh.mp4",
-   "in_s": 0.5,
-   "out_s": 4.1,
-   "move": {
-    "zoom": [
-     1.0,
-     1.05
-    ],
-    "src": [
-     300.0,
-     700.5
-    ],
-    "out": [
-     300,
-     700
-    ],
-    "ease": "smooth"
-   }
-  },
-  "B6": {
-   "type": "clip",
-   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B6-nosigh.mp4",
-   "in_s": 0.5,
-   "out_s": 6.7,
-   "move": {
-    "zoom": [
-     1.06,
-     1.0
-    ],
-    "src": [
-     360.0,
-     600.0
-    ],
-    "out": [
-     540,
-     900
-    ],
-    "ease": "smooth"
-   }
-  },
-  "S7": {
-   "type": "endcard"
-  }
- },
- "endcard": {
-  "render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K11.png"
- },
- "arms": [
-  {
-   "id": "A",
-   "ad_key": "MJ4U-003_C0_K11X1-H76_E0_v01",
-   "timeline": [
-    {
-     "seg": "HA1",
-     "start_s": 0.0,
-     "end_s": 3.0
+  "concept": "K11",
+  "version": "plenx-35s",
+  "script": "marketing/facebook-ads/MJ4U-003-C0/K11/script.md",
+  "duration_s": 35.0,
+  "band_center_y": 380,
+  "caption_box": null,
+  "hook_window_s": 2.4,
+  "tool": "ffmpeg + PIL (MJ4U-133 edit-kit/rough.py via K06/gatec/rough_k06.py; K11/plenx-build/rough_k11_plenx.py)",
+  "segments": {
+    "HA1": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/_prep/K11-HA1-pullback.mkv",
+      "in_s": 0.0,
+      "out_s": 2.4,
+      "note": "real artwork K11.png on CANVAS-916, pull-back compressed to 2.4 s (camera-plan; K11_HOOK_S) rendered by rough_k11_plenx.py prep"
+    },
+    "HB1": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-HB1-cine.mp4",
+      "in_s": 0.6,
+      "out_s": 2.0,
+      "note": "cine: Seedance 2.5 nova 1080p, generated slow dolly-in as the first sun rises behind the trees (L1 -> sun); window before the lens-flare ghost (~2.5 s)"
+    },
+    "HB2": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/_prep/K11-HB2-pushin.mkv",
+      "in_s": 0.0,
+      "out_s": 1.0,
+      "note": "real artwork K11.png on CANVAS-916, push-in W1100 -> W1040 over 1.0 s (half the old travel), rendered by prep"
+    },
+    "B2": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B2-cine.mp4",
+      "in_s": 0.2,
+      "out_s": 6.8,
+      "note": "cine: locked (stakes). Seedance opened ~1.4x tighter than the start frame; holds steady. Bowl lands on the bare ledge left of the cushion; husband drinks, then looks up at her"
+    },
+    "B3": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B3-cine-v2.mp4",
+      "in_s": 0.3,
+      "out_s": 5.8,
+      "move": {
+        "zoom": [
+          1.0,
+          1.05
+        ],
+        "src": [
+          650,
+          1100
+        ],
+        "out": [
+          650,
+          1100
+        ],
+        "ease": "smooth"
+      },
+      "note": "v2: new frame from B2's angle (panel square-on at the hang spot, blue-grey cushion, sun glowing through the panel); locked + 5% edit push. Take t2 rejected (edge-on panel, upper pane, multicoloured cushion)."
+    },
+    "B4": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B4-cine.mp4",
+      "in_s": 0.2,
+      "out_s": 5.7,
+      "move": {
+        "zoom": [
+          1.0,
+          1.05
+        ],
+        "src": [
+          518,
+          1080
+        ],
+        "out": [
+          518,
+          1080
+        ],
+        "ease": "smooth"
+      },
+      "note": "cine: locked product hero, sun behind the panel; 5% edit push about the panel"
+    },
+    "B5a": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B5a-cine.mp4",
+      "in_s": 0.3,
+      "out_s": 4.8,
+      "note": "cine, locked: he wraps both arms round her from behind, both faces visible, no mug; panel at the left edge, same spot; edit reframe: frame shifted down ~200 px (zoom 1.08-1.10) so both heads clear the TOP caption zone",
+      "move": {
+        "zoom": [
+          1.08,
+          1.1
+        ],
+        "src": [
+          500,
+          250
+        ],
+        "out": [
+          540,
+          460
+        ],
+        "ease": "smooth"
+      }
+    },
+    "B6": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/clips/CLIP-B6-cine.mp4",
+      "in_s": 0.4,
+      "out_s": 8.4,
+      "note": "cine: generated very slow pull-back to MWS; he kisses her hair (panel briefly behind his head ~2-5 s), profiles smiling at start and end"
+    },
+    "S7": {
+      "type": "endcard"
     }
-   ],
-   "captions": [
-    {
-     "lines": [
-      "Only one Daisy ever",
-      "slept on this windowsill."
-     ],
-     "start_s": 0.0,
-     "end_s": 3.2,
-     "size": 76
-    }
-   ]
   },
-  {
-   "id": "B",
-   "ad_key": "MJ4U-003_C0_K11X1-H78_E0_v01",
-   "timeline": [
+  "endcard": {
+    "render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K11.png"
+  },
+  "arms": [
     {
-     "seg": "HB1",
-     "start_s": 0.0,
-     "end_s": 1.0
+      "id": "A",
+      "ad_key": "MJ4U-003_C0_K11X1-H76_E0_v01",
+      "timeline": [
+        {
+          "seg": "HA1",
+          "start_s": 0.0,
+          "end_s": 2.4
+        }
+      ],
+      "captions": [
+        {
+          "lines": [
+            "Only one Daisy ever",
+            "slept on this windowsill."
+          ],
+          "start_s": 0.0,
+          "end_s": 3.2,
+          "size": 76,
+          "force_zone": "TOP",
+          "force_reason": "LOWER covers the dog silhouette and flowers on the name ECU; TOP only crosses the artwork's sun and, from 1 s, the chain above the panel; over B2 it sits in the sky"
+        }
+      ]
     },
     {
-     "seg": "HB2",
-     "start_s": 1.0,
-     "end_s": 3.0
+      "id": "B",
+      "ad_key": "MJ4U-003_C0_K11X1-H78_E0_v01",
+      "timeline": [
+        {
+          "seg": "HB1",
+          "start_s": 0.0,
+          "end_s": 1.4
+        },
+        {
+          "seg": "HB2",
+          "start_s": 1.4,
+          "end_s": 2.4
+        }
+      ],
+      "captions": [
+        {
+          "lines": [
+            "Daisy's spot caught the",
+            "sun again this morning."
+          ],
+          "start_s": 0.0,
+          "end_s": 2.4,
+          "size": 76,
+          "force_zone": "TOP",
+          "force_reason": "LOWER covers the cushion (the 'spot' the card is about) in HB1 and the dog's base in HB2; TOP sits in the sky of HB1 and on the artwork's sun in HB2, clear of the dog's head"
+        }
+      ]
     }
-   ],
-   "captions": [
+  ],
+  "body_timeline": [
     {
-     "lines": [
-      "Daisy's spot caught the",
-      "sun again this morning."
-     ],
-     "start_s": 0.0,
-     "end_s": 3.2,
-     "size": 76
+      "seg": "B2",
+      "start_s": 2.4,
+      "end_s": 9.0
+    },
+    {
+      "seg": "B3",
+      "start_s": 9.0,
+      "end_s": 14.5
+    },
+    {
+      "seg": "B4",
+      "start_s": 14.5,
+      "end_s": 20.0
+    },
+    {
+      "seg": "B5a",
+      "start_s": 20.0,
+      "end_s": 24.5
+    },
+    {
+      "seg": "B6",
+      "start_s": 24.5,
+      "end_s": 32.5
+    },
+    {
+      "seg": "S7",
+      "start_s": 32.5,
+      "end_s": 35.0
     }
-   ]
-  }
- ],
- "body_timeline": [
-  {
-   "seg": "B2",
-   "start_s": 3.0,
-   "end_s": 10.6
-  },
-  {
-   "seg": "B3",
-   "start_s": 10.6,
-   "end_s": 16.2
-  },
-  {
-   "seg": "B4",
-   "start_s": 16.2,
-   "end_s": 22.7
-  },
-  {
-   "seg": "B5a",
-   "start_s": 22.7,
-   "end_s": 26.3
-  },
-  {
-   "seg": "B6",
-   "start_s": 26.3,
-   "end_s": 32.5
-  },
-  {
-   "seg": "S7",
-   "start_s": 32.5,
-   "end_s": 35.0
-  }
- ],
- "body_captions": [
-  {
-   "lines": [
-    "Ruth and her husband",
-    "kept Daisy's cushion."
-   ],
-   "start_s": 3.7,
-   "end_s": 10.1,
-   "size": 76
-  },
-  {
-   "lines": [
-    "The sun came through",
-    "Daisy's suncatcher."
-   ],
-   "start_s": 10.9,
-   "end_s": 15.7,
-   "size": 76
-  },
-  {
-   "lines": [
-    "They had chosen Daisy's",
-    "breed and name."
-   ],
-   "start_s": 16.6,
-   "end_s": 22.0,
-   "size": 76
-  },
-  {
-   "lines": [
-    "Her husband stood",
-    "beside her,"
-   ],
-   "start_s": 23.0,
-   "end_s": 26.6,
-   "size": 76
-  },
-  {
-   "lines": [
-    "and now they share",
-    "Daisy's sunny spot."
-   ],
-   "start_s": 26.6,
-   "end_s": 31.8,
-   "size": 76
-  }
- ]
+  ],
+  "body_captions": [
+    {
+      "lines": [
+        "Ruth and her husband",
+        "still missed Daisy."
+      ],
+      "start_s": 3.4,
+      "end_s": 8.6,
+      "size": 76
+    },
+    {
+      "lines": [
+        "But then the sun lit up",
+        "Daisy's suncatcher."
+      ],
+      "start_s": 9.3,
+      "end_s": 14.1,
+      "size": 76
+    },
+    {
+      "lines": [
+        "Ruth looked up at",
+        "Daisy's breed and name."
+      ],
+      "start_s": 14.8,
+      "end_s": 19.6,
+      "size": 76
+    },
+    {
+      "lines": [
+        "Her husband saw",
+        "Ruth smile and held her,"
+      ],
+      "start_s": 20.3,
+      "end_s": 24.5,
+      "size": 76,
+      "force_zone": "TOP",
+      "force_reason": "after a ~200 px reframe the card only meets the hair-margin box above his head (top of his hair at ~y 450, text ends ~y 440); LOWER would cross both faces/hands; eyes and mouth clear"
+    },
+    {
+      "lines": [
+        "so now they share",
+        "Daisy's sunny spot."
+      ],
+      "start_s": 24.7,
+      "end_s": 31.9,
+      "size": 76
+    }
+  ],
+  "camera_plan": "marketing/facebook-ads/MJ4U-003-C0/K11/camera-plan.md",
+  "notes": "2026-12-04 owner approved caption chain (therefore/but, R7b; CAPTION-CHAIN-REVIEW-2026-12-04.md). "
 }

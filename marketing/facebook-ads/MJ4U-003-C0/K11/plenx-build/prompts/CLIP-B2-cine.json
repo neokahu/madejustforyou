@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 7,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B2-cine.png",
+ "prompt": "Locked camera, perfectly still. Ruth sets the small steel bowl down on the bare ledge just left of the cushion, fingertips on its rim, then straightens, eyes on the empty cushion, her sadness held in. Her husband lifts his head from his mug and watches her with quiet concern. The cool daylight stays soft and steady. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame, same size, spot and chain V to the one cup; nothing else appears on the ledge; faces stay the same."
+}

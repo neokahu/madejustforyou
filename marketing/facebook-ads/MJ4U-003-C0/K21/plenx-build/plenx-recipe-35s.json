@@ -7,6 +7,7 @@
   "caption_box": null,
   "hook_window_s": 5.8,
   "notes": [
+    "2026-12-04 owner approved caption chain (therefore/but, R7b; CAPTION-CHAIN-REVIEW-2026-12-04.md).",
     "25 s script re-timed to 35 s (owner 2026-12-01, K06 method): every shot held longer, beat order and every caption word unchanged.",
     "Arm A hook is two sentences, so it stays two cards (one sentence each); arm B's one sentence is on one card at 66 px.",
     "A2 uses its first 3.0 s; B2 uses 0.5-3.5 s only (he turns to camera after 4.5 s).",
@@ -279,8 +280,8 @@
   "body_captions": [
     {
       "lines": [
-        "Bailey's bowl was still",
-        "by her door."
+        "But Bailey's bowl",
+        "was still by her door."
       ],
       "start_s": 5.8,
       "end_s": 10.2,
@@ -288,8 +289,8 @@
     },
     {
       "lines": [
-        "She knew",
-        "Bailey at once."
+        "She opened the door,",
+        "and there was Bailey:"
       ],
       "start_s": 10.2,
       "end_s": 14.0,
@@ -297,8 +298,8 @@
     },
     {
       "lines": [
-        "He'd chosen her Beagle",
-        "and added Bailey's name."
+        "the Beagle and name",
+        "he'd picked just right."
       ],
       "start_s": 14.0,
       "end_s": 19.0,
@@ -306,8 +307,8 @@
     },
     {
       "lines": [
-        "Bailey greeted him",
-        "every morning."
+        "She remembered Bailey",
+        "greeting him each day."
       ],
       "start_s": 19.0,
       "end_s": 23.2,
@@ -315,7 +316,7 @@
     },
     {
       "lines": [
-        "They hung it together",
+        "So they hung it together",
         "in her window."
       ],
       "start_s": 23.4,

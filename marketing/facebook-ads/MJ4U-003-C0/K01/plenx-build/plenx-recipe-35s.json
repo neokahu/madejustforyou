@@ -6,7 +6,7 @@
   "band_center_y": 1140,
   "caption_box": null,
   "hook_window_s": 4.0,
-  "notes": "2026-12-03 cine rebuild per K01/camera-plan.md (K09 method). All five generated shots on PlenxAI Seedance 2.5 nova 1080p from relit Seedream start frames: HB (FF-HB-cine-t2, bare panel, generated push; +53 % by 3.2 s source, played at 0.80x and counter-zoomed 1.25->1.0 about (569,947) -> about +22 % on screen), 2a (FF-2a-cine, locked, t2; Maple's B&W 70 % memory re-laid with patch/memory_2a.py), 2b relit still ST-2b-cine with an edit push, 3 (FF-3-cine, locked + 6 % edit push), 5a (FF-5a-cine-t2, generated push to Sam), 5b (FF-5b-cine-t2, 8 s generated pull-back). 5a and 5b: start frames re-edited on Seedream with designs/K01.png as product reference so the hung panel is on-model, clips regenerated (take 2). No flat render is laid over any generated product (owner rule 2026-11-26). 0.4 s dissolve S4 -> 5a ('Next morning', time jump) via dissolve_from. Cards re-timed so each plays over the shot that shows what it says (owner 2026-12-03); 2b is a wordless 2 s beat. Arm A (HA) dropped by owner 2026-12-02.",
+  "notes": "2026-12-04 owner approved caption chain (therefore/but, R7b; CAPTION-CHAIN-REVIEW-2026-12-04.md). 2026-12-03 cine rebuild per K01/camera-plan.md (K09 method). All five generated shots on PlenxAI Seedance 2.5 nova 1080p from relit Seedream start frames: HB (FF-HB-cine-t2, bare panel, generated push; +53 % by 3.2 s source, played at 0.80x and counter-zoomed 1.25->1.0 about (569,947) -> about +22 % on screen), 2a (FF-2a-cine, locked, t2; Maple's B&W 70 % memory re-laid with patch/memory_2a.py), 2b relit still ST-2b-cine with an edit push, 3 (FF-3-cine, locked + 6 % edit push), 5a (FF-5a-cine-t2, generated push to Sam), 5b (FF-5b-cine-t2, 8 s generated pull-back). 5a and 5b: start frames re-edited on Seedream with designs/K01.png as product reference so the hung panel is on-model, clips regenerated (take 2). No flat render is laid over any generated product (owner rule 2026-11-26). 0.4 s dissolve S4 -> 5a ('Next morning', time jump) via dissolve_from. Cards re-timed so each plays over the shot that shows what it says (owner 2026-12-03); 2b is a wordless 2 s beat. Arm A (HA) dropped by owner 2026-12-02.",
   "segments": {
     "HB": {
       "type": "clip",
@@ -188,16 +188,25 @@
   "body_captions": [
     {
       "lines": [
-        "Their boy Sam still walks",
-        "around Maple's spot."
+        "Missing Maple, Sam still",
+        "avoided the sunny spot."
       ],
       "start_s": 4.2,
-      "end_s": 8.5,
+      "end_s": 7.5,
       "size": 76
     },
     {
       "lines": [
-        "So they hung a",
+        "Mom wanted him back",
+        "in Maple's sun."
+      ],
+      "start_s": 7.5,
+      "end_s": 10.4,
+      "size": 76
+    },
+    {
+      "lines": [
+        "So they hung the",
         "suncatcher right above it."
       ],
       "start_s": 10.8,
@@ -206,8 +215,8 @@
     },
     {
       "lines": [
-        "Mom chose the breed",
-        "and added Maple's name."
+        "Maple's breed and name",
+        "caught the sun again."
       ],
       "start_s": 15.4,
       "end_s": 20.2,
@@ -215,8 +224,8 @@
     },
     {
       "lines": [
-        "Next morning, Sam sat",
-        "where Maple slept."
+        "By morning, Sam finally",
+        "sat where Maple slept."
       ],
       "start_s": 20.7,
       "end_s": 25.1,
@@ -224,8 +233,8 @@
     },
     {
       "lines": [
-        "Mom sat down beside",
-        "him in Maple's sun."
+        "So Mom joined him",
+        "in Maple's sun."
       ],
       "start_s": 26.5,
       "end_s": 31.8,

@@ -1,73 +1,73 @@
 {
- "Only one Daisy ever / slept on this windowsill. @y1410": {
+ "Only one Daisy ever / slept on this windowsill. @y360": {
   "bbox": [
    94,
-   1324,
+   274,
    983,
-   1516
+   466
   ],
   "size": 76,
-  "inside_safe": false
+  "inside_safe": true
  },
- "Ruth and her husband / kept Daisy's cushion. @y1410": {
+ "Ruth and her husband / still missed Daisy. @y360": {
   "bbox": [
    129,
-   1325,
-   951,
-   1517
-  ],
-  "size": 76,
-  "inside_safe": false
- },
- "The sun came through / Daisy's suncatcher. @y360": {
-  "bbox": [
-   123,
    275,
-   956,
+   951,
    467
   ],
   "size": 76,
   "inside_safe": true
  },
- "They had chosen Daisy's / breed and name. @y360": {
+ "But then the sun lit up / Daisy's suncatcher. @y360": {
   "bbox": [
-   78,
+   132,
    275,
-   1000,
-   452
+   950,
+   467
   ],
   "size": 76,
   "inside_safe": true
  },
- "Her husband stood / beside her, @y360": {
+ "Ruth looked up at / Daisy's breed and name. @y360": {
   "bbox": [
-   186,
+   88,
    275,
-   895,
+   991,
+   467
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Her husband saw / Ruth smile and held her, @y360": {
+  "bbox": [
+   91,
+   275,
+   988,
    461
   ],
   "size": 76,
   "inside_safe": true
  },
- "and now they share / Daisy's sunny spot. @y360": {
+ "so now they share / Daisy's sunny spot. @y360": {
   "bbox": [
-   176,
+   177,
    275,
-   904,
+   902,
    467
   ],
   "size": 76,
   "inside_safe": true
  },
- "Daisy's spot caught the / sun again this morning. @y1410": {
+ "Daisy's spot caught the / sun again this morning. @y360": {
   "bbox": [
    102,
-   1325,
+   275,
    975,
-   1517
+   467
   ],
   "size": 76,
-  "inside_safe": false
+  "inside_safe": true
  },
  "_zones": {
   "A": [
@@ -78,97 +78,97 @@
     ],
     "start_s": 0.0,
     "end_s": 3.2,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      88,
-     1318,
+     268,
      989,
-     1522
+     472
     ],
-    "status": "FLAG: no clear zone; least overlap"
+    "status": "FORCED: LOWER covers the dog silhouette and flowers on the name ECU; TOP only crosses the artwork's sun and, from 1 s, the chain above the panel; over B2 it sits in the sky"
    },
    {
     "lines": [
      "Ruth and her husband",
-     "kept Daisy's cushion."
+     "still missed Daisy."
     ],
-    "start_s": 3.7,
-    "end_s": 10.1,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
-    "bbox": [
-     123,
-     1319,
-     957,
-     1523
-    ],
-    "status": "clear"
-   },
-   {
-    "lines": [
-     "The sun came through",
-     "Daisy's suncatcher."
-    ],
-    "start_s": 10.9,
-    "end_s": 15.7,
+    "start_s": 3.4,
+    "end_s": 8.6,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     117,
+     123,
      269,
-     962,
+     957,
      473
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "They had chosen Daisy's",
-     "breed and name."
+     "But then the sun lit up",
+     "Daisy's suncatcher."
     ],
-    "start_s": 16.6,
-    "end_s": 22.0,
+    "start_s": 9.3,
+    "end_s": 14.1,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     72,
+     126,
      269,
-     1006,
-     458
+     956,
+     473
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "Her husband stood",
-     "beside her,"
+     "Ruth looked up at",
+     "Daisy's breed and name."
     ],
-    "start_s": 23.0,
-    "end_s": 26.6,
+    "start_s": 14.8,
+    "end_s": 19.6,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     180,
+     82,
      269,
-     901,
+     997,
+     473
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Her husband saw",
+     "Ruth smile and held her,"
+    ],
+    "start_s": 20.3,
+    "end_s": 24.5,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     85,
+     269,
+     994,
      467
     ],
-    "status": "clear"
+    "status": "FORCED: after a ~200 px reframe the card only meets the hair-margin box above his head (top of his hair at ~y 450, text ends ~y 440); LOWER would cross both faces/hands; eyes and mouth clear"
    },
    {
     "lines": [
-     "and now they share",
+     "so now they share",
      "Daisy's sunny spot."
     ],
-    "start_s": 26.6,
-    "end_s": 31.8,
+    "start_s": 24.7,
+    "end_s": 31.9,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     170,
+     171,
      269,
-     910,
+     908,
      473
     ],
     "status": "clear"
@@ -181,98 +181,98 @@
      "sun again this morning."
     ],
     "start_s": 0.0,
-    "end_s": 3.2,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "end_s": 2.4,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      96,
-     1319,
+     269,
      981,
-     1523
+     473
     ],
-    "status": "FLAG: no clear zone; least overlap"
+    "status": "FORCED: LOWER covers the cushion (the 'spot' the card is about) in HB1 and the dog's base in HB2; TOP sits in the sky of HB1 and on the artwork's sun in HB2, clear of the dog's head"
    },
    {
     "lines": [
      "Ruth and her husband",
-     "kept Daisy's cushion."
+     "still missed Daisy."
     ],
-    "start_s": 3.7,
-    "end_s": 10.1,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
-    "bbox": [
-     123,
-     1319,
-     957,
-     1523
-    ],
-    "status": "clear"
-   },
-   {
-    "lines": [
-     "The sun came through",
-     "Daisy's suncatcher."
-    ],
-    "start_s": 10.9,
-    "end_s": 15.7,
+    "start_s": 3.4,
+    "end_s": 8.6,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     117,
+     123,
      269,
-     962,
+     957,
      473
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "They had chosen Daisy's",
-     "breed and name."
+     "But then the sun lit up",
+     "Daisy's suncatcher."
     ],
-    "start_s": 16.6,
-    "end_s": 22.0,
+    "start_s": 9.3,
+    "end_s": 14.1,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     72,
+     126,
      269,
-     1006,
-     458
+     956,
+     473
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "Her husband stood",
-     "beside her,"
+     "Ruth looked up at",
+     "Daisy's breed and name."
     ],
-    "start_s": 23.0,
-    "end_s": 26.6,
+    "start_s": 14.8,
+    "end_s": 19.6,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     180,
+     82,
      269,
-     901,
+     997,
+     473
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Her husband saw",
+     "Ruth smile and held her,"
+    ],
+    "start_s": 20.3,
+    "end_s": 24.5,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     85,
+     269,
+     994,
      467
     ],
-    "status": "clear"
+    "status": "FORCED: after a ~200 px reframe the card only meets the hair-margin box above his head (top of his hair at ~y 450, text ends ~y 440); LOWER would cross both faces/hands; eyes and mouth clear"
    },
    {
     "lines": [
-     "and now they share",
+     "so now they share",
      "Daisy's sunny spot."
     ],
-    "start_s": 26.6,
-    "end_s": 31.8,
+    "start_s": 24.7,
+    "end_s": 31.9,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     170,
+     171,
      269,
-     910,
+     908,
      473
     ],
     "status": "clear"

@@ -57,48 +57,48 @@
    },
    {
     "lines": [
-     "Their boy Sam still walks",
-     "around Maple's spot."
+     "Missing Maple, Sam still",
+     "avoided the sunny spot."
     ],
     "start_s": 4.2,
-    "end_s": 8.5,
+    "end_s": 7.5,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     72,
+     89,
      268,
-     1007,
-     472
+     991,
+     473
     ],
     "status": "clear",
-    "samples": 18,
+    "samples": 14,
     "candidates": {
      "TOP": {
       "center_y": 360,
       "bbox": [
-       72,
+       89,
        268,
-       1007,
-       472
+       991,
+       473
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0132,
+      "edge_density": 0.0123,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       72,
+       89,
        1318,
-       1007,
-       1522
+       991,
+       1523
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 469043,
+      "protect_overlap_px": 330634,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0331,
+      "edge_density": 0.0332,
       "overlap_times_s": [
        4.96,
        5.21,
@@ -110,15 +110,77 @@
        6.71,
        6.96,
        7.21,
-       7.46,
-       7.71
+       7.46
       ]
      }
     }
    },
    {
     "lines": [
-     "So they hung a",
+     "Mom wanted him back",
+     "in Maple's sun."
+    ],
+    "start_s": 7.5,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     120,
+     1319,
+     960,
+     1522
+    ],
+    "status": "FLAG: no clear zone; least overlap",
+    "samples": 13,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       120,
+       269,
+       960,
+       472
+      ],
+      "face_overlap_px": 46915,
+      "protect_overlap_px": 64116,
+      "eye_mouth_hits": 8,
+      "edge_density": 0.0052,
+      "overlap_times_s": [
+       8.75,
+       9.0,
+       9.25,
+       9.5,
+       9.75,
+       10.0,
+       10.25,
+       10.38
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       120,
+       1319,
+       960,
+       1522
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 172487,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0375,
+      "overlap_times_s": [
+       7.5,
+       7.75,
+       8.0,
+       8.25,
+       8.5
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "So they hung the",
      "suncatcher right above it."
     ],
     "start_s": 10.8,
@@ -169,18 +231,18 @@
    },
    {
     "lines": [
-     "Mom chose the breed",
-     "and added Maple's name."
+     "Maple's breed and name",
+     "caught the sun again."
     ],
     "start_s": 15.4,
     "end_s": 20.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     67,
+     86,
      1319,
-     1011,
-     1522
+     995,
+     1523
     ],
     "status": "clear",
     "samples": 20,
@@ -188,15 +250,15 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       67,
+       86,
        269,
-       1011,
-       472
+       995,
+       473
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 2169272,
+      "protect_overlap_px": 2180317,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1792,
+      "edge_density": 0.1778,
       "overlap_times_s": [
        15.42,
        15.67,
@@ -215,10 +277,10 @@
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       67,
+       86,
        1319,
-       1011,
-       1522
+       995,
+       1523
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
@@ -230,17 +292,17 @@
    },
    {
     "lines": [
-     "Next morning, Sam sat",
-     "where Maple slept."
+     "By morning, Sam finally",
+     "sat where Maple slept."
     ],
     "start_s": 20.7,
     "end_s": 25.1,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     113,
+     92,
      1318,
-     968,
+     989,
      1522
     ],
     "status": "clear",
@@ -249,15 +311,15 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       113,
+       92,
        268,
-       968,
+       989,
        472
       ],
-      "face_overlap_px": 422689,
+      "face_overlap_px": 437634,
       "protect_overlap_px": 232244,
       "eye_mouth_hits": 18,
-      "edge_density": 0.0307,
+      "edge_density": 0.0319,
       "overlap_times_s": [
        20.71,
        20.96,
@@ -276,32 +338,32 @@
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       113,
+       92,
        1318,
-       968,
+       989,
        1522
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.043,
+      "edge_density": 0.0416,
       "overlap_times_s": []
      }
     }
    },
    {
     "lines": [
-     "Mom sat down beside",
-     "him in Maple's sun."
+     "So Mom joined him",
+     "in Maple's sun."
     ],
     "start_s": 26.5,
     "end_s": 31.8,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     131,
-     1319,
-     950,
+     177,
+     1318,
+     903,
      1522
     ],
     "status": "clear",
@@ -310,15 +372,15 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       131,
-       269,
-       950,
+       177,
+       268,
+       903,
        472
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 178953,
       "eye_mouth_hits": 0,
-      "edge_density": 0.014,
+      "edge_density": 0.0157,
       "overlap_times_s": [
        26.75,
        27.0,
@@ -337,15 +399,15 @@
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       131,
-       1319,
-       950,
+       177,
+       1318,
+       903,
        1522
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0103,
+      "edge_density": 0.0104,
       "overlap_times_s": []
      }
     }

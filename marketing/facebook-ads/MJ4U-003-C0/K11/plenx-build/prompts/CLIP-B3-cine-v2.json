@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 6,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B3-cine-v2.png",
+ "prompt": "Locked camera, perfectly still. Ruth keeps her left hand resting on the cushion and lifts her eyes to the glowing suncatcher, a small surprised smile spreading. The low sun behind the window stays steady and the glass keeps glowing. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher remains exactly as in the first frame: same size, artwork and spot on the lower pane, flat on the glass, chain in the same V to the one suction cup; the cushion stays blue-grey; her face stays the same."
+}

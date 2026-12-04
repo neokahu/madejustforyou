@@ -83,18 +83,18 @@
    },
    {
     "lines": [
-     "All four dogs they lost",
-     "grew up there."
+     "Leaving their dogs' yard",
+     "was the hardest part."
     ],
     "start_s": 5.4,
     "end_s": 9.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     123,
-     1318,
-     956,
-     1523
+     90,
+     1319,
+     992,
+     1522
     ],
     "status": "clear",
     "samples": 16,
@@ -102,15 +102,15 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       123,
-       268,
-       956,
-       473
+       90,
+       269,
+       992,
+       472
       ],
-      "face_overlap_px": 442715,
+      "face_overlap_px": 438742,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 10,
-      "edge_density": 0.0279,
+      "edge_density": 0.026,
       "overlap_times_s": [
        7.67,
        7.92,
@@ -123,22 +123,22 @@
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       123,
-       1318,
-       956,
-       1523
+       90,
+       1319,
+       992,
+       1522
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0033,
+      "edge_density": 0.003,
       "overlap_times_s": []
      }
     }
    },
    {
     "lines": [
-     "Their kids picked",
+     "So their kids picked",
      "each breed and name:"
     ],
     "start_s": 9.2,
@@ -147,7 +147,7 @@
     "zone_center_y": 360,
     "bbox": [
      123,
-     269,
+     268,
      952,
      458
     ],
@@ -158,25 +158,25 @@
       "center_y": 360,
       "bbox": [
        123,
-       269,
+       268,
        952,
        458
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0081,
+      "edge_density": 0.0082,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
        123,
-       1319,
+       1318,
        952,
        1508
       ],
-      "face_overlap_px": 110980,
+      "face_overlap_px": 113879,
       "protect_overlap_px": 563064,
       "eye_mouth_hits": 1,
       "edge_density": 0.0276,
@@ -247,7 +247,7 @@
    },
    {
     "lines": [
-     "Dad hung it in",
+     "Dad hung them in",
      "the new window first,"
     ],
     "start_s": 19.0,
@@ -432,18 +432,18 @@
    },
    {
     "lines": [
-     "All four dogs they lost",
-     "grew up there."
+     "Leaving their dogs' yard",
+     "was the hardest part."
     ],
     "start_s": 5.4,
     "end_s": 9.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     123,
-     1318,
-     956,
-     1523
+     90,
+     1319,
+     992,
+     1522
     ],
     "status": "clear",
     "samples": 16,
@@ -451,15 +451,15 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       123,
-       268,
-       956,
-       473
+       90,
+       269,
+       992,
+       472
       ],
-      "face_overlap_px": 442715,
+      "face_overlap_px": 438742,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 10,
-      "edge_density": 0.0279,
+      "edge_density": 0.026,
       "overlap_times_s": [
        7.67,
        7.92,
@@ -472,22 +472,22 @@
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       123,
-       1318,
-       956,
-       1523
+       90,
+       1319,
+       992,
+       1522
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0033,
+      "edge_density": 0.003,
       "overlap_times_s": []
      }
     }
    },
    {
     "lines": [
-     "Their kids picked",
+     "So their kids picked",
      "each breed and name:"
     ],
     "start_s": 9.2,
@@ -496,7 +496,7 @@
     "zone_center_y": 360,
     "bbox": [
      123,
-     269,
+     268,
      952,
      458
     ],
@@ -507,25 +507,25 @@
       "center_y": 360,
       "bbox": [
        123,
-       269,
+       268,
        952,
        458
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0081,
+      "edge_density": 0.0082,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
        123,
-       1319,
+       1318,
        952,
        1508
       ],
-      "face_overlap_px": 110980,
+      "face_overlap_px": 113879,
       "protect_overlap_px": 563064,
       "eye_mouth_hits": 1,
       "edge_density": 0.0276,
@@ -596,7 +596,7 @@
    },
    {
     "lines": [
-     "Dad hung it in",
+     "Dad hung them in",
      "the new window first,"
     ],
     "start_s": 19.0,

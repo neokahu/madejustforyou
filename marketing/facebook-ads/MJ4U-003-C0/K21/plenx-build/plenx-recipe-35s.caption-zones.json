@@ -127,17 +127,17 @@
    },
    {
     "lines": [
-     "Bailey's bowl was still",
-     "by her door."
+     "But Bailey's bowl",
+     "was still by her door."
     ],
     "start_s": 5.8,
     "end_s": 10.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     128,
+     146,
      1319,
-     951,
+     931,
      1523
     ],
     "status": "clear",
@@ -146,15 +146,15 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       128,
+       146,
        269,
-       951,
+       931,
        473
       ],
       "face_overlap_px": 549202,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 19,
-      "edge_density": 0.0185,
+      "edge_density": 0.0178,
       "overlap_times_s": [
        5.79,
        6.04,
@@ -173,33 +173,33 @@
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       128,
+       146,
        1319,
-       951,
+       931,
        1523
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0171,
+      "edge_density": 0.0173,
       "overlap_times_s": []
      }
     }
    },
    {
     "lines": [
-     "She knew",
-     "Bailey at once."
+     "She opened the door,",
+     "and there was Bailey:"
     ],
     "start_s": 10.2,
     "end_s": 14.0,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
-     259,
-     1318,
-     819,
-     1523
+     136,
+     268,
+     941,
+     473
     ],
     "status": "clear",
     "samples": 16,
@@ -207,46 +207,46 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       259,
+       136,
        268,
-       819,
+       941,
        473
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0223,
+      "edge_density": 0.0183,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       259,
+       136,
        1318,
-       819,
+       941,
        1523
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0276,
+      "edge_density": 0.0515,
       "overlap_times_s": []
      }
     }
    },
    {
     "lines": [
-     "He'd chosen her Beagle",
-     "and added Bailey's name."
+     "the Beagle and name",
+     "he'd picked just right."
     ],
     "start_s": 14.0,
     "end_s": 19.0,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     84,
+     153,
      274,
-     993,
+     925,
      468
     ],
     "status": "clear",
@@ -255,29 +255,29 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       84,
+       153,
        274,
-       993,
+       925,
        468
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1153,
+      "edge_density": 0.1163,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       84,
+       153,
        1324,
-       993,
+       925,
        1518
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 6815,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0768,
+      "edge_density": 0.078,
       "overlap_times_s": [
        18.0,
        18.25,
@@ -290,17 +290,17 @@
    },
    {
     "lines": [
-     "Bailey greeted him",
-     "every morning."
+     "She remembered Bailey",
+     "greeting him each day."
     ],
     "start_s": 19.0,
     "end_s": 23.2,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     187,
-     269,
-     892,
+     94,
+     268,
+     988,
      473
     ],
     "status": "clear",
@@ -309,29 +309,29 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       187,
-       269,
-       892,
+       94,
+       268,
+       988,
        473
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0242,
+      "edge_density": 0.0321,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       187,
-       1319,
-       892,
+       94,
+       1318,
+       988,
        1523
       ],
-      "face_overlap_px": 99918,
-      "protect_overlap_px": 1307117,
+      "face_overlap_px": 101311,
+      "protect_overlap_px": 1394873,
       "eye_mouth_hits": 11,
-      "edge_density": 0.1022,
+      "edge_density": 0.1065,
       "overlap_times_s": [
        19.0,
        19.25,
@@ -351,7 +351,7 @@
    },
    {
     "lines": [
-     "They hung it together",
+     "So they hung it together",
      "in her window."
     ],
     "start_s": 23.4,
@@ -359,9 +359,9 @@
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     136,
-     269,
-     944,
+     90,
+     268,
+     993,
      458
     ],
     "status": "clear",
@@ -370,29 +370,29 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       136,
-       269,
-       944,
+       90,
+       268,
+       993,
        458
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.02,
+      "edge_density": 0.018,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       136,
-       1319,
-       944,
+       90,
+       1318,
+       993,
        1508
       ],
-      "face_overlap_px": 27070,
+      "face_overlap_px": 27214,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 1,
-      "edge_density": 0.0327,
+      "edge_density": 0.0292,
       "overlap_times_s": [
        25.92
       ]
@@ -523,17 +523,17 @@
    },
    {
     "lines": [
-     "Bailey's bowl was still",
-     "by her door."
+     "But Bailey's bowl",
+     "was still by her door."
     ],
     "start_s": 5.8,
     "end_s": 10.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     128,
+     146,
      1319,
-     951,
+     931,
      1523
     ],
     "status": "clear",
@@ -542,15 +542,15 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       128,
+       146,
        269,
-       951,
+       931,
        473
       ],
       "face_overlap_px": 549202,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 19,
-      "edge_density": 0.0185,
+      "edge_density": 0.0178,
       "overlap_times_s": [
        5.79,
        6.04,
@@ -569,33 +569,33 @@
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       128,
+       146,
        1319,
-       951,
+       931,
        1523
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0171,
+      "edge_density": 0.0173,
       "overlap_times_s": []
      }
     }
    },
    {
     "lines": [
-     "She knew",
-     "Bailey at once."
+     "She opened the door,",
+     "and there was Bailey:"
     ],
     "start_s": 10.2,
     "end_s": 14.0,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
-     259,
-     1318,
-     819,
-     1523
+     136,
+     268,
+     941,
+     473
     ],
     "status": "clear",
     "samples": 16,
@@ -603,46 +603,46 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       259,
+       136,
        268,
-       819,
+       941,
        473
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0223,
+      "edge_density": 0.0183,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       259,
+       136,
        1318,
-       819,
+       941,
        1523
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0276,
+      "edge_density": 0.0515,
       "overlap_times_s": []
      }
     }
    },
    {
     "lines": [
-     "He'd chosen her Beagle",
-     "and added Bailey's name."
+     "the Beagle and name",
+     "he'd picked just right."
     ],
     "start_s": 14.0,
     "end_s": 19.0,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     84,
+     153,
      274,
-     993,
+     925,
      468
     ],
     "status": "clear",
@@ -651,29 +651,29 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       84,
+       153,
        274,
-       993,
+       925,
        468
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.1153,
+      "edge_density": 0.1163,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       84,
+       153,
        1324,
-       993,
+       925,
        1518
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 6815,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0768,
+      "edge_density": 0.078,
       "overlap_times_s": [
        18.0,
        18.25,
@@ -686,17 +686,17 @@
    },
    {
     "lines": [
-     "Bailey greeted him",
-     "every morning."
+     "She remembered Bailey",
+     "greeting him each day."
     ],
     "start_s": 19.0,
     "end_s": 23.2,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     187,
-     269,
-     892,
+     94,
+     268,
+     988,
      473
     ],
     "status": "clear",
@@ -705,29 +705,29 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       187,
-       269,
-       892,
+       94,
+       268,
+       988,
        473
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0242,
+      "edge_density": 0.0321,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       187,
-       1319,
-       892,
+       94,
+       1318,
+       988,
        1523
       ],
-      "face_overlap_px": 99918,
-      "protect_overlap_px": 1307117,
+      "face_overlap_px": 101311,
+      "protect_overlap_px": 1394873,
       "eye_mouth_hits": 11,
-      "edge_density": 0.1022,
+      "edge_density": 0.1065,
       "overlap_times_s": [
        19.0,
        19.25,
@@ -747,7 +747,7 @@
    },
    {
     "lines": [
-     "They hung it together",
+     "So they hung it together",
      "in her window."
     ],
     "start_s": 23.4,
@@ -755,9 +755,9 @@
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     136,
-     269,
-     944,
+     90,
+     268,
+     993,
      458
     ],
     "status": "clear",
@@ -766,29 +766,29 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       136,
-       269,
-       944,
+       90,
+       268,
+       993,
        458
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.02,
+      "edge_density": 0.018,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       136,
-       1319,
-       944,
+       90,
+       1318,
+       993,
        1508
       ],
-      "face_overlap_px": 27070,
+      "face_overlap_px": 27214,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 1,
-      "edge_density": 0.0327,
+      "edge_density": 0.0292,
       "overlap_times_s": [
        25.92
       ]

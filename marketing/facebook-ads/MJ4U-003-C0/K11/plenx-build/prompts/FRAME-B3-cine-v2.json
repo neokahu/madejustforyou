@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, camera angle, room and background reference: the same window, sill, blue-grey cushion and walls, the same camera position. Use Image 2 as the character and pose reference for the woman, Ruth: same face, silver-streaked hair in a low bun, mustard cardigan over a white tee. Use Image 3 as the product reference for the suncatcher: the same dog silhouette, heart, sun, flower meadow, black frame with spiral corners. Medium shot. Ruth stands alone at the windowsill at frame left, her left hand resting flat on the blue-grey cushion, her face three-quarter toward the camera and clearly visible, eyes lifted up to the suncatcher, a small surprised smile beginning. The suncatcher hangs exactly where it hangs in Image 1: square-on to the camera, flat on the lower window pane, its one clear suction cup on the glass just under the middle wooden bar, its black chain in a V from the cup to the two top corners, the same size as in Image 1. Light: the first low morning sun sits just behind the suncatcher outside, so its coloured glass glows bright; warm sunlight on Ruth's face and a thin warm rim on her hair; the room side in soft warm shadow. The cushion keeps its plain blue-grey fabric, with only a very faint warm tint of sunlight on the sill. Natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes. 35mm photograph, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B2-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-B3-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K11.png"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 4,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/plenx-build/FINAL/FF-HB1-cine.png",
+ "prompt": "Slow dolly-in toward the window, easing forward so the window and the cushion grow a little in frame. The first low morning sun rises behind the trees and warm sunlight spreads across the glass, the window frame and the ledge; the room warms gently overall. Natural motion blur, shallow depth of field. The suncatcher remains exactly as in the first frame: same size, artwork and spot, flat on the glass, same chain V to the one suction cup; the cushion stays empty; nothing new appears."
+}

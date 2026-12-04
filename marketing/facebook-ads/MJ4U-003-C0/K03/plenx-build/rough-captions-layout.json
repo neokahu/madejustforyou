@@ -9,20 +9,20 @@
   "size": 64,
   "inside_safe": true
  },
- "All four dogs they lost / grew up there. @y1410": {
+ "Leaving their dogs' yard / was the hardest part. @y1410": {
   "bbox": [
-   129,
-   1324,
-   950,
-   1517
+   96,
+   1325,
+   986,
+   1516
   ],
   "size": 76,
   "inside_safe": false
  },
- "Their kids picked / each breed and name: @y360": {
+ "So their kids picked / each breed and name: @y360": {
   "bbox": [
    129,
-   275,
+   274,
    946,
    452
   ],
@@ -39,7 +39,7 @@
   "size": 76,
   "inside_safe": false
  },
- "Dad hung it in / the new window first, @y1410": {
+ "Dad hung them in / the new window first, @y1410": {
   "bbox": [
    145,
    1325,
@@ -90,24 +90,24 @@
    },
    {
     "lines": [
-     "All four dogs they lost",
-     "grew up there."
+     "Leaving their dogs' yard",
+     "was the hardest part."
     ],
     "start_s": 5.4,
     "end_s": 9.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     123,
-     1318,
-     956,
-     1523
+     90,
+     1319,
+     992,
+     1522
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "Their kids picked",
+     "So their kids picked",
      "each breed and name:"
     ],
     "start_s": 9.2,
@@ -116,7 +116,7 @@
     "zone_center_y": 360,
     "bbox": [
      123,
-     269,
+     268,
      952,
      458
     ],
@@ -141,7 +141,7 @@
    },
    {
     "lines": [
-     "Dad hung it in",
+     "Dad hung them in",
      "the new window first,"
     ],
     "start_s": 19.0,
@@ -194,24 +194,24 @@
    },
    {
     "lines": [
-     "All four dogs they lost",
-     "grew up there."
+     "Leaving their dogs' yard",
+     "was the hardest part."
     ],
     "start_s": 5.4,
     "end_s": 9.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     123,
-     1318,
-     956,
-     1523
+     90,
+     1319,
+     992,
+     1522
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "Their kids picked",
+     "So their kids picked",
      "each breed and name:"
     ],
     "start_s": 9.2,
@@ -220,7 +220,7 @@
     "zone_center_y": 360,
     "bbox": [
      123,
-     269,
+     268,
      952,
      458
     ],
@@ -245,7 +245,7 @@
    },
    {
     "lines": [
-     "Dad hung it in",
+     "Dad hung them in",
      "the new window first,"
     ],
     "start_s": 19.0,

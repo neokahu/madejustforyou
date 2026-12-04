@@ -105,16 +105,21 @@ def render_crops(name, rects):
     print("wrote", out.name, len(rects), "frames")
 
 
-def ha1_rects(n=72):
+HOOK_S = float(os.environ.get("K11_HOOK_S", "2.4"))   # cine plan: hooks end at 2.4 s (caption-to-scene rule)
+
+
+def ha1_rects(n=None):
     """H-A1: ECU -> whole panel pull-back. Keys (shot list): t0 W800 x725 y1223; t1 W1640 with panel centre
     (1025,1839) at output (540,930); t3 W1720 same anchor. Moving from frame 0, still moving on the last frame."""
+    n = n or round(HOOK_S * FPS)
+    tail = n / FPS - 1.0                       # phase 2 length (was 2.0 s in the 3.0 s version)
     k0 = (725.0, 1223.0, 800.0)
     def anchored(w):
         s = W / w
         return (1025 - 540 / s, 1839 - 930 / s, w)
     k1, k3 = anchored(1640.0), anchored(1720.0)
     L01, L13 = math.log(k1[2] / k0[2]), math.log(k3[2] / k1[2])
-    v1 = L13 * 1.8 / 2.0                       # log-W speed entering phase 2 (per s)
+    v1 = L13 * 1.8 / tail                      # log-W speed entering phase 2 (per s)
     out = []
     for i in range(n):
         t = i / FPS
@@ -124,20 +129,20 @@ def ha1_rects(n=72):
             x0 = K.lerp(k0[0], k1[0], u); y0 = K.lerp(k0[1], k1[1], u)
             out.append((x0, y0, w))
         else:
-            v = (t - 1.0) / 2.0
+            v = (t - 1.0) / tail
             h = 0.8 * v * (2 - v) + 0.2 * v
             out.append(anchored(k1[2] * math.exp(L13 * h)))
     return out
 
 
-def hb2_rects(n=48):
+def hb2_rects(n=24):
     """H-B2: push-in W1100 (x560, top 1087) -> W980 (x620, top 1142), ease in-out blended with linear so it moves on
     the first and the last frame."""
     out = []
     for i in range(n):
         u = i / (n - 1)
         h = 0.7 * (u * u * (3 - 2 * u)) + 0.3 * u
-        out.append((K.lerp(560, 620, h), K.lerp(1087, 1142, h), K.lerp(1100, 980, h)))
+        out.append((K.lerp(560, 590, h), K.lerp(1087, 1115, h), K.lerp(1100, 1040, h)))   # 1.0 s now: half the old travel (~6 %)
     return out
 
 

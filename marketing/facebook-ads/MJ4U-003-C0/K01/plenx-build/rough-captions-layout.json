@@ -9,17 +9,27 @@
   "size": 76,
   "inside_safe": true
  },
- "Their boy Sam still walks / around Maple's spot. @y360": {
+ "Missing Maple, Sam still / avoided the sunny spot. @y360": {
   "bbox": [
-   78,
+   95,
    274,
-   1001,
-   466
+   985,
+   467
   ],
   "size": 76,
   "inside_safe": true
  },
- "So they hung a / suncatcher right above it. @y1410": {
+ "Mom wanted him back / in Maple's sun. @y1410": {
+  "bbox": [
+   126,
+   1325,
+   954,
+   1516
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "So they hung the / suncatcher right above it. @y1410": {
   "bbox": [
    68,
    1324,
@@ -29,31 +39,31 @@
   "size": 76,
   "inside_safe": false
  },
- "Mom chose the breed / and added Maple's name. @y1410": {
+ "Maple's breed and name / caught the sun again. @y1410": {
   "bbox": [
-   73,
+   92,
    1325,
-   1005,
-   1516
+   989,
+   1517
   ],
   "size": 76,
   "inside_safe": false
  },
- "Next morning, Sam sat / where Maple slept. @y1410": {
+ "By morning, Sam finally / sat where Maple slept. @y1410": {
   "bbox": [
-   119,
+   98,
    1324,
-   962,
+   983,
    1516
   ],
   "size": 76,
   "inside_safe": false
  },
- "Mom sat down beside / him in Maple's sun. @y1410": {
+ "So Mom joined him / in Maple's sun. @y1410": {
   "bbox": [
-   137,
-   1325,
-   944,
+   183,
+   1324,
+   897,
    1516
   ],
   "size": 76,
@@ -80,24 +90,41 @@
    },
    {
     "lines": [
-     "Their boy Sam still walks",
-     "around Maple's spot."
+     "Missing Maple, Sam still",
+     "avoided the sunny spot."
     ],
     "start_s": 4.2,
-    "end_s": 8.5,
+    "end_s": 7.5,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     72,
+     89,
      268,
-     1007,
-     472
+     991,
+     473
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "So they hung a",
+     "Mom wanted him back",
+     "in Maple's sun."
+    ],
+    "start_s": 7.5,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     120,
+     1319,
+     960,
+     1522
+    ],
+    "status": "FLAG: no clear zone; least overlap"
+   },
+   {
+    "lines": [
+     "So they hung the",
      "suncatcher right above it."
     ],
     "start_s": 10.8,
@@ -114,51 +141,51 @@
    },
    {
     "lines": [
-     "Mom chose the breed",
-     "and added Maple's name."
+     "Maple's breed and name",
+     "caught the sun again."
     ],
     "start_s": 15.4,
     "end_s": 20.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     67,
+     86,
      1319,
-     1011,
-     1522
+     995,
+     1523
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "Next morning, Sam sat",
-     "where Maple slept."
+     "By morning, Sam finally",
+     "sat where Maple slept."
     ],
     "start_s": 20.7,
     "end_s": 25.1,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     113,
+     92,
      1318,
-     968,
+     989,
      1522
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "Mom sat down beside",
-     "him in Maple's sun."
+     "So Mom joined him",
+     "in Maple's sun."
     ],
     "start_s": 26.5,
     "end_s": 31.8,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     131,
-     1319,
-     950,
+     177,
+     1318,
+     903,
      1522
     ],
     "status": "clear"
