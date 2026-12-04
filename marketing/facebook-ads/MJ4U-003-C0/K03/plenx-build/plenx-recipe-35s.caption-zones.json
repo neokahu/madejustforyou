@@ -321,7 +321,7 @@
      901,
      1522
     ],
-    "status": "clear",
+    "status": "FORCED: B6b cine: TOP covers the suction cup and chain top; LOWER sits on the empty lower pane, above the boxes, TOUCHES EYES/MOUTH",
     "samples": 19,
     "candidates": {
      "TOP": {
@@ -335,7 +335,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0066,
+      "edge_density": 0.0071,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -346,11 +346,13 @@
        901,
        1522
       ],
-      "face_overlap_px": 0,
+      "face_overlap_px": 6181,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 0,
-      "edge_density": 0.0004,
-      "overlap_times_s": []
+      "eye_mouth_hits": 1,
+      "edge_density": 0.0009,
+      "overlap_times_s": [
+       23.71
+      ]
      }
     }
    }
@@ -670,7 +672,7 @@
      901,
      1522
     ],
-    "status": "clear",
+    "status": "FORCED: B6b cine: TOP covers the suction cup and chain top; LOWER sits on the empty lower pane, above the boxes, TOUCHES EYES/MOUTH",
     "samples": 19,
     "candidates": {
      "TOP": {
@@ -684,7 +686,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0066,
+      "edge_density": 0.0071,
       "overlap_times_s": []
      },
      "LOWER": {
@@ -695,11 +697,13 @@
        901,
        1522
       ],
-      "face_overlap_px": 0,
+      "face_overlap_px": 6181,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 0,
-      "edge_density": 0.0004,
-      "overlap_times_s": []
+      "eye_mouth_hits": 1,
+      "edge_density": 0.0009,
+      "overlap_times_s": [
+       23.71
+      ]
      }
     }
    }

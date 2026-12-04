@@ -146,5 +146,5 @@ K03 1B and S2: panel reads "ridiculously big" (owner). Shot list sets 8 in; K06'
 - Owner approved the caption chains (therefore/but, R7b) for K01, K03, K11, K21: words in `CAPTION-CHAIN-REVIEW-2026-12-04.md`, applied to the recipes; hooks unchanged. All 7 cuts rebuilt and checked card by card.
 - K11 B3 = `CLIP-B3-cine-v2` (owner dashboard download): Ruth at the sill, blue-grey cushion, panel square-on at the hang spot, sun glowing through it.
 - K21 S2 = real stainless dog bowl (owner: "no bowl, just like plant pot"): frame on kie GPT Image 2 (PlenxAI face filter refused twice, then timed out), clip on PlenxAI plenex server (nova in maintenance; mango takes only 15 s+).
-- K03 B6c = locked retake on plenex; 1A = locked retake. **Open: K03 B6b** still the old clip; the owner's download was a duplicate of B6c take 1 (deleted). The right one starts on `FINAL/FF-B6b-cine.png` (hung panel alone in the window, moving boxes below, 5 s); save to `clips/CLIP-B6b-cine.mp4`, then swap into the recipe and rebuild.
+- K03 B6c = locked retake on plenex; 1A = locked retake; B6b = cine clip (owner download plenxai-video-472b44f1, renamed CLIP-B6b-cine.mp4), card forced LOWER off the suction cup. K03 complete.
 - PlenxAI servers for Seedance 2.5: nova (default, 15 cr/s at 1080p), plenex (26 cr/s, takes 5 s), mango (14 cr/s but only 15/20/25/30 s), max (208 cr/s).

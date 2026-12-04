@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/K03-A-plenx-35s.mp4",
-   "bytes": 50326798,
-   "sha256": "40e5be6f130ead46ba8443d2ad86c84ac9dfa1c9a52451a1250ec478cbb420ef",
+   "bytes": 49533844,
+   "sha256": "915c9f2d28b7d634dbbd130ce0f3dce5da48994867f99d7f2debdb2bd1387226",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -60,8 +60,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/K03-B-plenx-35s.mp4",
-   "bytes": 51558054,
-   "sha256": "9d503f7ed55600e9efbb89b6a81e3bb1354dadb21c9e1c30074f182f7628447e",
+   "bytes": 50765100,
+   "sha256": "035bdbc8d2b26b5c9f1499e5981719c05eb8fc1ff320e186236120ed9af280d2",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -363,7 +363,7 @@
       901,
       1522
      ],
-     "status": "clear"
+     "status": "FORCED: B6b cine: TOP covers the suction cup and chain top; LOWER sits on the empty lower pane, above the boxes, TOUCHES EYES/MOUTH"
     }
    ],
    "B": [
@@ -467,7 +467,7 @@
       901,
       1522
      ],
-     "status": "clear"
+     "status": "FORCED: B6b cine: TOP covers the suction cup and chain top; LOWER sits on the empty lower pane, above the boxes, TOUCHES EYES/MOUTH"
     }
    ]
   },

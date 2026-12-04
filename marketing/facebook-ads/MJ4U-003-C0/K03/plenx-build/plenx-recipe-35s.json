@@ -193,9 +193,9 @@
     },
     "B6b": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-B6b-t2.mp4",
-      "in_s": 0.3,
-      "out_s": 4.7,
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-B6b-cine.mp4",
+      "in_s": 0.4,
+      "out_s": 4.8,
       "move": {
         "zoom": [
           1.0,
@@ -211,7 +211,7 @@
           700
         ]
       },
-      "note": "interim: old approved CLIP-B6b-t2 (Omni Flash); CLIP-B6b-cine not yet downloaded"
+      "note": "cine clip (owner dashboard download plenxai-video-472b44f1): hung panel alone in the new window, boxes below; gentle sway as it settles; 5% edit push"
     },
     "B6c": {
       "type": "clip",
@@ -383,7 +383,9 @@
       ],
       "start_s": 23.2,
       "end_s": 27.6,
-      "size": 76
+      "size": 76,
+      "force_zone": "LOWER",
+      "force_reason": "B6b cine: TOP covers the suction cup and chain top; LOWER sits on the empty lower pane, above the boxes"
     }
   ]
 }
