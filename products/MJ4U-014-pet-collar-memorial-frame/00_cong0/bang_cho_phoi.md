@@ -41,3 +41,19 @@ Update 2026-12-03 (owner pointed at the V2 page size chart): V2 Pet Memorial Sig
 Owner decision 2026-12-03: sell all three slot sizes. Plan: 1.3 in = Merchize MPCSVN (exact slot), 2 in = Printbelle UBPMS-Dark Gray Frame, 3 in = SOURCE UNKNOWN (was assumed UPMSV2, now ruled out). Option: Printbelle V2 Dark Gray Frame could also cover 1.3 in, so 1.3 in and 2 in come from one supplier and one frame color (question in `cau_hoi_printbelle.md`).
 
 Phoi chot: NOT YET (waiting on Printbelle's answer). Nearest = Merchize MPCSVN for the 1.3 in slot; Printbelle UBPMS-Dark Gray Frame likely for 2 in / 3 in. Slot sizes now measured (section above). Waiting on owner: whether to sell one slot size or split across two suppliers.
+
+## Printbelle support answer (XIELINA, 2026-12-04), recorded 2026-12-05
+
+All three slot sizes exist in the Dark Gray Frame, 23x23 and 23x28 cm, print file 2740x2740 px (23x23) / 2740x3331 px (23x28), PNG:
+
+| Slot | Product | SPU | Hole |
+|---|---|---|---|
+| 1.3 in | V2 Pet Memorial Sign-Dark Gray Frame | UPMSV2-Dark Gray Frame | 0.6 x 1.3 in |
+| 2 in | Big Collar Pet Memorial Sign-Dark Gray Frame | UBPMS-Dark Gray Frame | 0.6 x 2 in = 1.5 x 5 cm |
+| 3 in | Big Collar Pet Memorial Sign V2-Dark Gray Frame | UBPMSV2-Dark Gray Frame | 0.6 x 3 in = 1.5 x 7.6 cm |
+
+Template folder they sent: Drive 1QTD6vErGNjocAR0KSanpE7vJNiP5JaFz (23X23CM/4=23X23CM=Template.tif, saved to phoi/printbelle_UBPMSV2/). It is the same three-layer overlay as the "Combined template": gray = 1.3 in, yellow = 2 in, blue = 3 in. Blue inner slot measured x 285-458, y ~1598-~2489 = 1.46 x ~7.55 cm, matches 1.5 x 7.6 cm.
+
+Teeinblue catalog check 2026-12-05 (fulfillment 36): UPMSV2-Dark Gray Frame and UBPMS-Dark Gray Frame are listed. **UBPMSV2-Dark Gray Frame is NOT in the Teeinblue catalog.** The 3 in size cannot be imported until Printbelle adds it to their Teeinblue integration.
+
+Recommended plan (needs owner OK): all three sizes from Printbelle Dark Gray Frame, so the frame, color and supplier match across sizes; drop Merchize MPCSVN. 1.3 in and 2 in can start now; 3 in waits on Printbelle adding UBPMSV2 to Teeinblue.

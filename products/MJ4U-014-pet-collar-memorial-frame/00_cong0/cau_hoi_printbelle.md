@@ -39,3 +39,13 @@ Bên mình dự định bán khung tưởng niệm thú cưng có khe luồn vò
 4. Bản 23x28 cm của mỗi mẫu có cùng kích thước khe không?
 
 Cảm ơn.
+
+---
+
+## Answered 2026-12-04 by Printbelle (XIELINA)
+
+Answer recorded in `bang_cho_phoi.md` (section "Printbelle support answer"). Follow-up to send:
+
+EN: Thank you. UBPMSV2-Dark Gray Frame is not in your Teeinblue catalog yet (we only see UPMSV2-Dark Gray Frame and UBPMS-Dark Gray Frame). Can you add it to the Teeinblue integration, and when?
+
+VI: Cảm ơn bạn. Mẫu UBPMSV2-Dark Gray Frame hiện chưa có trong danh mục Printbelle trên Teeinblue (bên mình chỉ thấy UPMSV2-Dark Gray Frame và UBPMS-Dark Gray Frame). Printbelle có thể thêm mẫu này vào tích hợp Teeinblue được không, và khoảng khi nào có?
