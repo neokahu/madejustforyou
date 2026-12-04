@@ -9,13 +9,13 @@
   "segments": {
     "H50": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-H50-t2.mp4",
-      "in_s": 0.1,
-      "out_s": 2.3,
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/clips/CLIP-H50-cine.mp4",
+      "in_s": 0.0,
+      "out_s": 2.2,
       "move": {
         "zoom": [
-          1.15,
-          1.2
+          1.28,
+          1.32
         ],
         "src": [
           600,
@@ -26,26 +26,17 @@
           0
         ],
         "ease": "smooth"
-      }
+      },
+      "note": "locked held panel + top-anchored edit push 1.23->1.28 (plan 1.15->1.2): the hook card must sit LOWER (TOP = Mom's head in S2a), and at 1.15 it covered the panel's top third and Bear's ears; at 1.23 it touches only the panel's top frame bar for ~0.5 s, the bottom bar runs off frame"
     },
     "S2a": {
-      "type": "still",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/ST-2a.png",
-      "move": {
-        "zoom": [
-          1.0,
-          1.06
-        ],
-        "src": [
-          1020,
-          888
-        ],
-        "out": [
-          730,
-          640
-        ],
-        "ease": "smooth"
-      }
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/clips/CLIP-S2a-cine.mp4",
+      "in_s": 0.0,
+      "out_s": 4.0,
+      "speed": 0.9,
+      "interp": "blend",
+      "note": "generated push-in #027; 0.9x takes source 0-3.96 s (the push grows late)"
     },
     "S2b": {
       "type": "still",
@@ -68,9 +59,25 @@
     },
     "S3": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-3.mp4",
-      "in_s": 1.6,
-      "out_s": 6.0
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/clips/CLIP-3-cine-t2.mp4",
+      "in_s": 0.5,
+      "out_s": 4.7,
+      "move": {
+        "zoom": [
+          1.0,
+          1.04
+        ],
+        "src": [
+          540,
+          0
+        ],
+        "out": [
+          540,
+          0
+        ],
+        "ease": "smooth"
+      },
+      "note": "locked OTS + 4% top-anchored edit push"
     },
     "S4": {
       "type": "still",
@@ -93,61 +100,72 @@
     },
     "S5a": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-test/5a-ALLPLENX-sd55-omniflash.mp4",
-      "in_s": 1.4,
-      "out_s": 5.6
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/clips/CLIP-S5a-fix.mp4",
+      "in_s": 0.2,
+      "out_s": 4.2,
+      "note": "owner-approved reshoot 2026-12-05: locked camera, panel stays above the LOWER card"
     },
     "S5b": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-5b.mp4",
-      "in_s": 0.0,
-      "out_s": 3.8,
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/clips/CLIP-5b-cine.mp4",
+      "in_s": 1.44,
+      "out_s": 5.04,
       "move": {
         "zoom": [
-          1.3,
-          1.42
+          1.25,
+          1.3
         ],
         "src": [
-          [
-            540,
-            960
-          ],
-          [
-            540,
-            1075
-          ]
+          625,
+          925
         ],
         "out": [
           540,
-          740
+          930
         ],
         "ease": "smooth"
-      }
+      },
+      "deglint": {
+        "c": [
+          834,
+          1110
+        ],
+        "r": 110
+      },
+      "note": "1.25x crop onto panel + hands + collar, then 4% push; buckle starburst softened (deglint, panel untouched)"
     },
     "S5c": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-5c.mp4",
-      "in_s": 0.0,
-      "out_s": 3.4
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/clips/CLIP-S5c-cine.mp4",
+      "in_s": 0.8,
+      "out_s": 4.4,
+      "note": "locked"
     },
     "S5d": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-5d.mp4",
-      "in_s": 3.0,
-      "out_s": 7.1
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/clips/CLIP-S5d-fix.mp4",
+      "in_s": 0.3,
+      "out_s": 4.2,
+      "note": "owner-approved reshoot: frame recomposed to the S5c layout (kie, PlenxAI timeout); panel at the S5c spot | hard cut from S5c (no time jump; the 0.4 s dissolve showed two panels)"
     },
     "S6": {
-      "type": "endcard"
+      "type": "endcard",
+      "fade_out_s": 0.3
     },
     "H04": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/CLIP-H04-1080sharp.mp4",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/clips/CLIP-H04-fix.mp4",
       "in_s": 0.3,
-      "out_s": 2.5
+      "out_s": 2.5,
+      "note": "owner-approved reshoot: Mom at the hook with Bear's collar, no suncatcher (frame kie after PlenxAI timeout, clip PlenxAI plenex)"
     }
   },
   "endcard": {
-    "render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+    "render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png",
+    "zoom": [
+      1.0,
+      1.03
+    ]
   },
   "arms": [
     {
@@ -168,7 +186,9 @@
           ],
           "start_s": 0.2,
           "end_s": 6.6,
-          "size": 70
+          "size": 70,
+          "force_zone": "LOWER",
+          "force_reason": "no clear zone: TOP = his face (H50) and Mom's head (S2a); LOWER clears S2a and, with H50 pushed 1.23->1.28, touches only the panel's top frame bar for the first ~0.5 s (detector box is grown 4% and counts the collar buckle as a face)"
         }
       ]
     },
@@ -204,36 +224,36 @@
     {
       "seg": "S2b",
       "start_s": 6.6,
-      "end_s": 9.0
+      "end_s": 9.4
     },
     {
       "seg": "S3",
-      "start_s": 9.0,
-      "end_s": 13.4
+      "start_s": 9.4,
+      "end_s": 13.6
     },
     {
       "seg": "S4",
-      "start_s": 13.4,
-      "end_s": 17.0
+      "start_s": 13.6,
+      "end_s": 17.4
     },
     {
       "seg": "S5a",
-      "start_s": 17.0,
-      "end_s": 21.2
+      "start_s": 17.4,
+      "end_s": 21.4
     },
     {
       "seg": "S5b",
-      "start_s": 21.2,
+      "start_s": 21.4,
       "end_s": 25.0
     },
     {
       "seg": "S5c",
       "start_s": 25.0,
-      "end_s": 28.4
+      "end_s": 28.6
     },
     {
       "seg": "S5d",
-      "start_s": 28.4,
+      "start_s": 28.6,
       "end_s": 32.5
     },
     {
@@ -245,29 +265,38 @@
   "body_captions": [
     {
       "lines": [
-        "Her son picked Bear's",
+        "She still couldn't",
+        "let Bear go."
+      ],
+      "start_s": 6.6,
+      "end_s": 9.4,
+      "size": 76
+    },
+    {
+      "lines": [
+        "So her son picked Bear's",
         "breed from over 100,"
       ],
-      "start_s": 9.0,
-      "end_s": 13.4,
+      "start_s": 9.4,
+      "end_s": 13.6,
       "size": 76
     },
     {
       "lines": [
-        "and added Bear's",
-        "name for Mom."
+        "and added Bear's name",
+        "just for Mom."
       ],
-      "start_s": 13.4,
-      "end_s": 17.0,
+      "start_s": 13.6,
+      "end_s": 17.4,
       "size": 76
     },
     {
       "lines": [
-        "Mom finally took",
-        "the collar down,"
+        "Seeing Bear, Mom finally",
+        "took the collar down,"
       ],
-      "start_s": 17.0,
-      "end_s": 21.2,
+      "start_s": 17.4,
+      "end_s": 21.4,
       "size": 76
     },
     {
@@ -275,18 +304,31 @@
         "and held it up",
         "to Bear's suncatcher."
       ],
-      "start_s": 21.2,
+      "start_s": 21.4,
       "end_s": 25.0,
       "size": 76
     },
     {
       "lines": [
-        "They hung Bear's",
-        "suncatcher by the collar."
+        "So they hung it",
+        "right by Bear's collar,"
       ],
       "start_s": 25.0,
-      "end_s": 28.4,
+      "end_s": 28.6,
+      "size": 76,
+      "force_zone": "LOWER",
+      "force_reason": "TOP covers his raised head as he hangs the panel; LOWER is their backs and Mom's cardigan (its only 'face' hit is a false detection on his trousers)"
+    },
+    {
+      "lines": [
+        "where Mom sees Bear",
+        "every single day."
+      ],
+      "start_s": 29.1,
+      "end_s": 32.3,
       "size": 76
     }
-  ]
+  ],
+  "notes": "2026-12-04 cine rebuild per K06/camera-plan.md + CAPTION-CHAIN-K06.md proposed set (edit only, no new generation). Clips: PlenxAI Seedance 2.5 (plenex) cine frames. S2a slowed to 0.9x (blend) so the generated push stays gentle; S5b deglint softens the starburst on the brass buckle (rough_k06_plenx.py); 0.4 s dissolve S5c->S5d; end card push 3% + 0.3 s fade. Music: shared K09 Lyria track (owner).",
+  "music_src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/_MUSIC/K09-lyria.mp3"
 }

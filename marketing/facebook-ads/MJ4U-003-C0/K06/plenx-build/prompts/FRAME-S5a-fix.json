@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the base image for the back hall, the two people, their clothes, faces and the framing, and edit it. Use Image 2 as the character reference for the woman and Image 3 as the character reference for the man. Use Image 4 as the structure and texture reference for the suncatcher. Change two things. First, the son holds the suncatcher higher, at his upper chest: its top edge just below his shirt collar, its bottom edge about three fifths of the way down the frame, his forearms raised, the panel facing the camera; the whole panel sits above the lower part of the frame and below his chin. Second, the mother draws the red collar in against her chest with both hands, the brass buckle resting on her cardigan, eyes on the collar, moved, a small brave smile. Both faces stay three-quarters to the camera, clear and the same as Image 1. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. Held bare, upright on cupped palms at the chest, no chain anywhere. Light: a warm lamp off-screen at camera-left is the soft key on their faces; the door glass behind them gives a thin cool rim on their hair and shoulders. Photorealistic, 35mm, shallow depth of field, natural skin texture.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S5a-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "plenex",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S2a-cine.png",
+ "prompt": "Slow, smooth push-in toward her face and hand, from a medium wide shot to a medium shot, easing to a gentle stop. Her fingertips rest on the red collar and stay there; her thumb moves once along the strap. Quiet longing; her eyes stay on the collar. In the kitchen doorway behind, her son stays still, watching her. The cool daylight from the door glass stays soft on her profile. Natural motion blur, shallow depth of field, visible skin texture. The collar stays on its hook; her face stays exactly the same."
+}

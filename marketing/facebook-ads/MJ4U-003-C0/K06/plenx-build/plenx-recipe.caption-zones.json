@@ -1,0 +1,414 @@
+{
+ "rule": "Rule: every caption card sits in one of two zones on 1080x1920, never the middle:\n  TOP    centre y 360  (box ~ y 270-450)\n  LOWER  centre y 1410 (box ~ y 1320-1500; owner-approved exception to the Meta bottom-35 % rule of thumb)\nFor each card the composed frames it covers are rendered WITHOUT captions (every 6 frames = 0.25 s, plus first and\nlast), faces are found with OpenCV YuNet (box grown by 25 % of face height, 35 % above for hair) and the suncatcher /\nartwork, the suncatcher on generated shots (SIFT match of the real design, designs/<concept>.png) and every\ndog/cat (OpenCV YOLOX-s, COCO) are protected (segment \"caption_protect\": [[x0,y0,x1,y1],...] in source pixels, moved with the segment's\nmove; real-artwork close-ups (shot-4 / names canvases, full-frame artwork clips) protect the dog\nsilhouette(s) + name line found in the design export automatically). The zone whose caption box\ntouches nothing across all samples wins; if both are clear, the one over emptier picture (lower edge density) wins,\nwith a small bonus for keeping the previous card's zone. If neither is clear, the zone with least overlap that keeps\noff every eye/mouth (YuNet landmarks + inner 60 % of the face box) is used and flagged.",
+ "zones": {
+  "TOP": 360,
+  "LOWER": 1410
+ },
+ "step_frames": 6,
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "He noticed Mom never",
+     "took Bear's collar"
+    ],
+    "start_s": 0.2,
+    "end_s": 3.05,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     120,
+     1319,
+     962,
+     1508
+    ],
+    "status": "FLAG: no clear zone; least overlap",
+    "samples": 13,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       120,
+       269,
+       962,
+       458
+      ],
+      "face_overlap_px": 684320,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 9,
+      "edge_density": 0.0208,
+      "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       1.96,
+       2.21
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       120,
+       1319,
+       962,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 185803,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0161,
+      "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "off its hook."
+    ],
+    "start_s": 3.05,
+    "end_s": 4.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     309,
+     1364,
+     768,
+     1462
+    ],
+    "status": "clear",
+    "samples": 7,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       309,
+       314,
+       768,
+       412
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       309,
+       1364,
+       768,
+       1462
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0014,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "Her son picked Bear's",
+     "breed from over 100,"
+    ],
+    "start_s": 4.6,
+    "end_s": 7.9,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     128,
+     1319,
+     953,
+     1517
+    ],
+    "status": "clear",
+    "samples": 15,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       128,
+       269,
+       953,
+       467
+      ],
+      "face_overlap_px": 1312892,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 14,
+      "edge_density": 0.0026,
+      "overlap_times_s": [
+       5.33,
+       5.58,
+       5.83,
+       6.08,
+       6.33,
+       6.58,
+       6.83,
+       7.08,
+       7.33,
+       7.58,
+       7.83,
+       7.88
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       128,
+       1319,
+       953,
+       1517
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0131,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "and added Bear's",
+     "name for Mom."
+    ],
+    "start_s": 7.9,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     209,
+     1319,
+     870,
+     1508
+    ],
+    "status": "clear",
+    "samples": 11,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       209,
+       269,
+       870,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 940469,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.1344,
+      "overlap_times_s": [
+       7.92,
+       8.17,
+       8.42,
+       8.67,
+       8.92,
+       9.17,
+       9.42,
+       9.67,
+       9.92,
+       10.17,
+       10.38
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       209,
+       1319,
+       870,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "Mom finally took",
+     "the collar down,"
+    ],
+    "start_s": 10.4,
+    "end_s": 13.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     226,
+     1318,
+     855,
+     1517
+    ],
+    "status": "clear",
+    "samples": 12,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       226,
+       268,
+       855,
+       467
+      ],
+      "face_overlap_px": 243397,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0721,
+      "overlap_times_s": [
+       10.42,
+       10.67,
+       10.92,
+       11.17,
+       11.42,
+       11.67,
+       11.92,
+       12.17,
+       12.42,
+       12.67,
+       12.92,
+       13.17
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       226,
+       1318,
+       855,
+       1517
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0656,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "and held it up",
+     "to Bear's suncatcher."
+    ],
+    "start_s": 13.2,
+    "end_s": 16.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     138,
+     1319,
+     938,
+     1508
+    ],
+    "status": "clear",
+    "samples": 13,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       138,
+       269,
+       938,
+       458
+      ],
+      "face_overlap_px": 4760,
+      "protect_overlap_px": 1351872,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0555,
+      "overlap_times_s": [
+       13.21,
+       13.46,
+       13.71,
+       13.96,
+       14.21,
+       14.46,
+       14.71,
+       14.96,
+       15.21,
+       15.46,
+       15.71,
+       15.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       138,
+       1319,
+       938,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "They hung Bear's",
+     "suncatcher by the collar."
+    ],
+    "start_s": 16.2,
+    "end_s": 19.6,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     77,
+     269,
+     1000,
+     473
+    ],
+    "status": "clear",
+    "samples": 15,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       77,
+       269,
+       1000,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.07,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       77,
+       1319,
+       1000,
+       1523
+      ],
+      "face_overlap_px": 38692,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 1,
+      "edge_density": 0.0652,
+      "overlap_times_s": [
+       17.71
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

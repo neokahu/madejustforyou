@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "plenex",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S5a-cine.png",
+ "prompt": "Slow push-in toward her face, from a medium two-shot to a medium close-up on her, easing to a stop. She draws the red collar a little closer and her hand closes around it; she is moved, and a small brave smile grows. Her son watches her, still. Warm lamp light from camera-left on her face, a cool rim from the door glass behind. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. Held bare, upright on cupped palms at the chest, no chain anywhere. The suncatcher remains exactly as in the first frame; faces stay the same."
+}

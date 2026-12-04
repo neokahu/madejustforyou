@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Image 1 as the composition and background reference and the exact base image: keep the slate-blue door and its glass pane, the brass hook at the right holding the faded red nylon collar, the woman and the man, their clothes and poses. Use Image 2 as the character reference for the woman (white, about 65) and Image 3 as the character reference for the man (white, about 35, short beard). Use Image 4 as the structure and texture reference for the suncatcher. Move the camera closer, a little lower at chest height looking slightly up, and to the left wall of the hall, angled toward the door, so the glass is seen at a slight angle and both faces are in clear profile: a medium two-shot from the waist up. He stands at the door facing the glass, his right hand pressing one clear suction cup to the glass near the top of the pane, his left hand flat under the suncatcher's bottom edge. She stands close at his right shoulder beside the hook, facing the glass, a soft smile, her right hand resting on the collar's strap on its hook, her left hand at her side. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. It hangs inside the door glass, centred, from a thin black chain in a V from its two top corner holes to one suction cup near the top of the pane. It sits in the middle of the pane, with equal clear glass to its left and right. It is the only suncatcher; the rest of the pane is clear. Light: bright daylight outside shines through the suncatcher from behind so its glass glows, with soft coloured spill on the glass and on their hands only; their faces in soft natural daylight. Natural skin texture. 35mm, shallow depth of field, photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FF-5c.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

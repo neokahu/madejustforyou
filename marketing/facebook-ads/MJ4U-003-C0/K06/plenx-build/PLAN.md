@@ -54,3 +54,36 @@ Frames: 5 × 12 + 1 × 3 + ~3 retakes ≈ 100 cr · Clips: 5 × 48 + ~2 retakes 
 - PlenxAI refunds 16 cr when an Omni Flash 1080p job falls back to 720p (seen on CLIP-H50 t1 and CLIP-H04): 720p costs 32 cr net.
 - K06 all-PlenxAI total (A + B, incl. 5a and rejects): 434 + 3 + 32 − 16 (H50 t1 refund) = **453 cr ≈ 33,750 VND ≈ $1.28**.
 - B1 caption → "Mom always kept Bear's / collar on its hook." (owner 2026-12-02: same meaning as arm A's "never took it off"); script.md, shotlist.md, capcheck.py updated; both arms rebuilt, self-check clean.
+
+## K06 cine rebuild (2026-12-04)
+Edit only, no new generation. Plan: `K06/camera-plan.md`; captions: `K06/CAPTION-CHAIN-K06.md` proposed set, verbatim. Build: `PLENX_RECIPE=plenx-recipe-35s.json rough_k06_plenx.py build` (now also: `music_bed.py` hook, 0.4 s dissolve, buckle deglint, end-card fade). Media: `products/.../K06/gatec/plenx-build/clips/`.
+
+| Shot | Time | Source, window | Edit |
+|---|---|---|---|
+| H50 (A) | 0.0-2.2 | `CLIP-H50-cine.mp4` 0.0-2.2 (file is 10 s) | push 1.23->1.28 top-anchored (plan 1.15->1.2; raised so the hook card clears all but the panel's top bar) |
+| H04 (B) | 0.0-2.2 | `CLIP-H04-1080sharp.mp4` 0.3-2.5 (unchanged) | locked |
+| S2a | 2.2-6.6 | `CLIP-S2a-cine.mp4` 0.0-3.96 at 0.9x (blend) | generated push, slowed |
+| S2b | 6.6-9.4 | `ST-2b.png` | push 1.0->1.08 |
+| S3 | 9.4-13.6 | `CLIP-3-cine-t2.mp4` 0.5-4.7 | 4% top-anchored push |
+| S4 | 13.6-17.4 | shot-4 canvas | pan as before |
+| S5a | 17.4-21.4 | `CLIP-S5a-cine.mp4` 0.0-3.2 at 0.8x (blend) | generated push, slowed; edit crop at zoom >= 1.0 (`reframe`, 2026-12-05, replaces the rejected shrink + mirrored blurred fill): 1.0 to src 0.4 s, cosine-eased to 1.18 by src 1.7 s, then held; crop bottom-anchored (picture lifts as it pushes) until the top edge reaches source y 270, left edge at source x 0. No fill, no soft band |
+| S5b | 21.4-25.0 | `CLIP-5b-cine.mp4` 1.44-5.04 | 1.25x crop -> 1.30, buckle starburst softened (local white-glint removal, r 110 px, panel untouched) |
+| S5c | 25.0-28.6 | `CLIP-S5c-cine.mp4` 0.8-4.4 | locked |
+| S5d | 28.6-32.5 | `CLIP-S5d-cine.mp4` 0.3-4.2 | generated pull-back; 0.4 s dissolve from S5c (S5c plays to 4.82) |
+| End | 32.5-35.0 | end card | push 3%, fade last 0.3 s |
+
+Takes used: H50, S2a, S5a, 5b, S5c, S5d take 1 (cine); S3 take 2 (`CLIP-3-cine-t2`). `_FINAL-CLIPS/K06-01..08-*` link to these.
+
+Spend: PlenxAI 1,040 cr = 8 clip renders x 130 cr on plenex (nova was in maintenance); kie ~$0.70 for frames (PlenxAI Seedream timed out); Lyria K06 track $0.11 generated but unused (owner: one shared track, `_MUSIC/K09-lyria.mp3` used).
+
+Cuts: `products/.../K06/gatec/cuts/K06-A-plenx-35s.mp4`, `K06-B-plenx-35s.mp4` (previous versions kept as `*-prev.mp4`). Self-check `rough-selfcheck-35s.json`: 840 frames (35.0 s) both arms, -16.0 LUFS / -1.8 dBTP, no black, no freeze, all hard cuts at plan (28.6 s is the dissolve, so not a hard cut), A and B differ only in frames 0-157. Rebuilt 2026-12-05 after the S5a reframe: same numbers; the scene detector misses the 28.6 s dissolve (686), as expected.
+
+Caption zones (`plenx-recipe-35s.caption-zones.json`): forced LOWER on hook A (no clear zone: TOP is his face and Mom's head; LOWER touches the panel's top frame bar for ~0.5 s), card 4 on S5a (no clear zone at zoom >= 1.0, LOWER is the least bad: TOP covers both faces in every sample; LOWER never touches a face, and with the reframe lift it is clear of the panel 17.4-19.3 s, then covers a growing strip of the panel's lower part, the dog's feet and name line fully from ~21.0 s to the cut), card 6 on S5c (TOP covers his raised head; LOWER is backs/cardigan). Pace: all cards pass README §2a (<=2.5 w/s); the old kit rule (>=3.5 s, <=2.0 w/s) fails on cards 1, 2, 6, 7 by design of the proposed set.
+
+Flags:
+- S5d hung spot sits right of centre vs S5c (visible through the dissolve); the son's face turns into her hair from ~2 s in S5d.
+- S5a: the collar is already off the hook in frame 1.
+- S3: "Bear" script on the panel smears at 2x.
+- S2a: light from camera-left to match the existing hall geography.
+- S5a card 4 (2026-12-05, least-bad, owner to decide): the shrink + blurred fill is gone. The generated push carries his panel down all shot (source panel bottom, detector box: y 1268 at 0 s, 1450 at 2.0 s, 1600 at 3.2 s) while both faces fill y ~260-900, so no crop at zoom >= 1.0 clears both: keeping the panel above the card (y 1318) at src 3.2 s needs a bottom-anchored zoom of ~1.9, which crops both heads and Mom; letting the panel leave the frame bottom needs ~1.75 from frame 1 (product gone, son half cut). 0-3.2 s at 0.8x is already the least-pushed window. With the reframe (max 1.18) the card is clear of the panel 17.4-19.3 s (was 17.4-18.2 s at plain 1.0) and then covers it: 20 rows of the panel at 19.4 s, 94 at 20.15 s, all 199 card rows from ~21.0 s (the dog's feet and the name line). Cost of the lift: tighter headroom, his hair touches the top edge from ~20.4 s, Mom sits near the right edge, 1.18x upscale. Real fix needs a new S5a (locked camera or panel held higher), not an edit.
+- H04 (arm B hook, unchanged approved clip) shows the panel already hung in the door glass.

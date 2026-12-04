@@ -1,0 +1,13 @@
+{
+ "prompt": "Use Image 1 as the composition and background reference and the base image: the same view over his right shoulder down onto his hands, the same kitchen counter, window and pale cabinets beyond. Use Images 2 and 3 as the character reference for the man: white, about 35, short sandy-brown hair, short even beard, slate-blue oxford, cuffs rolled. Use Image 4 as the structure and texture reference for the suncatcher. Over-the-shoulder medium close-up: his shoulder soft at the left edge, his head turned a little toward the camera so his face shows three-quarter, cheek, nose, beard and lowered eyes clearly visible. He looks down at the suncatcher with nervous hope: brows slightly raised, a small unsure smile. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. Held bare, upright on cupped palms at the chest, no chain anywhere. It is tilted slightly back toward him, front to the camera, whole, in the centre of the frame, his palms under its bottom edge and his thumbs resting on its side edges. Light: soft warm window light from camera-left as the key on his face and hands, gentle 3:1 contrast, a warm lamp glowing softly in the background beyond the counter, small catchlights in his eyes. Visible skin pores. 50mm, shallow depth of field, photorealistic.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FF-3-t2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V7.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ],
+ "aspect_ratio": "9:16",
+ "size": "2K",
+ "output_format": "png",
+ "nsfw_checker": false
+}

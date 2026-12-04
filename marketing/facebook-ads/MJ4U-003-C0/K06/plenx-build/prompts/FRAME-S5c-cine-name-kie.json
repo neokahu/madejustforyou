@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the exact base image and edit it. Keep everything exactly as it is: the people, faces, hands, poses, the suncatcher, its size, position and artwork, the room, the light and the framing. Use Image 2 as the reference for the suncatcher artwork. Make one change only: on the black dog silhouette inside the suncatcher, add the small white handwritten name \"Bear\" just below the gold heart, exactly as in Image 2. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S5c-cine-noname.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

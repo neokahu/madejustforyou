@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition and background reference and the base image: the same man, the cream wall, the grey-blue door edge at the left, the brass hook with the faded red nylon collar on it. Use Images 2 and 3 as the character reference for the man: white, about 35, short sandy-brown hair, short even beard, slate-blue oxford, cuffs rolled. Use Image 4 as the structure and texture reference for the suncatcher. Camera closer: a medium close-up at his eye level, from the top of his head to just below his chest. His face is three-quarter to the camera in the upper half of the frame, eyes on the collar, brow drawn, lips pressed together. The hook and the collar sit at the right edge of the frame, soft and out of focus. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. Held bare, upright on cupped palms at the chest, no chain anywhere. It faces the camera, whole, in the lower part of the frame, his palms under its bottom edge and his thumbs resting on its side edges. Light: single soft daylight from the door glass at camera-left, cool overcast tone, deep shadow side of his face, no fill, faint dust in the beam. Visible skin pores, small catchlights in his eyes. 50mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FF-H50.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ]
+}

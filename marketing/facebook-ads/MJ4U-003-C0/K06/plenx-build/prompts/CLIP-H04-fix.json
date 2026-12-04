@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "plenex",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-H04-fix.png",
+ "prompt": "Locked camera, perfectly still. Her fingertips settle on the red collar just above the brass buckle and stay there. Quiet longing in her eyes. Cool soft daylight from the door glass on her hand, the collar and her face. Natural motion blur, shallow depth of field, visible skin texture. The collar stays on its hook, her face stays the same, and the door glass remains exactly as in the first frame, empty."
+}

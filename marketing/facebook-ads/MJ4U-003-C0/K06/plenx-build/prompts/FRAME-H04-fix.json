@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the character and lighting reference for the woman and the back hall, Image 2 as the character reference for her face, hair and cardigan, and Image 3 as the background reference for the slate-blue back door, its glass pane and the brass hook. Medium close-up, camera at her shoulder height, slightly low: the brass hook on the wall to the right of the door, Bear's faded red nylon collar with its brass buckle hanging from it. Her right hand is raised, her fingertips resting on the collar strap just above the buckle. Her face is three-quarters to the camera just behind her hand, in focus, eyes on the collar, quiet longing. Her face sits in the upper half of the frame, her hand and the collar at mid-frame; the lower part of the frame holds her grey cardigan sleeve and the cream wall. The door glass behind her at frame-left is plain and empty, nothing hangs in it, and there is no suncatcher anywhere in the hall. Light: one cool soft daylight from the door glass, a deep soft shadow on the far side of her face, no fill. Photorealistic, 85mm, shallow depth of field, natural skin texture.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S2a-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-W2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/L1.png"
+ ]
+}

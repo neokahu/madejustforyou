@@ -1,0 +1,12 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference: the same narrow back hall, the slate-blue door and its glass pane, the brass hook at the right holding the faded red nylon collar, the same two people in the same clothes. Use Image 2 as the position and size reference for the suncatcher on the glass: keep it at exactly that spot and size. Use Image 3 as the character reference for the woman (white, about 65, silver-blonde low bun, heather-grey cardigan) and Image 4 as the character reference for the man (white, about 35, sandy-brown hair, short beard, slate-blue oxford). Use Image 5 as the structure and texture reference for the suncatcher. Medium wide two-shot at eye level. They stand side by side just in front of the door, turned three-quarters toward the camera, both faces clearly visible, eyes lowered, soft smiles. She is at the left and leans her head against his upper arm; his right arm rests around her shoulders. Above and between their heads the suncatcher glows in the glass, fully visible. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. It hangs inside the door glass, centred, from a thin black chain in a V from its two top corner holes to one suction cup near the top of the pane. Light: daylight through the door glass and the suncatcher from behind gives a warm glowing rim on their hair and shoulders; soft warm fill on their faces. Natural skin texture, catchlights in their eyes. 35mm, photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FF-5d.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S5c-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

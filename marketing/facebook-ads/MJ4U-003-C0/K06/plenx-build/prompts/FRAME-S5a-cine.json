@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the background and composition reference: the same back hall, the slate-blue door with its glass pane, the grey-green wall at the right with the brass hook holding the faded red nylon collar, the same two people and their clothes. Use Image 2 as the character reference for the woman: white, about 65, silver-blonde low bun, heather-grey long cardigan, navy top. Use Image 3 as the character reference for the man: white, about 35, sandy-brown hair, short beard, slate-blue oxford rolled to mid-forearm. Use Image 4 as the structure and texture reference for the suncatcher. Medium two-shot from the waist up, camera at eye level in the hall, the door behind them. She stands at the right beside the hook, face three-quarters to the camera, her right hand closing around the collar's strap to lift it off the hook, eyes on the collar, moved, a small brave smile starting. He stands close at her left shoulder, face three-quarters to the camera, looking at her. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. Held bare, upright on cupped palms at the chest, no chain anywhere. It sits low in the frame, front to the camera. Light: a warm lamp off-screen at camera-left is the soft key on their faces with gentle bounce fill; the door glass behind them gives a thin cool rim on their hair and shoulders. Natural skin texture, small catchlights in their eyes. 35mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FF-5c.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V4.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ]
+}

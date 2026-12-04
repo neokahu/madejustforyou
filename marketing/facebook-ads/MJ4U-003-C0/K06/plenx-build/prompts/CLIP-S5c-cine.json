@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "plenex",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S5c-cine.png",
+ "prompt": "Locked camera, perfectly still. He presses the suction cup firmly to the glass, then slowly lowers his left hand, and the suncatcher hangs still from its chain. She watches it with gentle focus, her hand resting on the collar on its hook. Daylight through the suncatcher keeps soft coloured light on the glass and their hands. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. It hangs inside the door glass, centred, from a thin black chain in a V from its two top corner holes to one suction cup near the top of the pane. The suncatcher remains exactly as in the first frame; faces stay the same."
+}

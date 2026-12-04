@@ -1,0 +1,9 @@
+{
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-5b-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ],
+ "prompt": "Use Image 1 as the composition, character and background reference and edit it. Keep everything exactly as it is: his cupped hands, her hand and the red collar with its brass buckle, both chins, the warm window light from camera-left, the curtain and the framing. Use Image 2 as the structure and texture reference for the suncatcher. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. Held bare, upright on cupped palms at the chest, no chain anywhere. Make two changes only. Remove the thin metal wire and ring between the suncatcher's top-right corner and her fingers: her thumb and fingers hold only the collar strap, with a clear gap of air between her hand and the suncatcher, and its four corners are plain black frame. His shirt is a slate-blue oxford. Photorealistic.",
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition and background reference and the base image: his two hands holding the suncatcher, her hand in its heather-grey cuff holding the faded red nylon collar beside it, his bearded chin and her chin at the top edge. Use Image 2 as the character reference for the woman, about 65, Image 3 as the character reference for the man, about 35, and Image 4 as the structure and texture reference for the suncatcher. Insert close-up, camera slightly high, looking a little down onto their hands. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. Held bare, upright on cupped palms at the chest, no chain anywhere. His palms are under its bottom edge, his thumbs resting on its side edges. Her right hand holds the collar up by its strap beside the suncatcher's right edge, her thumb on the brass buckle, the loop hanging free beside the glass. Light: warm late-afternoon window light from camera-left as the key on their hands, soft bounce fill from the room, gentle 2:1 contrast, one small bright specular highlight on the brass buckle. Natural skin texture, fine wrinkles on her hand, five fingers on every hand. 85mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FF-5b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-V6.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ]
+}

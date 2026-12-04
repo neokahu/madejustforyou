@@ -1,0 +1,11 @@
+{
+ "prompt": "Use Image 1 as the background and composition reference for the back door seen from outside. Use Image 2 as the structure and texture reference for the suncatcher, and Image 3 as the reference for the dog collar on the hook. Keep the suncatcher exactly as Image 2: nearly square, only slightly wider than tall, a thin single black metal frame with one small curl at each corner. It hangs on the inside of the door glass, flat against it, in the upper right part of the pane, to the right of the collar and a little higher. Its black chain rises in a V from its two top corner holes to one small clear suction cup on the glass above it. It is small: about a quarter of the width of the glass pane, and a little more than half as tall as the collar loop. Through the glass, the collar hangs on its brass hook exactly as in Image 3: a faded red woven nylon strap, a brass buckle, and a small round brass tag on a ring, slightly out of focus. There is exactly one suncatcher and exactly one collar. The door is closed and no people are in the picture. Overcast morning: soft, cool, even daylight on the outside of the door; the hall inside is dimmer, so the suncatcher's colours read soft and matte. Camera at the height of the glass, about one metre from the door, angled slightly. 35mm, photorealistic.",
+ "image_input": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/ff/FF-H04-empty.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/P2-BACK.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/P1-COLLAR.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

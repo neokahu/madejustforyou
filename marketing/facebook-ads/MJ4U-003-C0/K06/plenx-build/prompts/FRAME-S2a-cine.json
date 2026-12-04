@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition and background reference and the exact base image: keep the slate-blue back door with its glass pane at the left, the grey-green right wall, the brass hook holding the faded red nylon collar, the dark floorboards, the kitchen doorway far behind, the woman and the man and their poses. Use Image 2 as the character reference for the woman: white, about 65, grey hair in a low bun, plum cardigan over a navy top. Use Image 3 as the character reference for the man: white, about 35, short brown hair, short beard, charcoal sweater. Move the camera closer and behind her left shoulder: a medium wide shot from her knees up, her face in profile toward the hook, her right hand raised, fingertips resting on the collar's red strap on its hook, her left hand at her side, head slightly lowered, eyes on the collar. Far behind her the man stands in the kitchen doorway, one shoulder against the door frame, arms folded at his waist, looking toward her, small and soft in focus. Light: a single soft cool daylight from the door's glass pane at camera-left falls across her profile and hand, the far side of her face in deep shadow, no fill, faint dust in the beam; the kitchen behind keeps only a dim warm glow. Natural skin texture with visible pores, fine lines around the eyes, a small catchlight in her eye. 35mm, shallow depth of field, photorealistic.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/ST-2a.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C1-W2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-W2.png"
+ ]
+}

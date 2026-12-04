@@ -1,0 +1,12 @@
+{
+ "prompt": "Use Image 1 as the composition, character and background reference and the exact base image: keep his cupped hands, her hand holding the red collar, the warm window light from camera-left and the soft background. Use Image 2 as the character reference for the man and his slate-blue oxford shirt. Use Image 3 as the structure and texture reference for the suncatcher. Make three changes. Camera closer and slightly high: an insert where the suncatcher, his hands and the collar fill the middle of the frame, his bearded chin at the top-left edge and her chin at the top-right edge. His shirt is the slate-blue oxford from Image 2. Her fingers hold only the collar strap, with a clear gap of air between her hand and the suncatcher; the suncatcher's four corners are plain black frame. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. Held bare, upright on cupped palms at the chest, no chain anywhere. One small bright specular highlight glints on the brass buckle. Natural skin texture, five fingers on every hand. 85mm, shallow depth of field, photorealistic.",
+ "image_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-5b-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/refs/C2-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ],
+ "aspect_ratio": "9:16",
+ "size": "2K",
+ "output_format": "png",
+ "nsfw_checker": false
+}

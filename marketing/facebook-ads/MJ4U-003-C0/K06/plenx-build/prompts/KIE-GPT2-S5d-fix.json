@@ -1,0 +1,10 @@
+{
+ "prompt": "Use Image 1 as the character, pose, expression and lighting reference: the mother leaning her head on her son's arm, his arm around her shoulders, warm calm. Use Image 2 as the composition, background and suncatcher position reference: the slate-blue door, its glass pane at frame-left, the brass hook with the red collar on the wall to the right of the door, just above his shoulder. Use Image 3 as the structure and texture reference for the suncatcher. Medium-wide two-shot, eye level. The suncatcher hangs at exactly the Image 2 spot and size: its top edge almost halfway down the pane below the top bar of the window frame, a little less than half the pane's width. They stand together in front of the wall right of the door glass, she at the left with her head resting on his upper arm, both faces three-quarters to camera, the whole suncatcher clear beside her head. The suncatcher is the small, nearly square glass panel from the reference, slightly wider than tall, thin dark border, the dog artwork exactly as in the reference, about as wide as his head. It hangs inside the door glass, centred, from a thin black chain in a V from its two top corner holes to one suction cup near the top of the pane. Light: daylight through the door glass and the suncatcher from behind, a soft rim on their hair, warm soft fill on their faces. Photorealistic, 35mm, shallow depth of field.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S5d-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S5c-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K06.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

@@ -1,0 +1,9 @@
+{
+ "prompt": "Use Image 1 as the exact base image and edit it. Use Image 2 as the position reference for the suncatcher on the door glass. Keep everything exactly as it is: the woman and the man, their faces, poses and expressions, the suncatcher, its size, chain and artwork, the door, the hook with the red collar, the light and the framing. Make one change only: slide the suncatcher with its chain and suction cup to the middle of the door glass pane, centred left to right, at the same height and the same size. Photorealistic.",
+ "input_urls": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S5d-cine-t1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K06/gatec/plenx-build/FINAL/FF-S5c-cine.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K"
+}

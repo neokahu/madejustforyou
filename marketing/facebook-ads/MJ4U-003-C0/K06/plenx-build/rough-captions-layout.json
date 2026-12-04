@@ -9,55 +9,75 @@
   "size": 70,
   "inside_safe": false
  },
- "Her son picked Bear's / breed from over 100, @y1410": {
+ "She still couldn't / let Bear go. @y1410": {
   "bbox": [
-   134,
-   1325,
-   947,
-   1511
-  ],
-  "size": 76,
-  "inside_safe": false
- },
- "and added Bear's / name for Mom. @y1410": {
-  "bbox": [
-   215,
-   1325,
-   864,
-   1502
-  ],
-  "size": 76,
-  "inside_safe": false
- },
- "Mom finally took / the collar down, @y1410": {
-  "bbox": [
-   232,
+   229,
    1324,
-   849,
+   852,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "So her son picked Bear's / breed from over 100, @y1410": {
+  "bbox": [
+   79,
+   1324,
+   1001,
    1511
   ],
   "size": 76,
   "inside_safe": false
  },
- "and held it up / to Bear's suncatcher. @y1410": {
+ "and added Bear's name / just for Mom. @y1410": {
+  "bbox": [
+   106,
+   1325,
+   975,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "Seeing Bear, Mom finally / took the collar down, @y1410": {
+  "bbox": [
+   82,
+   1324,
+   1000,
+   1511
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "and held it up / to Bear's suncatcher. @y360": {
   "bbox": [
    144,
-   1325,
-   932,
-   1502
-  ],
-  "size": 76,
-  "inside_safe": false
- },
- "They hung Bear's / suncatcher by the collar. @y360": {
-  "bbox": [
-   83,
    275,
-   994,
-   467
+   932,
+   452
   ],
   "size": 76,
   "inside_safe": true
+ },
+ "So they hung it / right by Bear's collar, @y1410": {
+  "bbox": [
+   145,
+   1324,
+   935,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "where Mom sees Bear / every single day. @y1410": {
+  "bbox": [
+   130,
+   1325,
+   951,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
  },
  "Mom always kept Bear's / collar on its hook. @y1410": {
   "bbox": [
@@ -86,55 +106,72 @@
      1013,
      1503
     ],
-    "status": "FLAG: no clear zone; least overlap"
+    "status": "FORCED: no clear zone: TOP = his face (H50) and Mom's head (S2a); LOWER clears S2a and, with H50 pushed 1.23->1.28, touches only the panel's top frame bar for the first ~0.5 s (detector box is grown 4% and counts the collar buckle as a face), TOUCHES EYES/MOUTH"
    },
    {
     "lines": [
-     "Her son picked Bear's",
-     "breed from over 100,"
+     "She still couldn't",
+     "let Bear go."
     ],
-    "start_s": 9.0,
-    "end_s": 13.4,
+    "start_s": 6.6,
+    "end_s": 9.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     128,
-     1319,
-     953,
+     223,
+     1318,
+     858,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So her son picked Bear's",
+     "breed from over 100,"
+    ],
+    "start_s": 9.4,
+    "end_s": 13.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     73,
+     1318,
+     1007,
      1517
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "and added Bear's",
-     "name for Mom."
+     "and added Bear's name",
+     "just for Mom."
     ],
-    "start_s": 13.4,
-    "end_s": 17.0,
+    "start_s": 13.6,
+    "end_s": 17.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     209,
+     100,
      1319,
-     870,
-     1508
+     981,
+     1523
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "Mom finally took",
-     "the collar down,"
+     "Seeing Bear, Mom finally",
+     "took the collar down,"
     ],
-    "start_s": 17.0,
-    "end_s": 21.2,
+    "start_s": 17.4,
+    "end_s": 21.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     226,
+     76,
      1318,
-     855,
+     1006,
      1517
     ],
     "status": "clear"
@@ -144,32 +181,49 @@
      "and held it up",
      "to Bear's suncatcher."
     ],
-    "start_s": 21.2,
+    "start_s": 21.4,
     "end_s": 25.0,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      138,
-     1319,
+     269,
      938,
-     1508
+     458
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "They hung Bear's",
-     "suncatcher by the collar."
+     "So they hung it",
+     "right by Bear's collar,"
     ],
     "start_s": 25.0,
-    "end_s": 28.4,
-    "zone": "TOP",
-    "zone_center_y": 360,
+    "end_s": 28.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
     "bbox": [
-     77,
-     269,
-     1000,
-     473
+     139,
+     1318,
+     941,
+     1523
+    ],
+    "status": "FORCED: TOP covers his raised head as he hangs the panel; LOWER is their backs and Mom's cardigan (its only 'face' hit is a false detection on his trousers), TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "where Mom sees Bear",
+     "every single day."
+    ],
+    "start_s": 29.1,
+    "end_s": 32.3,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     124,
+     1319,
+     957,
+     1523
     ],
     "status": "clear"
    }
@@ -194,51 +248,68 @@
    },
    {
     "lines": [
-     "Her son picked Bear's",
-     "breed from over 100,"
+     "She still couldn't",
+     "let Bear go."
     ],
-    "start_s": 9.0,
-    "end_s": 13.4,
+    "start_s": 6.6,
+    "end_s": 9.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     128,
-     1319,
-     953,
+     223,
+     1318,
+     858,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So her son picked Bear's",
+     "breed from over 100,"
+    ],
+    "start_s": 9.4,
+    "end_s": 13.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     73,
+     1318,
+     1007,
      1517
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "and added Bear's",
-     "name for Mom."
+     "and added Bear's name",
+     "just for Mom."
     ],
-    "start_s": 13.4,
-    "end_s": 17.0,
+    "start_s": 13.6,
+    "end_s": 17.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     209,
+     100,
      1319,
-     870,
-     1508
+     981,
+     1523
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "Mom finally took",
-     "the collar down,"
+     "Seeing Bear, Mom finally",
+     "took the collar down,"
     ],
-    "start_s": 17.0,
-    "end_s": 21.2,
+    "start_s": 17.4,
+    "end_s": 21.4,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
-     226,
+     76,
      1318,
-     855,
+     1006,
      1517
     ],
     "status": "clear"
@@ -248,32 +319,49 @@
      "and held it up",
      "to Bear's suncatcher."
     ],
-    "start_s": 21.2,
+    "start_s": 21.4,
     "end_s": 25.0,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      138,
-     1319,
+     269,
      938,
-     1508
+     458
     ],
     "status": "clear"
    },
    {
     "lines": [
-     "They hung Bear's",
-     "suncatcher by the collar."
+     "So they hung it",
+     "right by Bear's collar,"
     ],
     "start_s": 25.0,
-    "end_s": 28.4,
-    "zone": "TOP",
-    "zone_center_y": 360,
+    "end_s": 28.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
     "bbox": [
-     77,
-     269,
-     1000,
-     473
+     139,
+     1318,
+     941,
+     1523
+    ],
+    "status": "FORCED: TOP covers his raised head as he hangs the panel; LOWER is their backs and Mom's cardigan (its only 'face' hit is a false detection on his trousers), TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "where Mom sees Bear",
+     "every single day."
+    ],
+    "start_s": 29.1,
+    "end_s": 32.3,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     124,
+     1319,
+     957,
+     1523
     ],
     "status": "clear"
    }
