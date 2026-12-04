@@ -105,7 +105,7 @@ def render_crops(name, rects):
     print("wrote", out.name, len(rects), "frames")
 
 
-HOOK_S = float(os.environ.get("K11_HOOK_S", "2.4"))   # cine plan: hooks end at 2.4 s (caption-to-scene rule)
+HOOK_S = float(os.environ.get("K11_HOOK_S", "4.0"))   # owner 2026-12-04: 2.4 s hooks switched too quickly; 4.0 s
 
 
 def ha1_rects(n=None):
@@ -135,14 +135,14 @@ def ha1_rects(n=None):
     return out
 
 
-def hb2_rects(n=24):
+def hb2_rects(n=34):
     """H-B2: push-in W1100 (x560, top 1087) -> W980 (x620, top 1142), ease in-out blended with linear so it moves on
     the first and the last frame."""
     out = []
     for i in range(n):
         u = i / (n - 1)
         h = 0.7 * (u * u * (3 - 2 * u)) + 0.3 * u
-        out.append((K.lerp(560, 590, h), K.lerp(1087, 1115, h), K.lerp(1100, 1040, h)))   # 1.0 s now: half the old travel (~6 %)
+        out.append((K.lerp(560, 590, h), K.lerp(1087, 1115, h), K.lerp(1100, 1040, h)))   # 1.4 s (owner: hook too fast), ~6 % travel
     return out
 
 

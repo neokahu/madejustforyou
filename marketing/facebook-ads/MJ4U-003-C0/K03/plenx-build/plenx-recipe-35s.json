@@ -42,8 +42,8 @@
     "1B": {
       "type": "clip",
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/plenx-build/clips/CLIP-1B-cine-t2.mp4",
-      "in_s": 1.0,
-      "out_s": 3.7,
+      "in_s": 0.0,
+      "out_s": 5.04,
       "move": {
         "zoom": [
           1.04,
@@ -59,7 +59,8 @@
         ],
         "ease": "smooth"
       },
-      "note": "cine locked clip (L6) + hook edit push 1.04->1.14 anchored at the top edge (heads move down, away from the TOP card); window starts as her hand rises"
+      "note": "cine locked clip (L6) + hook edit push 1.04->1.14 anchored at the top edge (heads move down, away from the TOP card); window starts as her hand rises | owner 2026-12-04: arm B's 1B then S2 looked like the same scene twice; arm B hook = 1B alone for 5.4 s at 0.93x",
+      "speed": 0.93
     },
     "S2": {
       "type": "clip",
@@ -251,6 +252,11 @@
           "seg": "1A",
           "start_s": 0.0,
           "end_s": 2.6
+        },
+        {
+          "seg": "S2",
+          "start_s": 2.6,
+          "end_s": 5.4
         }
       ],
       "captions": [
@@ -274,7 +280,7 @@
         {
           "seg": "1B",
           "start_s": 0.0,
-          "end_s": 2.6
+          "end_s": 5.4
         }
       ],
       "captions": [
@@ -293,11 +299,6 @@
     }
   ],
   "body_timeline": [
-    {
-      "seg": "S2",
-      "start_s": 2.6,
-      "end_s": 5.4
-    },
     {
       "seg": "B3",
       "start_s": 5.4,

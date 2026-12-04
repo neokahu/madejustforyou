@@ -60,8 +60,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K03/gatec/cuts/K03-B-plenx-35s.mp4",
-   "bytes": 50765100,
-   "sha256": "035bdbc8d2b26b5c9f1499e5981719c05eb8fc1ff320e186236120ed9af280d2",
+   "bytes": 51509417,
+   "sha256": "9b32f7a1db34127dd9ab2d7e84b5a2e1bb5dcdd682eb58754eb49669d2844808",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -90,7 +90,6 @@
    "black": [],
    "freeze": [],
    "scene_cuts_frames": [
-    63,
     131,
     222,
     289,
@@ -101,7 +100,6 @@
    ],
    "duration_ok": true,
    "planned_cuts": [
-    62,
     130,
     221,
     288,

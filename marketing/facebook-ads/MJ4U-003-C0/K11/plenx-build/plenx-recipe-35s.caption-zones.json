@@ -13,7 +13,7 @@
      "slept on this windowsill."
     ],
     "start_s": 0.0,
-    "end_s": 3.2,
+    "end_s": 3.8,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -23,7 +23,7 @@
      472
     ],
     "status": "FORCED: LOWER covers the dog silhouette and flowers on the name ECU; TOP only crosses the artwork's sun and, from 1 s, the chain above the panel; over B2 it sits in the sky",
-    "samples": 14,
+    "samples": 16,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -34,9 +34,9 @@
        472
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 1137055,
+      "protect_overlap_px": 2239879,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0338,
+      "edge_density": 0.0325,
       "overlap_times_s": [
        0.0,
        1.0,
@@ -44,7 +44,12 @@
        1.5,
        1.75,
        2.0,
-       2.25
+       2.25,
+       2.5,
+       2.75,
+       3.0,
+       3.25,
+       3.5
       ]
      },
      "LOWER": {
@@ -56,9 +61,9 @@
        1522
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 822640,
+      "protect_overlap_px": 1302599,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0574,
+      "edge_density": 0.056,
       "overlap_times_s": [
        0.0,
        0.25,
@@ -69,7 +74,9 @@
        1.5,
        1.75,
        2.0,
-       2.25
+       2.25,
+       2.5,
+       2.75
       ]
      }
     }
@@ -79,8 +86,8 @@
      "Ruth and her husband",
      "still missed Daisy."
     ],
-    "start_s": 3.4,
-    "end_s": 8.6,
+    "start_s": 4.2,
+    "end_s": 9.8,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -90,7 +97,7 @@
      473
     ],
     "status": "clear",
-    "samples": 22,
+    "samples": 24,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -114,21 +121,20 @@
        957,
        1523
       ],
-      "face_overlap_px": 58088,
+      "face_overlap_px": 52874,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 10,
-      "edge_density": 0.0456,
+      "eye_mouth_hits": 9,
+      "edge_density": 0.0441,
       "overlap_times_s": [
-       5.92,
-       6.17,
-       6.67,
-       6.92,
-       7.42,
-       7.67,
-       7.92,
-       8.17,
-       8.42,
-       8.54
+       7.46,
+       7.71,
+       8.46,
+       8.71,
+       8.96,
+       9.21,
+       9.46,
+       9.71,
+       9.75
       ]
      }
     }
@@ -138,8 +144,8 @@
      "But then the sun lit up",
      "Daisy's suncatcher."
     ],
-    "start_s": 9.3,
-    "end_s": 14.1,
+    "start_s": 10.2,
+    "end_s": 14.8,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -176,7 +182,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0259,
+      "edge_density": 0.0262,
       "overlap_times_s": []
      }
     }
@@ -186,8 +192,8 @@
      "Ruth looked up at",
      "Daisy's breed and name."
     ],
-    "start_s": 14.8,
-    "end_s": 19.6,
+    "start_s": 15.2,
+    "end_s": 19.8,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -351,7 +357,7 @@
      "sun again this morning."
     ],
     "start_s": 0.0,
-    "end_s": 2.4,
+    "end_s": 4.0,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -361,7 +367,7 @@
      473
     ],
     "status": "FORCED: LOWER covers the cushion (the 'spot' the card is about) in HB1 and the dog's base in HB2; TOP sits in the sky of HB1 and on the artwork's sun in HB2, clear of the dog's head",
-    "samples": 11,
+    "samples": 17,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -372,15 +378,16 @@
        473
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 89956,
+      "protect_overlap_px": 107716,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0697,
+      "edge_density": 0.0579,
       "overlap_times_s": [
-       1.5,
-       1.75,
-       2.0,
-       2.25,
-       2.38
+       2.75,
+       3.0,
+       3.25,
+       3.5,
+       3.75,
+       3.96
       ]
      },
      "LOWER": {
@@ -392,12 +399,12 @@
        1523
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 9727,
+      "protect_overlap_px": 9340,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0456,
+      "edge_density": 0.0413,
       "overlap_times_s": [
-       2.25,
-       2.38
+       3.75,
+       3.96
       ]
      }
     }
@@ -407,8 +414,8 @@
      "Ruth and her husband",
      "still missed Daisy."
     ],
-    "start_s": 3.4,
-    "end_s": 8.6,
+    "start_s": 4.2,
+    "end_s": 9.8,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -418,7 +425,7 @@
      473
     ],
     "status": "clear",
-    "samples": 22,
+    "samples": 24,
     "candidates": {
      "TOP": {
       "center_y": 360,
@@ -442,21 +449,20 @@
        957,
        1523
       ],
-      "face_overlap_px": 58088,
+      "face_overlap_px": 52874,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 10,
-      "edge_density": 0.0456,
+      "eye_mouth_hits": 9,
+      "edge_density": 0.0441,
       "overlap_times_s": [
-       5.92,
-       6.17,
-       6.67,
-       6.92,
-       7.42,
-       7.67,
-       7.92,
-       8.17,
-       8.42,
-       8.54
+       7.46,
+       7.71,
+       8.46,
+       8.71,
+       8.96,
+       9.21,
+       9.46,
+       9.71,
+       9.75
       ]
      }
     }
@@ -466,8 +472,8 @@
      "But then the sun lit up",
      "Daisy's suncatcher."
     ],
-    "start_s": 9.3,
-    "end_s": 14.1,
+    "start_s": 10.2,
+    "end_s": 14.8,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -504,7 +510,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0259,
+      "edge_density": 0.0262,
       "overlap_times_s": []
      }
     }
@@ -514,8 +520,8 @@
      "Ruth looked up at",
      "Daisy's breed and name."
     ],
-    "start_s": 14.8,
-    "end_s": 19.6,
+    "start_s": 15.2,
+    "end_s": 19.8,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [

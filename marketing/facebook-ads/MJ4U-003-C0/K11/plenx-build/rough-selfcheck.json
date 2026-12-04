@@ -2,8 +2,8 @@
  "arms": {
   "A": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/K11-A-plenx-35s.mp4",
-   "bytes": 36917419,
-   "sha256": "8458b3ebeb8f295bfa98be3f0dabf3b631e1fc49ca24795dee6ef93656649ae3",
+   "bytes": 39721570,
+   "sha256": "fbfd85b77769733349f110c39c1f7446594c0286bfca4e7c9c2d5d2c6d9c1e99",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -32,18 +32,18 @@
    "black": [],
    "freeze": [],
    "scene_cuts_frames": [
-    59,
-    217,
-    349,
+    97,
+    241,
+    361,
     481,
     589,
     781
    ],
    "duration_ok": true,
    "planned_cuts": [
-    58,
-    216,
-    348,
+    96,
+    240,
+    360,
     480,
     588,
     780
@@ -53,8 +53,8 @@
   },
   "B": {
    "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K11/gatec/cuts/K11-B-plenx-35s.mp4",
-   "bytes": 32455150,
-   "sha256": "940a351601d255e8e271ae66ceed69d44a297ff5c6d56ba5efada6c66db20533",
+   "bytes": 33591042,
+   "sha256": "1a68b17ae52260277e826403ed5286c78df21c77d6cf6987e7c4e46909074643",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -83,20 +83,20 @@
    "black": [],
    "freeze": [],
    "scene_cuts_frames": [
-    35,
-    59,
-    217,
-    349,
+    63,
+    97,
+    241,
+    361,
     481,
     589,
     781
    ],
    "duration_ok": true,
    "planned_cuts": [
-    34,
-    58,
-    216,
-    348,
+    62,
+    96,
+    240,
+    360,
     480,
     588,
     780
@@ -109,36 +109,36 @@
   "Only one Daisy ever / slept on this windowsill.": {
    "verbatim_in_script": true,
    "on_s": 0.0,
-   "off_s": 3.2083333333333335,
+   "off_s": 3.7916666666666665,
    "words": 8,
-   "w_per_s": 2.49,
+   "w_per_s": 2.11,
    "hook": true,
    "pace_ok": true
   },
   "Ruth and her husband / still missed Daisy.": {
    "verbatim_in_script": false,
-   "on_s": 3.4166666666666665,
-   "off_s": 8.583333333333334,
+   "on_s": 4.208333333333333,
+   "off_s": 9.791666666666666,
    "words": 7,
-   "w_per_s": 1.35,
+   "w_per_s": 1.25,
    "hook": false,
    "pace_ok": true
   },
   "But then the sun lit up / Daisy's suncatcher.": {
    "verbatim_in_script": false,
-   "on_s": 9.291666666666666,
-   "off_s": 14.083333333333334,
+   "on_s": 10.208333333333334,
+   "off_s": 14.791666666666666,
    "words": 8,
-   "w_per_s": 1.67,
+   "w_per_s": 1.75,
    "hook": false,
    "pace_ok": true
   },
   "Ruth looked up at / Daisy's breed and name.": {
    "verbatim_in_script": false,
-   "on_s": 14.791666666666666,
-   "off_s": 19.583333333333332,
+   "on_s": 15.208333333333334,
+   "off_s": 19.791666666666668,
    "words": 8,
-   "w_per_s": 1.67,
+   "w_per_s": 1.75,
    "hook": false,
    "pace_ok": true
   },
@@ -163,19 +163,19 @@
   "Daisy's spot caught the / sun again this morning.": {
    "verbatim_in_script": true,
    "on_s": 0.0,
-   "off_s": 2.4166666666666665,
+   "off_s": 4.0,
    "words": 8,
-   "w_per_s": 3.31,
+   "w_per_s": 2.0,
    "hook": true,
    "pace_ok": true
   }
  },
  "planned_cuts": {},
  "framediff_A_vs_B": {
-  "differing_frames": 82,
+  "differing_frames": 96,
   "first": 0,
-  "last": 81,
-  "last_s": 3.4166666666666665,
+  "last": 95,
+  "last_s": 4.0,
   "hook_window_s": 2.4
  },
  "caption_layout": {
@@ -257,7 +257,7 @@
       "slept on this windowsill."
      ],
      "start_s": 0.0,
-     "end_s": 3.2,
+     "end_s": 3.8,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
@@ -273,8 +273,8 @@
       "Ruth and her husband",
       "still missed Daisy."
      ],
-     "start_s": 3.4,
-     "end_s": 8.6,
+     "start_s": 4.2,
+     "end_s": 9.8,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
@@ -290,8 +290,8 @@
       "But then the sun lit up",
       "Daisy's suncatcher."
      ],
-     "start_s": 9.3,
-     "end_s": 14.1,
+     "start_s": 10.2,
+     "end_s": 14.8,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
@@ -307,8 +307,8 @@
       "Ruth looked up at",
       "Daisy's breed and name."
      ],
-     "start_s": 14.8,
-     "end_s": 19.6,
+     "start_s": 15.2,
+     "end_s": 19.8,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
@@ -361,7 +361,7 @@
       "sun again this morning."
      ],
      "start_s": 0.0,
-     "end_s": 2.4,
+     "end_s": 4.0,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
@@ -377,8 +377,8 @@
       "Ruth and her husband",
       "still missed Daisy."
      ],
-     "start_s": 3.4,
-     "end_s": 8.6,
+     "start_s": 4.2,
+     "end_s": 9.8,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
@@ -394,8 +394,8 @@
       "But then the sun lit up",
       "Daisy's suncatcher."
      ],
-     "start_s": 9.3,
-     "end_s": 14.1,
+     "start_s": 10.2,
+     "end_s": 14.8,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
@@ -411,8 +411,8 @@
       "Ruth looked up at",
       "Daisy's breed and name."
      ],
-     "start_s": 14.8,
-     "end_s": 19.6,
+     "start_s": 15.2,
+     "end_s": 19.8,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
