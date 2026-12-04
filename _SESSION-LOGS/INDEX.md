@@ -12,6 +12,13 @@ _SESSION-LOGS/
 
 ## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-03)
 
+**NEXT (2026-12-05): MJ4U-003 C0 is approved: all 11 cuts (`products/suncatcher-dog-memorial/ads/MJ4U-003-C0/<K>/gatec/cuts/<K>-<arm>-plenx-35s.mp4`). Build the 4:5 versions (edit only), then upload per the plan page. Read `sessions/2026-12-05-c0-all-approved-captions-music.md` first, then `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md` (last updates).**
+
+**Suggested skills:** `plenxai` before any image/video generation · `motion-prompt` when naming camera moves in clip prompts · `kie-models` only for a PlenxAI failure/refusal fallback · `short-form-video-captions` for the 4:5 caption re-placement · `session-handoff` at wrap-up.
+
+_Older below:_
+
+
 **2026-12-04: all MJ4U-003 C0 cuts rebuilt in the approved K09 cine look with owner-approved caption chains (therefore/but): K01-B, K03-A/B, K11-A/B, K21-A/B, K09-B (owner approved). Status + per-concept detail: `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md` (last update), captions `CAPTION-CHAIN-REVIEW-2026-12-04.md`. **Owner approved all 11 cuts incl. K06 (2026-12-05); one shared Lyria track (`_MUSIC/K09-lyria.mp3`) in every cut.** NEXT: 4:5 versions, then upload per the plan page. New rules: captions one causal chain; never paste real design over a generated panel; show cuts by opening the folder.**
 
 _Before:_ **K09 Grandpa arm B rebuilt (2026-12-03 late), cut opened for the owner: `products/.../K09/gatec/cuts/K09-B-plenx-35s.mp4`; see `sessions/2026-12-03-c0-clips-and-35s-cuts.md` section 9. NEXT: owner verdict, then the same method for K01/K03/K11/K21.**
@@ -40,7 +47,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Area | State (1–2 lines) |
 |---|---|
-| Suncatcher MJ4U-003 | C0: 35 s cuts for all 6 concepts (K01/K09 arm B only); captions, K21 hold, K11 B2 being fixed |
+| Suncatcher MJ4U-003 | C0: all 11 cuts approved 2026-12-05 (cine look, caption chains, shared Lyria track); next 4:5 + upload |
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
 | Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |
@@ -85,6 +92,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-12-05 | [c0-all-approved-captions-music](sessions/2026-12-05-c0-all-approved-captions-music.md) | suncatcher, video-prompting, platforms |
 | 2026-12-03 | [c0-clips-and-35s-cuts](sessions/2026-12-03-c0-clips-and-35s-cuts.md) | suncatcher, video-prompting |
 | 2026-12-02 | [plenx-k06-and-5-concept-frames](sessions/2026-12-02-plenx-k06-and-5-concept-frames.md) | suncatcher, platforms, video-prompting |
 | 2026-12-01 | [video-route-tests-handoff](sessions/2026-12-01-video-route-tests-handoff.md) | suncatcher, platforms, muse-test |

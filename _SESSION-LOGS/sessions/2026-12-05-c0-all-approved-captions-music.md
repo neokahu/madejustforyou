@@ -1,0 +1,31 @@
+# 2026-12-03 → 12-05: MJ4U-003 C0, all six concepts rebuilt and approved (cine look, caption chains, Lyria music) — FULL LOG
+
+## ⏸ RESUME HERE
+Nothing in flight. All 11 cuts approved by the owner (2026-12-05). **NEXT:** 4:5 versions of every cut (edit only, per-shot reframe so faces, panel and captions stay in frame), then upload per the plan page (`marketing/facebook-ads/testing-plan-page/`, `engine/upload_draft.py`, ad copy as line arrays in `products/<id>/ads/ad-content.json`).
+
+## 1. Deliverables (approved)
+`products/suncatcher-dog-memorial/ads/MJ4U-003-C0/<K>/gatec/cuts/<K>-<arm>-plenx-35s.mp4`:
+K01-B · K03-A/B · K06-A/B · K09-B · K11-A/B · K21-A/B. 35.0 s, 9:16, -16 LUFS, one shared music track. Final clips per concept: `_FINAL-CLIPS/<K>-NN-*.mp4` (symlinks, story order). Per-shot detail, takes, fixes: `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md` (updates 2026-12-03 late → 2026-12-05) and each `<K>/camera-plan.md`.
+
+## 2. What was done
+- **K09** finished (S1B counter-zoom, S4 chain removed at the frame, S7 cheek recolour, S8 hang spot), captions re-timed so each card plays over its shot; owner approved → reference look.
+- **K01, K03, K11, K21, K06** rebuilt in the K09 cine method by agents (camera plans, relit frames, Seedance 2.5 clips), then QA'd here; reshoots: K01 5a/5b (panel redrawn from the design, paste removed), K03 1A/B6c locked retakes + B6b, K11 B3 v2 + hooks 2.4→4.0 s, K21 S2 real dog bowl, K03-B hook = single shot, K06 H04/S5a/S5d.
+- **Captions:** all five non-K09 concepts failed the new therefore/but test; screenwriter-role rewrite (`CAPTION-CHAIN-REVIEW-2026-12-04.md`, `K06/CAPTION-CHAIN-K06.md`), owner approved, applied, every card checked over its shot.
+- **Music:** model test on K09 (`_MUSIC-TEST/`: ElevenLabs Music v2.5, Sonilo v1.1 ×2, Mureka v9.5, Lyria 3.5, Suno v6 ×2; ~$1.28). Owner picked Lyria, then "one track for all": `_MUSIC/K09-lyria.mp3` in every recipe (`music_src`), `music_bed.py` trims/fades/loudnorms. Per-concept scores in `_MUSIC/` unused.
+
+## 3. Learnt (evidence in PLENX-BATCH-STATUS.md / ledger)
+- Seedance 2.5 ignores push size words ("very slow, subtle" gave +31-53 %); measure with ORB and counter-zoom in the edit, or lock the camera. Locked + edit push is the safe default on held/hung panels.
+- Small hung panels get redrawn off-model (wrong dog, lost corners, missing name): fix by editing the START FRAME with the design as reference, then a new clip. Pasting the design is banned (rule now in CLAUDE.md).
+- PlenxAI: Seedance servers nova (default, 15 cr/s) / plenex (26 cr/s, takes 5 s) / mango (14 cr/s, only 15/20/25/30 s) / max; nova and mango were in maintenance 12-04/05, plenex worked. Seedream frames timed out repeatedly → kie GPT Image 2 fallback ($0.05). PlenxAI's face filter is probabilistic: the same job can pass on retry. No cancel endpoint; jobs without a logged task id can only be fetched from the dashboard.
+- Agents cannot spend on a coordinator-relayed approval: run owner-approved generations in the main session (agent writes job files only).
+- The K06 builder needs `PLENX_RECIPE=plenx-recipe-35s.json`; default builds the old 25 s recipe.
+
+## 4. Rules added (CLAUDE.md / script-method)
+Captions one causal chain (therefore/but, `research/reference/script-method.md` R7b) · each card plays over the shot it describes · never paste the real design over a generated panel · show cuts by opening the cuts folder.
+
+## 5. Cost
+MJ4U-003 C0 production ≈ $60 (ledger, tests excluded ≈ $3.3): kie.ai ≈ $34 (mostly early Nano Banana Pro frames), PlenxAI ≈ $25, AtlasCloud ≈ $0.6. K06 ≈ $4.8. A new ad done once in this method ≈ $2.5-3.5.
+
+## 6. Open / owner
+- 4:5 versions; upload. Media backup to Drive only when the owner asks.
+- Dropped: the Neon skill request (owner: wrong command).

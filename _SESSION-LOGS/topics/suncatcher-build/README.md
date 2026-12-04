@@ -35,3 +35,6 @@ Script v2 = `PHASE1-SUNCATCHER-shooting-scripts.md` (council-shaped). `ads/build
 
 ## 2026-12-02
 K06 built on PlenxAI (both arms, 35 s: `products/.../K06/gatec/cuts/K06-{A,B}-plenx-35s.mp4`). Ads now 35 s (owner). Frames for K01/K03/K09/K11/K21 approved into `<K>/gatec/plenx-build/FINAL/`; open items in `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md`. Log: `sessions/2026-12-02-plenx-k06-and-5-concept-frames.md`.
+
+## 2026-12-05 — C0 approved
+All six concepts rebuilt in the cine look and approved (11 cuts: K01-B, K03-A/B, K06-A/B, K09-B, K11-A/B, K21-A/B), caption chains rewritten (therefore/but), one shared Lyria track. Next: 4:5 versions, upload. State: `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md`; log `sessions/2026-12-05-c0-all-approved-captions-music.md`.
