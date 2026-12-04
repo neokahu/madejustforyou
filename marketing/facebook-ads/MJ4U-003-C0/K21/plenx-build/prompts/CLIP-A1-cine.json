@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-A1-cine.png",
+ "prompt": "Locked camera, perfectly still. He looks down at the suncatcher in his hands, then slowly lifts his head and looks across the yard to her window, unsure, gathering his nerve, a small nervous smile. The woman in the window stays still. Warm low sun from camera-left stays steady on his face. Natural motion blur, shallow depth of field, visible skin texture. The bare suncatcher remains exactly as in the first frame: same size and artwork, low at his waist in both hands, no chain; his face stays the same."
+}

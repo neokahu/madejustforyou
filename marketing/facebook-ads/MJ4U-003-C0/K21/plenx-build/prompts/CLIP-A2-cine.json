@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-A2-cine.png",
+ "prompt": "Locked camera, perfectly still. He walks three slow, natural paces toward her house in profile, staying in frame, feet planted with each step, his free arm swinging, the suncatcher hanging at his side in one hand by its top edge. Resolute despite his nerves. The low sun behind him keeps a warm rim on his hair. Natural motion blur, shallow depth of field, visible skin texture. The bare suncatcher remains exactly as in the first frame: same size, artwork and hold at his side; the woman stays in her window; his face stays the same."
+}

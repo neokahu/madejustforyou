@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-S5b-cine.png",
+ "prompt": "Locked camera, perfectly still. He slowly lets go of the suncatcher's lower edge and lowers his hand to the sill; her fingertips rest on the glass beside it, then lower to the sill, and they glance at each other with quiet, shared delight. The sun behind the glass keeps the suncatcher glowing and rims their hair. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher stays fixed flat on the glass and remains exactly as in the first frame: same size, spot, artwork and chain; faces stay the same."
+}

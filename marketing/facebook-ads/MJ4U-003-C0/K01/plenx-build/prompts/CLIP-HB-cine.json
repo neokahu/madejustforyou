@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-HB-cine-t2.png",
+ "prompt": "Very slow, subtle push-in toward the suncatcher and her hands on the glass, close-up to a slightly tighter close-up, easing to a stop. Her fingertips press gently on the frame edges, steady, a tender hopeful stillness. Low morning sun behind the glass keeps shining through the suncatcher; the kitchen side stays in soft shade. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher keeps its exact shape, artwork and size against her hands, upright in the same fingertips, a bare panel, and remains exactly as in the first frame; nothing new appears."
+}

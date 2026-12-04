@@ -5,46 +5,80 @@
   "duration_s": 35.0,
   "band_center_y": 1140,
   "caption_box": null,
-  "hook_window_s": 4.6,
-  "notes": "Arm A (HA) dropped by owner 2026-12-02: no hook, not built. 2a = CLIP-2a-v2-memory-bw2 (no panel, B&W memory of Maple). 25 s script times x~1.444 to 32.5 s + 2.5 s end card (K06 35 s method). Every push-in is done here (clips are locked camera). 5a/5b back to natural framing with a gentle centred 1.00->1.05 push (2026-12-03: their 1.06/1.20 base zooms only existed to clear the old fixed mid caption band; captions are now placed per card by caption_zones.py). S2b push anchored at the top edge (1.00->1.08) so Maple's framed photo drifts down, away from the TOP caption.",
+  "hook_window_s": 4.0,
+  "notes": "2026-12-03 cine rebuild per K01/camera-plan.md (K09 method). All five generated shots on PlenxAI Seedance 2.5 nova 1080p from relit Seedream start frames: HB (FF-HB-cine-t2, bare panel, generated push; +53 % by 3.2 s source, played at 0.80x and counter-zoomed 1.25->1.0 about (569,947) -> about +22 % on screen), 2a (FF-2a-cine, locked, t2; Maple's B&W 70 % memory re-laid with patch/memory_2a.py), 2b relit still ST-2b-cine with an edit push, 3 (FF-3-cine, locked + 6 % edit push), 5a (FF-5a-cine-t2, generated push to Sam), 5b (FF-5b-cine-t2, 8 s generated pull-back). 5a and 5b: start frames re-edited on Seedream with designs/K01.png as product reference so the hung panel is on-model, clips regenerated (take 2). No flat render is laid over any generated product (owner rule 2026-11-26). 0.4 s dissolve S4 -> 5a ('Next morning', time jump) via dissolve_from. Cards re-timed so each plays over the shot that shows what it says (owner 2026-12-03); 2b is a wordless 2 s beat. Arm A (HA) dropped by owner 2026-12-02.",
   "segments": {
     "HB": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-HB.mp4",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-HB-cine.mp4",
       "in_s": 0.0,
-      "out_s": 3.4
+      "out_s": 3.25,
+      "speed": 0.8,
+      "move": {
+        "zoom": [
+          1.25,
+          1.0
+        ],
+        "src": [
+          569,
+          947
+        ],
+        "out": [
+          569,
+          947
+        ],
+        "ease": "linear"
+      },
+      "note": "generated push-in +53 % by 3.2 s; 0.80x + counter-zoom leaves ~+22 %; bare panel (held-shot rule)"
     },
     "S2a": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-2a-v2-memory-bw2.mp4",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-2a-cine-t2-memory.mp4",
       "in_s": 0.0,
-      "out_s": 4.0
+      "out_s": 4.6,
+      "note": "CLIP-2a-cine-t2 (locked; Sam stops short of the sun patch, looks, turns away) + Maple B&W 70 % memory (patch/memory_2a.py --shift 12 45 --scale 1.04 --bowl 438 1468 604 1557: the relit frame moved the sun patch below the bowl, so she lies in it with the bowl in front)"
     },
     "S2b": {
       "type": "still",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/ST-2b.png",
-      "move": {"zoom": [1.0, 1.08], "src": [768, 0], "out": [540, 0], "ease": "smooth"}
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/ST-2b-cine.png",
+      "move": {
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "src": [
+          720,
+          1860
+        ],
+        "out": [
+          540,
+          1400
+        ],
+        "ease": "smooth"
+      },
+      "note": "relit still (L1), push toward the bowl, wordless"
     },
     "S3": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-3.mp4",
-      "in_s": 0.0,
-      "out_s": 4.8,
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-3-cine.mp4",
+      "in_s": 0.3,
+      "out_s": 4.95,
       "move": {
         "zoom": [
           1.0,
           1.06
         ],
         "src": [
-          400,
-          420
+          540,
+          700
         ],
         "out": [
-          600,
-          630
+          540,
+          700
         ],
         "ease": "smooth"
-      }
+      },
+      "note": "locked clip + small edit push (hands on the panel)"
     },
     "S4": {
       "type": "still",
@@ -67,17 +101,21 @@
     },
     "S5a": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-5a.mp4",
-      "in_s": 0.5,
-      "out_s": 6.5,
-      "move": {"zoom": [1.0, 1.05], "ease": "smooth"}
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-5a-cine-t2.mp4",
+      "in_s": 0.1,
+      "out_s": 5.0,
+      "dissolve_from": {
+        "seg": "S4",
+        "frames": 10
+      },
+      "note": "take 2 from FF-5a-cine-panel (panel regenerated on-model with designs/K01.png as product reference); generated push-in to Sam; 0.4 s dissolve in from the name close-up"
     },
     "S5b": {
       "type": "clip",
-      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-5b.mp4",
-      "in_s": 0.0,
-      "out_s": 6.9,
-      "move": {"zoom": [1.0, 1.05], "ease": "smooth"}
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/clips/CLIP-5b-cine-t2.mp4",
+      "in_s": 0.7,
+      "out_s": 8.0,
+      "note": "take 2 from FF-5b-cine-panel (panel regenerated on-model); 8 s generated pull-back; no edit move; the clip has a model-made hard cut at 0.21 s, window starts 0.7 s after it"
     },
     "S6": {
       "type": "endcard"
@@ -94,7 +132,7 @@
         {
           "seg": "HB",
           "start_s": 0.0,
-          "end_s": 3.4
+          "end_s": 4.0
         }
       ],
       "captions": [
@@ -104,7 +142,7 @@
             "in Maple's sun."
           ],
           "start_s": 0.2,
-          "end_s": 4.6,
+          "end_s": 4.0,
           "size": 76
         }
       ]
@@ -113,32 +151,32 @@
   "body_timeline": [
     {
       "seg": "S2a",
-      "start_s": 3.4,
-      "end_s": 7.4
+      "start_s": 4.0,
+      "end_s": 8.6
     },
     {
       "seg": "S2b",
-      "start_s": 7.4,
-      "end_s": 10.2
+      "start_s": 8.6,
+      "end_s": 10.6
     },
     {
       "seg": "S3",
-      "start_s": 10.2,
-      "end_s": 15.0
+      "start_s": 10.6,
+      "end_s": 15.2
     },
     {
       "seg": "S4",
-      "start_s": 15.0,
-      "end_s": 19.6
+      "start_s": 15.2,
+      "end_s": 20.4
     },
     {
       "seg": "S5a",
-      "start_s": 19.6,
-      "end_s": 25.6
+      "start_s": 20.4,
+      "end_s": 25.25
     },
     {
       "seg": "S5b",
-      "start_s": 25.6,
+      "start_s": 25.25,
       "end_s": 32.5
     },
     {
@@ -153,8 +191,8 @@
         "Their boy Sam still walks",
         "around Maple's spot."
       ],
-      "start_s": 4.6,
-      "end_s": 9.8,
+      "start_s": 4.2,
+      "end_s": 8.5,
       "size": 76
     },
     {
@@ -162,8 +200,8 @@
         "So they hung a",
         "suncatcher right above it."
       ],
-      "start_s": 9.8,
-      "end_s": 14.7,
+      "start_s": 10.8,
+      "end_s": 15.1,
       "size": 76
     },
     {
@@ -171,8 +209,8 @@
         "Mom chose the breed",
         "and added Maple's name."
       ],
-      "start_s": 14.7,
-      "end_s": 19.4,
+      "start_s": 15.4,
+      "end_s": 20.2,
       "size": 76
     },
     {
@@ -180,8 +218,8 @@
         "Next morning, Sam sat",
         "where Maple slept."
       ],
-      "start_s": 20.1,
-      "end_s": 24.8,
+      "start_s": 20.7,
+      "end_s": 25.1,
       "size": 76
     },
     {
@@ -189,9 +227,11 @@
         "Mom sat down beside",
         "him in Maple's sun."
       ],
-      "start_s": 26.0,
-      "end_s": 31.2,
-      "size": 76
+      "start_s": 26.5,
+      "end_s": 31.8,
+      "size": 76,
+      "force_zone": "LOWER",
+      "force_reason": "5b: TOP covers the hung panel; LOWER starts at 26.5 s, once the pull-back has lowered Sam's chin below the card (at 25.6 s it touched his chin)"
     }
   ]
 }

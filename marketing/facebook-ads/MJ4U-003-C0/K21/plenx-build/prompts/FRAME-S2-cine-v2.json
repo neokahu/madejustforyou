@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the exact base photo and composition reference and edit only the suncatcher's artwork. Image 2 is the design reference for the suncatcher. Keep everything else in Image 1 exactly as it is: the man, his face, his pose, his two hands holding the panel by its side edges at his waist, the porch, the bowl, the doormat, the cool shade and the framing. Replace the artwork inside the small black frame with exactly the design in Image 2: a black seated Beagle silhouette facing left with a small white heart, a rainbow sunburst behind it, purple mountains, white daisies, and small spiral motifs in the four frame corners. Same small size, same position and same angle as the panel in Image 1, in the same soft cool shade, no glow of its own; leave the name area as plain black silhouette with no lettering. The panel is bare, no chain. Photorealistic, same photo.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-S2-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K21.png"
+ ]
+}

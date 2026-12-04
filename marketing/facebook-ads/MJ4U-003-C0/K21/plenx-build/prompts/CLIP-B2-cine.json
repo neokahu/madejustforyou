@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-B2-cine.png",
+ "prompt": "Slow lateral tracking shot moving left to right alongside him at walking pace as he walks four steady paces up her front path toward the porch steps, feet planted, the suncatcher hanging at his side in one hand by its top edge. Hopeful, a little nervous. Warm low sun behind him stays on his hair and back. Natural motion blur, shallow depth of field, visible skin texture. The bare suncatcher remains exactly as in the first frame: same size and hand at his side, never raised to his chest; his face stays the same."
+}

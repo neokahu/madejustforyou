@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 2 as the product reference. Edit Image 1: replace the hung suncatcher in the door glass with exactly the design in Image 2: the same black dog silhouette seated and seen from behind as in Image 2, the black frame with spiral corners, the tree branches and the sunset colours over the sea. Keep its size, its spot on the glass, the chain in a V to the one suction cup and the suction cup exactly as in Image 1. The low sun behind it glows through the coloured glass, while the black frame bars and the dog silhouette stay sharp and dark. Change nothing else in Image 1: the people, their faces, clothes and poses, the room, the light and the framing stay the same. Photorealistic photograph.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-5a-cine-t2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K01.png"
+ ]
+}

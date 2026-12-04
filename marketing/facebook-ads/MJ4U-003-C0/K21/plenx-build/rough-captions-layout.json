@@ -9,15 +9,15 @@
   "size": 72,
   "inside_safe": true
  },
- "He hopes / she'll smile today. @y1410": {
+ "He hopes / she'll smile today. @y360": {
   "bbox": [
    204,
-   1325,
+   275,
    873,
-   1517
+   467
   ],
   "size": 76,
-  "inside_safe": false
+  "inside_safe": true
  },
  "Bailey's bowl was still / by her door. @y1410": {
   "bbox": [
@@ -29,15 +29,15 @@
   "size": 76,
   "inside_safe": false
  },
- "She knew / Bailey at once. @y360": {
+ "She knew / Bailey at once. @y1410": {
   "bbox": [
    265,
-   274,
+   1324,
    813,
-   467
+   1517
   ],
   "size": 76,
-  "inside_safe": true
+  "inside_safe": false
  },
  "He'd chosen her Beagle / and added Bailey's name. @y360": {
   "bbox": [
@@ -69,15 +69,15 @@
   "size": 76,
   "inside_safe": true
  },
- "That morning, she smiled / at him again. @y360": {
+ "That morning, she smiled / at him again. @y1410": {
   "bbox": [
    79,
-   279,
+   1329,
    1000,
-   465
+   1515
   ],
   "size": 74,
-  "inside_safe": true
+  "inside_safe": false
  },
  "He knew her Beagle's name / long before he learned hers. @y360": {
   "bbox": [
@@ -97,7 +97,7 @@
      "watches the empty porch."
     ],
     "start_s": 0.1,
-    "end_s": 3.2,
+    "end_s": 2.8,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -106,24 +106,24 @@
      997,
      468
     ],
-    "status": "FLAG: no clear zone; least overlap"
+    "status": "FORCED: A1 TOP = sky and roofline; LOWER covered the held panel at his waist. Card ends at the A1 cut so it plays over the shot with her in the window."
    },
    {
     "lines": [
      "He hopes",
      "she'll smile today."
     ],
-    "start_s": 3.2,
+    "start_s": 2.8,
     "end_s": 5.8,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      198,
-     1319,
+     269,
      879,
-     1523
+     473
     ],
-    "status": "clear"
+    "status": "FORCED: A2 TOP = sky above his head; LOWER sat on the panel at his side"
    },
    {
     "lines": [
@@ -131,7 +131,7 @@
      "by her door."
     ],
     "start_s": 5.8,
-    "end_s": 9.8,
+    "end_s": 10.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -147,15 +147,15 @@
      "She knew",
      "Bailey at once."
     ],
-    "start_s": 9.8,
-    "end_s": 13.6,
-    "zone": "TOP",
-    "zone_center_y": 360,
+    "start_s": 10.2,
+    "end_s": 14.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
     "bbox": [
      259,
-     268,
+     1318,
      819,
-     473
+     1523
     ],
     "status": "clear"
    },
@@ -164,8 +164,8 @@
      "He'd chosen her Beagle",
      "and added Bailey's name."
     ],
-    "start_s": 13.6,
-    "end_s": 18.0,
+    "start_s": 14.0,
+    "end_s": 19.0,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -181,8 +181,8 @@
      "Bailey greeted him",
      "every morning."
     ],
-    "start_s": 18.0,
-    "end_s": 21.6,
+    "start_s": 19.0,
+    "end_s": 23.2,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -198,8 +198,8 @@
      "They hung it together",
      "in her window."
     ],
-    "start_s": 22.1,
-    "end_s": 26.0,
+    "start_s": 23.4,
+    "end_s": 28.0,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -215,15 +215,15 @@
      "That morning, she smiled",
      "at him again."
     ],
-    "start_s": 26.0,
-    "end_s": 30.5,
-    "zone": "TOP",
-    "zone_center_y": 360,
+    "start_s": 28.0,
+    "end_s": 32.3,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
     "bbox": [
      73,
-     273,
+     1323,
      1006,
-     471
+     1521
     ],
     "status": "clear"
    }
@@ -244,7 +244,7 @@
      996,
      462
     ],
-    "status": "FLAG: no clear zone; least overlap"
+    "status": "FORCED: B1 LOWER covered the held panel; TOP touches at most his bald crown (eyes clear), B2 TOP = sky"
    },
    {
     "lines": [
@@ -252,7 +252,7 @@
      "by her door."
     ],
     "start_s": 5.8,
-    "end_s": 9.8,
+    "end_s": 10.2,
     "zone": "LOWER",
     "zone_center_y": 1410,
     "bbox": [
@@ -268,15 +268,15 @@
      "She knew",
      "Bailey at once."
     ],
-    "start_s": 9.8,
-    "end_s": 13.6,
-    "zone": "TOP",
-    "zone_center_y": 360,
+    "start_s": 10.2,
+    "end_s": 14.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
     "bbox": [
      259,
-     268,
+     1318,
      819,
-     473
+     1523
     ],
     "status": "clear"
    },
@@ -285,8 +285,8 @@
      "He'd chosen her Beagle",
      "and added Bailey's name."
     ],
-    "start_s": 13.6,
-    "end_s": 18.0,
+    "start_s": 14.0,
+    "end_s": 19.0,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -302,8 +302,8 @@
      "Bailey greeted him",
      "every morning."
     ],
-    "start_s": 18.0,
-    "end_s": 21.6,
+    "start_s": 19.0,
+    "end_s": 23.2,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -319,8 +319,8 @@
      "They hung it together",
      "in her window."
     ],
-    "start_s": 22.1,
-    "end_s": 26.0,
+    "start_s": 23.4,
+    "end_s": 28.0,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
@@ -336,15 +336,15 @@
      "That morning, she smiled",
      "at him again."
     ],
-    "start_s": 26.0,
-    "end_s": 30.5,
-    "zone": "TOP",
-    "zone_center_y": 360,
+    "start_s": 28.0,
+    "end_s": 32.3,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
     "bbox": [
      73,
-     273,
+     1323,
      1006,
-     471
+     1521
     ],
     "status": "clear"
    }

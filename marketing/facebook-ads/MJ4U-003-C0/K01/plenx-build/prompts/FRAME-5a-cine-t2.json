@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Edit Image 1 and keep its composition, camera angle, framing, the kitchen, the door, the mother at the counter pouring from the carafe, the son sitting cross-legged on the floor in the same spot in his navy blue long-sleeve top, and the suncatcher hanging in the door glass with its chain in a V to the one suction cup exactly as they are, same clothes, same size, same spot, same artwork. Use Image 2 as the mother's face reference. Change only the light and the son's gaze. Light: golden early morning; low sun from the upper left comes through the door glass, lights the suncatcher from behind so it glows, and lays long warm light across the floorboards onto the son; the kitchen walls stay in soft cool shade, about 4:1; a warm rim of sun on the son's hair and shoulder. The son lifts his face toward the suncatcher, calm and peaceful, his face clearly visible in three-quarter. Natural skin texture, small catchlights, shallow depth of field. Photorealistic photograph, warm golden morning against cool shade.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-5a.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V2.png"
+ ]
+}

@@ -38,6 +38,38 @@ _cz = importlib.util.spec_from_file_location("caption_zones", ROOT / "marketing/
 CZ = importlib.util.module_from_spec(_cz); _cz.loader.exec_module(CZ); CZ.install(K)
 
 
+def install_dissolve():
+    """camera-plan.md: one 0.4 s cross dissolve S4 -> S5a ("Next morning", time jump). Copied from
+    rough_k09_plenx.py. A segment spec with "dissolve_from": {"seg": "S4", "frames": 10} blends its first N frames
+    over the named segment's continuation (that segment's source played N frames past its timeline end)."""
+    r = json.loads(RECIPE.read_text())
+    lens = {e["seg"]: round((e["end_s"] - e["start_s"]) * K.FPS) for e in r["body_timeline"]}
+    orig = K.Segment.render
+    helpers = {}
+
+    def render(self, i):
+        im = orig(self, i)
+        d = self.spec.get("dissolve_from")
+        if not d or i >= d["frames"]:
+            if d and i == d["frames"]:
+                helpers.pop(self.id, None)
+            return im
+        if self.id not in helpers:
+            spec = dict(r["segments"][d["seg"]])
+            spec.pop("out_s", None)
+            h = K.Segment(d["seg"] + "x", spec, lens[d["seg"]] + d["frames"])
+            h.load()
+            helpers[self.id] = h
+        h = helpers[self.id]
+        prev = orig(h, lens[d["seg"]] + i).convert(im.mode)
+        return Image.blend(prev, im, (i + 1) / (d["frames"] + 1))
+
+    K.Segment.render = render
+
+
+install_dissolve()
+
+
 def endcard_file():
     import hashlib
     key = hashlib.sha256((K.sha256(R.ART) + json.dumps(R.EC, sort_keys=True) + "v1").encode()).hexdigest()[:10]

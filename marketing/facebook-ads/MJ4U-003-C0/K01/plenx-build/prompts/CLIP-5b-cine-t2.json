@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 8,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-5b-cine-panel.png",
+ "prompt": "Slow pull-back from the mother and son, easing to a stop. They smile at each other, then both lift their eyes to the suncatcher in the door glass above them; she leans her shoulder gently against his. Warm sun through the glass behind them rims their hair. Natural motion blur, shallow depth of field, skin texture. The suncatcher stays fixed flat on the window glass, same spot, and remains exactly as in the first frame; the suncatcher's artwork stays exactly as in the first frame, sharp; faces stay the same."
+}

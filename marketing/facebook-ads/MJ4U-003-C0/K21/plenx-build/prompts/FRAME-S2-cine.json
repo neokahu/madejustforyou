@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the exact composition, camera, background and character reference and edit only its light. Image 2 is the character reference for the man: he stays exactly this man, his face clearly visible. Keep everything else exactly as Image 1: the high angle from the porch past the white door frame, the speckled slate-blue dog water bowl and the plain doormat on the porch boards in the foreground, the steps, the path; the man standing on the path at the foot of the steps, looking down, the small bare suncatcher held low at his waist in both hands by its side edges, same size, same artwork, no chain. New light: the sun is behind the house, so the porch, the bowl, the steps and the man all sit in soft cool blue shade; one soft daylight from the open street side at camera-right lights his face gently, the left side of the frame darker, about 5:1, no warm light on him; only the far lawn and street beyond are in pale sun. Natural skin texture with visible pores, small catchlights in his eyes. Photorealistic photograph, cool, quiet, sad mood.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/KIE-GPT2-S2-hold.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png"
+ ]
+}

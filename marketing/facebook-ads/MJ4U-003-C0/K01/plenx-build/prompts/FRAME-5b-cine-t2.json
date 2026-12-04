@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Edit Image 1 and keep its composition, camera angle, framing, the kitchen, the door, both of them sitting cross-legged on the floor facing each other with a mug in both hands, the son in his navy blue long-sleeve top, the mother in her rust sweater, and the suncatcher hanging in the door glass with its chain in a V to the one suction cup exactly as they are, same clothes, same size, same spot, same artwork. Use Image 1 as the character reference for both faces. Change only the light. Golden early morning: low warm sun from the upper left comes through the door glass behind them and backlights them, a bright warm rim of light along their hair, shoulders and the edges of their mugs; the suncatcher glows in the glass; a long warm band of sunlight lies across the floorboards where they sit; soft warm bounce fill on their faces, about 2:1, small catchlights in their eyes; the kitchen cabinets at the left stay in soft cool shade. Natural skin texture with visible pores, shallow depth of field. Photorealistic photograph, warm golden morning against cool shade.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-5b.png"
+ ]
+}

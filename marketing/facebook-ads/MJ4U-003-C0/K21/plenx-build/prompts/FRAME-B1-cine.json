@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the exact composition, camera, background and character reference and edit only its light. Image 2 is the character reference for the man: he stays exactly this man. Keep everything else exactly as Image 1: his face, pose, clothes and framing at the open white picket gate; the small bare suncatcher held low at his waist in both hands by its two side edges, tilted a little back toward him, same size, same artwork, no chain; the lawn, trees and house behind him. New light: low early-morning sun just off-screen at camera-left, warm and golden, as the key on the left side of his face and cardigan; the right side of his face in soft cool shade, about 3:1; a thin warm rim light on his white hair and shoulder from the sun behind-left; soft blue sky fill; the background lawn and house soft and partly in sun. Small catchlights in his eyes, natural skin texture with visible pores and fine lines around the eyes. 85mm lens, shallow depth of field. Photorealistic photograph, shy, hopeful mood.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/KIE-GPT2-B1-hold.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png"
+ ]
+}

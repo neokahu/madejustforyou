@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Edit Image 1 and keep its composition, camera angle, framing, the door frame, the garden and the woman's two hands and rust sleeves exactly as they are. The suncatcher is unchanged: the same black metal frame with spiral corners and thin inner border all round, the same stained-glass artwork, the same size and the same position against the glass; her fingertips stay pressed on its left and right black frame edges, touching it, holding it upright. Make two changes. First, erase only the thin black chain and its loop above the suncatcher; the glass above the frame now shows the soft garden; the black frame itself stays complete. Second, the light: low early-morning sun from the upper left, outside the glass, shines through the stained glass from behind so its colours glow; a thin warm rim of sunlight along the top of her sleeves and the edges of her fingers; the kitchen side at the bottom of the frame in soft cool shade; the garden bright and softly out of focus, shallow depth of field. Natural skin texture on her hands with fine creases. Photorealistic photograph, warm sun against cool shade.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-HB.png"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-2a-cine.png",
+ "prompt": "Locked camera, perfectly still. The boy, at the right edge of the gold sun patch, stops short before the light, looks down at the empty patch, guarded, then turns away and walks back out to the right; his socks never touch the light. His mother stays by the counter, arms folded across her chest, watching him with concern. The sun patch and the cool shade hold steady. Natural motion blur, shallow depth of field, visible skin texture. The bowl, the sun patch and the room remain exactly as in the first frame; nothing new appears; faces stay the same."
+}

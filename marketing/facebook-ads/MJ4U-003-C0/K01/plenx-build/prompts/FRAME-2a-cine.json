@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, camera, room and pose reference, Image 2 as the mother's face and identity reference and Image 3 as the teenage son's face and identity reference. Keep the camera angle, framing, the kitchen, the glass back door, the steel bowl, the shape and position of the gold patch of sun on the floor, the mother standing by the counter with her arms loosely folded across her chest and the son mid-step at the right edge of the patch exactly as in Image 1. Change only the light and the faces. Light: the kitchen is dim and cool, blue-grey morning shade on the walls, cabinets and floor, deep shadow in the corners, no fill; a single shaft of low morning sun comes through the door glass and makes the gold patch on the floor the only warm, bright area in the room, about 6:1; faint dust floats in the beam. Faces: the mother's face is clearly visible, soft cool light on it, quiet and sad, eyes on her son; the son's face is visible in three-quarter, eyes lowered to the empty patch, guarded. Natural skin texture with visible pores, small catchlights in their eyes. Photorealistic photograph, cool muted colour with one warm patch of sun.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/KIE-GPT2-2a-v2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V3.png"
+ ]
+}

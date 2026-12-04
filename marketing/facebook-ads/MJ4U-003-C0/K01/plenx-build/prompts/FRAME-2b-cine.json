@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Edit Image 1 and keep its composition, low camera angle, framing, the steel bowl, the floorboards, the shelf and the framed photo of the golden retriever exactly as they are. Change only the light: the room is dim and cool, blue-grey morning shade on the wall, the shelf and the far floor, no fill; one low shaft of morning sun from behind the camera at the left lays a soft gold patch on the boards around the bowl, the only warm, bright area in the frame, about 6:1; a bright rim of sun along the bowl's steel lip; faint dust floating in the beam above the bowl; the framed photo on the shelf sits in soft cool shade, still readable. Photorealistic photograph, cool muted colour with one warm patch of sun, shallow depth of field."
+ ,
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/ST-2b.png"
+ ]
+}

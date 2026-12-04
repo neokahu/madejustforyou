@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-B1-cine.png",
+ "prompt": "Slow push-in toward him, medium shot to medium close-up, easing to a stop with the suncatcher still in frame at the bottom. He lifts his eyes from the suncatcher to just past the lens, his brow rising, a shy, hopeful smile growing; he stays at the gate. Warm low sun from camera-left stays on his face. Natural motion blur, shallow depth of field, visible skin texture. The bare suncatcher remains exactly as in the first frame: same size, artwork, low at his waist in both hands, no chain; his face stays the same."
+}

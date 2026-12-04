@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, camera, room and pose reference, Image 2 as the mother's face and identity reference and Image 3 as the teenage son's face and identity reference. Keep the camera angle, framing, the door, both people's poses, his hand on the suncatcher's edge, her raised hand on the suction cup, and the suncatcher with its chain in a V to the one suction cup exactly as in Image 1, same size, same spot on the glass, same artwork. Change only the light and the faces. Light: warm low morning sun comes through the door glass in front of them and shines through the suncatcher from behind; their faces in profile take a soft warm key from the glass, a thin warm rim of sun on their hair; soft bounce fill from the cream walls, about 3:1; the kitchen behind the camera falls a little darker. Faces: both clearly visible in profile and three-quarter, the mother's face as Image 2, the son's face as Image 3, small proud smiles, eyes on the suncatcher. Natural skin texture with visible pores, small catchlights in the eyes, shallow depth of field. Photorealistic photograph, warm morning colour."
+ ,
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C1-V2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/refs/C2-V3.png"
+ ]
+}

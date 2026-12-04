@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the exact composition, camera, background and character reference and edit only its light. Image 2 is the character reference for the man and Image 3 for the woman: they stay exactly these two people. Keep everything else exactly as Image 1: the two of them seen from behind at the white window, their poses, hands and clothes, the suncatcher hanging flat on the glass from its one suction cup with its chain in a V to the two top corners, its exact spot, size and artwork, the sill, the armchair and the framing. New light: bright low morning sun outside, behind the glass, shining through the suncatcher so its coloured glass glows; a warm golden rim of sunlight along her locs, his white hair and both their shoulders; the room around them in soft warm shade, the wall darker toward the edges; the view outside bright and soft. Photorealistic photograph, 35mm lens, shallow depth of field, a quiet shared moment.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-S5b.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the exact composition, camera and background reference and edit it. Image 2 is the character reference for the man and Image 3 the character reference for the woman: they stay exactly these two people. Keep everything exactly as Image 1: the open white door, their faces, poses and clothes, her hand on the door edge, his two hands holding the suncatcher upright by its side edges at her chest height, its size, frame and artwork, and the framing. Make two changes. First, remove the black chain completely: the suncatcher is bare, just its black frame and coloured glass, its two top corner holes empty; below his hands show his cardigan and dark trousers where the chain was. Second, new light: low warm morning sun from the street side just off-screen at camera-left falls across both of their faces, his face and her cheek and profile warmly lit, the far sides in soft shade, about 3:1; the hallway behind her dim and warm; the porch ceiling in soft shade. Small catchlights in both their eyes, natural skin texture with visible pores. 50mm lens, shallow depth of field. Photorealistic photograph, a tender, hopeful moment.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-S3.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C1-V1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/refs/C2-V1b.png"
+ ]
+}

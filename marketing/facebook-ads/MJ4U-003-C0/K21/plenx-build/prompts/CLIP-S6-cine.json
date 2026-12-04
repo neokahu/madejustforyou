@@ -1,0 +1,10 @@
+{
+ "model": "seedance-2.5",
+ "server": "nova",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K21/gatec/plenx-build/FINAL/FF-S6-cine.png",
+ "prompt": "Slow push-in past the soft sofa arm at frame right, medium wide to medium shot, easing to a stop, the hung suncatcher still in frame. She turns to him and smiles, eyes creased, resting her right hand on his left shoulder; he turns to her and smiles back, warm, open joy. Warm window sun from camera-left stays on their faces. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher stays flat on the glass and remains exactly as in the first frame: same size, spot and chain; faces stay the same."
+}
