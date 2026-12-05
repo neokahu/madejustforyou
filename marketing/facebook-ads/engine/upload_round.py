@@ -69,6 +69,8 @@ def main():
     ap.add_argument("content")
     ap.add_argument("--execute", action="store_true", help="write to Meta (PAUSED); default is a dry run")
     ap.add_argument("--limit", type=int, default=None, help="build at most N new ads this run")
+    ap.add_argument("--update-copy", action="store_true",
+                    help="give built ads a new creative (same videos, current copy) and switch each ad to it; ad ids stay")
     a = ap.parse_args()
     content = json.loads(Path(a.content).read_text())
     ads, warns = U.validate_and_render(content)
@@ -102,6 +104,32 @@ def main():
                  "publisher_platforms": [p for p in ("facebook", "instagram") if aset["placements"].get(f"{p}_positions")],
                  **aset["placements"], "targeting_automation": {"advantage_audience": 0}}
     made = 0
+    if a.update_copy:
+        for ad in ads:
+            key = ad["label"]
+            rec = st["ads"].get(key, {})
+            if not rec.get("ad_id"):
+                sys.exit(f"{key}: not built yet; run without --update-copy first")
+            cur = up.get(rec["creative_id"], {"fields": "asset_feed_spec{bodies,titles,descriptions}"}).get("asset_feed_spec", {})
+            if [b["text"] for b in cur.get("bodies", [])] == [ad["message"]] and [t["text"] for t in cur.get("titles", [])] == [ad["headline"]]:
+                continue                     # already on this copy
+            if a.limit is not None and made >= a.limit:
+                break
+            thumbs = {r: up.preferred_thumb(rec["video_ids"][r]) for r in ("916", "45")}
+            new_cr = up._req(f"{up.a}/adcreatives", creative_spec(content, ad, rec["video_ids"], thumbs))["id"]
+            up._req(rec["ad_id"], {"creative": json.dumps({"creative_id": new_cr})})
+            rec.setdefault("old_creatives", []).append(rec["creative_id"])
+            rec["creative_id"] = new_cr
+            save()
+            made += 1
+            c = up.get(new_cr, {"fields": "degrees_of_freedom_spec,asset_feed_spec{bodies,titles,descriptions,asset_customization_rules}"})
+            afs = c.get("asset_feed_spec", {})
+            on = sorted(k for k, v in c.get("degrees_of_freedom_spec", {}).get("creative_features_spec", {}).items() if v.get("enroll_status") != "OPT_OUT")
+            ad_now = up.get(rec["ad_id"], {"fields": "status,creative"})
+            print(f"  ✓ {key} ad={rec['ad_id']} {ad_now['status']} creative={new_cr} (ad points to it: {ad_now['creative']['id'] == new_cr}) · "
+                  f"headline {afs['titles'][0]['text']!r} · {len(afs.get('asset_customization_rules', []))} placement rules · not opted out: {on or 'none'}")
+        print(f"state -> {state_p}")
+        return 0
     for ad in ads:
         key = ad["label"]
         rec = st["ads"].setdefault(key, {})
