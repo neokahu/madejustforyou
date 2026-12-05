@@ -36,3 +36,9 @@ Built for all 10 ads with `marketing/facebook-ads/MJ4U-003-C0/reframe_45.py` (pe
 ## 8. Upload (2026-12-05, later)
 PAUSED draft on Meta via new `engine/upload_round.py` (one ad per ad set, both ratios per ad, all enhancements off): campaign 120253958320800556. Hook Lab registration: hooks/cells ledgers + ad-creatives.csv (Sheet re-pushed), `db_sync.py seed` + `media`. Learnt: IG Explore placement is rejected by Marketing API v26; `caption_band` is a generated DB column (never in hooks.csv). Next: owner sets live.
 Rebuilt on PURCHASE after the owner ruling (Meta cannot change a published ad set event); the 10 ATC ad sets deleted with approval. Rules: purchase only; confirm all upload details before uploading.
+
+## 9. Later the same day
+- Ad text method adopted (research `research/reference/meta-ad-copy-method-2026-12.md`; CRITERIA E77b; role 04; enforced in upload_draft.py); new copy on all 10 C0 ads, old creatives deleted.
+- Hook Lab: Codes page (/codes, searchable incl. K/H IDs) and phone layout, deployed by the owner.
+- Test-plan deck rebuilt in Vietnamese (method, terms, order, focus, purpose, pass/fail criteria, budget), `test-plan-deck/build.py`; live at https://mj4u-test-plan.namvu47.workers.dev (English at /en).
+- Open: K01 and K09 have one hook each (C0 plan = 2 per concept); owner to decide whether to build the 2 missing ads. Caption zone vs Meta bottom-35% safe zone: owner decision pending.
