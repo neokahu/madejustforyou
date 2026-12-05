@@ -18,6 +18,8 @@ Every adapter must keep the principles in §4.2 of the role-05 research: positiv
 
 ## Model routing by task (owner rule, 2026-11-29): use this table, don't re-test
 
+**Platform override (owner 2026-12-05):** frames on PlenxAI Nano Banana Pro; video on BOTSD Seedance 2.5 1080p (`sd25hd`), PlenxAI Seedance as fallback. Evidence: `products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/_BOTSD-TEST/` and CLAUDE.md. BOTSD treats the input image as a strong reference, not a pixel-exact first frame (a detail at the frame edge can drop).
+
 Each job type goes to the model that has already passed it. Pick the row, run it, and spend nothing on a fresh comparison. Retest only when a row's model fails on a new product type, then update the row with the evidence. Platform order stays kie.ai → Unifically → AtlasCloud, with AtlasCloud as the last backup only.
 
 | Job | Model (kie.ai) | Settings and cost | Not this | Evidence |
