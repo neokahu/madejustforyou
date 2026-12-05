@@ -28,6 +28,7 @@ ENV_PATH = HERE.parent / ".env"
 REPORTS = HERE.parent / "reports"
 
 MAX_LINE = 160  # a single primary-text line longer than this should be split
+LINE1_MAX, TOTAL_MAX, HEADLINE_MAX, DESC_MAX = 40, 300, 27, 25   # text method, see validate_and_render
 
 # Doc-aligned test structure (Facebook-Testing-Scaling-Research.md Part 5).
 STAGE_RULES = {
@@ -100,7 +101,19 @@ def validate_and_render(content: dict) -> tuple[list[dict], list[str]]:
             sys.exit(f"FORMAT ERROR [{label}]: missing headline.")
         if len(h) > 255:
             warnings.append(f"[{label}] headline is long ({len(h)} chars).")
-        rendered.append({**ad, "message": "\n".join(pt)})
+        # text method (research/reference/meta-ad-copy-method-2026-12.md, owner adopted 2026-12-05): Reels shows ~40 chars,
+        # Feed ~125 before "See more", FB Feed headline 27, description 25
+        msg = "\n".join(pt)
+        if len(pt[0]) > LINE1_MAX:
+            sys.exit(f"FORMAT ERROR [{label}]: line 1 is {len(pt[0])} chars; must be <= {LINE1_MAX} (Reels shows ~40).")
+        if len(msg) > TOTAL_MAX:
+            sys.exit(f"FORMAT ERROR [{label}]: primary text is {len(msg)} chars; must be <= {TOTAL_MAX} (aim 120-250).")
+        if len(h) > HEADLINE_MAX:
+            sys.exit(f"FORMAT ERROR [{label}]: headline is {len(h)} chars; must be <= {HEADLINE_MAX}.")
+        desc = ad.get("description", content.get("description", ""))
+        if len(desc) > DESC_MAX:
+            sys.exit(f"FORMAT ERROR [{label}]: description is {len(desc)} chars; must be <= {DESC_MAX}.")
+        rendered.append({**ad, "message": msg})
     return rendered, warnings
 
 
