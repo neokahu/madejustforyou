@@ -25,7 +25,7 @@
   "optimization_goal": "OFFSITE_CONVERSIONS",
   "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
   "pixel_id": "1565119432072485",
-  "custom_event_type": "ADD_TO_CART",
+  "custom_event_type": "PURCHASE",
   "placements": {
    "facebook_positions": [
     "feed",
@@ -38,7 +38,7 @@
     "reels"
    ]
   },
-  "_note": "$14/day per ad set = deck rule (~$14 per ad per day, one ad per ad set); 10 ad sets = $140/day, C0 media cap $240 (BRIEF). Optimization ADD_TO_CART as the live MJ4U-111 sales campaign (young pixel); C0 is judged on hook rate."
+  "_note": "$14/day per ad set = deck rule (~$14 per ad per day, one ad per ad set); 10 ad sets = $140/day, C0 media cap $240 (BRIEF). Optimization PURCHASE: owner rule 2026-12-05, every campaign optimizes for purchase, never add to cart. C0 is judged on hook rate."
  },
  "placement_map": {
   "916": {

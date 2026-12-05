@@ -36,6 +36,8 @@ def check(content, ads):
             p = U.REPO / ad[f"video_{r}"]
             if not p.exists():
                 errs.append(f"{ad['label']}: missing {p}")
+    if content["adset"].get("custom_event_type") != "PURCHASE":   # owner 2026-12-05: purchase only, never add to cart
+        errs.append(f"adset.custom_event_type is {content['adset'].get('custom_event_type')!r}: every campaign optimizes for PURCHASE")
     for k in ("test_id", "instagram_user_id", "placement_map"):
         if k not in content:
             errs.append(f"missing top-level {k}")
