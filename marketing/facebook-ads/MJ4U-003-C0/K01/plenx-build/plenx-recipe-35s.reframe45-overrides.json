@@ -3,18 +3,26 @@
  "crop_y0": {
   "S2a": 265,
   "S5b": 315,
-  "S2b": 90
+  "S2b": 90,
+  "HA": 500
  },
  "_why": {
   "S2a": "auto crop put the TOP card on Sam's head; lower window drops heads under the card, Maple on the floor stays in",
   "S5b": "LOWER card touched the boy's chin; raise faces, the hung panel stays in at the top",
-  "S2b": "card over the wall above Maple's photo, the bowl in the sun clear"
+  "S2b": "card over the wall above Maple's photo, the bowl in the sun clear",
+  "HA": "arm A hook: auto crop (210) cut Maple's bowl off the bottom; the card is about the bowl"
  },
  "zone": [
   {
    "start_s": 7.5,
    "zone": "TOP",
    "reason": "LOWER covered the bowl in the sunny spot on S2b; TOP clears Sam's head at the S2a crop"
+  },
+  {
+   "start_s": 0.2,
+   "arm": "A",
+   "zone": "TOP",
+   "reason": "arm A hook: LOWER covered Maple's bowl; TOP sits over her hands and sleeves, panel and bowl clear"
   }
  ],
  "protect": {}

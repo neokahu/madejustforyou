@@ -1,10 +1,10 @@
 {
- "Mom held it up / in Maple's sun. @y360": {
+ "Maple's bowl still sits / in the sun. @y360": {
   "bbox": [
-   261,
+   145,
    275,
-   818,
-   466
+   935,
+   452
   ],
   "size": 76,
   "inside_safe": true
@@ -69,7 +69,138 @@
   "size": 76,
   "inside_safe": false
  },
+ "Mom held it up / in Maple's sun. @y360": {
+  "bbox": [
+   261,
+   275,
+   818,
+   466
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
  "_zones": {
+  "A": [
+   {
+    "lines": [
+     "Maple's bowl still sits",
+     "in the sun."
+    ],
+    "start_s": 0.2,
+    "end_s": 4.0,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     139,
+     269,
+     941,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Missing Maple, Sam still",
+     "avoided the sunny spot."
+    ],
+    "start_s": 4.2,
+    "end_s": 7.5,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     89,
+     268,
+     991,
+     473
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Mom wanted him back",
+     "in Maple's sun."
+    ],
+    "start_s": 7.5,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     120,
+     1319,
+     960,
+     1522
+    ],
+    "status": "FLAG: no clear zone; least overlap"
+   },
+   {
+    "lines": [
+     "So they hung the",
+     "suncatcher right above it."
+    ],
+    "start_s": 10.8,
+    "end_s": 15.1,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     62,
+     1318,
+     1014,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Maple's breed and name",
+     "caught the sun again."
+    ],
+    "start_s": 15.4,
+    "end_s": 20.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     86,
+     1319,
+     995,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "By morning, Sam finally",
+     "sat where Maple slept."
+    ],
+    "start_s": 20.7,
+    "end_s": 25.1,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     92,
+     1318,
+     989,
+     1522
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So Mom joined him",
+     "in Maple's sun."
+    ],
+    "start_s": 26.5,
+    "end_s": 31.8,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     177,
+     1318,
+     903,
+     1522
+    ],
+    "status": "clear"
+   }
+  ],
   "B": [
    {
     "lines": [
