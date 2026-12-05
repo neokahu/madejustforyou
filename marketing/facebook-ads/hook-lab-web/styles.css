@@ -115,3 +115,31 @@ html,body{min-height:100%}
 .covrow{display:flex;justify-content:space-between;gap:8px;font-size:13px}
 .covrow span:last-child{font:12px var(--mono);color:var(--muted);white-space:nowrap}
 .covrow .ok{color:var(--good)!important;font-weight:500}
+
+/* ---- phones (owner 2026-12-05: "make the hook lab mobile responsive") ---- */
+.sm-only{display:none}
+@media (max-width:720px){
+  body{padding-block:16px 48px;font-size:15px}
+  .wrap{gap:22px}
+  header>div:last-child{justify-items:start!important}
+  input,select,input[type=date],input[type=search]{font-size:16px!important}   /* iOS zooms into inputs under 16px */
+  .tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;scrollbar-width:none;max-width:100%}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{flex:none}
+  .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .panel{padding:12px}
+  .filters label{flex:1 1 140px}
+  .filters input[type=date]{width:100%}
+  .sm-only{display:flex}
+  /* tables become one card per row; labels come from the header (data-label set by the page script) */
+  .tablewrap{overflow:visible;border:0;background:none}
+  table.cards{min-width:0!important;font-size:14px;border-collapse:separate}
+  table.cards thead{display:none}
+  table.cards tbody{display:grid;gap:10px}
+  table.cards tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+  table.cards td{display:flex;flex-direction:column;gap:2px;padding:0;border:0;white-space:normal;text-align:left!important;min-width:0}
+  table.cards td::before{content:attr(data-label);font:600 10px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+  table.cards td[data-label=""]::before{display:none}
+  table.cards td.full,table.cards td.key,table.cards td.wrap{grid-column:1/-1;word-break:break-word}
+  table.cards td.empty{grid-column:1/-1}
+}

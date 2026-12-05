@@ -31,6 +31,7 @@
   .search input{font:14px var(--body);padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);min-width:min(320px,100%)}
   .used{font:11px var(--mono);color:var(--good)}
   td.wrap{white-space:normal;min-width:220px}
+  @media (max-width:720px){ .search{flex-wrap:wrap} .search input{min-width:0;flex:1 1 100%} .anatomy{font-size:15px} td.wrap{min-width:0} }
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
 <script src="/sb.js"></script>
@@ -59,7 +60,7 @@
 
   <section aria-labelledby="h-rounds">
     <div class="sechead"><h2 id="h-rounds">Rounds (the second part of the key)</h2></div>
-    <div class="tablewrap"><table style="min-width:760px">
+    <div class="tablewrap"><table class="cards" id="roundtable" style="min-width:760px">
       <thead><tr><th>Code</th><th>Round</th><th>What changes between its ads</th><th>Read on</th><th>Decides</th></tr></thead>
       <tbody>
         <tr><td class="key">C0</td><td>Concept discovery</td><td class="wrap">Whole stories (concepts), each with 2 different openings. Only big differences.</td><td>Hook rate, CTR</td><td class="wrap">Which 1–2 concepts to keep</td></tr>
@@ -92,7 +93,7 @@
 
   <section aria-labelledby="h-ads">
     <div class="sechead"><h2 id="h-ads">Our ads, decoded</h2></div>
-    <div class="tablewrap"><table>
+    <div class="tablewrap"><table class="cards" id="adtable">
       <thead><tr><th>Ad key</th><th>Concept</th><th>Hook caption</th><th>Hook format</th><th>Trigger</th><th>Gift mechanism</th><th>Frame 1</th><th>Onset</th><th>Product at 0s</th></tr></thead>
       <tbody id="adrows"><tr><td colspan="9" class="empty">Loading…</td></tr></tbody></table></div>
   </section>
@@ -175,6 +176,9 @@ function renderDims(){
   renderAds(ADS);
 }
 const lab=c=>{ if(!c) return '<span style="color:var(--muted)">—</span>'; const l=(CODES.find(x=>x.code===c)||{}).label; return `<span class="key">${esc(c)}</span>${l?" · "+esc(l):""}`; };
+function cardLabels(t){ const hs=[...t.querySelectorAll("thead th")].map(th=>th.textContent.replace(/[↑↓]/g,"").trim());
+  t.querySelectorAll("tbody tr").forEach(tr=>[...tr.children].forEach((td,i)=>{ if(!td.hasAttribute("colspan")) td.dataset.label=hs[i]||""; })); }
+
 let ADS=[];
 function renderAds(all){
   const q=$("#q").value.trim().toLowerCase();
@@ -182,6 +186,7 @@ function renderAds(all){
   $("#adrows").innerHTML = ads.length ? ads.map(a=>`<tr><td class="key">${esc(a.ad_key)}</td><td>${esc(a.concept_code||"")}${a.concept_name?" · "+esc(a.concept_name):""}</td>
     <td class="wrap">${esc(a.hook_caption||"")}</td><td>${lab(a.format)}</td><td>${lab(a.trigger)}</td><td>${lab(a.mechanism)}</td><td>${lab(a.f1_subject)}</td><td>${lab(a.onset)}</td><td>${lab(a.product_vis)}</td></tr>`).join("")
     : `<tr><td colspan="9" class="empty">${q?"No ad matches.":"No ads registered yet."}</td></tr>`;
+  cardLabels($("#adtable"));
 }
 async function load(){
   const [codes,ads,concepts,hooks]=await Promise.all([
@@ -201,7 +206,7 @@ async function load(){
   renderDims();
 }
 function showApp(session){
-  $("#app").hidden=false; $("#whoami").textContent=session.user.email; renderKey(); load();
+  $("#app").hidden=false; $("#whoami").textContent=session.user.email; renderKey(); cardLabels($("#roundtable")); load();
   $("#q").addEventListener("input",renderDims);
 }
 $("#signout").addEventListener("click",async()=>{ await sb.auth.signOut(); location.replace("/login"); });

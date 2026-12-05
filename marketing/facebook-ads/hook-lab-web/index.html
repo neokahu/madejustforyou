@@ -69,8 +69,8 @@
   </section>
 
   <section aria-labelledby="h-ads">
-    <div class="sechead"><h2 id="h-ads">Every ad</h2><span class="synced">Tap a column to sort</span></div>
-    <div class="tablewrap"><table id="adtable"><thead></thead><tbody></tbody></table></div>
+    <div class="sechead"><h2 id="h-ads">Every ad</h2><span class="synced">Tap a column to sort</span><label class="sm-only" style="align-items:center;gap:6px;font-size:13px;color:var(--muted)">Sort by <select id="sortSel" style="width:auto"></select></label></div>
+    <div class="tablewrap"><table id="adtable" class="cards"><thead></thead><tbody></tbody></table></div>
   </section>
 </div>
 
@@ -240,19 +240,26 @@ function renderCompare(){
 
 const COLS=[["thumb","",0],["ad_key","Ad"],["links","Watch"],["test_id","Test"],["format","Format"],["trigger","Trigger"],["impressions","Impr.",1],["spend","Spend",1],
   ["hook_rate","Hook",1],["hold_rate","Hold",1],["link_ctr","CTR",1],["add_to_cart","ATC",1],["cost_per_atc","$/ATC",1],["purchases","Buys",1],["roas","ROAS",1],["gate","Gate"]];
+function cardLabels(t){ const hs=[...t.querySelectorAll("thead th")].map(th=>th.textContent.replace(/[↑↓]/g,"").trim());
+  t.querySelectorAll("tbody tr").forEach(tr=>[...tr.children].forEach((td,i)=>{ if(!td.hasAttribute("colspan")) td.dataset.label=hs[i]||""; })); }
+
 function renderTable(){
   const t=$("#adtable");
   t.querySelector("thead").innerHTML="<tr>"+COLS.map(([k,l,n])=>`<th class="${n?"n":""}" data-k="${k}" aria-sort="${k===sortKey?(sortDir>0?"ascending":"descending"):"none"}">${l}${k===sortKey?(sortDir>0?" ↑":" ↓"):""}</th>`).join("")+"</tr>";
   const rows=[...ADS].sort((a,b)=>{ const va=a[sortKey], vb=b[sortKey];
     if(va==null) return 1; if(vb==null) return -1; return (isNaN(va)||isNaN(vb)? String(va).localeCompare(String(vb)) : va-vb)*sortDir; });
   t.querySelector("tbody").innerHTML = rows.map(a=>`<tr>
-    <td>${a.thumbnail_url?`<img class="thumb" src="${esc(a.thumbnail_url)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'<div class="thumb"></div>'}</td>
+    <td class="full">${a.thumbnail_url?`<img class="thumb" src="${esc(a.thumbnail_url)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'<div class="thumb"></div>'}</td>
     <td class="key">${esc(a.ad_key)}${a.meta_status?`<br><small style="color:var(--muted)">${esc(a.meta_status.toLowerCase().replace(/_/g," "))}</small>`:""}</td>
-    <td>${mediaLinks(a)}</td><td>${esc(a.test_id||"—")}</td><td>${esc(a.format||"—")}</td><td>${esc(a.trigger||"—")}</td>
+    <td class="full">${mediaLinks(a)}</td><td>${esc(a.test_id||"—")}</td><td>${esc(a.format||"—")}</td><td>${esc(a.trigger||"—")}</td>
     <td class="n">${int(num(a.impressions))}</td><td class="n">${money(num(a.spend))}</td><td class="n">${pct(a.hook_rate)}</td>
     <td class="n">${pct(a.hold_rate)}</td><td class="n">${pct(a.link_ctr,2)}</td><td class="n">${int(num(a.add_to_cart))}</td>
     <td class="n">${money(a.cost_per_atc)}</td><td class="n">${int(num(a.purchases))}</td><td class="n">${a.roas==null?"—":Number(a.roas).toFixed(2)+"×"}</td>
     <td>${num(a.impressions)?gateChip(num(a.hook_rate),num(a.impressions)):'<span class="chip c-na">not live</span>'}</td></tr>`).join("");
+  cardLabels(t);
+  const sel=$("#sortSel"), sortable=COLS.filter(([k])=>!["gate","thumb","links"].includes(k));
+  sel.innerHTML=sortable.map(([k,l])=>`<option value="${k}" ${k===sortKey?"selected":""}>${l}${k===sortKey?(sortDir>0?" ↑":" ↓"):""}</option>`).join("");
+  sel.onchange=()=>{ sortKey=sel.value; sortDir=-1; renderTable(); };
   t.querySelectorAll("th").forEach(th=>th.addEventListener("click",()=>{ const k=th.dataset.k; if(["gate","thumb","links"].includes(k)) return;
     sortDir = (k===sortKey)? -sortDir : -1; sortKey=k; renderTable(); }));
 }
