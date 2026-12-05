@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Hook Lab · Codes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<style>
+  .navlinks{display:flex;gap:14px;font:13px var(--body)}
+  .navlinks a{color:var(--accent);text-decoration:none}
+  .navlinks a[aria-current="page"]{color:var(--ink);font-weight:600}
+  .anatomy{display:flex;flex-wrap:wrap;gap:2px;font:600 clamp(15px,2.6vw,22px) var(--mono);margin:6px 0 14px}
+  .anatomy span{padding:6px 8px;border-radius:8px;background:var(--surface);border:1px solid var(--line);cursor:default}
+  .anatomy span.sep{background:none;border:0;padding:6px 0;color:var(--muted)}
+  .anatomy span.on{border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 25%,transparent)}
+  .partgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+  .part{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--surface)}
+  .part b{font:600 14px var(--mono)}
+  .part p{margin:6px 0 0;font-size:13px;line-height:1.45}
+  .part .eg{color:var(--muted);font:12px var(--mono);margin-top:6px}
+  .dims{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+  .dim{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface)}
+  .dim h3{margin:0;font:600 15px var(--display, var(--body))}
+  .dim .why{margin:4px 0 8px;font-size:13px;color:var(--muted);line-height:1.45}
+  .dim dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:0;font-size:13px}
+  .dim dt{font:500 12px var(--mono);white-space:nowrap}
+  .dim dd{margin:0}
+  .dim dd small{color:var(--muted)}
+  .layer{font:11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .search{display:flex;gap:10px;align-items:center;margin:0 0 12px}
+  .search input{font:14px var(--body);padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);min-width:min(320px,100%)}
+  .used{font:11px var(--mono);color:var(--good)}
+  td.wrap{white-space:normal;min-width:220px}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+<script src="/sb.js"></script>
+</head><body>
+
+<div class="wrap" id="app" hidden>
+  <header>
+    <div>
+      <div class="eyebrow">MadeJustForYou · paid video tests</div>
+      <h1>Codes</h1>
+      <p class="lede">What every code in an ad name and in Hook Lab means. Each ad is named so its results can be traced back to exactly how it was built. The code lists below are read live from the database, so they are always current.</p>
+      <nav class="navlinks" aria-label="Pages"><a href="/">Dashboard</a><a href="/codes" aria-current="page">Codes</a></nav>
+    </div>
+    <div style="display:grid;gap:6px;justify-items:end"><div class="who"><span id="whoami"></span><button class="linkbtn" id="signout" type="button">Sign out</button></div></div>
+  </header>
+
+  <section aria-labelledby="h-key">
+    <div class="sechead"><h2 id="h-key">Reading an ad name</h2></div>
+    <div class="panel">
+      <p class="note" style="margin-top:0">Every Meta ad is named with its ad key. Hover or tap a part to see what it means.</p>
+      <div class="anatomy" id="anatomy" aria-label="Example ad key, split into parts"></div>
+      <div class="partgrid" id="parts"></div>
+      <p class="note">The video files add the ratio before the version: <span class="key">…_E0_916_v01</span> is the 9:16 file (Stories and Reels), <span class="key">…_E0_45_v01</span> the 4:5 file (Feed). One Meta ad carries both. A live ad's name never changes, because Hook Lab matches Meta's results to the ad by this name.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-rounds">
+    <div class="sechead"><h2 id="h-rounds">Rounds (the second part of the key)</h2></div>
+    <div class="tablewrap"><table style="min-width:760px">
+      <thead><tr><th>Code</th><th>Round</th><th>What changes between its ads</th><th>Read on</th><th>Decides</th></tr></thead>
+      <tbody>
+        <tr><td class="key">C0</td><td>Concept discovery</td><td class="wrap">Whole stories (concepts), each with 2 different openings. Only big differences.</td><td>Hook rate, CTR</td><td class="wrap">Which 1–2 concepts to keep</td></tr>
+        <tr><td class="key">H1</td><td>Hook opening</td><td class="wrap">Who is in frame 1, when the name shows, what frame 1 shows, what moves by 0.5 s</td><td>Hook rate</td><td class="wrap">The opening recipe</td></tr>
+        <tr><td class="key">C1</td><td>Concept core</td><td class="wrap">The reason to give, who the buyer is, the occasion</td><td>Hook, hold, CTR</td><td class="wrap">The reason to buy</td></tr>
+        <tr><td class="key">C2</td><td>Concept execution</td><td class="wrap">Story arc, point of view, tone, kind of proof</td><td>Hold, CTR</td><td class="wrap">The story template</td></tr>
+        <tr><td class="key">H2</td><td>Hook type</td><td class="wrap">Hook format (F) and trigger (T)</td><td>Hook rate</td><td class="wrap">Hook rules for refreshes</td></tr>
+        <tr><td class="key">B</td><td>Break-even check</td><td class="wrap">Nothing: the top 2 ads get more budget</td><td>Cost per sale</td><td class="wrap">Scale, fix the store, or stop</td></tr>
+        <tr><td class="key">S</td><td>Scaling</td><td class="wrap">New openings on the winner</td><td>Hook, CTR, cost per sale</td><td class="wrap">Refresh or stop</td></tr>
+      </tbody></table></div>
+    <p class="note">Order: C0 first, then H1 and C1 side by side, then C2 and H2, then B. A result can only be credited to the one thing that changed between the ads.</p>
+  </section>
+
+  <section aria-labelledby="h-layers">
+    <div class="sechead"><h2 id="h-layers">How the building blocks nest</h2></div>
+    <div class="partgrid">
+      <div class="part"><span class="layer">concept core</span><p><b>Why buy, for whom.</b> The reason to give (angle), who the viewer is cast as (buyer role), who gets it and when (recipient × occasion). Change it and it is a new concept (new K number).</p></div>
+      <div class="part"><span class="layer">execution</span><p><b>How the story is told.</b> Arc, whose eyes, the proof, the film's look, when the name shows, the tone. Change it and it is a new build of the same concept (new X number).</p></div>
+      <div class="part"><span class="layer">hook</span><p><b>The first 0–3 seconds.</b> One card: a format (F) × a trigger (T), the caption and frame 1. A new card gets a new H number.</p></div>
+      <div class="part"><span class="layer">hook elements</span><p><b>Countable parts of the opening:</b> what frame 1 shows, shot size, what moves by 0.5 s, caption type and length, sound, how visible the product is, who is in frame. Tagged on every hook so they can be compared.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-codes">
+    <div class="sechead"><h2 id="h-codes">Every code</h2></div>
+    <div class="search"><label for="q">Find a code or word</label><input id="q" type="search" placeholder="e.g. F9, onset, reaction"><span class="synced" id="count"></span></div>
+    <div class="dims" id="dims"><div class="empty">Loading codes…</div></div>
+    <p class="note"><span class="used">● used</span> = at least one of our ads carries this code.</p>
+  </section>
+
+  <section aria-labelledby="h-ads">
+    <div class="sechead"><h2 id="h-ads">Our ads, decoded</h2></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Ad key</th><th>Concept</th><th>Hook caption</th><th>Hook format</th><th>Trigger</th><th>Gift mechanism</th><th>Frame 1</th><th>Onset</th><th>Product at 0s</th></tr></thead>
+      <tbody id="adrows"><tr><td colspan="9" class="empty">Loading…</td></tr></tbody></table></div>
+  </section>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const sb=window.HL_SB;
+
+const PARTS=[
+  ["MJ4U-003","Product","The store's product ID. MJ4U-003 is the dog memorial suncatcher.","MJ4U-003"],
+  ["C0","Round","Which test round the ad belongs to. C0 = concept discovery. See Rounds below.","C0 · H1 · C1 · C2 · H2 · B · S"],
+  ["K09","Concept","Which story. K09 is the concept card \"The grandkids chipped in\". Numbered per product, never reused.","K01 … K28"],
+  ["X1","Execution","Which build of that story (the same concept told a different way gets X2, X3…).","X1"],
+  ["H36","Hook","Which opening (the first 0–3 s card). H36 opens in the car with the kids peeking at the gift. Numbered across the product.","H04, H12, H36…"],
+  ["E0","Variant","Level of the edit change being tested. E0 = the control (no change); E1, E2… are variants.","E0 · E1 · E2"],
+  ["v01","Version","Re-render counter. A delivered file is never overwritten; a fix makes v02.","v01 · v02"]];
+function renderKey(){
+  const a=$("#anatomy"), p=$("#parts");
+  a.innerHTML=PARTS.map((x,i)=>`<span data-i="${i}" tabindex="0">${esc(x[0])}</span>`+(i<PARTS.length-1?`<span class="sep">${i===0||i===1||i===4||i===5?"_":i===2?"":"-"}</span>`:"")).join("");
+  p.innerHTML=PARTS.map((x,i)=>`<div class="part" id="part${i}"><b>${esc(x[0])}</b> · ${esc(x[1])}<p>${esc(x[2])}</p><div class="eg">${esc(x[3])}</div></div>`).join("");
+  a.querySelectorAll("span[data-i]").forEach(s=>{ const on=v=>{ s.classList.toggle("on",v); $("#part"+s.dataset.i).style.borderColor=v?"var(--accent)":""; };
+    s.onmouseenter=s.onfocus=()=>on(true); s.onmouseleave=s.onblur=()=>on(false); });
+}
+
+// dimension -> [title, prefix shown in names, plain explanation, layer]
+const DIMS={
+  angle:["Angle","AN","The single reason this gift is worth giving.","concept core"],
+  buyer_role:["Buyer role","BY","Who the viewer is cast as (the giver's relationship to the recipient).","concept core"],
+  recipient:["Recipient","RC","Who receives the gift.","concept core"],
+  occasion:["Occasion","OC","The moment the gift is for.","concept core"],
+  structure:["Story structure","ST","The arc the story follows; what the turning point is.","execution"],
+  pov:["Point of view","PV","Whose eyes the story is told through.","execution"],
+  proof:["Proof","PF","What shows the gift is personal and real.","execution"],
+  prod_format:["Production format","PX","The whole film's look (mini-film, UGC-style, demo…).","execution"],
+  reveal:["Reveal timing","RV","When the personalization (name, breed) first shows.","execution"],
+  register:["Emotional register","EM","The emotional tone of the film.","execution"],
+  format:["Hook format","F","How the first 0–3 s is built: what is on screen at 0.0 s, what changes by 0.5 s, how caption and sound are used.","hook"],
+  trigger:["Hook trigger","T","Why a viewer keeps watching past 3 s: the psychology the opening uses.","hook"],
+  mechanism:["Gift mechanism","M","Named gift-hook recipes: a known format × trigger pairing.","hook"],
+  f1_subject:["Frame-1 subject","SU","What the very first frame shows.","hook element"],
+  shot_size:["Shot size","SZ","How close the first frame is.","hook element"],
+  onset:["Onset by 0.5 s","ON","What moves or changes in the first half second.","hook element"],
+  caption_type:["Caption type","CT","What kind of line the hook caption is.","hook element"],
+  caption_band:["Caption length","LB","How many words the hook caption has.","hook element"],
+  caption_time:["Caption timing","TM","When the hook caption appears.","hook element"],
+  audio_cue:["Audio cue","AU","How sound is used in the opening.","hook element"],
+  product_vis:["Product at 0 s","VS","How visible the product is in the first frame.","hook element"],
+  people_f1:["People in frame 1","PC","Who is in the first frame.","hook element"]};
+const EXTRA={primitives:["Attention primitives","P","What makes the eye land in the first ~0.3 s. Every hook names at least one. Not tested on its own.","hook",
+  [["P1","Motion onset"],["P2","A face"],["P3","An animal"],["P4","Readable text by 0.5 s"]]]};
+const ORDER=["concept core","execution","hook","hook element"];
+
+let CODES=[], USED=new Set();
+function renderDims(){
+  const q=$("#q").value.trim().toLowerCase();
+  const groups={};
+  CODES.forEach(c=>{ (groups[c.dimension]=groups[c.dimension]||[]).push([c.code,c.label]); });
+  Object.entries(EXTRA).forEach(([k,v])=>groups[k]=v[4]);
+  const meta=k=>DIMS[k]||EXTRA[k]||[k,"","",""];
+  const keys=Object.keys(groups).sort((a,b)=>ORDER.indexOf(meta(a)[3])-ORDER.indexOf(meta(b)[3])||Object.keys(DIMS).indexOf(a)-Object.keys(DIMS).indexOf(b));
+  let n=0;
+  const html=keys.map(k=>{ const m=meta(k);
+    const rows=groups[k].filter(([c,l])=>!q||c.toLowerCase()===q||c.toLowerCase().includes(q)&&q.length>1||l.toLowerCase().includes(q)||m[0].toLowerCase().includes(q)||m[2].toLowerCase().includes(q));
+    if(!rows.length) return ""; n+=rows.length;
+    return `<div class="dim"><span class="layer">${esc(m[3])}</span><h3>${esc(m[0])} <span class="key" style="color:var(--muted)">${esc(m[1])}</span></h3><p class="why">${esc(m[2])}</p><dl>${
+      rows.map(([c,l])=>`<dt>${esc(c)}</dt><dd>${esc(l)}${USED.has(c)?' <span class="used">● used</span>':""}</dd>`).join("")}</dl></div>`; }).join("");
+  $("#dims").innerHTML=html||'<div class="empty">No code matches.</div>';
+  $("#count").textContent=q?`${n} match${n===1?"":"es"}`:`${CODES.length+4} codes`;
+}
+const lab=c=>{ if(!c) return '<span style="color:var(--muted)">—</span>'; const l=(CODES.find(x=>x.code===c)||{}).label; return `<span class="key">${esc(c)}</span>${l?" · "+esc(l):""}`; };
+function renderAds(ads){
+  $("#adrows").innerHTML = ads.length ? ads.map(a=>`<tr><td class="key">${esc(a.ad_key)}</td><td>${esc(a.concept_code||"")}${a.concept_name?" · "+esc(a.concept_name):""}</td>
+    <td class="wrap">${esc(a.hook_caption||"")}</td><td>${lab(a.format)}</td><td>${lab(a.trigger)}</td><td>${lab(a.mechanism)}</td><td>${lab(a.f1_subject)}</td><td>${lab(a.onset)}</td><td>${lab(a.product_vis)}</td></tr>`).join("")
+    : '<tr><td colspan="9" class="empty">No ads registered yet.</td></tr>';
+}
+async function load(){
+  const [codes,ads]=await Promise.all([
+    sb.from("codebook").select("dimension,code,label").order("dimension").order("code"),
+    sb.from("ad_performance").select("ad_key,concept_code,concept_name,hook_caption,angle,buyer_role,recipient,occasion,structure,pov,proof,prod_format,reveal,register,format,trigger,trigger_2,mechanism,f1_subject,shot_size,onset,caption_type,caption_band,audio_cue_type,product_vis,people_f1,primitives").order("ad_key")]);
+  if(codes.error||ads.error){ $("#dims").innerHTML=`<div class="empty">Could not load: ${esc((codes.error||ads.error).message)}</div>`; return; }
+  CODES=(codes.data||[]).sort((a,b)=>a.code.localeCompare(b.code,undefined,{numeric:true}));
+  if(!CODES.length){ $("#dims").innerHTML='<div class="empty">Signed in, but this email has no access to the data.</div>'; return; }
+  (ads.data||[]).forEach(a=>Object.entries(a).forEach(([k,v])=>{ if(k!=="ad_key"&&typeof v==="string") v.split(/[·×,\s]+/).forEach(c=>c&&USED.add(c)); }));
+  renderDims(); renderAds(ads.data||[]);
+}
+function showApp(session){
+  $("#app").hidden=false; $("#whoami").textContent=session.user.email; renderKey(); load();
+  $("#q").addEventListener("input",renderDims);
+}
+$("#signout").addEventListener("click",async()=>{ await sb.auth.signOut(); location.replace("/login"); });
+sb.auth.getSession().then(({data})=> data.session ? showApp(data.session) : location.replace("/login"));
+sb.auth.onAuthStateChange((ev)=>{ if(ev==="SIGNED_OUT") location.replace("/login"); });
+</script>
+</body></html>
