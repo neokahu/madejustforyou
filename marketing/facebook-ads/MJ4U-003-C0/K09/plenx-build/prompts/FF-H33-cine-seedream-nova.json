@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, background and light reference, Image 2 as the structure reference for the gift and for the suncatcher's size against his hands, Image 3 as the character reference for the grandfather's face and Image 4 as the product reference for the suncatcher's artwork. Keep Image 1's armchair, window, fern, cream wall and low warm late sun from the window behind him at frame left, rimming his white hair. New camera: medium close-up of the grandfather alone in his armchair, three-quarter to camera, his face clearly visible in the upper middle of the frame; the window and wall fill the top quarter above his head. In his lap, in the lower third, he holds the suncatcher upright, tilted back toward him, both hands on its side frame edges, as in Image 2: the kraft paper sleeve with the pale-blue ribbon slid half off, covering its lower half; above the paper the Boxer's head and ears show, exactly as in Image 4. Same size against his hands as in Image 2; no chain. He looks down at it, face still and curious, eyebrows level, about to recognise it. The soft red sleeve of the girl at the right frame edge, out of focus. Photorealistic, 35mm lens at f/2, visible skin pores and texture.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S6-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S4-cine-v2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K09.png"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Create the moment just before an old man recognises his late dog on a gift. Use Image 1 as the composition, background and light reference: his leather armchair by the window, the fern, the cream wall and low warm late sun from the window behind him at frame left that rims his white hair. Use Image 3 as the character reference for his face: an East Asian grandfather, face unchanged, three-quarter to camera and clearly visible in the upper middle of the frame, with the window and wall filling the top quarter above his head. Frame him alone in a medium close-up. In his lap, in the lower third, he holds the suncatcher upright and tilted back toward him, both hands on its side frame edges, exactly as in Image 2, the structure reference for the gift: a kraft paper sleeve with a pale-blue ribbon slid half off, covering the panel's lower half, at the same size against his hands as in Image 2. Use Image 4 as the product reference: above the paper, the Boxer's head and ears show exactly as in that artwork, inside the black metal frame; no chain. He looks down at it, still and curious, eyebrows level. The soft, out-of-focus red sleeve of his granddaughter touches the right edge of the frame. Photorealistic photograph, 35mm lens at f/2, natural skin texture with pores and fine wrinkles.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S6-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S4-cine-v2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K09.png"
+ ]
+}

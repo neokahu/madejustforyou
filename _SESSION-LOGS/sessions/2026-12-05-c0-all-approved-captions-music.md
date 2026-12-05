@@ -42,3 +42,10 @@ Rebuilt on PURCHASE after the owner ruling (Meta cannot change a published ad se
 - Hook Lab: Codes page (/codes, searchable incl. K/H IDs) and phone layout, deployed by the owner.
 - Test-plan deck rebuilt in Vietnamese (method, terms, order, focus, purpose, pass/fail criteria, budget), `test-plan-deck/build.py`; live at https://mj4u-test-plan.namvu47.workers.dev (English at /en).
 - Open: K01 and K09 have one hook each (C0 plan = 2 per concept); owner to decide whether to build the 2 missing ads. Caption zone vs Meta bottom-35% safe zone: owner decision pending.
+
+## 10. Arm A for K01 and K09 (in flight at handoff)
+- Owner approved building both (2026-12-05), PlenxAI only. Seedream 5.5 down on cheap/cheap-2 (maintenance) and nova (timeout): frames on Nano Banana Pro (business, 3 cr).
+- K09 H33: frame FF-H33-cine.png (NBP) passed; clip t1 (Seedance plenex push-in) overshot, panel left frame by 2.5 s; t2 locked camera passed (`CLIP-H33-cine-t2.mp4`).
+- K01 H10: frame t1 had a chain on a held panel and a legible generated name; t2 (name-free ref `K01-namefree.png`) dangles the panel by its chain: owner accepted the chain ("if chain look reasonable then its ok", "accept it"). t3 (no-chain ref) made, unused. Clip t1 projected rainbow light on the floor (banned); t2 locked, faint floor rainbow late in the clip: frame it out with the edit push, never paint.
+- Owner also asked: Drive folder "Task 12107" with all final videos (rclone copyto per file from `products/.../MJ4U-003-C0/<K>/gatec/cuts/`); add the 2 new ads (4 files) when approved.
+- Lessons: the prompt guard reads plenx job paths relative to the session cwd (run from repo root, one call per command); plenx_run needs the rea-video venv python (PIL).

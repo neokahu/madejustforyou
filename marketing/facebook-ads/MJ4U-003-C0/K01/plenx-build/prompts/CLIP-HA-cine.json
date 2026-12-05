@@ -1,0 +1,11 @@
+{
+ "model": "seedance-2.5",
+ "server": "plenex",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-HA-cine.png",
+ "prompt": "Slow push-in toward the bowl and the suncatcher, easing to a stop. Her hands, holding the two ends of its short chain, lower the suncatcher gently a little closer to the bowl and hold it still in the sun; it sways slightly, then settles. Careful and tender. Low sun from frame left shines through the coloured panel; the wall stays in cool shade. The suncatcher keeps its exact shape, artwork and size against her hands; the chain stays the same short loop between her fingers; the bowl stays put.",
+ "_note": "frame = FF-HA-cine-nbp-t2 (owner accepted the chain hold 2026-12-05)"
+}

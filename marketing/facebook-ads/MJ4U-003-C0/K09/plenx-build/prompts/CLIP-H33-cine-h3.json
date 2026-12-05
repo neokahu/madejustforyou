@@ -1,0 +1,10 @@
+{
+ "model": "minimax-h3",
+ "server": "lotus",
+ "resolution": "1080p",
+ "duration": 6,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-H33-cine.png",
+ "prompt": "Slow push-in toward his face, medium close-up to close-up, easing to a stop. Looking down at the suncatcher in his lap, the grandfather recognises the dog: his eyebrows lift and a slow, delighted grin spreads across his face. Warm late sun from the window behind him at frame left rims his hair and glows through the glass. Natural motion blur, shallow depth of field, visible skin pores and texture. The suncatcher keeps its exact shape, artwork and size, upright, paper half off, and remains exactly as in the first frame; his face stays the same."
+}

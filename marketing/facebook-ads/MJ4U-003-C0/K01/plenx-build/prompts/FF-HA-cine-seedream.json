@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition, background and light reference, Image 2 as the character reference for the woman's hands and rust sleeves and for the suncatcher's size against her hands, and Image 3 as the product reference for the suncatcher's artwork. Keep Image 1's low floor-level camera, the plain steel dog bowl, the light-oak floor, the cool dim blue wall, the shelf with the dog photo soft in the background and the low warm sun shaft from frame left. Move the bowl down into the bottom fifth of the frame, at the edge of the warm sun patch. Add one change: a kneeling woman's two hands, from Image 2, hold the suncatcher upright in the sun just above and behind the bowl, front to camera, her fingertips on its left and right black frame edges, as in Image 2, rust sleeves at the top of the frame; no face in frame. The suncatcher is exactly the design in Image 3: the black dog silhouette seated, seen from behind, the black frame with spiral corners, tree branches and sunset colours over the sea; a bare panel, no chain; the same size against her hands as in Image 2. The low sun behind it glows through the coloured glass while the black frame and silhouette stay sharp and dark. Photorealistic, 35mm lens at f/2, shallow depth of field, visible skin texture.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/ST-2b-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-HB-cine-t2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K01.png"
+ ]
+}

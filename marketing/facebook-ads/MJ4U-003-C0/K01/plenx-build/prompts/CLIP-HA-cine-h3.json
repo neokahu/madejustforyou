@@ -1,0 +1,10 @@
+{
+ "model": "minimax-h3",
+ "server": "lotus",
+ "resolution": "1080p",
+ "duration": 6,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-HA-cine.png",
+ "prompt": "Slow push-in toward the bowl and the suncatcher, close-up to a slightly tighter close-up, easing to a stop. Her hands lower the suncatcher gently a little closer to the bowl and hold it still in the sun, careful and tender. Low sun from frame left keeps shining through the glass; the wall stays in cool shade. Natural motion blur, shallow depth of field, visible skin texture. The suncatcher keeps its exact shape, artwork and size against her hands, a bare panel, and remains exactly as in the first frame; the bowl stays put."
+}

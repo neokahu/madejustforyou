@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Edit Image 1, the composition, background and light reference: a low floor-level close-up in a dim kitchen, a plain steel dog bowl at the edge of a warm patch of morning sun on a light-oak floor, a cool blue wall and a dog photo soft on the shelf behind. Keep that camera, light and room exactly. Move the bowl down so it sits in the bottom fifth of the frame. Then add the moment before the woman hangs her new suncatcher: she kneels just out of frame and holds it down in the sun right above the bowl, to see it glow in the dog's old spot. Her two hands and rust-orange sleeves, taken from Image 2, the character reference for her hands, reach down into the frame from the top edge, which cuts at her forearms. Both hands hold the panel upright, front to camera, fingertips on its left and right black frame edges, the same grip and the same size against her hands as in Image 2. Use Image 3 as the product reference: the panel shows exactly that artwork, a black dog seated seen from behind under tree branches, sunset colours over the sea, the black frame with spiral corners. It is a bare panel: no chain, no hanger, no string, and no lettering anywhere on it. The sun shines through the coloured acrylic from behind, while the frame and the dog silhouette stay sharp and dark. Photorealistic photograph, 35mm lens at f/2, shallow depth of field.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/ST-2b-cine.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-HB-cine-t2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/K01-namefree.png"
+ ],
+ "_retake": "t2 2026-12-05: t1 showed a chain on a held panel and a legible generated name; name-free ref, bare panel, both hands"
+}

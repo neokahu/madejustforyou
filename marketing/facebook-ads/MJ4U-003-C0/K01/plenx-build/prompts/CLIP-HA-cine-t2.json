@@ -1,0 +1,12 @@
+{
+ "model": "seedance-2.5",
+ "server": "plenex",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K01/gatec/plenx-build/FINAL/FF-HA-cine.png",
+ "prompt": "Locked camera, no zoom, the framing stays exactly as in the first frame. Her hands, holding the two ends of its short chain, lower the suncatcher gently a little closer to the bowl and hold it still in the sun; it sways slightly, then settles. Careful and tender. Low sun from frame left lights the panel from behind; the floor shows only the plain warm sun patch, with no coloured light, no rainbow spots anywhere. The suncatcher keeps its exact shape, artwork and size and remains exactly as in the first frame; the bowl stays put.",
+ "_note": "frame = FF-HA-cine-nbp-t2 (owner accepted the chain hold 2026-12-05)",
+ "_retake": "t2: t1 projected rainbow light on the floor (not_claimed); locked camera, push in the edit"
+}

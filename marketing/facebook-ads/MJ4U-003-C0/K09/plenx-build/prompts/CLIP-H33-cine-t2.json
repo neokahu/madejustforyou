@@ -1,0 +1,11 @@
+{
+ "model": "seedance-2.5",
+ "server": "plenex",
+ "resolution": "1080p",
+ "duration": 5,
+ "aspect_ratio": "9:16",
+ "generate_audio": false,
+ "input_image": "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-H33-cine.png",
+ "prompt": "Locked camera, no zoom, no push, the framing stays exactly as in the first frame. Looking down at the suncatcher in his lap, the grandfather recognises the dog: his eyebrows lift and a slow, delighted grin spreads across his face. His hands keep the suncatcher still in the lower third of the frame. Warm late sun from the window behind him rims his hair. Visible skin texture. The suncatcher keeps its exact shape, artwork and size, upright, paper half off, and stays fully in frame; his face stays the same.",
+ "_retake": "t2: t1 Seedance pushed in far past the ask; the panel left frame by 2.5 s. Locked camera, push added in the edit (session-log lesson 2026-12-05)."
+}
