@@ -1,0 +1,11 @@
+</div>
+<div id="nav"><a href="#3" onclick="show(2);return false" style="color:#f3f1ec;margin-right:8px">Thuật ngữ</a><a href="/codes" style="color:#f3f1ec;margin-right:8px">Bảng mã</a><a href="/en" style="color:#f3f1ec;margin-right:8px">English</a><button id="prev" aria-label="Slide trước" aria-label="Previous slide">◀</button><span id="pos"></span><button id="next" aria-label="Slide sau">▶</button></div>
+<script>
+const S=[...document.querySelectorAll('#stage>section')];let i=Math.max(0,Math.min(S.length-1,(parseInt(location.hash.slice(1))||1)-1));
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('cur',k===i));document.getElementById('pos').textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1));}
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);document.getElementById('stage').style.transform=`translate(-50%,-50%) scale(${k})`;}
+addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);if(['ArrowLeft','PageUp'].includes(e.key))show(i-1);});
+document.getElementById('next').onclick=()=>show(i+1);document.getElementById('prev').onclick=()=>show(i-1);
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{if(x0==null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)show(i+(d<0?1:-1));x0=null;});
+fit();show(i);
+</script></body></html>
