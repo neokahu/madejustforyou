@@ -32,3 +32,6 @@ MJ4U-003 C0 production ≈ $60 (ledger, tests excluded ≈ $3.3): kie.ai ≈ $34
 
 ## 7. 4:5 versions (2026-12-05, later)
 Built for all 10 ads with `marketing/facebook-ads/MJ4U-003-C0/reframe_45.py` (per-shot fixed crop + re-placed cards + native 4:5 end card), QA overrides per concept in `<recipe stem>.reframe45-overrides.json`. Files in `_CUTS-4x5/`. Detail: last update in PLENX-BATCH-STATUS.md. Next: upload.
+
+## 8. Upload (2026-12-05, later)
+PAUSED draft on Meta via new `engine/upload_round.py` (one ad per ad set, both ratios per ad, all enhancements off): campaign 120253958320800556. Hook Lab registration: hooks/cells ledgers + ad-creatives.csv (Sheet re-pushed), `db_sync.py seed` + `media`. Learnt: IG Explore placement is rejected by Marketing API v26; `caption_band` is a generated DB column (never in hooks.csv). Next: owner sets live.

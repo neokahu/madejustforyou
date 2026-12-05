@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Upload a deep-plan test round (C0/H1/C1/C2/H2) as a PAUSED draft, the way the plan deck sets it up:
+one campaign (ABO, no campaign budget) -> ONE ad set per ad (equal daily budgets, same audience and placements)
+-> one ad named with its ad key. Each ad carries both ratios through placement asset customization
+(9:16 -> Stories/Reels, 4:5 -> Feed; CRITERIA E11) and opts out of every Advantage+ creative enhancement
+(config/creative_features_optout.json = the keys Meta accepted on our live creatives), audio included.
+
+Reads the same ad-content.json as upload_draft.py (copy format enforced by its validate_and_render), plus per ad:
+  label = ad key, video_916, video_45   and top-level: test_id, instagram_user_id, placement_map, adset.placements.
+
+  python3 upload_round.py <ad-content.json>                  # dry run: lint, check files and keys, print the plan
+  python3 upload_round.py <ad-content.json> --execute --limit 1   # build the first ad only (check it in Ads Manager)
+  python3 upload_round.py <ad-content.json> --execute         # build the rest (resumes; never duplicates)
+Everything is created PAUSED. State (ids per ad) is kept in reports/<test_id>-draft-ids.json, so a rerun resumes.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import upload_draft as U
+from db_sync import ad_key_of
+
+HERE = Path(__file__).resolve().parent
+OPTOUT = json.loads((HERE / "config/creative_features_optout.json").read_text())
+
+
+def check(content, ads):
+    errs = []
+    for ad in ads:
+        if ad_key_of(ad["label"]) != ad["label"]:
+            errs.append(f"{ad['label']}: label is not an ad key (README §4a)")
+        for r in ("916", "45"):
+            p = U.REPO / ad[f"video_{r}"]
+            if not p.exists():
+                errs.append(f"{ad['label']}: missing {p}")
+    for k in ("test_id", "instagram_user_id", "placement_map"):
+        if k not in content:
+            errs.append(f"missing top-level {k}")
+    if errs:
+        sys.exit("CHECK FAILED:\n  " + "\n  ".join(errs))
+
+
+def creative_spec(content, ad, vids, thumbs):
+    pm = content["placement_map"]
+    rules = []
+    for i, r in enumerate(("916", "45")):
+        spec = {"publisher_platforms": [p for p in ("facebook", "instagram") if pm[r].get(f"{p}_positions")]}
+        spec.update({k: v for k, v in pm[r].items() if v})
+        rules.append({"customization_spec": spec, "video_label": {"name": f"r{r}"}, "priority": i + 1})
+    afs = {"videos": [{"video_id": vids[r], "thumbnail_url": thumbs[r], "adlabels": [{"name": f"r{r}"}]} for r in ("916", "45")],
+           "bodies": [{"text": ad["message"]}], "titles": [{"text": ad["headline"]}],
+           "descriptions": [{"text": ad.get("description", content["description"])}],
+           "link_urls": [{"website_url": content["product_url"]}], "call_to_action_types": [content["cta"]],
+           "ad_formats": ["SINGLE_VIDEO"], "optimization_type": "PLACEMENT", "asset_customization_rules": rules,
+           "audios": []}
+    oss = {"page_id": content["page_id"], "instagram_user_id": content["instagram_user_id"]}
+    dof = {"creative_features_spec": {k: {"enroll_status": "OPT_OUT"} for k in OPTOUT}}
+    return {"name": ad["label"], "object_story_spec": json.dumps(oss), "asset_feed_spec": json.dumps(afs),
+            "degrees_of_freedom_spec": json.dumps(dof)}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("content")
+    ap.add_argument("--execute", action="store_true", help="write to Meta (PAUSED); default is a dry run")
+    ap.add_argument("--limit", type=int, default=None, help="build at most N new ads this run")
+    a = ap.parse_args()
+    content = json.loads(Path(a.content).read_text())
+    ads, warns = U.validate_and_render(content)
+    check(content, ads)
+    aset, tid, pid = content["adset"], content["test_id"], content["product_id"]
+    print(f"{tid}: 1 campaign (ABO, PAUSED) · {len(ads)} ad sets x ${aset['daily_budget_usd']}/day "
+          f"(= ${aset['daily_budget_usd'] * len(ads)}/day when all run) · {'/'.join(aset['countries'])} {aset['age_min']}-{aset['age_max']} · "
+          f"{aset['optimization_goal']} {aset.get('custom_event_type', '')} · placements {aset['placements']}")
+    for ad in ads:
+        print(f"  {ad['label']} | {ad['headline']} | 9:16 {Path(ad['video_916']).name} · 4:5 {Path(ad['video_45']).name}")
+    for w in warns:
+        print("  warn:", w)
+    if not a.execute:
+        print("dry run: nothing written. Add --execute (and --limit 1 for a first check).")
+        return 0
+
+    env = U.load_env(U.ENV_PATH)
+    up = U.Uploader(env["META_SYSTEM_USER_TOKEN"], env["META_AD_ACCOUNT_ID"], env.get("META_API_VERSION", "v26.0"))
+    U.REPORTS.mkdir(exist_ok=True)
+    state_p = U.REPORTS / f"{tid}-draft-ids.json"
+    st = json.loads(state_p.read_text()) if state_p.exists() else {"test_id": tid, "ads": {}}
+    save = lambda: state_p.write_text(json.dumps(st, indent=2))
+    if not st.get("campaign_id"):
+        st["campaign_id"] = up._req(f"{up.a}/campaigns", {
+            "name": f"{pid} | {content['product_name']} | {content['campaign_suffix']}",
+            "objective": content["campaign"]["objective"], "status": "PAUSED",
+            "special_ad_categories": "[]", "is_adset_budget_sharing_enabled": "false"})["id"]
+        save()
+        print("campaign", st["campaign_id"])
+    targeting = {"geo_locations": {"countries": aset["countries"]}, "age_min": aset["age_min"], "age_max": aset["age_max"],
+                 "publisher_platforms": [p for p in ("facebook", "instagram") if aset["placements"].get(f"{p}_positions")],
+                 **aset["placements"], "targeting_automation": {"advantage_audience": 0}}
+    made = 0
+    for ad in ads:
+        key = ad["label"]
+        rec = st["ads"].setdefault(key, {})
+        if rec.get("ad_id"):
+            continue
+        if a.limit is not None and made >= a.limit:
+            break
+        if not rec.get("adset_id"):
+            rec["adset_id"] = up._req(f"{up.a}/adsets", {
+                "name": key, "campaign_id": st["campaign_id"], "status": "PAUSED",
+                "daily_budget": int(aset["daily_budget_usd"] * 100), "billing_event": "IMPRESSIONS",
+                "optimization_goal": aset["optimization_goal"], "bid_strategy": aset["bid_strategy"],
+                "promoted_object": json.dumps({"pixel_id": aset["pixel_id"], "custom_event_type": aset["custom_event_type"]}),
+                "targeting": json.dumps(targeting)})["id"]
+            save()
+        vids, thumbs = rec.setdefault("video_ids", {}), {}
+        for r in ("916", "45"):
+            if not vids.get(r):
+                vids[r] = up.upload_video(str(U.REPO / ad[f"video_{r}"]), Path(ad[f"video_{r}"]).stem)
+                save()
+            thumbs[r] = up.preferred_thumb(vids[r])
+        if not rec.get("creative_id"):
+            rec["creative_id"] = up._req(f"{up.a}/adcreatives", creative_spec(content, ad, vids, thumbs))["id"]
+            save()
+        rec["ad_id"] = up._req(f"{up.a}/ads", {"name": key, "adset_id": rec["adset_id"], "status": "PAUSED",
+                                                "creative": json.dumps({"creative_id": rec["creative_id"]})})["id"]
+        save()
+        made += 1
+        # read back: enhancements must all be OPT_OUT, both videos placed
+        c = up.get(rec["creative_id"], {"fields": "degrees_of_freedom_spec,asset_feed_spec{asset_customization_rules,videos}"})
+        cfs = (c.get("degrees_of_freedom_spec") or {}).get("creative_features_spec", {})
+        on = sorted(k for k, v in cfs.items() if v.get("enroll_status") != "OPT_OUT")
+        rules = len((c.get("asset_feed_spec") or {}).get("asset_customization_rules", []))
+        print(f"  ✓ {key} ad={rec['ad_id']} · {len(cfs)} features, not opted out: {on or 'none'} · {rules} placement rules")
+    acct = up.a.replace("act_", "")
+    print(f"state -> {state_p}\nReview: https://adsmanager.facebook.com/adsmanager/manage/ads?act={acct}&selected_campaign_ids={st['campaign_id']}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
