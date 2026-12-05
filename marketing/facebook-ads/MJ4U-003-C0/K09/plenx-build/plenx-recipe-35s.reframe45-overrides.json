@@ -1,6 +1,16 @@
 {
- "notes": "set from QA of the 4:5 sheet, 2026-12-05",
- "zone": [{"start_s": 7.6, "zone": "TOP", "reason": "S3: LOWER sat on the half-unwrapped panel (SIFT misses it in the gift); TOP over the lamp/wall like the 9:16"}],
- "crop_y0": {"S3": 110, "S6": 120},
+ "notes": "set from QA of the 4:5 sheet, 2026-12-05; S7 pinned at 240 on 2026-12-05: adding arm A shifted the auto crop to 135, and arm B (approved) must stay identical",
+ "zone": [
+  {
+   "start_s": 7.6,
+   "zone": "TOP",
+   "reason": "S3: LOWER sat on the half-unwrapped panel (SIFT misses it in the gift); TOP over the lamp/wall like the 9:16"
+  }
+ ],
+ "crop_y0": {
+  "S3": 110,
+  "S6": 120,
+  "S7": 240
+ },
  "protect": {}
 }

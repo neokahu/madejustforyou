@@ -6,8 +6,31 @@
   "band_center_y": 1140,
   "caption_box": null,
   "hook_window_s": 4.3,
-  "notes": "2026-12-03 owner: 'the caption not quite match the scene' -> every card now plays over the shot that shows it (laugh card on the laugh shot S6; name close-up shortened to 4.4 s). Arm B. 2026-12-03 cine rebuild per K09/camera-plan.md: all clips PlenxAI Seedance 2.5 nova (cine frames). S1B counter-zoomed to ~18%; S4 chain removed at the frame; S7 cheek dots recoloured; S8 re-framed (hang spot as S7, lead back); 0.4 s dissolve S7->S8 in rough_k09_plenx.py. J/L-cuts in the plan are sound cues: no clip audio and the music is a placeholder, so they wait for the licensed track. Arm B only (arm A on hold: hook caption conflict with owner). Opens on S1B (owner 2026-12-02). S2 = CLIP-S2-v3 0-3.3 s (ends on the girl kneeling, cuts into S3 with her already kneeling); S4 = CLIP-S4-t2; S7 = CLIP-S7-v3 0-4.45 s. Old CLIP-S2/CLIP-S7 rejected. 25 s script x~1.444 to 32.5 s + 2.5 s end card. Push-ins done here. Re-timed so every body card is >=3.5 s at <=2.0 w/s and no caption sits on S6 (Grandpa's and the boy's faces fill the band there): name close-up held 7.2 s for 'and added Duke's name' + 'He read it and laughed out loud'; S6 laugh is wordless. S3 and S8 anchored at the bottom so faces rise above the band. S7 pull-out re-anchored at the top edge (was about y 700) on 2026-12-03 so Grandpa's face stays below the TOP caption (caption_zones.py).",
+  "notes": "2026-12-03 owner: 'the caption not quite match the scene' -> every card now plays over the shot that shows it (laugh card on the laugh shot S6; name close-up shortened to 4.4 s). Arm B. 2026-12-03 cine rebuild per K09/camera-plan.md: all clips PlenxAI Seedance 2.5 nova (cine frames). S1B counter-zoomed to ~18%; S4 chain removed at the frame; S7 cheek dots recoloured; S8 re-framed (hang spot as S7, lead back); 0.4 s dissolve S7->S8 in rough_k09_plenx.py. J/L-cuts in the plan are sound cues: no clip audio and the music is a placeholder, so they wait for the licensed track. Arm A added 2026-12-05 (hook H33, caption Gate A approved, clip CLIP-H33-cine-t2); arm B unchanged. Opens on S1B (owner 2026-12-02). S2 = CLIP-S2-v3 0-3.3 s (ends on the girl kneeling, cuts into S3 with her already kneeling); S4 = CLIP-S4-t2; S7 = CLIP-S7-v3 0-4.45 s. Old CLIP-S2/CLIP-S7 rejected. 25 s script x~1.444 to 32.5 s + 2.5 s end card. Push-ins done here. Re-timed so every body card is >=3.5 s at <=2.0 w/s and no caption sits on S6 (Grandpa's and the boy's faces fill the band there): name close-up held 7.2 s for 'and added Duke's name' + 'He read it and laughed out loud'; S6 laugh is wordless. S3 and S8 anchored at the bottom so faces rise above the band. S7 pull-out re-anchored at the top edge (was about y 700) on 2026-12-03 so Grandpa's face stays below the TOP caption (caption_zones.py).",
   "segments": {
+    "H33": {
+      "type": "clip",
+      "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-H33-cine-t2.mp4",
+      "in_s": 0.7,
+      "out_s": 5.0,
+      "move": {
+        "zoom": [
+          1.0,
+          1.06
+        ],
+        "src": [
+          760,
+          0
+        ],
+        "out": [
+          760,
+          0
+        ],
+        "ease": "smooth",
+        "note": "gentle 6% edit push (Seedance 2.5 overshoots generated pushes, so the clip is locked); anchored at the top edge, right of centre: his head drops away from the TOP card instead of rising into it, the panel's Boxer ears move only ~7 px right and stay in frame"
+      },
+      "note": "arm A hook (Gate C approved t2, 2026-12-05). 0.7-5.0 s at 1.0x: the grin grows over the clip, so the cut ends on the fullest grin. t1 CLIP-H33-cine.mp4 rejected (panel leaves frame)."
+    },
     "S1B": {
       "type": "clip",
       "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/clips/CLIP-S1B-cine-t2.mp4",
@@ -139,6 +162,30 @@
     "render": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/K09.png"
   },
   "arms": [
+    {
+      "id": "A",
+      "ad_key": "MJ4U-003_C0_K09X1-H33_E0_v01",
+      "timeline": [
+        {
+          "seg": "H33",
+          "start_s": 0.0,
+          "end_s": 4.3
+        }
+      ],
+      "captions": [
+        {
+          "lines": [
+            "Grandpa knew those ears",
+            "right away."
+          ],
+          "start_s": 0.2,
+          "end_s": 4.3,
+          "size": 76,
+          "force_zone": "TOP",
+          "force_reason": "H33: caption_zones finds no fully clear zone. LOWER covers his hands and the wrapped panel's bow; TOP sits over the window and touches only the top of his white hair, never his face (eyes from ~y 600) or the panel (from ~y 840)"
+        }
+      ]
+    },
     {
       "id": "B",
       "ad_key": "MJ4U-003_C0_K09X1-H36_E0_v01",
