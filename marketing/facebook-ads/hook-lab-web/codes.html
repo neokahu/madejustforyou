@@ -145,7 +145,15 @@ const DIMS={
   people_f1:["People in frame 1","PC","Who is in the first frame.","hook element"]};
 const EXTRA={primitives:["Attention primitives","P","What makes the eye land in the first ~0.3 s. Every hook names at least one. Not tested on its own.","hook",
   [["P1","Motion onset"],["P2","A face"],["P3","An animal"],["P4","Readable text by 0.5 s"]]]};
-const ORDER=["concept core","execution","hook","hook element"];
+const ORDER=["ad name","concept core","execution","hook","hook element"];
+// ad-name IDs (not in the codebook): filled from the database in load()
+const IDS={
+  round:["Rounds","C0…","The test round in the ad name.","ad name",[["C0","Concept discovery"],["H1","Hook opening"],["C1","Concept core"],["C2","Concept execution"],["H2","Hook type"],["B","Break-even check"],["S","Scaling"]]],
+  concept:["Concepts","K","Which story. Numbered per product: the same K number on another product is a different story.","ad name",[]],
+  execution:["Executions","X","Which build of a concept. X1 = the first build; the same concept told another way gets X2.","ad name",[["X1","First build of the concept"],["X2","Second build of the same concept"]]],
+  hook:["Hooks","H","Which opening (the first 0–3 s). Numbered across the product, never reused. Label = its caption.","ad name",[]],
+  variant:["Variants","E","Level of the edit change being tested.","ad name",[["E0","Control: no change"],["E1","First variant of the tested change"],["E2","Second variant"]]],
+  version:["Versions and ratios","v / 916 / 45","Re-render counter, and the video ratio in file names.","ad name",[["v01","First render (a fix makes v02; files are never overwritten)"],["916","9:16 video file: Stories and Reels"],["45","4:5 video file: Feed"]]]};
 
 let CODES=[], USED=new Set();
 function renderDims(){
@@ -153,7 +161,8 @@ function renderDims(){
   const groups={};
   CODES.forEach(c=>{ (groups[c.dimension]=groups[c.dimension]||[]).push([c.code,c.label]); });
   Object.entries(EXTRA).forEach(([k,v])=>groups[k]=v[4]);
-  const meta=k=>DIMS[k]||EXTRA[k]||[k,"","",""];
+  Object.entries(IDS).forEach(([k,v])=>{ if(v[4].length) groups["id_"+k]=v[4]; });
+  const meta=k=>DIMS[k]||EXTRA[k]||IDS[k.replace(/^id_/,"")]||[k,"","",""];
   const keys=Object.keys(groups).sort((a,b)=>ORDER.indexOf(meta(a)[3])-ORDER.indexOf(meta(b)[3])||Object.keys(DIMS).indexOf(a)-Object.keys(DIMS).indexOf(b));
   let n=0;
   const html=keys.map(k=>{ const m=meta(k);
@@ -162,23 +171,34 @@ function renderDims(){
     return `<div class="dim"><span class="layer">${esc(m[3])}</span><h3>${esc(m[0])} <span class="key" style="color:var(--muted)">${esc(m[1])}</span></h3><p class="why">${esc(m[2])}</p><dl>${
       rows.map(([c,l])=>`<dt>${esc(c)}</dt><dd>${esc(l)}${USED.has(c)?' <span class="used">● used</span>':""}</dd>`).join("")}</dl></div>`; }).join("");
   $("#dims").innerHTML=html||'<div class="empty">No code matches.</div>';
-  $("#count").textContent=q?`${n} match${n===1?"":"es"}`:`${CODES.length+4} codes`;
+  $("#count").textContent=q?`${n} match${n===1?"":"es"}`:`${CODES.length+4} codes and every ad-name ID`;
+  renderAds(ADS);
 }
 const lab=c=>{ if(!c) return '<span style="color:var(--muted)">—</span>'; const l=(CODES.find(x=>x.code===c)||{}).label; return `<span class="key">${esc(c)}</span>${l?" · "+esc(l):""}`; };
-function renderAds(ads){
+let ADS=[];
+function renderAds(all){
+  const q=$("#q").value.trim().toLowerCase();
+  const ads=q?all.filter(a=>Object.values(a).some(v=>typeof v==="string"&&(v.toLowerCase()===q||q.length>1&&v.toLowerCase().includes(q)))):all;
   $("#adrows").innerHTML = ads.length ? ads.map(a=>`<tr><td class="key">${esc(a.ad_key)}</td><td>${esc(a.concept_code||"")}${a.concept_name?" · "+esc(a.concept_name):""}</td>
     <td class="wrap">${esc(a.hook_caption||"")}</td><td>${lab(a.format)}</td><td>${lab(a.trigger)}</td><td>${lab(a.mechanism)}</td><td>${lab(a.f1_subject)}</td><td>${lab(a.onset)}</td><td>${lab(a.product_vis)}</td></tr>`).join("")
-    : '<tr><td colspan="9" class="empty">No ads registered yet.</td></tr>';
+    : `<tr><td colspan="9" class="empty">${q?"No ad matches.":"No ads registered yet."}</td></tr>`;
 }
 async function load(){
-  const [codes,ads]=await Promise.all([
+  const [codes,ads,concepts,hooks]=await Promise.all([
     sb.from("codebook").select("dimension,code,label").order("dimension").order("code"),
-    sb.from("ad_performance").select("ad_key,concept_code,concept_name,hook_caption,angle,buyer_role,recipient,occasion,structure,pov,proof,prod_format,reveal,register,format,trigger,trigger_2,mechanism,f1_subject,shot_size,onset,caption_type,caption_band,audio_cue_type,product_vis,people_f1,primitives").order("ad_key")]);
+    sb.from("ad_performance").select("ad_key,concept_code,concept_name,hook_caption,angle,buyer_role,recipient,occasion,structure,pov,proof,prod_format,reveal,register,format,trigger,trigger_2,mechanism,f1_subject,shot_size,onset,caption_type,caption_band,audio_cue_type,product_vis,people_f1,primitives").order("ad_key"),
+    sb.from("concepts").select("concept_id,product_id,name,status").order("concept_id"),
+    sb.from("hooks").select("hook_id,caption,status").order("hook_id")]);
   if(codes.error||ads.error){ $("#dims").innerHTML=`<div class="empty">Could not load: ${esc((codes.error||ads.error).message)}</div>`; return; }
   CODES=(codes.data||[]).sort((a,b)=>a.code.localeCompare(b.code,undefined,{numeric:true}));
   if(!CODES.length){ $("#dims").innerHTML='<div class="empty">Signed in, but this email has no access to the data.</div>'; return; }
   (ads.data||[]).forEach(a=>Object.entries(a).forEach(([k,v])=>{ if(k!=="ad_key"&&typeof v==="string") v.split(/[·×,\s]+/).forEach(c=>c&&USED.add(c)); }));
-  renderDims(); renderAds(ads.data||[]);
+  ADS=(ads.data||[]).map(a=>({...a, _parts:a.ad_key}));
+  ADS.forEach(a=>{ const m=/_(C[0-2]|H[12]|B|S)_(K\d+)(X\d+)-(H\d+)_(E\d+)_v(\d+)/.exec(a.ad_key); if(m) [m[1],m[2],m[3],m[4],m[5],"v"+m[6]].forEach(c=>USED.add(c)); });
+  const short=id=>id.replace(/^.*-(?=[KH]\d+$)/,"");
+  IDS.concept[4]=(concepts.data||[]).map(c=>[short(c.concept_id),`${c.name} (${c.product_id}${c.status?", "+c.status:""})`]);
+  IDS.hook[4]=(hooks.data||[]).map(h=>[short(h.hook_id),`"${h.caption||""}"${h.status?" ("+h.status+")":""}`]);
+  renderDims();
 }
 function showApp(session){
   $("#app").hidden=false; $("#whoami").textContent=session.user.email; renderKey(); load();
