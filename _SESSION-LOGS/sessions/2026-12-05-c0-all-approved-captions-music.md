@@ -35,3 +35,4 @@ Built for all 10 ads with `marketing/facebook-ads/MJ4U-003-C0/reframe_45.py` (pe
 
 ## 8. Upload (2026-12-05, later)
 PAUSED draft on Meta via new `engine/upload_round.py` (one ad per ad set, both ratios per ad, all enhancements off): campaign 120253958320800556. Hook Lab registration: hooks/cells ledgers + ad-creatives.csv (Sheet re-pushed), `db_sync.py seed` + `media`. Learnt: IG Explore placement is rejected by Marketing API v26; `caption_band` is a generated DB column (never in hooks.csv). Next: owner sets live.
+Rebuilt on PURCHASE after the owner ruling (Meta cannot change a published ad set event); the 10 ATC ad sets deleted with approval. Rules: purchase only; confirm all upload details before uploading.

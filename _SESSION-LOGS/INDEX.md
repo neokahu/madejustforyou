@@ -12,7 +12,7 @@ _SESSION-LOGS/
 
 ## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-03)
 
-**NEXT (2026-12-05, late): MJ4U-003 C0 is uploaded to Meta as a PAUSED draft (campaign 120253958320800556: 10 ad sets x $14/day, one ad each, 9:16 Stories/Reels + 4:5 Feed, Advantage+ creative all off) and shows in Hook Lab (https://mj4u-hook-lab.vercel.app) as not live. Nothing is spending. Next: the owner sets it live in Ads Manager; then the 3pm sync fills Hook Lab; judge on settled days (hook rate kill <18% after ~800 impressions). Detail: last updates in `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md`.**
+**NEXT (2026-12-05, late): MJ4U-003 C0 is uploaded to Meta as a PAUSED draft (campaign 120253958320800556: 10 ad sets x $14/day on PURCHASE, one ad each, 9:16 Stories/Reels + 4:5 Feed, Advantage+ creative all off) and shows in Hook Lab (https://mj4u-hook-lab.vercel.app) as not live. Nothing is spending. New rules: confirm every upload detail with the owner before any Meta write; Purchase only. Next: the owner sets it live in Ads Manager; then the 3pm sync fills Hook Lab; judge on settled days (hook rate kill <18% after ~800 impressions). Detail: last updates in `marketing/facebook-ads/MJ4U-003-C0/PLENX-BATCH-STATUS.md`.**
 
 **Suggested skills:** `plenxai` before any image/video generation · `motion-prompt` when naming camera moves in clip prompts · `kie-models` only for a PlenxAI failure/refusal fallback · `short-form-video-captions` for the 4:5 caption re-placement · `session-handoff` at wrap-up.
 
