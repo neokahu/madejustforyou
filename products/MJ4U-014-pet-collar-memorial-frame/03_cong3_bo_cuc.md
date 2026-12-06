@@ -29,3 +29,11 @@ Both slots sit in the bottom corners below y ~1879 (2 in) / 1972 (1.3 in); the c
 - Artwork 1506011 "MJ4U-014 Pet Collar Memorial Frame 23x23 (2740)", template-514014, png_srgb. Form order: Choose Quote, Upload Your Photo (required, no cutout), Custom Name (max 15, uppercase, hint "Example: Lucky"), Custom Year (max 4, hint "Example: 2020"). Static: background, paw, "in loving memory" (Great Vibes 140, white).
 - Stored layer ids: bg layer-376969, photo layer-142806, quote layer-129325, paw layer-465670, name layer-856815, in loving memory layer-456210, year layer-829511.
 - Hole Size is the product choice between bases 392887 (1.3 in) and 392888 (2 in) on the campaign, not an artwork field.
+
+## Campaign (2026-12-07)
+
+- Price $35.95 on both available variants (owner said "price $35.95", 2026-12-07): 9613687 (1.3 in) and 9613690 (2 in).
+- Campaign 1135940 "MJ4U-014 Pet Collar Memorial Frame", picker label "Hole Size". Campaign products: 2008474 = 392887, platform_title "0.6x1.3in"; 2008475 = 392888, platform_title "0.6x2in" (competitor's option labels, so the cart reads "Hole Size: 0.6x1.3in").
+- Artwork 1506011 on printareas 1129438 and 1129439 at 0,0,2740,2740.
+- Mockups: 11923072 (1.3 in, Printbelle mockup 1841927 as is). 11923073 (2 in): Printbelle only gave a static photo, so it was rebuilt live: the same board image + printarea 1129439 (same corners 89,237 to 734,883) + overlay `04_mockup/overlay_2in.png` (library 2014139), made from the 1.3 in overlay with the slots stretched to the 2 in height. Renders in `04_mockup/live_*.png`: all content clears both slot sizes.
+- Not done yet: Product Type (vocabulary has no frame/sign type, ask owner at listing), namer table, Gate A machines, independent review. No Launch.
