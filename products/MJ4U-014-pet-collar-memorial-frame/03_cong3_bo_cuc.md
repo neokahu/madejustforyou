@@ -21,3 +21,11 @@ Both slots sit in the bottom corners below y ~1879 (2 in) / 1972 (1.3 in); the c
 - 03_cong3/build_bg.py: resize to 2740, tone-matched to the competitor face median RGB (129,102,82), white photo border 11 px at x 270-1365, y 227-1824 -> bg_2740.png. Paw drawn in code -> paw.png (box 1862,1122 to 2067,1306).
 - 03_cong3/draft_print.py: flat draft for the owner look-check (sample dog photo from the competitor mockup, default quote, CHARLIE / 2020, Spectral SC 188 px, "in loving memory" in a stand-in script font). Overlay version shows safe area (cyan) and the 1.3 in (red) / 2 in (yellow) slots: all content clears both.
 - Text sizes from the competitor print template: NAME 43.9 and YEAR 43.4 of 800 -> 188 / 186 px.
+
+## Teeinblue build (2026-12-07)
+
+- Quote category 2897752 "MJ4U-014 Memorial Quote" (clipart, display_type text = dropdown, placeholder "Choose Quote", 7 quotes in competitor order, default Favorite Hello). Clipart ids 33645176-33645182. Last quote named in full ("... Rest Of Our Life"); the competitor value is cut off.
+- Layer images: bg 6282699, paw 6282700, photo placeholder 6282705 (neutral gray, made in code, `03_cong3/photo_placeholder.png`).
+- Artwork 1506011 "MJ4U-014 Pet Collar Memorial Frame 23x23 (2740)", template-514014, png_srgb. Form order: Choose Quote, Upload Your Photo (required, no cutout), Custom Name (max 15, uppercase, hint "Example: Lucky"), Custom Year (max 4, hint "Example: 2020"). Static: background, paw, "in loving memory" (Great Vibes 140, white).
+- Stored layer ids: bg layer-376969, photo layer-142806, quote layer-129325, paw layer-465670, name layer-856815, in loving memory layer-456210, year layer-829511.
+- Hole Size is the product choice between bases 392887 (1.3 in) and 392888 (2 in) on the campaign, not an artwork field.
