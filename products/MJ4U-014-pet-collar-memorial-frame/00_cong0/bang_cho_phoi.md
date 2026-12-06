@@ -57,3 +57,12 @@ Template folder they sent: Drive 1QTD6vErGNjocAR0KSanpE7vJNiP5JaFz (23X23CM/4=23
 Teeinblue catalog check 2026-12-05 (fulfillment 36): UPMSV2-Dark Gray Frame and UBPMS-Dark Gray Frame are listed. **UBPMSV2-Dark Gray Frame is NOT in the Teeinblue catalog.** The 3 in size cannot be imported until Printbelle adds it to their Teeinblue integration.
 
 Recommended plan (needs owner OK): all three sizes from Printbelle Dark Gray Frame, so the frame, color and supplier match across sizes; drop Merchize MPCSVN. 1.3 in and 2 in can start now; 3 in waits on Printbelle adding UBPMSV2 to Teeinblue.
+
+## UBPMSV2 own template (Printbelle sent 2026-12-07), measured
+
+Drive 14bJ5ITvtg4NyBkED4dDNPuafcn3nNVOH (23x23cm/4=Template.tif + 2=Preview.png, saved to phoi/printbelle_UBPMSV2/single_folder_14bJ5/). Title "Big Collar Pet Memorial Sign V2-Dark Gray Frame, UBPMSV2-Dark Gray Frame/23X23CM", 2740x2740 px.
+- Hole (solid line): x 287-457 and mirror on the right, y 1598-2489 = 1.44 x 7.54 cm. Matches 0.6 x 3 in.
+- Content-safety gray band: x 291-453, y 1602-2485. Dashed safe outline: x 239-506, y 1550-2538.
+- Same corner layout as UBPMS and UPMSV2 (slot left edge ~285 in all three), only the slot height grows upward.
+
+Teeinblue re-check 2026-12-07: UBPMSV2 still not in the Printbelle catalog (search "UBPMSV2" = 0, "Collar" = USPMS, UBPMS-Dark Gray Frame only). Still need Printbelle to add it to Teeinblue.
