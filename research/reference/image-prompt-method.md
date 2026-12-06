@@ -268,3 +268,6 @@ view, pick the best. Superseded files are in `turntable-owner/_superseded-2026-0
 **Lessons:**
 - The prompt-guard hook blocked "arms hang relaxed at his sides" because the arms had no contact point. Fixed with "palms resting against the sides of his thighs".
 - **QA every hand in every view at full resolution.** A ring is invisible on a contact sheet.
+
+## Product as artwork, not as an animal (2026-12-05)
+Describe a printed product by what is printed on it ("a flat, solid black silhouette of a dog seen from behind, purple and orange sky, pines, black frame with spiral corners"), never as the animal ("the Boxer's head and ears"): Seedream drew a realistic painted Boxer face from the second wording and the exact design from the first (BOTSD test, `products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/_BOTSD-TEST/`). Add a product-lock line naming that failure. Design exports include the chain and the name: give generators a name-free (`scripts/name_free_ref.py`), chain-cropped reference.

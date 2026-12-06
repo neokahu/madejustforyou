@@ -12,7 +12,7 @@ _SESSION-LOGS/
 
 ## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-03)
 
-**NEXT (2026-12-05, night): MJ4U-003 C0: 10 ads uploaded PAUSED on Meta (campaign 120253958320800556, Purchase, new short copy) and in Hook Lab. IN FLIGHT: arm A for K01 (H10) and K09 (H33) so every concept has 2 hooks (owner approved both, all on PlenxAI): approved clips `K01/gatec/plenx-build/clips/CLIP-HA-cine-t2.mp4` (chain hold accepted by owner; a faint floor rainbow must be framed out by the edit push) and `K09/.../clips/CLIP-H33-cine-t2.mp4` (locked; push in edit). An edit agent was building both arm A cuts (9:16 + 4:5, recipes `plenx-recipe-35s.json` get arm A). Then: QA, open the cuts folder for the owner, confirm the upload plan with the owner BEFORE any Meta write (rule), upload 2 ads with `engine/upload_round.py` (add them to ad-content.json), register in Hook Lab (ledgers + db_sync seed/media), add the 4 files to Drive folder "Task 12107" (20 existing finals being copied there with rclone). Detail: session log section 10.**
+**NEXT (2026-12-06): MJ4U-003 C0 is complete and uploaded PAUSED: 12 ads (6 concepts x 2 hooks) in campaign 120253958320800556 (Purchase, $14/day per ad set, short copy, 9:16 Stories/Reels + 4:5 Feed, Advantage+ creative off), all in Hook Lab and in Drive folder "Task 12107". Nothing in flight. Next: the owner sets it live in Ads Manager; then the daily sync fills Hook Lab; judge on settled days (C0 kill: hook rate <18% after ~800 impressions). Platform order changed (CLAUDE.md): images PlenxAI Nano Banana -> BOTSD Seedream; video PlenxAI nova until its credits are used up, BOTSD when nova fails (`research/reference/botsd-api.md`). Detail: `sessions/2026-12-05-c0-all-approved-captions-music.md` sections 9-11.**
 
 **Suggested skills:** `plenxai` before any image/video generation · `motion-prompt` when naming camera moves in clip prompts · `kie-models` only for a PlenxAI failure/refusal fallback · `short-form-video-captions` for the 4:5 caption re-placement · `session-handoff` at wrap-up.
 
@@ -47,7 +47,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Area | State (1–2 lines) |
 |---|---|
-| Suncatcher MJ4U-003 | C0: all 10 ads approved 2026-12-05 (cine look, caption chains, shared Lyria track); 4:5 built, uploaded PAUSED (campaign 120253958320800556), in Hook Lab; next owner sets live |
+| Suncatcher MJ4U-003 | C0: all 10 ads approved 2026-12-05 (cine look, caption chains, shared Lyria track); 12 ads uploaded PAUSED (campaign 120253958320800556), in Hook Lab + Drive Task 12107; next owner sets live |
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
 | Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |

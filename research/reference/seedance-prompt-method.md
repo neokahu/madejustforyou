@@ -337,3 +337,6 @@ light source **as off-screen** and keep it off-screen, or put our real panel in 
 let the model draw what we sell.
 
 Evidence: `products/suncatcher-dog-memorial/tests/testE*.mp4`, `testE3-frames.png`.
+
+## Pushes on held panels: lock the camera (2026-12-05)
+Seedance 2.5 (PlenxAI plenex) turned "slow push-in, medium close-up to close-up" into a push that lost the held panel by 2.5 s (K09 H33 t1). Default for held or hung panels: "Locked camera, no zoom, no push", then add the push in the edit (zoom 1.00-1.06). An edit push can also frame out a defect at a frame edge (K01 HA floor rainbow).
