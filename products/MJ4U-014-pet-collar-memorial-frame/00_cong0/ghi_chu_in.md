@@ -19,3 +19,8 @@
 - "Content Safety: DO NOT place important content within this area." (3=Template preview, grey bands at the edges and around each slot)
 - "2740 x 2740px" "UBPMS-Dark Gray Frame/23X23CM" (3=Template preview)
 - Folder files: "1=Correct sample.png", "2=Preview.png", "3=Template preview（dont use）.png", "4=Template.tif" (Drive folder names, the template preview is marked "dont use" for printing)
+
+## Printbelle support answer (2026-12-04, XIELINA), verbatim parts
+- "Resolution Requirement: 23X23CM : 2740X2740PX / 23X 28CM :2740X3331PX"
+- "Accepted File Formats: PNG"
+- "hole size :0.6x2in=1.5X5CM" (UBPMS-Dark Gray Frame); "hole size: 0.6x3INCH=1.5X7.6CM" (UBPMSV2-Dark Gray Frame); "Hole size: 0.6x1.3in" (UPMSV2-Dark Gray Frame)

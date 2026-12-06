@@ -40,8 +40,14 @@ Source: printbelle.com/products/big-collar-pet-memorial-sign-dark-gray-frame (20
 - Template: 2740 x 2740 px, UBPMS-Dark Gray Frame/23X23CM. Slot measured 1.50 x 5.00 cm (template/lop.txt).
 - Shipping US (from bang_cho_phoi.md, Printbelle Shipping tab 2026-12-02): 7-12 days after production.
 
-## 3. Printbelle: V2 Pet Memorial Sign-Dark Gray Frame (3 in slot), PENDING
+## 3. Printbelle: V2 Pet Memorial Sign-Dark Gray Frame (1.3 in slot; was wrongly assumed 3 in until support answered 2026-12-04)
 
 Source: printbelle.com/products/v2-pet-memorial-sign-dark-gray-frame. Teeinblue catalog id `UPMSV2-Dark Gray Frame`.
 - USD 13.52 / 13.02 / 12.52. Production time 3-4 days. SPU UPMSV2-Dark Gray Frame. Size 23X23CM, 23X28CM.
 - File Guidelines links Drive folder 1kwKLfwDCBV2L7VS10x8cndX7AKSTo8KC, whose template is the older UPMS one (small 1.30 x 3.10 cm slot). The 7.6 cm slot only shows in the Big Collar "Combined template". Slot size not confirmed: question to support drafted in cau_hoi_printbelle.md.
+
+## 4. Printbelle: Big Collar Pet Memorial Sign V2-Dark Gray Frame (3 in slot), LATER
+SPU UBPMSV2-Dark Gray Frame, 23x23 / 23x28 cm, hole 0.6 x 3 in = 1.5 x 7.6 cm (support, 2026-12-04). Template Drive 14bJ5ITvtg4NyBkED4dDNPuafcn3nNVOH. Not in the Teeinblue Printbelle catalog as of 2026-12-07.
+
+## Decision 2026-12-07
+Printbelle only. Merchize MPCSVN (section 1) dropped.

@@ -66,3 +66,9 @@ Drive 14bJ5ITvtg4NyBkED4dDNPuafcn3nNVOH (23x23cm/4=Template.tif + 2=Preview.png,
 - Same corner layout as UBPMS and UPMSV2 (slot left edge ~285 in all three), only the slot height grows upward.
 
 Teeinblue re-check 2026-12-07: UBPMSV2 still not in the Printbelle catalog (search "UBPMSV2" = 0, "Collar" = USPMS, UBPMS-Dark Gray Frame only). Still need Printbelle to add it to Teeinblue.
+
+## Owner decision 2026-12-07
+
+All three sizes from Printbelle Dark Gray Frame; Merchize MPCSVN dropped. Build 1.3 in (UPMSV2-Dark Gray Frame) and 2 in (UBPMS-Dark Gray Frame) now; add 3 in (UBPMSV2-Dark Gray Frame) when Printbelle lists it on Teeinblue.
+
+Phoi chot: Printbelle UPMSV2-Dark Gray Frame (1.3 in) + UBPMS-Dark Gray Frame (2 in), fulfillment 36. UBPMSV2-Dark Gray Frame (3 in) later.
