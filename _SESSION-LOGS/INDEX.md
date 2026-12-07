@@ -10,11 +10,13 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-03)
+## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-06)
+
+**2026-12-06: BOTSD now has a global `botsd` skill (API key, no login; the BOTSD MCP is not used). Nothing in flight. Detail: `sessions/2026-12-06-botsd-skill.md`.**
 
 **NEXT (2026-12-06): MJ4U-003 C0 is complete and uploaded PAUSED: 12 ads (6 concepts x 2 hooks) in campaign 120253958320800556 (Purchase, $14/day per ad set, short copy, 9:16 Stories/Reels + 4:5 Feed, Advantage+ creative off), all in Hook Lab and in Drive folder "Task 12107". Nothing in flight. Next: the owner sets it live in Ads Manager; then the daily sync fills Hook Lab; judge on settled days (C0 kill: hook rate <18% after ~800 impressions). Platform order changed (CLAUDE.md): images PlenxAI Nano Banana -> BOTSD Seedream; video PlenxAI nova until its credits are used up, BOTSD when nova fails (`research/reference/botsd-api.md`). Detail: `sessions/2026-12-05-c0-all-approved-captions-music.md` sections 9-11.**
 
-**Suggested skills:** `plenxai` before any image/video generation · `motion-prompt` when naming camera moves in clip prompts · `kie-models` only for a PlenxAI failure/refusal fallback · `short-form-video-captions` for the 4:5 caption re-placement · `session-handoff` at wrap-up.
+**Suggested skills:** `plenxai` before any image/video generation · `botsd` when a job routes to BOTSD · `motion-prompt` when naming camera moves in clip prompts · `kie-models` only for a PlenxAI failure/refusal fallback · `short-form-video-captions` for the 4:5 caption re-placement · `session-handoff` at wrap-up.
 
 _Older below:_
 
