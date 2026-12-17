@@ -49,3 +49,8 @@ python3 execute.py --sample   # executor dry-run on synthetic data (WOULD-DO)
 python3 execute.py            # executor dry-run on live account (default; no writes)
 python3 execute.py --live     # executor LIVE (guardrailed) — only after the go-live soak
 ```
+
+## Meta API notes (2026-12-17)
+- `META_SYSTEM_USER_TOKEN` in `.env` is from the **Employee** system user (khanh.artisan), app "Advertiser Agent" (870397309486973). Admin system user tokens are refused by the Meta Ads MCP.
+- Meta Ads MCP: `https://mcp.facebook.com/ads`, needs the app's MCP use case + token scope `ads_mcp_management` + an Employee system user token.
+- `LOWEST_COST_WITH_MIN_ROAS` is blocked on this ad account ("Minimum ROAS isn't available" for a new or unverified business). A campaign-level ROAS floor surfaces as the vague `(#3) Application does not have the capability`. Use `execution_options=["validate_only"]` to see the real error.

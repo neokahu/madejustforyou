@@ -10,7 +10,15 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-06)
+## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-17)
+
+**2026-12-17: Nothing in flight here. NEXT session: build a video ad for the Valentine's Day product (likely the photofigure.net couple custom figure; that work lives in `~/Desktop/projects/shopify-live-previewer`, confirm product + repo with the owner first). Read `sessions/2026-12-17-meta-api-qa-final-photofigure.md`. Also open: MJ4U-003 C0 final QA FAILED on all 24 files (`marketing/facebook-ads/MJ4U-003-C0/QA-FINAL-2026-12-09.md`), ads still PAUSED, owner to decide fixes + music licence. Meta token in `.env` is now the Employee system user (works for the Meta Ads MCP); Min ROAS is blocked until business verification.**
+
+**Suggested skills (Valentine video):** `plenxai` before any image/video generation · `motion-prompt` when naming camera moves · `botsd` if a job routes to BOTSD · `short-form-video-captions` for captions · `video:new` if it runs through the video team · `session-handoff` at wrap-up.
+
+_Previous:_
+
+## ⏸ (older) resume block  (as of 2026-12-06)
 
 **2026-12-06: BOTSD now has a global `botsd` skill (API key, no login; the BOTSD MCP is not used). Nothing in flight. Detail: `sessions/2026-12-06-botsd-skill.md`.**
 
