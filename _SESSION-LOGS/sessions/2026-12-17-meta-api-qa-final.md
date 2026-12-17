@@ -1,8 +1,8 @@
-# 2026-12-17 (session 2026-12-08 to 12-17): Meta API + MCP, MJ4U-003 final QA, photofigure work moved out
+# 2026-12-17 (session 2026-12-08 to 12-17): Meta API + MCP, MJ4U-003 final QA
 
 ## ⏸ RESUME HERE
 
-Nothing in flight in this repo. **Next session: build a video ad for the Valentine's Day product.** Most likely the photofigure.net couple custom figure. That work now lives in `~/Desktop/projects/shopify-live-previewer` (see "photofigure.net" below); confirm with the owner which product and which repo before generating anything.
+Nothing in flight. **Next session: build a video ad for the Valentine's Day product.** Confirm which MJ4U product with the owner before generating anything.
 
 ## 1. Meta API and Meta Ads MCP (MJ4U ad account act_725748819027455)
 
@@ -21,13 +21,6 @@ Nothing in flight in this repo. **Next session: build a video ad for the Valenti
 ## 3. Product score "91%" explained
 
 From the July 2026 competitor scoring (`research/sprints/2026-07-competitor-ad-scoring/`, scorer `research/scripts/score_concepts.py`): points / 45. Suncatcher: A1 313 days =3 (x3), A2 fixed 3 for every product (x3), A4 >=4 creatives =3 (x2), A5 year-round =3 (x2), A6 "memorial" keyword =3 (x3), A7 $26.95 =1 (x2) = 41/45. Only A1 and A4 are evidence; A2 is not measured, A5/A6 are keyword guesses, Trends and the margin gate were never checked. No written "edge" exists for the suncatcher (the newer research flow's G3a would require one).
-
-## 4. photofigure.net (moved to shopify-live-previewer)
-
-All notes are in `~/Desktop/projects/shopify-live-previewer`:
-- `docs/sessions/topics/tracking-stape/README.md`: Stape server-side Meta tracking built and live. **Dropped by the owner 2026-12-17**; open items parked.
-- `docs/personalize-flow/`: the first personalize-flow build on the Papier theme (branch `personalize-flow` in `~/Desktop/projects/papier-shopify-theme`, uncommitted) and the dev store test setup.
-- `docs/research/2026-12-16-*`: ad research. Use **`2026-12-16-custom-figure-PROVEN-recent-FIGURES-ONLY.csv`** (7 frame-checked real custom-figure ads, Oct-Nov 2026, EU reach 10k-500k: Dodowish, My 3D Figure, Bobblegifts). Earlier CSVs include old ads and non-figure products (plush, squishy, AI app): do not use them as references. Winning format: the customer's phone photo held next to the finished painted figure, no talking. Couple statues are already pitched for Valentine's since early December.
 
 ## Lessons
 
