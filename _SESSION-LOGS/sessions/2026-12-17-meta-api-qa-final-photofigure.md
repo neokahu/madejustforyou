@@ -25,7 +25,7 @@ From the July 2026 competitor scoring (`research/sprints/2026-07-competitor-ad-s
 ## 4. photofigure.net (moved to shopify-live-previewer)
 
 All notes are in `~/Desktop/projects/shopify-live-previewer`:
-- `docs/sessions/topics/tracking-stape/README.md`: Stape server-side Meta tracking built and live; **open: the checkout custom pixel is saved but not active**, so begin_checkout / purchase do not arrive.
+- `docs/sessions/topics/tracking-stape/README.md`: Stape server-side Meta tracking built and live. **Dropped by the owner 2026-12-17**; open items parked.
 - `docs/personalize-flow/`: the first personalize-flow build on the Papier theme (branch `personalize-flow` in `~/Desktop/projects/papier-shopify-theme`, uncommitted) and the dev store test setup.
 - `docs/research/2026-12-16-*`: ad research. Use **`2026-12-16-custom-figure-PROVEN-recent-FIGURES-ONLY.csv`** (7 frame-checked real custom-figure ads, Oct-Nov 2026, EU reach 10k-500k: Dodowish, My 3D Figure, Bobblegifts). Earlier CSVs include old ads and non-figure products (plush, squishy, AI app): do not use them as references. Winning format: the customer's phone photo held next to the finished painted figure, no talking. Couple statues are already pitched for Valentine's since early December.
 
