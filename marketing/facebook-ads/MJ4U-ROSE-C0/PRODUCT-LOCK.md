@@ -136,3 +136,10 @@ With §2's lines, a held or in-box clip that also needs the PRINT line spends **
 
 ### 9.7 Names-card zone on the real-artwork plate
 §6's plate puts the photo below y ≈ 560 so captions sit in the top strip. The K04, K09 and K10 scripts mark their names card (card 3) "lower", which on this plate would cover the printed couple and "Forever Yours" (photo y 585-675 × 1.51 + 560 ≈ y 1443-1580). These three concepts follow §6: **card 3 goes in the top strip** over the darkened band. This is a zone choice (06 confirms by detection), not a word or timing change.
+
+### 9.8 Documented change (K21 test shot 3b, producer ruling 2026-12-18): clean text-free plates replace the blurred P-NF
+- **Why:** on the 3b test the video model reproduced P-NF's blur bands literally: two smeary blobs on the dome in every frame, which reads as a censored or broken product (producer QA, S1).
+- **New references:** `P-CLEAN-LIT` (Nano Banana Pro edit of P-HERO) and `P-CLEAN-UNLIT` (edit of P-UNLIT) with the lettering **removed**, the rose petals, glass and background continued where the letters were; couple, hearts, leaves, LED wire and base unchanged. Checked at 2× and contrast-equalized: no letters, no haze. Files: `products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/product/`. `SC-STAND-K21` rebuilt from P-CLEAN-UNLIT with the same red box (dome 601 px, 2.13 × the mug, 0.43 of the top).
+- **Changed lock line:** the PRINT line becomes **"The printed couple stays small on the front; no lettering appears on the dome."** (14 words), in frame and clip prompts alike. Everything else in §2 is unchanged. P-NF and P-UNLIT stay only as history; no generator sees them again.
+- **Frame method:** the dome in a people frame is placed in one generative pass (red box + hands in the same edit), never layered in from another frame: a composite dome read as pasted-in (flat light, no matching contact shadow).
+- Other concepts (K04, K09, K10) build their `P-CLEAN-<K>` the same way from their previews.
