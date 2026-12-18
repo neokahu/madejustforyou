@@ -62,3 +62,7 @@ K21 reference set passed 07 (round 2, `K21/qa/GATE-B-QA.md`) and the owner appro
 2. LOC-BED nightstand ~54 cm accepted; SC-STAND-K21 is the only scale anchor. Shot check: dome ≤0.50 of a visible 48 cm nightstand top and ≤2.5x the mug.
 Spend to date: ~$0.41 (+ ~$0.034 if PlenxAI billed the failed Seedream job).
 **Next:** K21 test shot 3b (William sets the dome on Sophia's nightstand), one shot proven before any batch.
+
+## K04 — cut approved by the owner 2026-12-18 (v01-PREVIEW-PENDING)
+Owner approved the K04 cuts. Before upload: (1) shot 5a wardrobe retake (Tom in a brown sweater + khakis; charcoal sweater + dark trousers everywhere else that evening), (2) the real "Nina & Tom" preview for shot 4 and the end card, then v02 + 07 final QA. K04 cost $2.76, waste 27% (`scripts/waste_report.py`).
+Also approved: the frame-gate workflow (CLAUDE.md, vt-05 step 5).
