@@ -120,11 +120,14 @@ def main():
     job = json.load(open(jf))
     kind = job.get("kind", "video")
     endpoint = job.get("endpoint", "/generate/image" if kind == "image" else "/generate/video-omni")
-    body = {k: v for k, v in job.items() if k not in ("input_image", "reference_images", "endpoint", "kind")}
+    body = {k: v for k, v in job.items() if k not in ("input_image", "end_image", "reference_images", "endpoint", "kind")}
     if job.get("input_image"):
         # /generate/video (Veo I2V) names the first frame start_image_url; video-omni uses input_image_url
         field = "start_image_url" if endpoint == "/generate/video" else "input_image_url"
         body[field] = upload(job["input_image"].removeprefix("@file:"))
+    if job.get("end_image"):
+        # first + last frame (seedance-2.5 nova/mango/plenex list end_frame; API field end_image_url, 2026-12-18)
+        body["end_image_url"] = upload(job["end_image"].removeprefix("@file:"))
     if job.get("reference_images"):
         urls = [upload(p.removeprefix("@file:")) for p in job["reference_images"]]
         body["references_urls" if kind == "image" else "reference_images"] = urls
