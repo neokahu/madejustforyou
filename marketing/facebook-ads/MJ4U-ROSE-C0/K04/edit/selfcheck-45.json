@@ -1,0 +1,191 @@
+{
+ "arms": {
+  "A": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/cuts/MJ4U-ROSE_C0_K04X1-H51_E0_45_v01-PREVIEW-PENDING.mp4",
+   "bytes": 26712409,
+   "sha256": "fa8a2b1678340e214f3d4c7114b77c1f71537eaf767a9af30f9429f31c33a500",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1350,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191966,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -15.9,
+    "true_peak_dBTP": -3.6
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    68,
+    133,
+    195,
+    284,
+    374,
+    445,
+    534,
+    624,
+    703,
+    769
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    67,
+    132,
+    194,
+    283,
+    373,
+    444,
+    533,
+    623,
+    702,
+    768
+   ],
+   "cuts_missing": [],
+   "cuts_extra": [],
+   "dup_frames_in_clip_segments": {
+    "HA": 0,
+    "2a": 0,
+    "2b": 0,
+    "3": 0,
+    "4b": 0,
+    "5a": 0,
+    "5b": 0,
+    "5c": 0,
+    "5d": 0
+   },
+   "still_min_step": {
+    "4": 0.2,
+    "6": 0.195
+   },
+   "cut_scores": {
+    "at_planned_cuts": {
+     "67": 26.036,
+     "132": 24.473,
+     "194": 21.937,
+     "283": 19.018,
+     "373": 27.665,
+     "444": 23.863,
+     "533": 20.96,
+     "623": 14.888,
+     "702": 12.982,
+     "768": 17.202
+    },
+    "max_elsewhere": 2.482,
+    "min_cut_over_max_elsewhere": 5.23
+   }
+  },
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/cuts/MJ4U-ROSE_C0_K04X1-H52_E0_45_v01-PREVIEW-PENDING.mp4",
+   "bytes": 26637150,
+   "sha256": "17b5edfc1a8f50c7c17d67ecf8326483c199d11a04c8581be9eca81ac4a8246a",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1350,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191966,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -15.9,
+    "true_peak_dBTP": -3.6
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    68,
+    133,
+    195,
+    284,
+    374,
+    445,
+    534,
+    624,
+    703,
+    769
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    67,
+    132,
+    194,
+    283,
+    373,
+    444,
+    533,
+    623,
+    702,
+    768
+   ],
+   "cuts_missing": [],
+   "cuts_extra": [],
+   "dup_frames_in_clip_segments": {
+    "HB": 0,
+    "2a": 0,
+    "2b": 0,
+    "3": 0,
+    "4b": 0,
+    "5a": 0,
+    "5b": 0,
+    "5c": 0,
+    "5d": 0
+   },
+   "still_min_step": {
+    "4": 0.2,
+    "6": 0.195
+   },
+   "cut_scores": {
+    "at_planned_cuts": {
+     "67": 15.616,
+     "132": 24.473,
+     "194": 21.937,
+     "283": 19.018,
+     "373": 27.665,
+     "444": 23.863,
+     "533": 20.96,
+     "623": 14.888,
+     "702": 12.982,
+     "768": 17.202
+    },
+    "max_elsewhere": 2.722,
+    "min_cut_over_max_elsewhere": 4.77
+   }
+  }
+ },
+ "framediff_A_vs_B": {
+  "differing_frames": 125,
+  "first": 0,
+  "last": 124,
+  "last_s": 5.208333333333333,
+  "hook_window_s": 5.2
+ }
+}

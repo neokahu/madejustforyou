@@ -1,0 +1,424 @@
+{
+ "Tom banned / Valentine's gifts, @y1410": {
+  "bbox": [
+   229,
+   1325,
+   848,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "but Nina got him / one anyway. @y1410": {
+  "bbox": [
+   232,
+   1325,
+   848,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "So Tom wouldn't / even look. @y360": {
+  "bbox": [
+   227,
+   274,
+   855,
+   452
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "But Nina held it up, / watching his face. @y1410": {
+  "bbox": [
+   186,
+   1325,
+   893,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "It looked just like them, / names and all, @y360": {
+  "bbox": [
+   112,
+   275,
+   966,
+   461
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "so Tom's stern face / gave up. @y360": {
+  "bbox": [
+   175,
+   274,
+   906,
+   467
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Mr. No Gifts gave it / his own nightstand. @y1410": {
+  "bbox": [
+   176,
+   1324,
+   903,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "The couple on it / gave Tom an idea, @y360": {
+  "bbox": [
+   202,
+   275,
+   877,
+   467
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "so he carried Nina / just like them. @y1410": {
+  "bbox": [
+   200,
+   1325,
+   879,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "Tom said no gifts / this year, @y1410": {
+  "bbox": [
+   216,
+   1324,
+   864,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "and he meant it. @y1410": {
+  "bbox": [
+   241,
+   1371,
+   836,
+   1456
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "_zones": {
+  "A": [
+   {
+    "lines": [
+     "Tom banned",
+     "Valentine's gifts,"
+    ],
+    "start_s": 0.2,
+    "end_s": 2.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     223,
+     1319,
+     854,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "but Nina got him",
+     "one anyway."
+    ],
+    "start_s": 2.6,
+    "end_s": 5.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     226,
+     1319,
+     854,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So Tom wouldn't",
+     "even look."
+    ],
+    "start_s": 5.7083,
+    "end_s": 7.875,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     221,
+     268,
+     861,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "But Nina held it up,",
+     "watching his face."
+    ],
+    "start_s": 8.375,
+    "end_s": 11.5833,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     180,
+     1319,
+     899,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "It looked just like them,",
+     "names and all,"
+    ],
+    "start_s": 12.0833,
+    "end_s": 15.2917,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     106,
+     269,
+     972,
+     467
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "so Tom's stern face",
+     "gave up."
+    ],
+    "start_s": 15.7917,
+    "end_s": 18.2917,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     169,
+     268,
+     912,
+     473
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Mr. No Gifts gave it",
+     "his own nightstand."
+    ],
+    "start_s": 18.7917,
+    "end_s": 22.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     170,
+     1318,
+     909,
+     1523
+    ],
+    "status": "FORCED: TOP covers Tom's head all through 5a; LOWER sits on the nightstand drawer, his hand and the bed (YuNet false 'faces' on the bed and hand); the bottom-anchored push keeps the dome base above the card, TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "The couple on it",
+     "gave Tom an idea,"
+    ],
+    "start_s": 22.5,
+    "end_s": 25.7083,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     196,
+     269,
+     883,
+     473
+    ],
+    "status": "FORCED: LOWER covers the lit dome; TOP sits on the crown of Tom's hair only (top-anchored push moves both heads down), forehead and eyes clear"
+   },
+   {
+    "lines": [
+     "so he carried Nina",
+     "just like them."
+    ],
+    "start_s": 26.2083,
+    "end_s": 29.0417,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     194,
+     1319,
+     885,
+     1523
+    ],
+    "status": "FORCED: TOP covers both faces; LOWER sits on Tom's hand and Nina's legs (YuNet false 'faces'); the dome at frame-left (x<=180) is clear of the card (x 200-879), TOUCHES EYES/MOUTH"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "Tom said no gifts",
+     "this year,"
+    ],
+    "start_s": 0.2,
+    "end_s": 3.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     210,
+     1318,
+     870,
+     1523
+    ],
+    "status": "FORCED: one band for the whole hook in both arms; TOP would touch Tom's head on 2a (f67-71). LOWER on HB sits on Nina's hands and the lower box (YuNet false 'face'), the dome stands above it in the box, TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "and he meant it."
+    ],
+    "start_s": 3.0,
+    "end_s": 5.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     235,
+     1365,
+     842,
+     1462
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So Tom wouldn't",
+     "even look."
+    ],
+    "start_s": 5.7083,
+    "end_s": 7.875,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     221,
+     268,
+     861,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "But Nina held it up,",
+     "watching his face."
+    ],
+    "start_s": 8.375,
+    "end_s": 11.5833,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     180,
+     1319,
+     899,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "It looked just like them,",
+     "names and all,"
+    ],
+    "start_s": 12.0833,
+    "end_s": 15.2917,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     106,
+     269,
+     972,
+     467
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "so Tom's stern face",
+     "gave up."
+    ],
+    "start_s": 15.7917,
+    "end_s": 18.2917,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     169,
+     268,
+     912,
+     473
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Mr. No Gifts gave it",
+     "his own nightstand."
+    ],
+    "start_s": 18.7917,
+    "end_s": 22.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     170,
+     1318,
+     909,
+     1523
+    ],
+    "status": "FORCED: TOP covers Tom's head all through 5a; LOWER sits on the nightstand drawer, his hand and the bed (YuNet false 'faces' on the bed and hand); the bottom-anchored push keeps the dome base above the card, TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "The couple on it",
+     "gave Tom an idea,"
+    ],
+    "start_s": 22.5,
+    "end_s": 25.7083,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     196,
+     269,
+     883,
+     473
+    ],
+    "status": "FORCED: LOWER covers the lit dome; TOP sits on the crown of Tom's hair only (top-anchored push moves both heads down), forehead and eyes clear"
+   },
+   {
+    "lines": [
+     "so he carried Nina",
+     "just like them."
+    ],
+    "start_s": 26.2083,
+    "end_s": 29.0417,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     194,
+     1319,
+     885,
+     1523
+    ],
+    "status": "FORCED: TOP covers both faces; LOWER sits on Tom's hand and Nina's legs (YuNet false 'faces'); the dome at frame-left (x<=180) is clear of the card (x 200-879), TOUCHES EYES/MOUTH"
+   }
+  ]
+ },
+ "_zones_detail": "k04-recipe.caption-zones.json (per-zone overlap stats per card)"
+}

@@ -1,0 +1,1172 @@
+{
+ "rule": "Rule: every caption card sits in one of two zones on 1080x1920, never the middle:\n  TOP    centre y 360  (box ~ y 270-450)\n  LOWER  centre y 1410 (box ~ y 1320-1500; owner-approved exception to the Meta bottom-35 % rule of thumb)\nFor each card the composed frames it covers are rendered WITHOUT captions (every 6 frames = 0.25 s, plus first and\nlast), faces are found with OpenCV YuNet (box grown by 25 % of face height, 35 % above for hair) and the suncatcher /\nartwork, the suncatcher on generated shots (SIFT match of the real design, designs/<concept>.png) and every\ndog/cat (OpenCV YOLOX-s, COCO) are protected (segment \"caption_protect\": [[x0,y0,x1,y1],...] in source pixels, moved with the segment's\nmove; real-artwork close-ups (shot-4 / names canvases, full-frame artwork clips) protect the dog\nsilhouette(s) + name line found in the design export automatically). The zone whose caption box\ntouches nothing across all samples wins; if both are clear, the one over emptier picture (lower edge density) wins,\nwith a small bonus for keeping the previous card's zone. If neither is clear, the zone with least overlap that keeps\noff every eye/mouth (YuNet landmarks + inner 60 % of the face box) is used and flagged.",
+ "zones": {
+  "TOP": 360,
+  "LOWER": 1410
+ },
+ "step_frames": 6,
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "Tom banned",
+     "Valentine's gifts,"
+    ],
+    "start_s": 0.2,
+    "end_s": 2.6,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     223,
+     1319,
+     854,
+     1523
+    ],
+    "status": "clear",
+    "samples": 11,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       223,
+       269,
+       854,
+       473
+      ],
+      "face_overlap_px": 1012107,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 17,
+      "edge_density": 0.0287,
+      "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       1.96,
+       2.21,
+       2.46,
+       2.54
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       223,
+       1319,
+       854,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0283,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "but Nina got him",
+     "one anyway."
+    ],
+    "start_s": 2.6,
+    "end_s": 5.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     226,
+     1319,
+     854,
+     1523
+    ],
+    "status": "clear",
+    "samples": 12,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       226,
+       269,
+       854,
+       473
+      ],
+      "face_overlap_px": 160345,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 2,
+      "edge_density": 0.0042,
+      "overlap_times_s": [
+       2.58,
+       2.83,
+       3.08,
+       3.33,
+       3.58,
+       3.83,
+       4.08,
+       4.33,
+       4.58,
+       4.83,
+       5.08,
+       5.17
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       226,
+       1319,
+       854,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0253,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "So Tom wouldn't",
+     "even look."
+    ],
+    "start_s": 5.7083,
+    "end_s": 7.875,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     221,
+     268,
+     861,
+     458
+    ],
+    "status": "clear",
+    "samples": 10,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       221,
+       268,
+       861,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       221,
+       1318,
+       861,
+       1508
+      ],
+      "face_overlap_px": 14650,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0261,
+      "overlap_times_s": [
+       5.71,
+       5.96,
+       6.21,
+       6.46,
+       6.71,
+       6.96,
+       7.21,
+       7.46,
+       7.71,
+       7.83
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "But Nina held it up,",
+     "watching his face."
+    ],
+    "start_s": 8.375,
+    "end_s": 11.5833,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     180,
+     1319,
+     899,
+     1523
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       180,
+       269,
+       899,
+       473
+      ],
+      "face_overlap_px": 1181139,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 14,
+      "edge_density": 0.0142,
+      "overlap_times_s": [
+       8.38,
+       8.62,
+       8.88,
+       9.12,
+       9.38,
+       9.62,
+       9.88,
+       10.12,
+       10.38,
+       10.62,
+       10.88,
+       11.12
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       180,
+       1319,
+       899,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0547,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "It looked just like them,",
+     "names and all,"
+    ],
+    "start_s": 12.0833,
+    "end_s": 15.2917,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     106,
+     269,
+     972,
+     467
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       106,
+       269,
+       972,
+       467
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       106,
+       1319,
+       972,
+       1517
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 2400552,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": [
+       12.08,
+       12.33,
+       12.58,
+       12.83,
+       13.08,
+       13.33,
+       13.58,
+       13.83,
+       14.08,
+       14.33,
+       14.58,
+       14.83
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "so Tom's stern face",
+     "gave up."
+    ],
+    "start_s": 15.7917,
+    "end_s": 18.2917,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     169,
+     268,
+     912,
+     473
+    ],
+    "status": "clear",
+    "samples": 11,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       169,
+       268,
+       912,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       169,
+       1318,
+       912,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 382609,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0436,
+      "overlap_times_s": [
+       15.79,
+       16.04,
+       16.29,
+       16.54,
+       16.79,
+       17.04,
+       17.29,
+       17.54,
+       17.79,
+       18.04,
+       18.25
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Mr. No Gifts gave it",
+     "his own nightstand."
+    ],
+    "start_s": 18.7917,
+    "end_s": 22.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     170,
+     1318,
+     909,
+     1523
+    ],
+    "status": "FORCED: TOP covers Tom's head all through 5a; LOWER sits on the nightstand drawer, his hand and the bed (YuNet false 'faces' on the bed and hand); the bottom-anchored push keeps the dome base above the card, TOUCHES EYES/MOUTH",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       170,
+       268,
+       909,
+       473
+      ],
+      "face_overlap_px": 799450,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 20,
+      "edge_density": 0.0129,
+      "overlap_times_s": [
+       18.79,
+       19.04,
+       19.29,
+       19.54,
+       19.79,
+       20.04,
+       20.29,
+       20.54,
+       20.79,
+       21.04,
+       21.29,
+       21.54
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       170,
+       1318,
+       909,
+       1523
+      ],
+      "face_overlap_px": 361854,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 1,
+      "edge_density": 0.0226,
+      "overlap_times_s": [
+       19.29,
+       19.54,
+       19.79,
+       20.04,
+       20.29,
+       20.54,
+       20.79,
+       21.04,
+       21.29,
+       21.54,
+       21.79,
+       21.96
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "The couple on it",
+     "gave Tom an idea,"
+    ],
+    "start_s": 22.5,
+    "end_s": 25.7083,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     196,
+     269,
+     883,
+     473
+    ],
+    "status": "FORCED: LOWER covers the lit dome; TOP sits on the crown of Tom's hair only (top-anchored push moves both heads down), forehead and eyes clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       196,
+       269,
+       883,
+       473
+      ],
+      "face_overlap_px": 397574,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0043,
+      "overlap_times_s": [
+       22.5,
+       22.75,
+       23.0,
+       23.25,
+       23.5,
+       23.75,
+       24.0,
+       24.25,
+       24.5,
+       24.75,
+       25.0,
+       25.25
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       196,
+       1319,
+       883,
+       1523
+      ],
+      "face_overlap_px": 230706,
+      "protect_overlap_px": 356505,
+      "eye_mouth_hits": 6,
+      "edge_density": 0.0316,
+      "overlap_times_s": [
+       22.5,
+       22.75,
+       23.0,
+       23.25,
+       23.5,
+       23.75,
+       24.0,
+       24.25,
+       24.5,
+       24.75,
+       25.0,
+       25.25
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "so he carried Nina",
+     "just like them."
+    ],
+    "start_s": 26.2083,
+    "end_s": 29.0417,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     194,
+     1319,
+     885,
+     1523
+    ],
+    "status": "FORCED: TOP covers both faces; LOWER sits on Tom's hand and Nina's legs (YuNet false 'faces'); the dome at frame-left (x<=180) is clear of the card (x 200-879), TOUCHES EYES/MOUTH",
+    "samples": 13,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       194,
+       269,
+       885,
+       473
+      ],
+      "face_overlap_px": 862638,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 17,
+      "edge_density": 0.0032,
+      "overlap_times_s": [
+       26.21,
+       26.46,
+       26.71,
+       26.96,
+       27.21,
+       27.46,
+       27.71,
+       27.96,
+       28.21,
+       28.46,
+       28.71,
+       28.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       194,
+       1319,
+       885,
+       1523
+      ],
+      "face_overlap_px": 345591,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 5,
+      "edge_density": 0.0129,
+      "overlap_times_s": [
+       26.21,
+       26.46,
+       27.46,
+       27.71,
+       27.96,
+       28.46,
+       28.71,
+       28.96,
+       29.0
+      ]
+     }
+    }
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "Tom said no gifts",
+     "this year,"
+    ],
+    "start_s": 0.2,
+    "end_s": 3.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     210,
+     1318,
+     870,
+     1523
+    ],
+    "status": "FORCED: one band for the whole hook in both arms; TOP would touch Tom's head on 2a (f67-71). LOWER on HB sits on Nina's hands and the lower box (YuNet false 'face'), the dome stands above it in the box, TOUCHES EYES/MOUTH",
+    "samples": 12,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       210,
+       268,
+       870,
+       473
+      ],
+      "face_overlap_px": 6861,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0002,
+      "overlap_times_s": [
+       2.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       210,
+       1318,
+       870,
+       1523
+      ],
+      "face_overlap_px": 946325,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 9,
+      "edge_density": 0.043,
+      "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       2.21
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "and he meant it."
+    ],
+    "start_s": 3.0,
+    "end_s": 5.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     235,
+     1365,
+     842,
+     1462
+    ],
+    "status": "clear",
+    "samples": 10,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       235,
+       315,
+       842,
+       412
+      ],
+      "face_overlap_px": 8734,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0007,
+      "overlap_times_s": [
+       3.0,
+       3.25,
+       3.5,
+       3.75,
+       4.0,
+       4.25,
+       4.5,
+       4.75,
+       5.0,
+       5.17
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       235,
+       1365,
+       842,
+       1462
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.026,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "So Tom wouldn't",
+     "even look."
+    ],
+    "start_s": 5.7083,
+    "end_s": 7.875,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     221,
+     268,
+     861,
+     458
+    ],
+    "status": "clear",
+    "samples": 10,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       221,
+       268,
+       861,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       221,
+       1318,
+       861,
+       1508
+      ],
+      "face_overlap_px": 14650,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0261,
+      "overlap_times_s": [
+       5.71,
+       5.96,
+       6.21,
+       6.46,
+       6.71,
+       6.96,
+       7.21,
+       7.46,
+       7.71,
+       7.83
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "But Nina held it up,",
+     "watching his face."
+    ],
+    "start_s": 8.375,
+    "end_s": 11.5833,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     180,
+     1319,
+     899,
+     1523
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       180,
+       269,
+       899,
+       473
+      ],
+      "face_overlap_px": 1181139,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 14,
+      "edge_density": 0.0142,
+      "overlap_times_s": [
+       8.38,
+       8.62,
+       8.88,
+       9.12,
+       9.38,
+       9.62,
+       9.88,
+       10.12,
+       10.38,
+       10.62,
+       10.88,
+       11.12
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       180,
+       1319,
+       899,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0547,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "It looked just like them,",
+     "names and all,"
+    ],
+    "start_s": 12.0833,
+    "end_s": 15.2917,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     106,
+     269,
+     972,
+     467
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       106,
+       269,
+       972,
+       467
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       106,
+       1319,
+       972,
+       1517
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 2400552,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": [
+       12.08,
+       12.33,
+       12.58,
+       12.83,
+       13.08,
+       13.33,
+       13.58,
+       13.83,
+       14.08,
+       14.33,
+       14.58,
+       14.83
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "so Tom's stern face",
+     "gave up."
+    ],
+    "start_s": 15.7917,
+    "end_s": 18.2917,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     169,
+     268,
+     912,
+     473
+    ],
+    "status": "clear",
+    "samples": 11,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       169,
+       268,
+       912,
+       473
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       169,
+       1318,
+       912,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 382609,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0436,
+      "overlap_times_s": [
+       15.79,
+       16.04,
+       16.29,
+       16.54,
+       16.79,
+       17.04,
+       17.29,
+       17.54,
+       17.79,
+       18.04,
+       18.25
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Mr. No Gifts gave it",
+     "his own nightstand."
+    ],
+    "start_s": 18.7917,
+    "end_s": 22.0,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     170,
+     1318,
+     909,
+     1523
+    ],
+    "status": "FORCED: TOP covers Tom's head all through 5a; LOWER sits on the nightstand drawer, his hand and the bed (YuNet false 'faces' on the bed and hand); the bottom-anchored push keeps the dome base above the card, TOUCHES EYES/MOUTH",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       170,
+       268,
+       909,
+       473
+      ],
+      "face_overlap_px": 799450,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 20,
+      "edge_density": 0.0129,
+      "overlap_times_s": [
+       18.79,
+       19.04,
+       19.29,
+       19.54,
+       19.79,
+       20.04,
+       20.29,
+       20.54,
+       20.79,
+       21.04,
+       21.29,
+       21.54
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       170,
+       1318,
+       909,
+       1523
+      ],
+      "face_overlap_px": 361854,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 1,
+      "edge_density": 0.0226,
+      "overlap_times_s": [
+       19.29,
+       19.54,
+       19.79,
+       20.04,
+       20.29,
+       20.54,
+       20.79,
+       21.04,
+       21.29,
+       21.54,
+       21.79,
+       21.96
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "The couple on it",
+     "gave Tom an idea,"
+    ],
+    "start_s": 22.5,
+    "end_s": 25.7083,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     196,
+     269,
+     883,
+     473
+    ],
+    "status": "FORCED: LOWER covers the lit dome; TOP sits on the crown of Tom's hair only (top-anchored push moves both heads down), forehead and eyes clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       196,
+       269,
+       883,
+       473
+      ],
+      "face_overlap_px": 397574,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0043,
+      "overlap_times_s": [
+       22.5,
+       22.75,
+       23.0,
+       23.25,
+       23.5,
+       23.75,
+       24.0,
+       24.25,
+       24.5,
+       24.75,
+       25.0,
+       25.25
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       196,
+       1319,
+       883,
+       1523
+      ],
+      "face_overlap_px": 230706,
+      "protect_overlap_px": 356505,
+      "eye_mouth_hits": 6,
+      "edge_density": 0.0316,
+      "overlap_times_s": [
+       22.5,
+       22.75,
+       23.0,
+       23.25,
+       23.5,
+       23.75,
+       24.0,
+       24.25,
+       24.5,
+       24.75,
+       25.0,
+       25.25
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "so he carried Nina",
+     "just like them."
+    ],
+    "start_s": 26.2083,
+    "end_s": 29.0417,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     194,
+     1319,
+     885,
+     1523
+    ],
+    "status": "FORCED: TOP covers both faces; LOWER sits on Tom's hand and Nina's legs (YuNet false 'faces'); the dome at frame-left (x<=180) is clear of the card (x 200-879), TOUCHES EYES/MOUTH",
+    "samples": 13,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       194,
+       269,
+       885,
+       473
+      ],
+      "face_overlap_px": 862638,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 17,
+      "edge_density": 0.0032,
+      "overlap_times_s": [
+       26.21,
+       26.46,
+       26.71,
+       26.96,
+       27.21,
+       27.46,
+       27.71,
+       27.96,
+       28.21,
+       28.46,
+       28.71,
+       28.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       194,
+       1319,
+       885,
+       1523
+      ],
+      "face_overlap_px": 345591,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 5,
+      "edge_density": 0.0129,
+      "overlap_times_s": [
+       26.21,
+       26.46,
+       27.46,
+       27.71,
+       27.96,
+       28.46,
+       28.71,
+       28.96,
+       29.0
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

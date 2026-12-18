@@ -1,0 +1,213 @@
+{
+ "crop_y0": {
+  "HA": 210,
+  "2a": 285,
+  "2b": 225,
+  "3": 285,
+  "4": 285,
+  "4b": 255,
+  "5a": 285,
+  "5b": 215,
+  "5c": 315,
+  "5d": 285,
+  "HB": 330
+ },
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "Tom banned",
+     "Valentine's gifts,"
+    ],
+    "start_s": 0.2,
+    "end_s": 2.6,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "but Nina got him",
+     "one anyway."
+    ],
+    "start_s": 2.6,
+    "end_s": 5.2,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So Tom wouldn't",
+     "even look."
+    ],
+    "start_s": 5.7083,
+    "end_s": 7.875,
+    "zone": "TOP",
+    "status": "FLAG: overlap 87025 px2"
+   },
+   {
+    "lines": [
+     "But Nina held it up,",
+     "watching his face."
+    ],
+    "start_s": 8.375,
+    "end_s": 11.5833,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "It looked just like them,",
+     "names and all,"
+    ],
+    "start_s": 12.0833,
+    "end_s": 15.2917,
+    "zone": "TOP",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "so Tom's stern face",
+     "gave up."
+    ],
+    "start_s": 15.7917,
+    "end_s": 18.2917,
+    "zone": "TOP",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Mr. No Gifts gave it",
+     "his own nightstand."
+    ],
+    "start_s": 18.7917,
+    "end_s": 22.0,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 316335 px2"
+   },
+   {
+    "lines": [
+     "The couple on it",
+     "gave Tom an idea,"
+    ],
+    "start_s": 22.5,
+    "end_s": 25.7083,
+    "zone": "TOP",
+    "status": "FLAG: overlap 206632 px2"
+   },
+   {
+    "lines": [
+     "so he carried Nina",
+     "just like them."
+    ],
+    "start_s": 26.2083,
+    "end_s": 29.0417,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 324483 px2"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "Tom said no gifts",
+     "this year,"
+    ],
+    "start_s": 0.2,
+    "end_s": 3.0,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 1139894 px2"
+   },
+   {
+    "lines": [
+     "and he meant it."
+    ],
+    "start_s": 3.0,
+    "end_s": 5.2,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So Tom wouldn't",
+     "even look."
+    ],
+    "start_s": 5.7083,
+    "end_s": 7.875,
+    "zone": "TOP",
+    "status": "FLAG: overlap 87025 px2"
+   },
+   {
+    "lines": [
+     "But Nina held it up,",
+     "watching his face."
+    ],
+    "start_s": 8.375,
+    "end_s": 11.5833,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "It looked just like them,",
+     "names and all,"
+    ],
+    "start_s": 12.0833,
+    "end_s": 15.2917,
+    "zone": "TOP",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "so Tom's stern face",
+     "gave up."
+    ],
+    "start_s": 15.7917,
+    "end_s": 18.2917,
+    "zone": "TOP",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Mr. No Gifts gave it",
+     "his own nightstand."
+    ],
+    "start_s": 18.7917,
+    "end_s": 22.0,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 316335 px2"
+   },
+   {
+    "lines": [
+     "The couple on it",
+     "gave Tom an idea,"
+    ],
+    "start_s": 22.5,
+    "end_s": 25.7083,
+    "zone": "TOP",
+    "status": "FLAG: overlap 206632 px2"
+   },
+   {
+    "lines": [
+     "so he carried Nina",
+     "just like them."
+    ],
+    "start_s": 26.2083,
+    "end_s": 29.0417,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 324483 px2"
+   }
+  ]
+ },
+ "cut": {
+  "HA": 0.0,
+  "2a": 0.0,
+  "2b": 0.0,
+  "3": 0.177,
+  "4": 0,
+  "4b": 0.0,
+  "5a": 0.0,
+  "5b": 0.0,
+  "5c": 0.0,
+  "5d": 0.0,
+  "HB": 0.0
+ }
+}

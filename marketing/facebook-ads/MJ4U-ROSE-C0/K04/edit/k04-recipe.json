@@ -1,0 +1,478 @@
+{
+ "concept": "K04",
+ "version": "v01-PREVIEW-PENDING",
+ "script": "marketing/facebook-ads/MJ4U-ROSE-C0/K04/script.md",
+ "duration_s": 35.0,
+ "band_center_y": 360,
+ "caption_box": null,
+ "hook_window_s": 5.2,
+ "video_route": "BOTSD Seedance 2.5 1080p (sd25hd), every clip; frames PlenxAI Nano Banana Pro 2K (CLIPS-MANIFEST.md)",
+ "music_src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/_MUSIC/ROSE-lyria-splice.wav",
+ "segments": {
+  "HA": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-HA-t1.mp4",
+   "in_s": 0.0,
+   "out_s": 2.792,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "ease": "smooth",
+    "note": "edit push-in from frame 1 (held dome, 05-NOTES N1)"
+   },
+   "caption_protect": [
+    [
+     390,
+     640,
+     660,
+     1130
+    ]
+   ]
+  },
+  "HB": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-HB-t1.mp4",
+   "in_s": 0.6,
+   "out_s": 3.392,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     700,
+     700
+    ],
+    "out": [
+     700,
+     700
+    ],
+    "ease": "smooth",
+    "note": "push toward Tom's face from frame 1"
+   },
+   "caption_protect": [
+    [
+     430,
+     800,
+     680,
+     1270
+    ]
+   ]
+  },
+  "2a": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-2a-t1.mp4",
+   "in_s": 0.5,
+   "out_s": 3.208,
+   "caption_protect": [
+    [
+     380,
+     730,
+     600,
+     1040
+    ]
+   ],
+   "note": "locked by design (script 2a)"
+  },
+  "2b": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-2b-t1.mp4",
+   "in_s": 0.8,
+   "out_s": 3.383,
+   "move": {
+    "zoom": [
+     1.04,
+     1.04
+    ],
+    "src": [
+     [
+      520,
+      960
+     ],
+     [
+      562,
+      960
+     ]
+    ],
+    "out": [
+     540,
+     960
+    ],
+    "ease": "linear",
+    "note": "edit drift ~4 % right (05-NOTES N2), static 1.04 crop to make room"
+   },
+   "caption_protect": [
+    [
+     220,
+     940,
+     420,
+     1300
+    ]
+   ]
+  },
+  "3": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-3-t1.mp4",
+   "in_s": 0.25,
+   "out_s": 3.958,
+   "move": {
+    "zoom": [
+     1.04,
+     1.08
+    ],
+    "src": [
+     540,
+     1920
+    ],
+    "out": [
+     540,
+     1920
+    ],
+    "ease": "smooth",
+    "note": "push anchored on the bottom edge (K21 lesson): lifts the dome base (raw y~1318) to <=1294 so card 2 (LOWER) clears it; Tom's head top (~y 250) stays in frame"
+   },
+   "caption_protect": [
+    [
+     390,
+     850,
+     660,
+     1335
+    ]
+   ]
+  },
+  "4": {
+   "type": "still",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/cuts/_prep/K04-4-PLACEHOLDER-2x.png",
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "ease": "linear",
+    "note": "PLACEHOLDER: real 'Nina & Tom' preview pending; linear push so the still never stops"
+   },
+   "caption_protect": [
+    [
+     120,
+     1180,
+     2040,
+     3100
+    ]
+   ]
+  },
+  "4b": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-4b-t1.mp4",
+   "in_s": 0.6,
+   "out_s": 3.558,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "ease": "smooth"
+   },
+   "caption_protect": [
+    [
+     390,
+     980,
+     680,
+     1420
+    ]
+   ]
+  },
+  "5a": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-5a-r2.mp4",
+   "in_s": 0.0,
+   "out_s": 3.708,
+   "move": {
+    "zoom": [
+     1.03,
+     1.07
+    ],
+    "src": [
+     540,
+     1920
+    ],
+    "out": [
+     540,
+     1920
+    ],
+    "ease": "smooth",
+    "note": "push anchored on the bottom edge: dome base (raw y~1318) to <=1300 then 1276, clear of card 5 (LOWER); Tom's head top (~y 150-175 raw) stays in"
+   },
+   "caption_protect": [
+    [
+     210,
+     1020,
+     370,
+     1335
+    ]
+   ]
+  },
+  "5b": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-5b-t1.mp4",
+   "in_s": 0.0,
+   "out_s": 3.75,
+   "move": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "src": [
+     300,
+     0
+    ],
+    "out": [
+     300,
+     0
+    ],
+    "ease": "smooth",
+    "note": "push anchored on the top edge (left of centre): moves both heads down under the TOP card and keeps the whole lit dome (base ~y 1610 raw) in frame; LOWER would sit on the dome"
+   },
+   "caption_protect": [
+    [
+     30,
+     1070,
+     320,
+     1620
+    ]
+   ]
+  },
+  "5c": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-5c-t2.mp4",
+   "in_s": 0.3,
+   "out_s": 3.592,
+   "caption_protect": [
+    [
+     15,
+     1090,
+     180,
+     1430
+    ]
+   ],
+   "note": "generated small arc; no edit move"
+  },
+  "5d": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/clips/CLIP-5d-r2.mp4",
+   "in_s": 0.4,
+   "out_s": 3.15,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "ease": "smooth"
+   },
+   "caption_protect": [
+    [
+     10,
+     900,
+     190,
+     1300
+    ]
+   ]
+  },
+  "6": {
+   "type": "endcard"
+  }
+ },
+ "endcard": {
+  "render": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/cuts/_prep/K04-6-PLACEHOLDER-plate-2x.png"
+ },
+ "arms": [
+  {
+   "id": "A",
+   "ad_key": "MJ4U-ROSE_C0_K04X1-H51_E0",
+   "timeline": [
+    {
+     "seg": "HA",
+     "start_s": 0.0,
+     "end_s": 2.7917
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "Tom banned",
+      "Valentine's gifts,"
+     ],
+     "start_s": 0.2,
+     "end_s": 2.6,
+     "size": 76
+    },
+    {
+     "lines": [
+      "but Nina got him",
+      "one anyway."
+     ],
+     "start_s": 2.6,
+     "end_s": 5.2,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "ad_key": "MJ4U-ROSE_C0_K04X1-H52_E0",
+   "timeline": [
+    {
+     "seg": "HB",
+     "start_s": 0.0,
+     "end_s": 2.7917
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "Tom said no gifts",
+      "this year,"
+     ],
+     "start_s": 0.2,
+     "end_s": 3.0,
+     "size": 76,
+     "force_zone": "LOWER",
+     "force_reason": "one band for the whole hook in both arms; TOP would touch Tom's head on 2a (f67-71). LOWER on HB sits on Nina's hands and the lower box (YuNet false 'face'), the dome stands above it in the box"
+    },
+    {
+     "lines": [
+      "and he meant it."
+     ],
+     "start_s": 3.0,
+     "end_s": 5.2,
+     "size": 76
+    }
+   ]
+  }
+ ],
+ "body_timeline": [
+  {
+   "seg": "2a",
+   "start_s": 2.7917,
+   "end_s": 5.5
+  },
+  {
+   "seg": "2b",
+   "start_s": 5.5,
+   "end_s": 8.0833
+  },
+  {
+   "seg": "3",
+   "start_s": 8.0833,
+   "end_s": 11.7917
+  },
+  {
+   "seg": "4",
+   "start_s": 11.7917,
+   "end_s": 15.5417
+  },
+  {
+   "seg": "4b",
+   "start_s": 15.5417,
+   "end_s": 18.5
+  },
+  {
+   "seg": "5a",
+   "start_s": 18.5,
+   "end_s": 22.2083
+  },
+  {
+   "seg": "5b",
+   "start_s": 22.2083,
+   "end_s": 25.9583
+  },
+  {
+   "seg": "5c",
+   "start_s": 25.9583,
+   "end_s": 29.25
+  },
+  {
+   "seg": "5d",
+   "start_s": 29.25,
+   "end_s": 32.0
+  },
+  {
+   "seg": "6",
+   "start_s": 32.0,
+   "end_s": 35.0
+  }
+ ],
+ "body_captions": [
+  {
+   "lines": [
+    "So Tom wouldn't",
+    "even look."
+   ],
+   "start_s": 5.7083,
+   "end_s": 7.875,
+   "size": 76
+  },
+  {
+   "lines": [
+    "But Nina held it up,",
+    "watching his face."
+   ],
+   "start_s": 8.375,
+   "end_s": 11.5833,
+   "size": 76
+  },
+  {
+   "lines": [
+    "It looked just like them,",
+    "names and all,"
+   ],
+   "start_s": 12.0833,
+   "end_s": 15.2917,
+   "size": 76
+  },
+  {
+   "lines": [
+    "so Tom's stern face",
+    "gave up."
+   ],
+   "start_s": 15.7917,
+   "end_s": 18.2917,
+   "size": 76
+  },
+  {
+   "lines": [
+    "Mr. No Gifts gave it",
+    "his own nightstand."
+   ],
+   "start_s": 18.7917,
+   "end_s": 22.0,
+   "size": 76,
+   "force_zone": "LOWER",
+   "force_reason": "TOP covers Tom's head all through 5a; LOWER sits on the nightstand drawer, his hand and the bed (YuNet false 'faces' on the bed and hand); the bottom-anchored push keeps the dome base above the card"
+  },
+  {
+   "lines": [
+    "The couple on it",
+    "gave Tom an idea,"
+   ],
+   "start_s": 22.5,
+   "end_s": 25.7083,
+   "size": 76,
+   "force_zone": "TOP",
+   "force_reason": "LOWER covers the lit dome; TOP sits on the crown of Tom's hair only (top-anchored push moves both heads down), forehead and eyes clear"
+  },
+  {
+   "lines": [
+    "so he carried Nina",
+    "just like them."
+   ],
+   "start_s": 26.2083,
+   "end_s": 29.0417,
+   "size": 76,
+   "force_zone": "LOWER",
+   "force_reason": "TOP covers both faces; LOWER sits on Tom's hand and Nina's legs (YuNet false 'faces'); the dome at frame-left (x<=180) is clear of the card (x 200-879)"
+  }
+ ],
+ "notes": "v01-PREVIEW-PENDING (2026-12-18): shot 4 (names close-up) and the end-card plate are PLACEHOLDERS until the owner's real 'Nina & Tom' personalizer preview arrives; not for upload. Cards re-timed so each starts >=0.2 s after its own shot's cut and ends >=0.2 s before the next (each card over the one shot that shows it); text verbatim; every card >= its sheet length."
+}

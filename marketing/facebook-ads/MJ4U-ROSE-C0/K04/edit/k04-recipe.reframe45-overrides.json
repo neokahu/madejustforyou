@@ -1,0 +1,38 @@
+{
+ "notes": "v01-PREVIEW-PENDING (2026-12-18). Card zones follow the 9:16 forced zones: H-B1 LOWER (one band through HB and 2a), card 6 TOP over 5b (LOWER = the lit dome). HB window y0 330 (the detector's 555 cut Tom's head once the hook card was forced LOWER). 5b: 4:5 cannot hold the TOP card, both heads and the whole dome (hair crown ~y 360 to dome base ~y 1610 raw = 1250 rows + a 200-row card); 4:5-only push 1.00->1.03 anchored top, window y0 215: the card sits on the crown of Tom's hair down to about his hairline, the lower part of the black dome base is trimmed (glass, rose and print stay in). Shot 3 window y0 285 (detector) trims the top of Tom's head above the brows; lowering it would put card 2 on the dome base.",
+ "crop_y0": {
+  "HB": 330,
+  "5b": 215
+ },
+ "zone": [
+  {
+   "start_s": 0.2,
+   "arm": "B",
+   "zone": "LOWER",
+   "reason": "one band for the hook card across HB and 2a (TOP meets Tom's head on 2a)"
+  },
+  {
+   "start_s": 22.5,
+   "zone": "TOP",
+   "reason": "LOWER covers the lit dome"
+  }
+ ],
+ "move": {
+  "5b": {
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "src": [
+    300,
+    0
+   ],
+   "out": [
+    300,
+    0
+   ],
+   "ease": "smooth",
+   "note": "4:5 only: smaller top-anchored push so the TOP card, both heads and most of the dome fit 1350 rows"
+  }
+ }
+}
