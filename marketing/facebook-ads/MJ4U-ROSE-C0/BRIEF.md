@@ -46,3 +46,12 @@ Rulings:
 3. Reserves: K01-B H81, K10-A H83 (need a muted cold read before promotion).
 4. The real product photo is saved as `products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/designs/K21-william-sophia-sample-photo.png` (gitignored).
 **Next:** role 05 shot lists + reference plans (text only); Gate B waits on the owner's 5 previews (`designs/EXPORTS-NEEDED.md`).
+
+## Producer rulings 2026-12-18 after the 05 planning pass
+1. **Clip-form product lock adopted** (PRODUCT-LOCK.md §9.6): frame prompts carry the full lock line word for word; clip prompts carry the short clip form word for word, so held clips stay near the 100-word guard cap. Reason: the full 34-word lock pushed two thirds of clips to 105-135 words. One documented change, logged here.
+2. **True size wins over script framing hints.** Script lines asking the dome to fill ≥1/3 (K02 3a/3b, K01 3b) or ≥1/6 (K01 5d) are replaced by the true-scale dome (21 cm, just under head height). 04 adjusts wording only if a caption depended on it (none does).
+3. **One shared switch-on test:** K09 shot 3 proves the light-coming-on method for the round; while K09 waits on its preview, the same test runs on K21's lamp (no preview needed). K21 Gate B starts first.
+4. **K10 slow dance:** test on Seedance (nova) first; the Kling 4.0 comparison runs only if the Seedance take fails, within the $40 cap.
+5. **Cast spread:** to keep Ben (K02), William (K21) and Tom (K04) apart, Tom is recast Latino with thick black hair and a short black beard; Jess (K01) medium-brown skin, Maya light skin. EXPORTS-NEEDED.md updated before the owner exports.
+6. **Real-artwork plate layout** (K21 05 proposal) adopted: photo full width below y≈560, captions in the band above, so no caption covers the note or names.
+7. Staging re-stages listed in each 05-NOTES (one action per shot, hand-overs across cuts, locked camera on held domes with the push in the edit) are accepted; no caption words or timings change.
