@@ -1,0 +1,212 @@
+{
+ "crop_y0": {
+  "HA": 240,
+  "2": 120,
+  "3a": 210,
+  "3b": 285,
+  "4b": 285,
+  "5a": 60,
+  "5b": 300,
+  "5c": 150,
+  "5d": 255,
+  "HB": 180
+ },
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "By Friday, only one",
+     "rose still stood."
+    ],
+    "start_s": 0.2,
+    "end_s": 3.2,
+    "zone": "TOP",
+    "status": "FLAG: overlap 14710 px2"
+   },
+   {
+    "lines": [
+     "But for years, William's",
+     "roses died by Friday."
+    ],
+    "start_s": 3.2,
+    "end_s": 6.7,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So this year, he wanted",
+     "one that stayed."
+    ],
+    "start_s": 7.2,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 10.4,
+    "end_s": 12.2,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 63817 px2"
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 12.2,
+    "end_s": 13.625,
+    "zone": "TOP",
+    "status": "FLAG: overlap 73677 px2"
+   },
+   {
+    "lines": [
+     "the two of them, with",
+     "both their names."
+    ],
+    "start_s": 14.4,
+    "end_s": 17.625,
+    "zone": "TOP",
+    "status": "FLAG: overlap 77733 px2"
+   },
+   {
+    "lines": [
+     "Sophia switched it on",
+     "and pulled him close."
+    ],
+    "start_s": 18.2,
+    "end_s": 20.4,
+    "zone": "TOP",
+    "status": "FLAG: overlap 536721 px2"
+   },
+   {
+    "lines": [
+     "Sophia switched it on",
+     "and pulled him close."
+    ],
+    "start_s": 20.4,
+    "end_s": 21.6,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "This time, Friday came",
+     "and the rose stayed."
+    ],
+    "start_s": 24.2,
+    "end_s": 27.4,
+    "zone": "TOP",
+    "status": "FLAG: overlap 91316 px2"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "William finally found",
+     "a rose that stays."
+    ],
+    "start_s": 0.2,
+    "end_s": 3.2,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 4028 px2"
+   },
+   {
+    "lines": [
+     "But for years, William's",
+     "roses died by Friday."
+    ],
+    "start_s": 3.2,
+    "end_s": 6.7,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So this year, he wanted",
+     "one that stayed."
+    ],
+    "start_s": 7.2,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 10.4,
+    "end_s": 12.2,
+    "zone": "LOWER",
+    "status": "FLAG: overlap 63817 px2"
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 12.2,
+    "end_s": 13.625,
+    "zone": "TOP",
+    "status": "FLAG: overlap 73677 px2"
+   },
+   {
+    "lines": [
+     "the two of them, with",
+     "both their names."
+    ],
+    "start_s": 14.4,
+    "end_s": 17.625,
+    "zone": "TOP",
+    "status": "FLAG: overlap 77733 px2"
+   },
+   {
+    "lines": [
+     "Sophia switched it on",
+     "and pulled him close."
+    ],
+    "start_s": 18.2,
+    "end_s": 20.4,
+    "zone": "TOP",
+    "status": "FLAG: overlap 536721 px2"
+   },
+   {
+    "lines": [
+     "Sophia switched it on",
+     "and pulled him close."
+    ],
+    "start_s": 20.4,
+    "end_s": 21.6,
+    "zone": "LOWER",
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "This time, Friday came",
+     "and the rose stayed."
+    ],
+    "start_s": 24.2,
+    "end_s": 27.4,
+    "zone": "TOP",
+    "status": "FLAG: overlap 91316 px2"
+   }
+  ]
+ },
+ "cut": {
+  "HA": 0.0,
+  "2": 0.0,
+  "3a": 0.227,
+  "3b": 0.278,
+  "4b": 0.0,
+  "5a": 0.0,
+  "5b": 0.207,
+  "5c": 0.0,
+  "5d": 0.0,
+  "HB": 0.0
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "notes": "Set from QA of the first 4:5 sheet (2026-12-18). 3a: the detector's window (y0 255) cut William's face at the nose; y0 210 keeps his eyes (crown trimmed, OTS framing) and C2 sits low (centre 1125, box ~1030-1220) under the dome. 5b: the detector put C5's tail in TOP over William's face; the 9:16 static 9% crop is dropped for 4:5, window y0 300 (William's crown trimmed, eyes in), card low under the dome base. Hook B card set low (centre 1125) so it clears the dome base in HB.",
+ "crop_y0": {
+  "3a": 210,
+  "5b": 300
+ },
+ "move": {
+  "5b": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "ease": "smooth",
+   "note": "4:5 only: no static crop"
+  }
+ },
+ "zone": [
+  {
+   "start_s": 7.2,
+   "zone": "LOWER",
+   "seg_center_y": {
+    "3a": 1125,
+    "3b": 1125
+   },
+   "reason": "under the dome in 3a's tighter 4:5 window"
+  },
+  {
+   "start_s": 20.4,
+   "zone": "LOWER",
+   "seg_center_y": {
+    "5b": 1125
+   },
+   "reason": "TOP covers William's face in 4:5; low card under the dome base"
+  },
+  {
+   "start_s": 0.2,
+   "arm": "B",
+   "zone": "LOWER",
+   "seg_center_y": {
+    "HB": 1125,
+    "2": 1125
+   },
+   "reason": "hook B: low card clears the dome base in HB's 4:5 window"
+  }
+ ]
+}
