@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom. She watches his face, not the lamp, with a small hopeful smile. He stares down at the lamp in her hands, his brows held; then his brows lift a little in quiet surprise as he recognises the couple printed on it. Natural motion blur, visible skin texture. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Held upright and level, its base resting on two cupped palms at the chest, its top below the chin, a little shorter than the forearm. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Their faces, hair and clothes remain exactly as in @image1; both stay whole in frame with the framing of @image1; five fingers per hand.",
+ "images": [
+  "@file:frames/FF-3.png"
+ ]
+}

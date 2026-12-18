@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and Image 2 as the lamp's structure and texture reference, edit Image 1: keep the woman, her face, hair, sweater, pose and the living room exactly as in Image 1. Make the lamp about 15 percent smaller, so its top sits lower, below her collarbone line, while her two cupped palms still rest under its base at the chest. The rose inside is fully ruby red like Image 2, a clean bloom of red petals. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Held upright and level, its base resting on two cupped palms at the chest, its top below the chin, a little shorter than the forearm. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_rejected/SC-HELD-K04-t1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/_build/P-CLEAN-K04-UNLIT-tight.png"
+ ]
+}

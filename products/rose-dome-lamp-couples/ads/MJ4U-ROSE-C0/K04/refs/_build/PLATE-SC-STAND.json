@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background and furniture reference, create a photograph of the walnut nightstand at the right side of the bed in Image 1, seen square-on at nightstand-top height, vertical frame, 50mm lens. The nightstand's wide walnut top runs across the frame and fills about 85 percent of the frame width, its front edge in the lower third, its drawer below. A plain white ceramic mug stands at the left end of the top; the rest of the top is bare clean walnut. Behind it the sage-green wall and the edge of the white linen bed. Warm late-afternoon light from camera-left, a soft shadow of the mug on the walnut. True-to-life colour, the look of a real home photo.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/LOC-BR.png"
+ ]
+}

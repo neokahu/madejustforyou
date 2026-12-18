@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the composition reference and Images 2 and 3 as the woman's character reference, keep everything in Image 1 exactly as it is: the lamp with its size, position, rose, leaves and printed couple, her pose, her right fingertip resting on the rim of the black base, her left forearm on the oak under her chin, her red knit top, the vase, the nightstand and the moonlight. Change only her face and hair to match the woman in Images 2 and 3: the same woman, about 33, with light golden blonde long hair in loose soft waves, a few light freckles, and the same face shape, eyes, nose and mouth as Images 2 and 3.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-5a-r4.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V2.png"
+ ]
+}

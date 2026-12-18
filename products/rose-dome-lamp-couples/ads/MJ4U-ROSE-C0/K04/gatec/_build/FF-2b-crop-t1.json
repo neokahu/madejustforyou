@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the base image and Image 2 as the lamp's structure and texture reference, edit Image 1 inside the clear dome only: keep the rose, and add the gold leaves, the dark leaf, the small red heart flecks and the small printed 3D-cartoon couple from Image 2 (the man with black hair and beard carrying the woman with long black hair, kissing) standing on the base in front of the stem, at the same proportion to the dome as in Image 2. Keep the dome outline, its size and position, the black base, her hands and everything outside the dome exactly as in Image 1. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Held upright and level, its base resting on two cupped palms at the chest, its top below the chin, a little shorter than the forearm. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_build/FF-2b-crop-src.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/product/P-CLEAN-K04-UNLIT.png"
+ ]
+}

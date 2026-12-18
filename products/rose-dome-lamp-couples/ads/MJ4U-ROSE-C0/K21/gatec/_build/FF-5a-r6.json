@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the composition reference and Images 2, 3 and 4 as the woman's character reference, replace the woman in Image 1 with the woman from Images 2, 3 and 4, in the same pose: her chin resting on her left forearm on the oak, her right index fingertip on the rim of the black base. She is about 33, with a smooth youthful face, bright light golden blonde hair falling in loose soft waves, a few faint freckles; gentle soft light from camera-left falls on her face so her features read clearly. Keep the lamp with its size, position, rose, leaves and printed couple, the vase, the nightstand, her red knit top and the blue moonlit room exactly as in Image 1.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-5a-r5.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/_build/REF-Sophia-3b-face.png"
+ ]
+}

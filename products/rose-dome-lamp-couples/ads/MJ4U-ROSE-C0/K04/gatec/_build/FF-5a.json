@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, Image 2 as the lamp's structure and texture reference and Image 3 as the lamp's size reference, edit Image 1. Place the exact lamp from Image 2 inside the red rectangle, filling it edge to edge and no larger, its base resting on the front of the walnut nightstand top, in front of the charger, printed front turned toward the camera; remove the red rectangle. The lamp stands at the same distance from camera as the man, its height about the same as his head. Keep the man, the woman, their faces, poses and clothes, the book, the charger, the open drawer, the bed and the golden late-afternoon light exactly as in Image 1. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. The lamp catches the warm sun from camera-left, a soft shadow of its base on the walnut. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_build/PLATE-5a-marked.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/_build/P-CLEAN-K04-UNLIT-tight.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/SC-STAND-K04.png"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference and Image 2 as the lamp's structure and texture reference, edit Image 1. Replace the large lamp she holds with the exact lamp from Image 2 placed inside the red rectangle, filling it edge to edge and no larger, printed front to camera; remove the red rectangle and the old lamp, continuing her sweater behind where it stood. Her two cupped palms rest together under the black base at the bottom of the rectangle, ten fingers, ring fingers bare. Keep her face, raised brows, hair, sweater, the sofa, the man in the doorway with his mug and the room exactly as in Image 1. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Held upright and level, its base resting on two cupped palms at the chest, its top below the chin, a little shorter than the forearm. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_build/FF-HA-r2-marked.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/_build/P-CLEAN-K04-UNLIT-tight.png"
+ ]
+}

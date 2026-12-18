@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom. The man holds the wilted roses up by their stems and looks at them, then gives them a small rueful shake; a few dry dark petals fall. In the doorway the woman rolls her eyes with a fond, teasing grin and laughs. Near the end he lowers the roses into the open bin and shrugs at her with a sheepish smile. Natural motion blur, shallow depth of field, visible skin texture. The roses stay wilted and dark red; their faces, hair and clothes remain exactly as in @image1; five fingers per hand.",
+ "images": [
+  "@file:frames/FF-2-r5.png"
+ ]
+}

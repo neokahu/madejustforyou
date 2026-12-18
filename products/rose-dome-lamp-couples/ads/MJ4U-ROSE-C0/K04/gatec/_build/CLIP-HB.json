@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom. The woman slowly lifts the open gift box a hand's width higher toward him, a teasing grin spreading. The man keeps his arms crossed and his brows down; the corner of his mouth twitches toward a smile and he presses it flat again, mock-stern. Natural motion blur, visible skin texture. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. The lamp stays upright inside the box. Their faces, hair and clothes remain exactly as in @image1; both stay whole in frame with the framing of @image1; five fingers per hand.",
+ "images": [
+  "@file:frames/FF-HB.png"
+ ]
+}

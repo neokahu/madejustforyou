@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, edit Image 1: keep the woman, the man, their faces, his pointing hand, the open box, the sofa, the room and the lamp with its size, rose, printed couple and position exactly as in Image 1. Change only her hands: both her hands now hold the lamp, her two cupped palms resting together under its black base in front of her chest, ten fingers, ring fingers bare. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Held upright and level, its base resting on two cupped palms at the chest, its top below the chin, a little shorter than the forearm. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_rejected/FF-2a-r2.png"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the bedroom, nightstand, vase and the woman's face reference, and Images 2 and 3 as the woman's character reference, create a night photograph. Close shot at nightstand-top height, vertical frame, 50mm lens. The pale-oak nightstand stands right beside the bed; its top runs across the lower third of the frame, front edge near the bottom; the vase of red roses stands at the back-left of the top; the right half of the top is bare clean oak. The woman from Images 1, 2 and 3, about 33, in her red knit top, lies on her front at the edge of the mattress beside the nightstand, her chin resting on her folded left forearm on the oak at the back of the top, her face in the left half of the frame just above the oak, at the same distance from camera as the centre of the top. Her face is youthful with smooth even skin and only a few faint freckles, her bright golden blonde hair in loose soft waves, a soft curious half-smile, eyes on the bare right half of the top. Her right arm reaches across the oak, her hand resting on the oak at the right half of the top, index finger extended. A soft warm light from the open hallway door off-screen at camera-left falls on her face; the rest of the room is cool blue moonlight. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/PLATE-3b-lid.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V2.png"
+ ]
+}

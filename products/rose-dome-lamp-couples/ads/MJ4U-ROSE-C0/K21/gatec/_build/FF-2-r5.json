@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the kitchen, wardrobe, lighting and composition reference, Images 2 and 3 as the man's character reference and Image 4 as the woman's character reference, create a morning photograph in the same kitchen with the same camera position and lens as Image 1. Frame-right middle ground: the man from Images 2 and 3 in the same charcoal t-shirt and dark trousers stands beside the steel pedal bin with its lid open; his right hand holds a bunch of a dozen wilted red roses upside down by the stems, chest-high above the open bin, the dark red heads drooping and shrivelled, browning at the petal edges; his left hand rests on his hip; he looks at the roses with a rueful half-smile. Frame-left, in the hall doorway: the woman from Image 4 in the same cream waffle robe over a grey t-shirt leans her shoulder against the door frame, a plain white mug held in both hands at her chest, watching him with a fond, teasing smile. Both faces in the upper half of the frame; the wilted roses in the middle of the frame, large and clearly visible. Cool grey morning daylight from the left, slightly flat. Natural photograph, visible skin texture. Ten fingers each.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-2-r4.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V3.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png"
+ ]
+}

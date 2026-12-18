@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom. The woman looks straight into the lens, her eyes widening and her daring half-smile growing, playful. Behind her in the doorway the man turns his head over his left shoulder toward her, his brows drawing down, the mug still at his waist. Natural motion blur, visible skin texture. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Held upright and level, its base resting on two cupped palms at the chest, its top below the chin, a little shorter than the forearm. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Their faces, hair and clothes remain exactly as in @image1; both stay whole in frame with the framing of @image1; five fingers per hand.",
+ "images": [
+  "@file:frames/FF-HA.png"
+ ]
+}

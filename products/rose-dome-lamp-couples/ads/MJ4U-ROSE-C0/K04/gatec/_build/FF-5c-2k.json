@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and the exact composition, character and lighting reference, re-render Image 1 at full 2K detail: keep the couple, their faces, laughter, hands and pose, the bed, the dark room, the lit lamp with its size, rose, printed couple and position exactly as in Image 1; only add natural fine detail and sharpness, natural skin texture. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and surfaces. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_build/FF-5c-1k.png"
+ ]
+}

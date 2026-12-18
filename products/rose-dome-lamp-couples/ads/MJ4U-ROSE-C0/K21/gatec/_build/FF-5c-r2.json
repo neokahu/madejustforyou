@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the scene, character and lighting reference, recreate the same moment with the camera lower and a step further back: the same couple in the same pose, his right arm over her waist, her left hand resting on his hand, both faces in the middle of the frame with dark wall and blue moonlit curtain filling the upper third above their heads; the pale-oak nightstand top in the lower third, the lamp from Image 1 standing on it at the same position relative to the couple, at its true size next to their heads. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and surfaces. The printed couple stays small on the front; no lettering appears on the dome. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-5c-t1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/SC-STAND-K21.png"
+ ]
+}

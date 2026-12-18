@@ -149,3 +149,7 @@ With §2's lines, a held or in-box clip that also needs the PRINT line spends **
 - **Small boxes are ignored.** A box under ~12 % of the frame width (K21 HB-r5) came back at ~2x. Keep the box ≥ ~18 % of frame width; if the shot needs a smaller dome, frame the shot tighter instead.
 - **Measure "scale as read", side by side.** A dome in the near foreground can pass the nightstand ratio and still read taller than a face (K21 5a-t1, producer QA). In people shots stand the dome at the **same depth as the nearest face** (beside her on the nightstand, not between her and the lens) and check dome height ≈ 0.85-1.15 of that head (chin to crown) as seen.
 - **Switch wording:** never write "button" in a frame prompt; NBP draws a separate black puck on the surface. Write "her fingertip on the rear rim of the black base".
+
+### 9.10 Held-out on one palm (producer ruling 2026-12-18, K04 2a)
+- **Ruling:** an upright one-palm hold while holding the dome OUT toward someone is a natural hold, not a tray carry. The two-palm HELD rule applies to holding it at the chest.
+- **Extra STATE line (HELD-OUT-ONE, 15 words):** "Held upright and level on one open palm, held out toward him at arm's length." Used instead of HELD or HELD-OUT, still exactly one STATE line per prompt. First used on K04 CLIP-2a.

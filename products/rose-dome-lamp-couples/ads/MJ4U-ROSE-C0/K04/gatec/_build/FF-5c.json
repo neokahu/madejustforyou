@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, Image 2 as the lamp's structure and texture reference and Image 3 as the lamp's size reference, edit Image 1. Place the exact lamp from Image 2 inside the red rectangle, filling it edge to edge and no larger, its base resting on the walnut nightstand top at frame-left, printed front turned toward the camera; remove the red rectangle. Keep the couple, their faces, laughter, hands and pose, the bed and the dark room exactly as in Image 1. The lamp's warm glow is the soft key light on their faces from the left; the hallway door stays a warm rim from the right. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and surfaces. The printed couple stays small on the front; no lettering appears on the dome. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_build/PLATE-5c-marked.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/_build/P-CLEAN-K04-LIT-tight.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/SC-STAND-K04.png"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom; the framing of @image1 holds, both people whole in frame with space above their heads. The man slides the paperback off the nightstand into the open top drawer with his right hand, then straightens up and turns his head back over his shoulder at the woman with a proud grin. In the doorway she laughs and leans on the door frame. The lamp never moves. Natural motion blur, visible skin texture. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Their faces, hair and clothes remain exactly as in @image1; both stay whole in frame; five fingers per hand.",
+ "images": [
+  "@file:frames/FF-5a.png"
+ ]
+}

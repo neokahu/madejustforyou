@@ -1,0 +1,9 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "4:5",
+ "prompt": "Using Image 1 as the base image and the product structure reference, edit only the small printed 3D-cartoon couple on the front of the dome. Keep their pose exactly: the man carries the woman in front of him, her legs around his waist, her arms around his neck, kissing. Keep their outfit colours exactly: her red top and blue denim shorts, his grey t-shirt and blue jeans. Change only their skin and hair: the man becomes Latino with warm tan-brown skin, thick black hair and a short black beard; the woman becomes South Asian with medium brown skin and long straight black hair falling down her back. Keep the same soft cartoon 3D figurine style and the same size and position on the dome. Keep everything else exactly as in Image 1: the dome, the black base, the ruby rose, the gold leaves, the dark leaf, the red heart flecks, the LED wire, the light, the background and the framing. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": ["@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/product/P-CLEAN-LIT.png"]
+}

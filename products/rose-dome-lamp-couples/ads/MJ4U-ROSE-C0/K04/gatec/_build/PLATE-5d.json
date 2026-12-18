@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the bedroom background, Images 2 and 3 as the man's and the woman's character references, create a photograph. Medium close-up from chest height, vertical frame, 85mm lens, headroom above both heads. He keeps the face, thick black hair, short black beard, charcoal crewneck sweater and grey chinos of Image 2; she keeps the face, long straight black hair, teal ribbed sweater and dark jeans of Image 3. He sits on the edge of the bed holding her across his lap in his arms, his right arm around her back, her arms around his neck; their foreheads touch and both laugh softly, eyes open and crinkled. The walnut nightstand stands at frame-left right beside them, at the same distance from camera as their faces, its top in the lower-left of the frame, bare clean walnut. A small warm glow from the nightstand side touches their faces from the left. Night: the room is dark except a low warm light spilling from the open hallway door off-screen camera-right, a soft rim on both of them. Natural skin texture, true-to-life colour. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/LOC-BR.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C2-Tom-V3.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C1-Nina-V1.png"
+ ]
+}

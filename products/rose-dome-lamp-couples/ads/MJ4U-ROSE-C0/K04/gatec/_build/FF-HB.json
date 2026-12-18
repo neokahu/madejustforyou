@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background, Images 2 and 3 as the woman's and the man's character references and Image 4 as the lamp's structure reference, create a photograph. Medium close two-shot at chest height, vertical frame, 85mm lens, clear space above both heads. She keeps the face, long black hair and teal sweater of Image 2; he keeps the face, black hair, short beard and charcoal sweater of Image 3. He stands centre-right facing the camera in three-quarter view, arms crossed over his chest, brows down, lips pressed flat, eyes on the gift box. She stands at frame-left in profile facing him, her whole head and shoulders in frame, a playful grin, both hands holding an open plain white gift box up at chest height between them, palms under its base. The lamp is shorter than its holder's head. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. The lamp is at the same distance from camera as their faces, printed front toward the camera. Daylight from camera-left, his right cheek in soft shadow, natural skin texture. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/LOC-LR.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C1-Nina-V2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C2-Tom-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/_build/P-CLEAN-K04-UNLIT-tight.png"
+ ]
+}

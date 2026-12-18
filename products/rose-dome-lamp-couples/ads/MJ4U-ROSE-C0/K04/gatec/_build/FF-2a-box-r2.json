@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, edit only the man's head in Image 1: he turns his head away from the woman and the lamp, toward the open doorway on his left behind him, chin raised, eyes on the ceiling, lips pressed in a stifled smile; his arms stay crossed over his chest. Keep his face identity, beard and hair, the woman, her face, smile and hands on her knees, the lamp with its size, rose, printed couple and position, the table, the sofa and the room exactly as in Image 1. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the coffee table, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_build/FF-2a-box-t1.png"
+ ]
+}

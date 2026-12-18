@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the living room background, Image 2 as the woman's character reference, Image 3 as the man's character reference and Image 4 as the composition reference, create a photograph. Close medium shot at eye level, vertical frame, 50mm lens, headroom above her head. The woman from Image 2, same face, long straight black hair and teal ribbed sweater, perches on the wide sofa arm in the left two thirds of the frame, facing the lens, eyebrows raised, a daring half-smile; her head and shoulders fill the upper half of the frame. Both her elbows rest against her sides and her two palms are cupped together, open and empty, in front of the middle of her chest, as if holding a small gift. Behind her in the kitchen doorway at frame-right the man from Image 3, black hair, short black beard, charcoal sweater, stands with his back half turned, glancing over his left shoulder toward her, a plain white mug in his right hand at his waist. Soft daylight from a window off-screen camera-left, natural skin texture. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/LOC-LR.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C1-Nina-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C2-Tom-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_rejected/FF-HA-r2.png"
+ ]
+}

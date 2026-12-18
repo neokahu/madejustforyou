@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the character reference, create a new photorealistic head-and-shoulders portrait photograph of exactly the same person: the man from Image 1, same face, same age, same skin tone, same charcoal crewneck sweater, thick black hair, short neat black beard. Keep his face, hair and clothes identical to Image 1. Pose: three-quarter view, his face and nose turned toward the left edge of the image, showing more of his right cheek, eyes following the nose direction, a relaxed slight smile, head and shoulders centred with space above the head, his arms resting at his sides below the frame edge. Plain warm-grey studio backdrop, soft window light from camera-left, gentle fill, small catchlights, natural skin texture with visible pores, 85mm lens, true-to-life colour.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C2-Tom-V1.png"
+ ]
+}

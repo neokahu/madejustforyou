@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the composition reference, Image 2 as the woman's face reference and Image 3 as the lamp's size reference, keep Image 1 as it is: the lamp's size, rose, leaves and printed couple, the vase, the nightstand, her red knit top and the moonlit room. Change only two things: move the lamp to the right so it stands on the oak beside her face, just right of her cheek at the back of the top, her whole face clear of it; and give her the face and hair from Image 2, youthful, bright golden blonde, a few faint freckles. Her right index fingertip rests on the left rim of the lamp's black base, her left forearm on the oak under her chin. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-5a-r7.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/PLATE-5a-r3.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/SC-STAND-K21.png"
+ ]
+}

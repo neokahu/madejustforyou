@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the living room background, Image 2 as the woman's character reference and Image 3 as the man's character reference, create a photograph. Medium shot at seated eye level, vertical frame, 50mm lens, headroom above both heads. A low light-oak coffee table stands in the lower middle of the frame, its bare top running across the frame from left to right, the front of the top in the lower third. The woman from Image 2, same face, long straight black hair and teal ribbed sweater, sits on the edge of the sofa at frame-left behind the table, leaning toward it, both hands resting on her knees, watching the man with a teasing smile. The man from Image 3, black hair, short black beard, charcoal sweater, stands at frame-right just behind the table, arms crossed over his chest, his head turned away toward the window at camera-left, chin up, lips pressed in a stifled smile. Both stand at about the same distance from camera as the centre of the table top. Soft daylight from a window off-screen camera-left, natural skin texture. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/LOC-LR.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C1-Nina-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C2-Tom-V1.png"
+ ]
+}

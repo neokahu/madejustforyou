@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the bedroom, lighting and character reference for both people, and Images 2 and 3 as the man's and the woman's character references, create a new photograph of the same Latino man with thick black hair and short black beard in his charcoal sweater and grey chinos, and the same South Asian woman with long straight black hair in her teal ribbed sweater and dark jeans. Medium two-shot from slightly low, vertical frame, 50mm lens, headroom above both heads. They sit side by side on the edge of the bed facing the camera, he at frame-left, she at frame-right with her right hand resting on his knee, smiling at him with warm expectation. The walnut nightstand stands at frame-left right beside him, at the same distance from camera as his face, its top at his chest height, bare clean walnut. His left hand rests on the nightstand top near its back edge, his eyes on the bare top, a curious half-smile. Night: the room is dark except a low warm light spilling from the open hallway door off-screen camera-right, a soft rim on both of them. Natural skin texture, true-to-life colour. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/_build/PLATE-5d.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C2-Tom-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C1-Nina-V1.png"
+ ]
+}

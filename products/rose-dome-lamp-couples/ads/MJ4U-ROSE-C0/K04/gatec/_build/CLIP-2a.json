@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom. The man jabs his pointing finger toward the lamp twice, mock-stern, brows down, his other arm still across his chest, his fingertip staying a hand's width from the dome. She grins wider up at him, her shoulders lifting with a laugh; the lamp stays still on her palm. Natural motion blur, visible skin texture. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Held upright and level on one open palm, held out toward him at arm's length. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Their faces, hair and clothes remain exactly as in @image1; both stay whole in frame with the framing of @image1; five fingers per hand.",
+ "images": [
+  "@file:frames/FF-2a.png"
+ ]
+}
