@@ -43,7 +43,12 @@ Approved script (04) · product truth pack (real photos ≥1500px on a plain bac
    9. still → still + move, never frozen
 
    Check the scene ledger and log any reuse.
-5. Write the briefs, run them through the tool's adapter and the prompt guard, then draft at low resolution, N takes, changing one variable per retry.
+5. Write the briefs, run them through the tool's adapter and the prompt guard, then build in **two stages with a frame gate** (MJ4U-ROSE-C0, 2026-12-18: no gate = 48% waste on K21, gate = 27% on K04):
+   - **Stage 1, images only:** every first frame and still for the concept, self-checked at 2x (product size vs the nearest head as seen, product on-model, no stray objects or extra limbs, hands, the shot shows what its caption says). Max 2 retakes per image; then change the approach, don't re-roll. One labelled sheet of all first frames in shot order.
+   - **Frame gate:** the producer approves the sheet. **No clip is paid for until its first frame passes** (a clip costs ~20x a frame; most K21 clip rejects were already visible in the frame).
+   - **Stage 2, clips:** one clip per passed frame, max 2 retakes, changing one variable per retry and logging why.
+   - Log every paid job in `marketing/facebook-ads/media-cost-ledger.csv` with test_id, concept, purpose (ref/frame/still/clip) and status keeper/rejected + reason; report the concept's cost and waste with `python3 scripts/waste_report.py <test-id>`.
+   Known model behaviour to design around from the start: `research/reference/video-team/adapters/README.md` § "Known model behaviour".
 6. Self-check §2.7 on **≥5 full-res frames per clip**: serves · product truth · text · identity (rings!) · anatomy · physics · casting · motion · **usable in/out window** · frame safety. Then hand to 07 shot mode.
 7. Final pass of the keepers. Composite the real text. Build the stills' camera moves at native resolution.
 

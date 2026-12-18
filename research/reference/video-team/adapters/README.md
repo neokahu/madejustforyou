@@ -18,7 +18,7 @@ Every adapter must keep the principles in §4.2 of the role-05 research: positiv
 
 ## Model routing by task (owner rule, 2026-11-29): use this table, don't re-test
 
-**Platform override (owner 2026-12-05):** images: PlenxAI Nano Banana Pro, fallback BOTSD Seedream 5.5. Video: PlenxAI Seedance on `nova` until the PlenxAI credits are used up; if nova fails, BOTSD Seedance 2.5 1080p (`sd25hd`); after the credits are gone, BOTSD first. Evidence: `products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/_BOTSD-TEST/`, CLAUDE.md. BOTSD treats the input image as a strong reference, not a pixel-exact first frame. Run BOTSD jobs with the global `botsd` skill (`~/.claude/skills/botsd/`); API notes in `research/reference/botsd-api.md`.
+**Platform override (owner 2026-12-05, video 2026-12-18):** images: PlenxAI Nano Banana Pro, fallback BOTSD Seedream 5.5. Video: **always BOTSD Seedance 2.5 1080p (`sd25hd`)** (owner 2026-12-18). BOTSD treats the input image as a strong reference, not a pixel-exact first frame. Run BOTSD jobs with the global `botsd` skill (`~/.claude/skills/botsd/`); API notes in `research/reference/botsd-api.md`.
 
 Each job type goes to the model that has already passed it. Pick the row, run it, and spend nothing on a fresh comparison. Retest only when a row's model fails on a new product type, then update the row with the evidence. Platform order stays kie.ai → Unifically → AtlasCloud, with AtlasCloud as the last backup only.
 
@@ -46,3 +46,25 @@ Run each paid call with the forms in `MJ4U-003-C0/05-BRIEF-FOR-VISUAL-DIRECTORS.
 | Camera / transition move names | Motion Prompt skill (`~/.claude/skills/motion-prompt`), see seedance-prompt-method § "Naming the move" |
 
 Enforcement: `../../generation-prompt-guard.md` (a PreToolUse hook). Extend it whenever a new adapter is added.
+
+
+## Known model behaviour (learnt on MJ4U-ROSE-C0, 2026-12-18; design around it from the first prompt)
+
+Evidence: `marketing/facebook-ads/MJ4U-ROSE-C0/K21/05-NOTES.md`, `K04/05-NOTES.md`, `PRODUCT-LOCK.md` §9.
+
+**BOTSD sd25hd (image-to-video)**
+- Treats the start frame as a strong reference, not pixel-exact: it crops, zooms or widens it, and a generated push can overshoot the faces. Lock the generated camera and add pushes in the edit; add "keep the starting framing with the whole <product> in view" when framing matters. Measure scale on the clip, not the frame.
+- No true last frame: a second image is only a loose reference. Describe the end state in the prompt.
+- Completes a body above any forearm that enters from a frame edge (a half head in the corner). Keep whole people in frame with headroom; never "only his hands and forearms".
+- Adds wedding rings to couples. Treat a small ring as S3 continuity; fail only a prominent or flickering one.
+- Some submits fail "audio moderation" and are refunded: re-run unchanged.
+- 5 active jobs per account.
+
+**Nano Banana Pro (frames)**
+- Draws a held product 1.2-1.6x too big, and grows small red boxes (<~18% of frame width) 1.5-2.75x. Draw the box at ~0.36 of the visible top surface; stand the product at the depth of the nearest face (0.85-1.15 of head height as seen). For held shots write a smaller size ("about half her head height") and check; if a size-right frame loses the print, restore the print with a tight crop-region edit of the product only.
+- The word "button" makes it draw a separate puck: write "fingertip on the rear rim of the base".
+- Copies a blurred text area literally (smeary blobs on the product). For a product with printed text, use a **clean text-free plate**: lettering removed by an edit that continues the material behind it, never blurred.
+- One generative pass for the first frame; never composite a separately generated product back in (it reads pasted: flat light, no contact shadow).
+- PlenxAI allows 8 concurrent jobs; some come back at 1K (partial refund).
+
+**Seedream 5.5 (BOTSD)** fails 3D products with a printed figure (ignores the product reference, invents couples, text, white bases) and ignores cast references: don't route those to it.
