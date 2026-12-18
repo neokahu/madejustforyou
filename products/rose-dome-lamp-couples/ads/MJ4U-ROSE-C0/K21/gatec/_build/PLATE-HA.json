@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the vase, blank card and nightstand reference and Image 2 as the bedroom background reference, create a daylight photograph. Close still life at nightstand-top height, square-on, vertical frame. The pale-oak nightstand, 48 cm wide, stands in the lower half of the frame, its whole top in view with a little grey-blue wall beyond each side, the front edge of the top just below the middle of the frame. The clear cylinder vase from Image 1 with a dozen fresh red roses, about 35 cm tall, stands on the left third of the top, its blank cream card on a clear plastic pick facing camera. The right half of the top is bare, clean oak. Behind: the grey-blue wall and the edge of a sheer white curtain at frame-right. Soft morning daylight from a window off-screen at camera-right, gentle shadows falling toward camera-left. 50mm lens, f/4, quiet natural photograph, cool-neutral colour.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/PROP-vase.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/LOC-BED-day.png"
+ ]
+}

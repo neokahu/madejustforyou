@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the bedroom, nightstand, vase and night-light reference, Images 2 and 3 as the man's character reference and Image 4 as the woman's character reference, create a night photograph. Medium shot over the shoulder from the dim hallway, vertical frame, 35mm lens. A soft, out-of-focus white door-frame edge runs down frame-right in the foreground. The man from Images 2 and 3 in a charcoal t-shirt stands at frame-left in three-quarter back view, head to hips in frame, his face in profile in the upper third, looking into the bedroom. Behind his back, at the small of his back, he holds an open plain white gift box, 14 cm square, both hands under its base, its open top facing up and tipped slightly toward camera so the inside shows. Through the doorway, softly focused: the woman from Image 4 in her red knit top sits up in bed reading a plain paperback held in both hands; the vase of fresh red roses stands on her nightstand at frame-right. A small brass reading lamp glows warm on the far nightstand in the left background; the hallway is dim and cool blue, a thin warm rim of light on his profile. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/PLATE-3b-lid.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V3.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png"
+ ]
+}

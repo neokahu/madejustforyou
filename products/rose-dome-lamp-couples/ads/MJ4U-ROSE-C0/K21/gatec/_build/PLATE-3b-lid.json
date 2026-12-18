@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the composition reference, keep everything in Image 1 exactly as it is: the woman, the vase of roses with its blank card, the open white box, the nightstand, the bed and the night light. Change only the box lid: lay the plain white lid flat on the oak top, upside down, just to the right of the open box, instead of propped against it.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/PLATE-3b-v1.png"
+ ]
+}

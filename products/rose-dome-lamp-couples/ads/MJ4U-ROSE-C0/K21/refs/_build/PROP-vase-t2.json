@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background and composition reference, keep the room, the pale-oak nightstand, the white mug, the camera angle and the light exactly as in Image 1, and place on the left half of the oak top, just in front of the mug's right side, a clear glass cylinder vase as tall as two and a half of the white mugs, holding a dozen fresh red roses cut short, the rose heads rising to about four mug heights above the oak, with a small blank cream card on a clear plastic pick among the stems, card face toward camera. The card face is plain smooth cream paper. The right half of the oak top stays bare. Natural photograph.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/PLATE-nightstand-empty.png"
+ ]
+}

@@ -1,0 +1,3 @@
+{"kind":"image","model":"nano-banana-pro","server":"business","resolution":"2k","aspect_ratio":"9:16",
+"prompt":"Using Image 1 as the composition reference, keep everything in Image 1 exactly as it is: both people, their faces, poses, clothes, the roses, the blank card, the bin, the kitchen and the light. Change only the man's hands: he holds the white mug in his right hand alone at his chest, and his left hand rests relaxed against his left thigh, fingers loose, all fingers bare skin. Five fingers on each hand.",
+"reference_images":["@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-2-r2.png"]}

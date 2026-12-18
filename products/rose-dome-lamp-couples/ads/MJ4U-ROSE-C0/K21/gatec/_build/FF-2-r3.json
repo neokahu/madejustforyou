@@ -1,0 +1,3 @@
+{"kind":"image","model":"nano-banana-pro","server":"business","resolution":"2k","aspect_ratio":"9:16",
+"prompt":"Using Image 1 as the composition reference, keep everything in Image 1 exactly as it is. Change only the man's left hand wrapped around the white mug: remove the gold ring from his ring finger, so that finger shows plain bare skin like his other fingers. Five fingers on each hand.",
+"reference_images":["@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-2-r2.png"]}

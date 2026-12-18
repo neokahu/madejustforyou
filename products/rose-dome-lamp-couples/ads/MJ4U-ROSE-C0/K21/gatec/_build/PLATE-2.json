@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the kitchen location reference, Images 2 and 3 as the woman's character reference and Images 4 and 5 as the man's character reference, create a morning photograph. Medium-wide shot at eye level, vertical frame, 35mm lens. Frame-right middle ground: the woman from Images 2 and 3 in a cream waffle robe over a grey t-shirt stands beside the steel pedal bin at the counter's end; her right hand holds a bunch of limp, browning red roses head-down over the open bin, her left hand resting on the bin's lifted lid; a small blank cream card is tucked among the stems. Her face in the upper half at frame-right, a dry, amused look down at the roses. Frame-left background: the man from Images 4 and 5 in a charcoal t-shirt leans his right shoulder against the hall doorway frame, a plain white mug held in both hands at his chest, watching her. Both faces in the upper half of the frame. Cool grey morning daylight from a window off-screen at camera-left, slightly flat. Natural photograph, visible skin texture. Ten fingers each, ring fingers bare, the bin and mug plain.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/LOC-KIT.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V3.png"
+ ]
+}

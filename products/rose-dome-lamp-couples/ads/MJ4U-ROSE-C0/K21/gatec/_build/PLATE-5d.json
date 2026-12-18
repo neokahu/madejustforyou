@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the bedroom, nightstand and night-light reference, Image 2 as the woman's character reference and Image 3 as the man's character reference, create a night photograph. Close shot at eye level to the nightstand top, vertical frame, 50mm lens, f/2.8. The pale-oak nightstand, 48 cm wide, its whole top in view in the lower-middle of the frame, a little wall beyond each side; the top is bare clean oak with one dried, darkened red rose petal lying on the wood at the centre-front. Behind, softly out of focus in the upper left, the couple sleeps in bed, heads together on the white pillows: the woman in a soft grey sleep t-shirt, the man in a navy henley, his arm over her. Cool blue moonlight from the window; a soft warm glow on the oak at the centre-right. Natural photograph.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/PLATE-3b-lid.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V1.png"
+ ]
+}

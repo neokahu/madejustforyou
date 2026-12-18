@@ -143,3 +143,9 @@ With §2's lines, a held or in-box clip that also needs the PRINT line spends **
 - **Changed lock line:** the PRINT line becomes **"The printed couple stays small on the front; no lettering appears on the dome."** (14 words), in frame and clip prompts alike. Everything else in §2 is unchanged. P-NF and P-UNLIT stay only as history; no generator sees them again.
 - **Frame method:** the dome in a people frame is placed in one generative pass (red box + hands in the same edit), never layered in from another frame: a composite dome read as pasted-in (flat light, no matching contact shadow).
 - Other concepts (K04, K09, K10) build their `P-CLEAN-<K>` the same way from their previews.
+
+### 9.9 Red-box sizing for Nano Banana Pro placement (K21 batch, producer ruling 2026-12-18)
+- **NBP places the dome 1.2-1.3x larger than the red box.** K21 evidence: boxes drawn at 0.43 of the visible nightstand top came back at 0.53 (5a) and 0.58 (5d); redrawn ~15-20 % smaller they landed at 0.41 and 0.39. **Draw the box at ~0.36 of the visible top width** (height), ratio 0.52 w/h, to land inside 0.38-0.50.
+- **Small boxes are ignored.** A box under ~12 % of the frame width (K21 HB-r5) came back at ~2x. Keep the box ≥ ~18 % of frame width; if the shot needs a smaller dome, frame the shot tighter instead.
+- **Measure "scale as read", side by side.** A dome in the near foreground can pass the nightstand ratio and still read taller than a face (K21 5a-t1, producer QA). In people shots stand the dome at the **same depth as the nearest face** (beside her on the nightstand, not between her and the lens) and check dome height ≈ 0.85-1.15 of that head (chin to crown) as seen.
+- **Switch wording:** never write "button" in a frame prompt; NBP draws a separate black puck on the surface. Write "her fingertip on the rear rim of the black base".

@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera. The man's hands set the lamp down on the oak, let go and slide out of frame-left. Behind, the woman lifts her cheek from her hand and leans closer, lips parting in curious delight. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. It stays upright; five fingers per hand; her face remains as in @image1.",
+ "images": [
+  "@file:frames/FF-3b.png"
+ ]
+}

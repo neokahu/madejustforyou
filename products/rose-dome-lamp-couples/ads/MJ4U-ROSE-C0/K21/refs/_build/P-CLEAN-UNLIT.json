@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "4:5",
+ "prompt": "Using Image 1 as the product structure and composition reference, remove all the white printed lettering from the front of the dome: the lines of text over the rose and the lines above the base. Where the letters or the white haze were, continue what lies behind them, the rose petals, the stem, the clear acrylic and the background, so no trace, haze or smudge remains and the glass is clear. Keep everything else exactly as in Image 1: the dome shape, the black base, the ruby rose, the gold leaves, the dark leaf at the right of the couple, every small red heart fleck, the thin LED wire, the printed couple and the framing. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/product/P-UNLIT.png"
+ ]
+}

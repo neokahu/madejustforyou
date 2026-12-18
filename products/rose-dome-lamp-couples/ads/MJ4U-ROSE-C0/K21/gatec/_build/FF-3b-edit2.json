@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the composition reference, keep everything in Image 1 exactly as it is: the lamp with its size, position, print and hearts, the vase, the box, the woman, the nightstand and the light. Add a man's two hands reaching in from the left frame edge, holding the lamp low by its black base only: his left hand's fingers wrapped around the left side of the base, his right hand's fingertips resting under the front-right rim of the base; both hands stay below the top edge of the black base, so the clear dome and its printed front stay fully visible and untouched. Bare forearms in charcoal t-shirt sleeves enter from the left edge. Five fingers on each hand, ring fingers bare. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; the printed lettering stays a soft, unreadable white blur.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/LF0-3b.png"
+ ]
+}

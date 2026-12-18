@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the bedroom background reference, Image 2 as the woman's character reference and Image 3 as the vase reference, create a night photograph. Close shot at nightstand-top height from the foot of the bed, vertical frame: the frame-right pale-oak nightstand, 48 cm wide, fills the lower third, its whole top in view with a little wall beyond each side; the vase of red roses, about 35 cm tall, with its blank cream card stands at the back-left of the top; an open plain white gift box, 14 cm square, sits at the back-right; the centre of the top is bare clean oak. Behind, softly focused, the woman sits up in bed in her red knit top, resting on her left hand, watching the centre of the nightstand with quiet curiosity, her face in the upper middle of the frame. Warm reading-lamp light from off-screen camera-left, cool blue moonlight fill from the window behind, 3:1. 50mm lens, f/2.8, natural photograph.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/LOC-BED-day.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/PROP-vase.png"
+ ]
+}

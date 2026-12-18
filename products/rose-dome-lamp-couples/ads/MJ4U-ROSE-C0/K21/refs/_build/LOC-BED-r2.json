@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the composition reference, keep the room, the bed, the headboard, the window, the door, the brass lamp, the light and the camera exactly as in Image 1. Make both pale-oak nightstands narrower: each top 48 cm wide beside the 152 cm mattress, about one third of the mattress width, so each nightstand top is about two thirds as wide as one pillow. The brass lamp stays on the frame-left nightstand; the frame-right top stays bare. Fill the freed space with the same grey-blue wall and wooden floor.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/LOC-BED-day.png"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom. The woman presses the switch on the base with her fingertip; right after the press the tiny lights inside the dome come on, warm like @image2; she leans a little closer, lips parting into a surprised, delighted smile as the glow reaches her cheek. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and surfaces. The printed couple stays small on the front; no lettering appears on the dome. Her face remains exactly as in @image1; five fingers per hand.",
+ "images": [
+  "@file:frames/FF-5a-r4.png",
+  "@file:../refs/_build/P-CLEAN-LIT-tight.png"
+ ]
+}

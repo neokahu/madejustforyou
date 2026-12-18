@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the character reference, create a new photorealistic studio portrait of the same man: chest-up, eye level, head turned 40 degrees toward camera-left, shoulders following the head halfway, plain light-grey seamless background. Same neutral relaxed pose and small closed-mouth smile, eyes looking toward camera-left. Keep his face, beard line, hairline, ears, skin tone and charcoal tee exactly as in Image 1. Same soft daylight from a large window off-screen at camera-left, gentle 2:1 contrast, visible pores, small catchlights. Bare neck and ears. 85mm lens, f/4.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V1.png"
+ ]
+}

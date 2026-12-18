@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the colour reference for hair and beard, create a photorealistic studio portrait photograph of a man of about 36 with light skin, light warm chestnut-brown hair, a caramel mid-brown with golden highlights, as light as the man's hair in Image 1, cut short at the sides and swept back on top, a short full beard a shade darker than his hair, grey-blue eyes, and broad shoulders, wearing a plain charcoal crew-neck tee. Tight chest-up framing, the frame's bottom edge across the middle of his chest, eye level, centred, plain light-grey seamless background. He stands relaxed, a small closed-mouth smile, looking into the lens. Soft daylight from a large window off-screen at camera-left, gentle 2:1 contrast, natural skin texture with visible pores, small catchlights. Bare neck and ears, plain fabric. 85mm lens, f/4, sharp focus on the eyes. A real person photographed in a studio, not an illustration.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/_build/printed-couple-crop.png"
+ ]
+}

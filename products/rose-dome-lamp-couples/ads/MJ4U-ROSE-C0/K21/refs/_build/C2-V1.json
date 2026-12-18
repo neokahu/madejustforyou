@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the colour reference for her hair and red top only, create a photorealistic studio portrait photograph of a woman of about 33 with light skin and a few freckles across her nose and cheeks, long wavy blonde hair worn loose to mid-back, wearing a plain red knit long-sleeve top. Chest-up, eye level, centred, plain light-grey seamless background. She stands relaxed, arms resting at her sides below the frame edge, a warm half-smile with a hint of teasing in her eyes, looking into the lens. Soft daylight from a large window off-screen at camera-left, gentle 2:1 contrast, natural skin texture with visible pores, small catchlights. Bare ears and neck, plain fabric. 85mm lens, f/4, sharp focus on the eyes. A real person photographed in a studio, not an illustration.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/_build/printed-couple-crop.png"
+ ]
+}

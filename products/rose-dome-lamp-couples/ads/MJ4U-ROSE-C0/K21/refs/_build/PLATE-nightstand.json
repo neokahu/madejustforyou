@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background and style reference for the room, nightstand and light, create a close square-on photograph of the frame-right pale-oak nightstand from Image 1: the whole oak top spans about three quarters of the frame width, both side edges in view with grey-blue wall beyond them, camera just above the top's height looking slightly down so the top surface reads, the white bed linen soft at the frame-left edge and the sheer-curtained window soft at frame-right. A plain white ceramic mug stands at the back-left corner of the top; the rest of the top is bare clean oak. Day: soft daylight from camera-right, a soft shadow from the mug. Crisp edges, 50mm lens, f/8, deep focus.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/LOC-BED-day.png"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background and composition reference, Image 2 as the structure and texture reference for the lamp and Image 3 as the lamp's size reference, edit Image 1. Place the exact lamp from Image 2 inside the red rectangle, filling it edge to edge and no larger, printed front to camera, standing upright inside the open white box: its base rests on the box floor, its lower part sits inside the box walls and its upper half rises above the rim; remove the red rectangle. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. The lamp is lit by the dim cool hallway light with a thin warm edge from the bedroom. Keep the man, his hands under the box, the box, the door frame and the bedroom unchanged. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/_build/PLATE-3a-marked.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/_build/P-CLEAN-UNLIT-tight.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/SC-STAND-K21.png"
+ ]
+}

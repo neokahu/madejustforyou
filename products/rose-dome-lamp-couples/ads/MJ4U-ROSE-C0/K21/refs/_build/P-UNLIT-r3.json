@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "4:5",
+ "prompt": "Using Image 1 as the product structure and composition reference, keep the lamp, its position and the framing exactly as in Image 1. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; the printed lettering stays a soft, unreadable white blur. The two blurred print areas stay where they are in Image 1, the wide one over the rose and the small one above the base, each a soft white haze with no hard edge, fading gradually into the clear acrylic. Every small red heart fleck stays exactly where it is in Image 1: beside the stem above the man's head, right of the woman's head, on the upper left leaf, below the dark right leaf, on the lower left leaf, and two on the base. The two left leaves stay bright gold; only the leaf right of the couple is dark, nearly black with a thin gold edge. Change only the light: the tiny LED strand is dark and the scene sits in soft neutral daylight from camera-left.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/product/P-NF.png"
+ ]
+}

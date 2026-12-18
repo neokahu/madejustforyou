@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom. The woman opens her right hand and the limp roses drop into the bin; then she turns her head toward the man with a fond, teasing eye-roll and a crooked half-smile. The man answers with a rueful, sheepish grin, lowering his mug a little. Natural motion blur, shallow depth of field, visible skin texture. Their faces, hair and clothes remain exactly as in @image1; five fingers per hand; both ring fingers stay bare, with no rings.",
+ "images": [
+  "@file:frames/FF-2-r4.png"
+ ]
+}

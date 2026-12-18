@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom, a time-lapse of one week. The roses in the vase wilt, their heads droop over the rim and dark petals drop onto the wood beside the vase. The card stays upright on its pick. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. The lamp and its rose remain exactly as in @image1 throughout, untouched by the falling petals.",
+ "images": [
+  "@file:frames/FF-HA-A-t1.png"
+ ]
+}

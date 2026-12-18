@@ -1,0 +1,3 @@
+{"kind":"image","model":"nano-banana-pro","server":"business","resolution":"2k","aspect_ratio":"9:16",
+"prompt":"Using Image 1 as the composition reference, keep everything in Image 1 exactly as it is: both people, their faces, poses, clothes, the roses, the blank card, the bin, the mug, the kitchen and the light. Change only their fingers: the man's hands holding the mug have bare fingers with plain skin, and the woman's right hand holding the roses has bare fingers with plain skin; both ring fingers bare, five fingers on each hand.",
+"reference_images":["@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-2-t1.png"]}

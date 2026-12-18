@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the background and composition reference and Image 2 as the structure and texture reference for the lamp, edit Image 1. Place the exact lamp from Image 2, with its gold-edged leaves and its printed couple unchanged, exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger, its black base resting flat on the oak top, its printed front facing the camera. Remove the red rectangle. Keep everything else in Image 1 unchanged: the oak top, the woman behind, the bed and the night light. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; the printed lettering stays a soft, unreadable white blur. The blurred haze over the rose and above the base stays a smooth, plain white glow, blank and soft-edged, exactly as in Image 2. The seven small red heart flecks from Image 2 float inside the dome at the same places as in Image 2. The warm light from camera-left catches the dome's left edge; a soft shadow from the base falls on the oak toward camera-right.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/_build/PLATE-3b-marked-crop.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/_build/P-UNLIT-tight.png"
+ ]
+}

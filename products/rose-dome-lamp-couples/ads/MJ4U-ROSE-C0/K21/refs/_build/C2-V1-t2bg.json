@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the character and composition reference, keep the woman exactly as she is: face, freckles, hair, red top, pose, expression, framing and light. Replace the background behind her with a plain light-grey seamless studio backdrop, evenly lit, matching the grey on the right side of Image 1 across the whole frame.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/_build/C2-V1.png"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background reference for the room and the frame-right pale-oak nightstand, place on that nightstand a clear glass cylinder vase about 25 cm tall holding a dozen fresh red roses cut short, the arrangement about 35 cm tall, with a small blank cream card on a clear plastic pick among the stems, card face toward camera. Close view at nightstand-top height, vertical frame, the vase standing at the left half of the oak top, the right half of the top bare, the bed linen soft behind at frame-left. The card face is plain smooth cream paper. Day: soft daylight from camera-right. 50mm lens, f/4, natural photograph.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/LOC-BED-day.png"
+ ]
+}

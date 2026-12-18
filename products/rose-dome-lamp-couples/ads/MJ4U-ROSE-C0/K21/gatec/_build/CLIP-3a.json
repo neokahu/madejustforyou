@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom. The man rolls his shoulders, grins to himself with nervous hope, and steps forward through the doorway with his right foot, both hands keeping the box level behind his back. In the bedroom the woman keeps reading. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. His face, beard and hair remain exactly as in @image1; five fingers per hand.",
+ "images": [
+  "@file:frames/FF-3a-t1.png"
+ ]
+}

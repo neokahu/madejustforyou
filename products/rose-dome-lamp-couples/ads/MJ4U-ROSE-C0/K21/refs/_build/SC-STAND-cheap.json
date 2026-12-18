@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "cheap",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Use Image 1 as the background and composition reference and Image 2 as the structure and texture reference for the lamp. Place the lamp from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger, its black base resting flat on the oak top, its printed front facing the camera. Remove the red rectangle. Keep everything else in Image 1 unchanged: the oak top, the white mug, the grey-blue wall and the daylight. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; the printed lettering stays a soft, unreadable white blur. A soft shadow from the base falls on the oak toward camera-left.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/_build/SC-STAND-marked-crop.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/product/P-UNLIT.png"
+ ]
+}

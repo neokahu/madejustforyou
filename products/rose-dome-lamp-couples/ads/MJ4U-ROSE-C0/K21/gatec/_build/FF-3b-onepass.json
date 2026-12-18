@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background and composition reference, Image 2 as the structure and texture reference for the lamp and Image 3 as the size reference, edit Image 1. Place the exact lamp from Image 2, with its gold leaves, dark right leaf, red heart flecks and printed couple unchanged, exactly inside the red rectangle, filling it edge to edge and no larger, its printed front facing the camera; remove the red rectangle. A man's two hands reach in from the left frame edge, lowering it: both palms up beneath the black base, his left hand under its left half, his right hand under its right half, fingertips curled against the base's side, the base a finger's width above the oak. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. The lamp is lit by the room: soft warm reading-lamp light from off-screen camera-left on its left side and the rose, a cool moonlight edge on the glass's right side, a soft shadow of the base and hands on the oak. Keep the woman, vase, box, lid and nightstand unchanged. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/_build/PLATE-3b-lid-marked.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/_build/P-CLEAN-UNLIT-tight.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/SC-STAND-K21.png"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the composition reference, keep the lamp with its size, position, print and hearts, the vase, the box, the nightstand, the light and the framing exactly as in Image 1. The woman has pushed herself up on her left hand and leans about ten centimetres closer toward the lamp, her face still behind and above it, lips slightly parted, eyes on the lamp, curious and delighted. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; the printed lettering stays a soft, unreadable white blur.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/LF0-3b.png"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the size reference, Image 2 as the product reference, Image 3 as the woman's character reference, Image 4 as the bedroom background reference and Image 5 as the vase reference, create a night photograph. Close shot at nightstand-top height from the foot of the bed, vertical frame: the pale-oak nightstand fills the lower third, its whole top in view; the vase of red roses with its blank card at the back-left, an open plain white gift box at the back-right. The rose dome lamp from the reference: a small clear dome on a round black base, a ruby red rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; the printed lettering stays a soft, unreadable white blur. It stands at the centre of the top, printed front to camera; a man's two hands reach in from frame-left and hold the black base, one palm against each side, fingers curled under its rim, charcoal t-shirt sleeves. Behind, softly focused, the woman sits up in bed in her red knit top, resting on her left hand, watching the lamp, curious. Warm reading-lamp light from off-screen camera-left, cool blue moonlight fill, 3:1. Ten fingers, ring fingers bare. 50mm, f/2.8.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/SC-STAND-K21.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/product/P-UNLIT.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/LOC-BED-day.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/PROP-vase.png"
+ ]
+}

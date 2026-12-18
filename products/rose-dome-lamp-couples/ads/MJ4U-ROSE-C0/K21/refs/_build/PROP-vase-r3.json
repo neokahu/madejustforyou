@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the composition reference and Image 2 as the structure reference for the mug, keep everything in Image 1 exactly as it is: the vase, the roses, the blank cream card, the nightstand, the bed, the curtain, the camera and the light. Replace only the tapered white mug with the straight-sided plain white mug from Image 2, same height, standing on the same spot, its handle on its left side.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/_rejected/gateB-r1/PROP-vase-tapered-mug.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/PLATE-nightstand-empty.png"
+ ]
+}

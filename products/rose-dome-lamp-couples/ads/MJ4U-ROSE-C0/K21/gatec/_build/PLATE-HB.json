@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the bedroom, nightstand and night-light reference, Images 2 and 3 as the woman's character reference and Images 4 and 5 as the man's character reference, create a night photograph. Medium shot from the foot-of-bed corner on her side at mattress height, about 35 degrees off the bed's axis, vertical frame, 35mm lens. In the near foreground at frame-right, lower third: the pale-oak nightstand, its whole top in view; an empty clear cylinder vase stands at the back-left of the top; the front-centre of the top is bare clean oak. Mid-frame: the woman from Images 2 and 3 sits up in bed in a soft grey sleep t-shirt, turned in three-quarter view toward the nightstand, her right arm stretched across the duvet toward the bare centre of the nightstand top, her hand relaxed above the oak, fingers together; her face in the upper middle of the frame, curious and expectant. Behind her right shoulder the man from Images 4 and 5 lies propped on his left elbow in a navy henley, his face just behind hers, watching her face with a half-smile. Cool blue moonlight through the sheer curtain from camera-right, low key, faces dim but readable. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/PLATE-3b-lid.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C2-Sophia-V2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V3.png"
+ ]
+}

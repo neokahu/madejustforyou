@@ -1,0 +1,3 @@
+{"kind":"image","model":"nano-banana-pro","server":"business","resolution":"2k","aspect_ratio":"9:16",
+"prompt":"Using Image 1 as the composition reference, keep everything in Image 1 exactly as it is: both people, their faces, the lamp with its size, position, rose and printed couple, the empty vase, the nightstand and the moonlight. Change only her fingertip: remove the small separate black knob lying on the oak; her index fingertip now rests on the left-rear rim of the lamp's own black base, pressing its switch there, her other fingers loosely curled on the oak beside the base. Ten fingers, ring fingers bare.",
+"reference_images":["@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-HB-r2.png"]}

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background and style reference for the room, nightstand and light, create a straight-on front photograph of the frame-right pale-oak nightstand from Image 1: camera square to its front, centred, a little above the top's height looking slightly down so the top surface reads as a thin band; the whole oak top spans about three quarters of the frame width, both side edges in view with grey-blue wall beyond them. A small plain white ceramic mug, 9.5 cm tall, stands at the back-left corner of the 48 cm wide top, so five mugs set on their sides end to end would span the top. The rest of the top is bare clean oak. Day: soft daylight from camera-right, a soft shadow from the mug. Crisp edges, 50mm lens, f/8, deep focus.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/LOC-BED-day.png"
+ ]
+}
