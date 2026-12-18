@@ -11,7 +11,8 @@ Docs enforced:
   research/reference/seedance-prompt-method.md          (named shots, one move, constraints)
   research/reference/ai-film-studio.md                  (scale anchor, best-of-N, draft first)
 
-Routes covered: TopView, AtlasCloud and Unifically MCP tools, plus kie.ai through
+Routes covered: TopView, AtlasCloud and Unifically MCP tools, PlenxAI (plenx_run.py) and BOTSD
+(botsd.py run) job files, plus kie.ai through
 Bash (the official kie-cli.mjs `run`, or curl to /api/v1/jobs/createTask). The kie
 and Unifically routes were unguarded until 2026-11-27.
 
@@ -130,11 +131,26 @@ def _plenx_calls(cmd, cwd):
         out.append((model, job))
     return out
 
+def _botsd_calls(cmd, cwd):
+    """BOTSD jobs run through the botsd skill: botsd.py run <job.json> <out> (added 2026-12-18:
+    the K21 test clips went out on BOTSD unchecked). Same job-file shape as PlenxAI."""
+    out = []
+    for m in re.finditer(r"botsd\.py\s+run\s+['\"]?([^\s'\"]+\.json)\b", cmd):
+        try:
+            with open(os.path.join(cwd, os.path.expanduser(m.group(1)))) as f:
+                job = json.load(f)
+        except Exception:
+            out.append("UNREADABLE")
+            continue
+        model = "botsd:" + str(job.get("model", "")) + ("-image" if job.get("kind") == "image" else "-video")
+        out.append((model, job))
+    return out
+
 def kie_from_bash(cmd, cwd):
     """Find the kie or PlenxAI generation call in a Bash command.
     Returns None (no generation call), "UNREADABLE", "MULTI" (more than one
     call: only one per command can be checked), or (model, input dict)."""
-    calls = _kie_calls(cmd, cwd) + _plenx_calls(cmd, cwd)
+    calls = _kie_calls(cmd, cwd) + _plenx_calls(cmd, cwd) + _botsd_calls(cmd, cwd)
     if not calls:
         return None
     if "UNREADABLE" in calls:

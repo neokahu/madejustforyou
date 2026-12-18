@@ -56,6 +56,11 @@ multi='{"tool_name":"Bash","tool_input":{"command":"node kie-cli.mjs run nano-ba
 echo "$multi" | python3 "$guard" | grep -q 'MULTI' || fail "guard let a second kie call in one command through unchecked"
 plain='{"tool_name":"Bash","tool_input":{"command":"git status && node kie-cli.mjs list --q h3"}}'
 [[ -z "$(echo "$plain" | python3 "$guard")" ]] || fail "guard reacted to a non-generation Bash command"
-echo "ok: blocks bad prompts on TopView/Atlas/kie MCP, Unifically and the kie CLI; ignores other tools"
+# BOTSD route added 2026-12-18 (K21 clips went out unchecked): botsd.py run <job.json>.
+bjob="$(mktemp -d)/job.json"
+echo '{"model":"sd25hd","seconds":4,"prompt":"a woman holds the gift and smiles and turns and the camera zooms"}' > "$bjob"
+botsd='{"tool_name":"Bash","tool_input":{"command":"python3 ~/.claude/skills/botsd/scripts/botsd.py run '"$bjob"' out.mp4"}}'
+echo "$botsd" | python3 "$guard" | grep -q '"permissionDecision": "deny"' || fail "guard did not block a bad BOTSD video prompt"
+echo "ok: blocks bad prompts on TopView/Atlas/kie MCP, Unifically, the kie CLI, PlenxAI and BOTSD job files; ignores other tools"
 
 printf '\nVERIFY PASSED\n'
