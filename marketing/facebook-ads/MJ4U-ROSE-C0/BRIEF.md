@@ -55,3 +55,10 @@ Rulings:
 5. **Cast spread:** to keep Ben (K02), William (K21) and Tom (K04) apart, Tom is recast Latino with thick black hair and a short black beard; Jess (K01) medium-brown skin, Maya light skin. EXPORTS-NEEDED.md updated before the owner exports.
 6. **Real-artwork plate layout** (K21 05 proposal) adopted: photo full width below y≈560, captions in the band above, so no caption covers the note or names.
 7. Staging re-stages listed in each 05-NOTES (one action per shot, hand-overs across cuts, locked camera on held domes with the push in the edit) are accepted; no caption words or timings change.
+
+## GATE B (K21) — approved by the owner 2026-12-18
+K21 reference set passed 07 (round 2, `K21/qa/GATE-B-QA.md`) and the owner approved it, incl. two rulings:
+1. William's hair = medium chestnut (hue ~24°), not the print's brightness value (a lit cartoon).
+2. LOC-BED nightstand ~54 cm accepted; SC-STAND-K21 is the only scale anchor. Shot check: dome ≤0.50 of a visible 48 cm nightstand top and ≤2.5x the mug.
+Spend to date: ~$0.41 (+ ~$0.034 if PlenxAI billed the failed Seedream job).
+**Next:** K21 test shot 3b (William sets the dome on Sophia's nightstand), one shot proven before any batch.
