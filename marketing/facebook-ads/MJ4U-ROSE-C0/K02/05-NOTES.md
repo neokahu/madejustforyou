@@ -102,3 +102,14 @@ Clip prompts: "Shot 1: locked camera, no zoom; keep the starting framing of @ima
 - **5c:** the original r3 frame PASS, restored as `frames/FF-5c.png` (ledger row now keeper). Ruling: the lamp stands on the nightstand clearly in front of the bed, so its larger read (~1.26x her head) is perspective and looks natural, unlike K21 5a where the lamp covered her face. The two gate-2 tries stay rejected.
 - Clip jobs written for both: `gatec/_build/CLIP-3b-t1.json` (4 s, locked, HELD-OUT-ONE) and `CLIP-5c-t1.json` (7 s, generated slow lateral track, lamp distance constant).
 - **No more spend:** BOTSD has 9 P; the owner is asked for a top-up. Seven clip jobs are pending (list in `gatec/CLIPS-MANIFEST.md`).
+
+## Stage 2 completed (2026-12-19, after the BOTSD top-up)
+Seven clips run on sd25hd (cap 120 P, spent 109 P; two audio-moderation failures refunded). All shots now have keepers; windows and edit moves in `gatec/CLIPS-MANIFEST.md`.
+- **2a, 3b, 5a, 5b, 5c: first-take keepers.** 5c flags: BOTSD reframed so the lamp enters at the right edge and the track reveals it whole from ~2.5 s; she brushes her own curl instead of Ben tucking it.
+- **2b: retake 1 keeper.** t1: the glass dome vanished under the towel from 1.0 s (product truth fail). One variable changed: the action line ("the towel falls loosely over the whole box from above, the cloth draping over the clear dome without his hand touching it"). r2 keeps the dome; the towel rests on its top.
+- **4a: retake 2 keeper with an edit crop.** t1: the dome morphed into a round glass globe (no print, no base). r2, one variable: the product plate added as @image2: the dome came back on-model, but the clip started with the glasses already on her nose (beat lost). r3, one variable: the action line states the glasses start up in her curls; it failed BOTSD audio moderation twice (refunded). The re-run changed only "breaks into a laugh" to "a wide, delighted grin, silent" and passed: right action and emotion, but BOTSD widened the frame and dropped the printed couple, so 06 uses 1.20-3.40 s with a ~1.2x crop anchored top (only the dome top, as the shot list planned).
+### Lessons
+- On a CU with the dome at the frame edge, sd25hd redraws the product from nothing unless the product plate is passed as a second image; with it, it stays a dome on a base.
+- "Laugh" in a prompt tripped BOTSD's audio moderation twice on a silent CU; a silent grin passed. Treat it as a known false positive: re-run once, then reword the sound-implying verb.
+- A hand action over the dome (2b) can erase the glass; describe the cloth falling from above with the hand off the dome.
+- Cost K02 to date: $2.82 (images $0.39, clips $2.43), waste 25 % (`scripts/waste_report.py MJ4U-ROSE-C0`).

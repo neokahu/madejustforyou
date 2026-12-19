@@ -59,6 +59,9 @@ Evidence: `marketing/facebook-ads/MJ4U-ROSE-C0/K21/05-NOTES.md`, `K04/05-NOTES.m
 - Adds wedding rings to couples. Treat a small ring as S3 continuity; fail only a prominent or flickering one.
 - Some submits fail "audio moderation" and are refunded: re-run unchanged.
 - 5 active jobs per account.
+- A product at the frame edge in a close-up gets redrawn (round globe, no print) unless the product plate goes in as a second image (K02 4a).
+- "Laugh" in a silent close-up prompt tripped the audio moderation twice; "a wide, delighted grin, silent" passed (K02 4a).
+- A hand moving over a clear dome can erase the glass: describe a cloth falling from above with the hand off the product (K02 2b).
 
 **Nano Banana Pro (frames)**
 - Draws a held product 1.2-1.6x too big, and grows small red boxes (<~18% of frame width) 1.5-2.75x. Draw the box at ~0.36 of the visible top surface; stand the product at the depth of the nearest face (0.85-1.15 of head height as seen). For held shots write a smaller size ("about half her head height") and check; if a size-right frame loses the print, restore the print with a tight crop-region edit of the product only.
