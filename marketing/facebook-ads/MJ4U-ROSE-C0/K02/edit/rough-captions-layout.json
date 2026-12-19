@@ -1,0 +1,283 @@
+{
+ "Ben noticed Clara's / favorite color first. @y360": {
+  "bbox": [
+   178,
+   274,
+   902,
+   452
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "So he kept a secret list / about Clara. @y360": {
+  "bbox": [
+   120,
+   274,
+   961,
+   452
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "His Valentine's gift was / made from that list. @y1410": {
+  "bbox": [
+   112,
+   1324,
+   970,
+   1502
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "But Clara first saw / only a rose lamp. @y360": {
+  "bbox": [
+   197,
+   274,
+   885,
+   467
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Closer, Clara found her / glasses, curls and purple. @y360": {
+  "bbox": [
+   65,
+   274,
+   1013,
+   467
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Now Clara knows / Ben notices everything. @y360": {
+  "bbox": [
+   104,
+   274,
+   975,
+   467
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Ben had noticed more / than Clara knew. @y360": {
+  "bbox": [
+   133,
+   275,
+   949,
+   452
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "_zones": {
+  "A": [
+   {
+    "lines": [
+     "Ben noticed Clara's",
+     "favorite color first."
+    ],
+    "start_s": 0.2083,
+    "end_s": 3.2083,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     172,
+     268,
+     908,
+     458
+    ],
+    "status": "FORCED: script zone; one band across HA and the first 10 frames of 2a (LOWER = the dome on the counter)"
+   },
+   {
+    "lines": [
+     "So he kept a secret list",
+     "about Clara."
+    ],
+    "start_s": 3.2083,
+    "end_s": 6.4167,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     114,
+     268,
+     967,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "His Valentine's gift was",
+     "made from that list."
+    ],
+    "start_s": 8.8333,
+    "end_s": 12.0417,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     106,
+     1318,
+     976,
+     1508
+    ],
+    "status": "FORCED: 3a hand-off then 3b: LOWER is clear on both (box on her lap, his hands; 3b her arm and scarf); dome held above y 1240, TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "But Clara first saw",
+     "only a rose lamp."
+    ],
+    "start_s": 12.0417,
+    "end_s": 15.25,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     191,
+     268,
+     891,
+     473
+    ],
+    "status": "FORCED: 3b -> 4a -> 4b: 4a allows TOP only (LOWER = the rose); TOP on 3b sits on the crown of her hair above the glasses, TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "Closer, Clara found her",
+     "glasses, curls and purple."
+    ],
+    "start_s": 15.25,
+    "end_s": 18.6667,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     59,
+     268,
+     1019,
+     473
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Now Clara knows",
+     "Ben notices everything."
+    ],
+    "start_s": 25.0,
+    "end_s": 28.5833,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     98,
+     268,
+     981,
+     473
+    ],
+    "status": "FORCED: 5c: LOWER meets the lit lamp at the right edge; TOP on the crown of Clara's hair"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "Ben had noticed more",
+     "than Clara knew."
+    ],
+    "start_s": 0.2083,
+    "end_s": 3.2083,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     127,
+     269,
+     955,
+     458
+    ],
+    "status": "FORCED: script zone; one band across HB and the first 10 frames of 2a (LOWER = the dome on the counter in 2a)"
+   },
+   {
+    "lines": [
+     "So he kept a secret list",
+     "about Clara."
+    ],
+    "start_s": 3.2083,
+    "end_s": 6.4167,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     114,
+     268,
+     967,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "His Valentine's gift was",
+     "made from that list."
+    ],
+    "start_s": 8.8333,
+    "end_s": 12.0417,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     106,
+     1318,
+     976,
+     1508
+    ],
+    "status": "FORCED: 3a hand-off then 3b: LOWER is clear on both (box on her lap, his hands; 3b her arm and scarf); dome held above y 1240, TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "But Clara first saw",
+     "only a rose lamp."
+    ],
+    "start_s": 12.0417,
+    "end_s": 15.25,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     191,
+     268,
+     891,
+     473
+    ],
+    "status": "FORCED: 3b -> 4a -> 4b: 4a allows TOP only (LOWER = the rose); TOP on 3b sits on the crown of her hair above the glasses, TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "Closer, Clara found her",
+     "glasses, curls and purple."
+    ],
+    "start_s": 15.25,
+    "end_s": 18.6667,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     59,
+     268,
+     1019,
+     473
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Now Clara knows",
+     "Ben notices everything."
+    ],
+    "start_s": 25.0,
+    "end_s": 28.5833,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     98,
+     268,
+     981,
+     473
+    ],
+    "status": "FORCED: 5c: LOWER meets the lit lamp at the right edge; TOP on the crown of Clara's hair"
+   }
+  ]
+ },
+ "_zones_detail": "k02-recipe.caption-zones.json (per-zone overlap stats per card)"
+}

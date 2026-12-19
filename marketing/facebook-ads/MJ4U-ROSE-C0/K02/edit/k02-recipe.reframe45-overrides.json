@@ -1,0 +1,6 @@
+{
+ "notes": "v01-PREVIEW-PENDING (2026-12-19). 2b (wordless): the detector's centre window (y0 285) cut the top of Ben's head; y0 60 keeps his whole head and the towel-covered dome (the box's lower half is trimmed, as in 9:16 it runs to the frame edge).",
+ "crop_y0": {
+  "2b": 60
+ }
+}

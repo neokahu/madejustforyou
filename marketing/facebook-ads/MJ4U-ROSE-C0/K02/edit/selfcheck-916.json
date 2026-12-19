@@ -1,0 +1,855 @@
+{
+ "arms": {
+  "A": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/cuts/MJ4U-ROSE_C0_K02X1-H02_E0_916_v01-PREVIEW-PENDING.mp4",
+   "bytes": 33515566,
+   "sha256": "1ec4aa722d1b1a4a8684b534a32af5ae827415b88449a05ab05f6cec9a4f4780",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191966,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -15.9,
+    "true_peak_dBTP": -3.6
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    68,
+    160,
+    208,
+    263,
+    313,
+    454,
+    524,
+    582,
+    769
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    67,
+    159,
+    207,
+    262,
+    312,
+    360,
+    453,
+    523,
+    581,
+    693,
+    768
+   ],
+   "cuts_missing": [
+    360,
+    693
+   ],
+   "cuts_extra": []
+  },
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/cuts/MJ4U-ROSE_C0_K02X1-H03_E0_916_v01-PREVIEW-PENDING.mp4",
+   "bytes": 32548394,
+   "sha256": "d031495fa32fd85b730d643a990e2a056ae9b0b65dc0647fcb3ea93eb6929aeb",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191966,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -15.9,
+    "true_peak_dBTP": -3.6
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    68,
+    160,
+    208,
+    263,
+    313,
+    454,
+    524,
+    582,
+    769
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    67,
+    159,
+    207,
+    262,
+    312,
+    360,
+    453,
+    523,
+    581,
+    693,
+    768
+   ],
+   "cuts_missing": [
+    360,
+    693
+   ],
+   "cuts_extra": []
+  }
+ },
+ "captions_vs_script": {
+  "Ben noticed Clara's / favorite color first.": {
+   "verbatim_in_script": true,
+   "on_s": 0.20833333333333334,
+   "off_s": 3.2083333333333335,
+   "words": 6,
+   "w_per_s": 2.0,
+   "hook": true,
+   "pace_ok": true
+  },
+  "So he kept a secret list / about Clara.": {
+   "verbatim_in_script": true,
+   "on_s": 3.2083333333333335,
+   "off_s": 6.416666666666667,
+   "words": 8,
+   "w_per_s": 2.49,
+   "hook": false,
+   "pace_ok": false
+  },
+  "His Valentine's gift was / made from that list.": {
+   "verbatim_in_script": true,
+   "on_s": 8.833333333333334,
+   "off_s": 12.041666666666666,
+   "words": 8,
+   "w_per_s": 2.49,
+   "hook": false,
+   "pace_ok": false
+  },
+  "But Clara first saw / only a rose lamp.": {
+   "verbatim_in_script": true,
+   "on_s": 12.041666666666666,
+   "off_s": 15.25,
+   "words": 8,
+   "w_per_s": 2.49,
+   "hook": false,
+   "pace_ok": false
+  },
+  "Closer, Clara found her / glasses, curls and purple.": {
+   "verbatim_in_script": true,
+   "on_s": 15.25,
+   "off_s": 18.666666666666668,
+   "words": 8,
+   "w_per_s": 2.34,
+   "hook": false,
+   "pace_ok": false
+  },
+  "Now Clara knows / Ben notices everything.": {
+   "verbatim_in_script": true,
+   "on_s": 25.0,
+   "off_s": 28.583333333333332,
+   "words": 6,
+   "w_per_s": 1.67,
+   "hook": false,
+   "pace_ok": true
+  },
+  "Ben had noticed more / than Clara knew.": {
+   "verbatim_in_script": true,
+   "on_s": 0.20833333333333334,
+   "off_s": 3.2083333333333335,
+   "words": 7,
+   "w_per_s": 2.33,
+   "hook": true,
+   "pace_ok": true
+  }
+ },
+ "planned_cuts": {},
+ "framediff_A_vs_B": {
+  "differing_frames": 77,
+  "first": 0,
+  "last": 76,
+  "last_s": 3.2083333333333335,
+  "hook_window_s": 3.2083
+ },
+ "caption_layout": {
+  "Ben noticed Clara's / favorite color first. @y360": {
+   "bbox": [
+    178,
+    274,
+    902,
+    452
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "So he kept a secret list / about Clara. @y360": {
+   "bbox": [
+    120,
+    274,
+    961,
+    452
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "His Valentine's gift was / made from that list. @y1410": {
+   "bbox": [
+    112,
+    1324,
+    970,
+    1502
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "But Clara first saw / only a rose lamp. @y360": {
+   "bbox": [
+    197,
+    274,
+    885,
+    467
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "Closer, Clara found her / glasses, curls and purple. @y360": {
+   "bbox": [
+    65,
+    274,
+    1013,
+    467
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "Now Clara knows / Ben notices everything. @y360": {
+   "bbox": [
+    104,
+    274,
+    975,
+    467
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "Ben had noticed more / than Clara knew. @y360": {
+   "bbox": [
+    133,
+    275,
+    949,
+    452
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "_zones": {
+   "A": [
+    {
+     "lines": [
+      "Ben noticed Clara's",
+      "favorite color first."
+     ],
+     "start_s": 0.2083,
+     "end_s": 3.2083,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      172,
+      268,
+      908,
+      458
+     ],
+     "status": "FORCED: script zone; one band across HA and the first 10 frames of 2a (LOWER = the dome on the counter)"
+    },
+    {
+     "lines": [
+      "So he kept a secret list",
+      "about Clara."
+     ],
+     "start_s": 3.2083,
+     "end_s": 6.4167,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      114,
+      268,
+      967,
+      458
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "His Valentine's gift was",
+      "made from that list."
+     ],
+     "start_s": 8.8333,
+     "end_s": 12.0417,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      106,
+      1318,
+      976,
+      1508
+     ],
+     "status": "FORCED: 3a hand-off then 3b: LOWER is clear on both (box on her lap, his hands; 3b her arm and scarf); dome held above y 1240, TOUCHES EYES/MOUTH"
+    },
+    {
+     "lines": [
+      "But Clara first saw",
+      "only a rose lamp."
+     ],
+     "start_s": 12.0417,
+     "end_s": 15.25,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      191,
+      268,
+      891,
+      473
+     ],
+     "status": "FORCED: 3b -> 4a -> 4b: 4a allows TOP only (LOWER = the rose); TOP on 3b sits on the crown of her hair above the glasses, TOUCHES EYES/MOUTH"
+    },
+    {
+     "lines": [
+      "Closer, Clara found her",
+      "glasses, curls and purple."
+     ],
+     "start_s": 15.25,
+     "end_s": 18.6667,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      59,
+      268,
+      1019,
+      473
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Now Clara knows",
+      "Ben notices everything."
+     ],
+     "start_s": 25.0,
+     "end_s": 28.5833,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      98,
+      268,
+      981,
+      473
+     ],
+     "status": "FORCED: 5c: LOWER meets the lit lamp at the right edge; TOP on the crown of Clara's hair"
+    }
+   ],
+   "B": [
+    {
+     "lines": [
+      "Ben had noticed more",
+      "than Clara knew."
+     ],
+     "start_s": 0.2083,
+     "end_s": 3.2083,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      127,
+      269,
+      955,
+      458
+     ],
+     "status": "FORCED: script zone; one band across HB and the first 10 frames of 2a (LOWER = the dome on the counter in 2a)"
+    },
+    {
+     "lines": [
+      "So he kept a secret list",
+      "about Clara."
+     ],
+     "start_s": 3.2083,
+     "end_s": 6.4167,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      114,
+      268,
+      967,
+      458
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "His Valentine's gift was",
+      "made from that list."
+     ],
+     "start_s": 8.8333,
+     "end_s": 12.0417,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      106,
+      1318,
+      976,
+      1508
+     ],
+     "status": "FORCED: 3a hand-off then 3b: LOWER is clear on both (box on her lap, his hands; 3b her arm and scarf); dome held above y 1240, TOUCHES EYES/MOUTH"
+    },
+    {
+     "lines": [
+      "But Clara first saw",
+      "only a rose lamp."
+     ],
+     "start_s": 12.0417,
+     "end_s": 15.25,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      191,
+      268,
+      891,
+      473
+     ],
+     "status": "FORCED: 3b -> 4a -> 4b: 4a allows TOP only (LOWER = the rose); TOP on 3b sits on the crown of her hair above the glasses, TOUCHES EYES/MOUTH"
+    },
+    {
+     "lines": [
+      "Closer, Clara found her",
+      "glasses, curls and purple."
+     ],
+     "start_s": 15.25,
+     "end_s": 18.6667,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      59,
+      268,
+      1019,
+      473
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Now Clara knows",
+      "Ben notices everything."
+     ],
+     "start_s": 25.0,
+     "end_s": 28.5833,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      98,
+      268,
+      981,
+      473
+     ],
+     "status": "FORCED: 5c: LOWER meets the lit lamp at the right edge; TOP on the crown of Clara's hair"
+    }
+   ]
+  },
+  "_zones_detail": "k02-recipe.caption-zones.json (per-zone overlap stats per card)"
+ },
+ "readme_2a_captions": {
+  "A": [
+   {
+    "text": "Ben noticed Clara's / favorite color first.",
+    "on_s": 0.208,
+    "off_s": 3.208,
+    "dur_s": 3.0,
+    "words": 6,
+    "w_per_s": 2.0,
+    "cps": 13.7,
+    "min_on_s": 2.48,
+    "lines": 2,
+    "max_line_chars": 21,
+    "gap_before_s": null,
+    "shots_under": [
+     "HA",
+     "2a"
+    ],
+    "cuts_while_up": [
+     67
+    ],
+    "min_frames_from_a_cut": 10,
+    "zone_center_y": 360,
+    "ok": true
+   },
+   {
+    "text": "So he kept a secret list / about Clara.",
+    "on_s": 3.208,
+    "off_s": 6.417,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 11.5,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 24,
+    "gap_before_s": 0.0,
+    "shots_under": [
+     "2a"
+    ],
+    "cuts_while_up": [],
+    "min_frames_from_a_cut": 5,
+    "zone_center_y": 360,
+    "ok": true
+   },
+   {
+    "text": "His Valentine's gift was / made from that list.",
+    "on_s": 8.833,
+    "off_s": 12.042,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 14.0,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 24,
+    "gap_before_s": 2.417,
+    "shots_under": [
+     "3a",
+     "3b"
+    ],
+    "cuts_while_up": [
+     262
+    ],
+    "min_frames_from_a_cut": 5,
+    "zone_center_y": 1410,
+    "ok": true
+   },
+   {
+    "text": "But Clara first saw / only a rose lamp.",
+    "on_s": 12.042,
+    "off_s": 15.25,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 11.5,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 19,
+    "gap_before_s": 0.0,
+    "shots_under": [
+     "3b",
+     "4a",
+     "4b"
+    ],
+    "cuts_while_up": [
+     312,
+     360
+    ],
+    "min_frames_from_a_cut": 6,
+    "zone_center_y": 360,
+    "ok": true
+   },
+   {
+    "text": "Closer, Clara found her / glasses, curls and purple.",
+    "on_s": 15.25,
+    "off_s": 18.667,
+    "dur_s": 3.417,
+    "words": 8,
+    "w_per_s": 2.34,
+    "cps": 14.6,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 26,
+    "gap_before_s": 0.0,
+    "shots_under": [
+     "4b"
+    ],
+    "cuts_while_up": [],
+    "min_frames_from_a_cut": 5,
+    "zone_center_y": 360,
+    "ok": true
+   },
+   {
+    "text": "Now Clara knows / Ben notices everything.",
+    "on_s": 25.0,
+    "off_s": 28.583,
+    "dur_s": 3.583,
+    "words": 6,
+    "w_per_s": 1.67,
+    "cps": 10.9,
+    "min_on_s": 2.48,
+    "lines": 2,
+    "max_line_chars": 23,
+    "gap_before_s": 6.333,
+    "shots_under": [
+     "5c"
+    ],
+    "cuts_while_up": [],
+    "min_frames_from_a_cut": 7,
+    "zone_center_y": 360,
+    "ok": true
+   }
+  ],
+  "B": [
+   {
+    "text": "Ben had noticed more / than Clara knew.",
+    "on_s": 0.208,
+    "off_s": 3.208,
+    "dur_s": 3.0,
+    "words": 7,
+    "w_per_s": 2.33,
+    "cps": 12.3,
+    "min_on_s": 2.81,
+    "lines": 2,
+    "max_line_chars": 20,
+    "gap_before_s": null,
+    "shots_under": [
+     "HB",
+     "2a"
+    ],
+    "cuts_while_up": [
+     67
+    ],
+    "min_frames_from_a_cut": 10,
+    "zone_center_y": 360,
+    "ok": true
+   },
+   {
+    "text": "So he kept a secret list / about Clara.",
+    "on_s": 3.208,
+    "off_s": 6.417,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 11.5,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 24,
+    "gap_before_s": 0.0,
+    "shots_under": [
+     "2a"
+    ],
+    "cuts_while_up": [],
+    "min_frames_from_a_cut": 5,
+    "zone_center_y": 360,
+    "ok": true
+   },
+   {
+    "text": "His Valentine's gift was / made from that list.",
+    "on_s": 8.833,
+    "off_s": 12.042,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 14.0,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 24,
+    "gap_before_s": 2.417,
+    "shots_under": [
+     "3a",
+     "3b"
+    ],
+    "cuts_while_up": [
+     262
+    ],
+    "min_frames_from_a_cut": 5,
+    "zone_center_y": 1410,
+    "ok": true
+   },
+   {
+    "text": "But Clara first saw / only a rose lamp.",
+    "on_s": 12.042,
+    "off_s": 15.25,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 11.5,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 19,
+    "gap_before_s": 0.0,
+    "shots_under": [
+     "3b",
+     "4a",
+     "4b"
+    ],
+    "cuts_while_up": [
+     312,
+     360
+    ],
+    "min_frames_from_a_cut": 6,
+    "zone_center_y": 360,
+    "ok": true
+   },
+   {
+    "text": "Closer, Clara found her / glasses, curls and purple.",
+    "on_s": 15.25,
+    "off_s": 18.667,
+    "dur_s": 3.417,
+    "words": 8,
+    "w_per_s": 2.34,
+    "cps": 14.6,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 26,
+    "gap_before_s": 0.0,
+    "shots_under": [
+     "4b"
+    ],
+    "cuts_while_up": [],
+    "min_frames_from_a_cut": 5,
+    "zone_center_y": 360,
+    "ok": true
+   },
+   {
+    "text": "Now Clara knows / Ben notices everything.",
+    "on_s": 25.0,
+    "off_s": 28.583,
+    "dur_s": 3.583,
+    "words": 6,
+    "w_per_s": 1.67,
+    "cps": 10.9,
+    "min_on_s": 2.48,
+    "lines": 2,
+    "max_line_chars": 23,
+    "gap_before_s": 6.333,
+    "shots_under": [
+     "5c"
+    ],
+    "cuts_while_up": [],
+    "min_frames_from_a_cut": 7,
+    "zone_center_y": 360,
+    "ok": true
+   }
+  ]
+ },
+ "dup_frames_in_clip_segments": {
+  "A": {
+   "HA": 0,
+   "2a": 0,
+   "2b": 0,
+   "3a": 0,
+   "3b": 0,
+   "4a": 0,
+   "5a": 0,
+   "5b": 0,
+   "5c": 0
+  },
+  "B": {
+   "HB": 0,
+   "2a": 0,
+   "2b": 0,
+   "3a": 0,
+   "3b": 0,
+   "4a": 0,
+   "5a": 0,
+   "5b": 0,
+   "5c": 0
+  }
+ },
+ "still_min_step": {
+  "A": {
+   "4b": 0.148,
+   "5d": 0.119,
+   "6": 0.167
+  },
+  "B": {
+   "4b": 0.148,
+   "5d": 0.119,
+   "6": 0.167
+  }
+ },
+ "cut_scores": {
+  "A": {
+   "at_planned_cuts": {
+    "67": 16.178,
+    "159": 18.029,
+    "207": 33.538,
+    "262": 15.835,
+    "312": 18.003,
+    "360": 10.79,
+    "453": 26.431,
+    "523": 22.388,
+    "581": 16.382,
+    "693": 11.029,
+    "768": 17.787
+   },
+   "max_elsewhere": 3.517,
+   "min_cut_over_max_elsewhere": 3.07
+  },
+  "B": {
+   "at_planned_cuts": {
+    "67": 26.919,
+    "159": 18.029,
+    "207": 33.538,
+    "262": 15.835,
+    "312": 18.003,
+    "360": 10.79,
+    "453": 26.431,
+    "523": 22.388,
+    "581": 16.382,
+    "693": 11.029,
+    "768": 17.787
+   },
+   "max_elsewhere": 3.517,
+   "min_cut_over_max_elsewhere": 3.07
+  }
+ },
+ "shot_lengths_s": {
+  "A": {
+   "HA": 2.792,
+   "2a": 3.833,
+   "2b": 2.0,
+   "3a": 2.292,
+   "3b": 2.083,
+   "4a": 2.0,
+   "4b": 3.875,
+   "5a": 2.917,
+   "5b": 2.417,
+   "5c": 4.667,
+   "5d": 3.125,
+   "6": 3.0
+  },
+  "B": {
+   "HB": 2.792,
+   "2a": 3.833,
+   "2b": 2.0,
+   "3a": 2.292,
+   "3b": 2.083,
+   "4a": 2.0,
+   "4b": 3.875,
+   "5a": 2.917,
+   "5b": 2.417,
+   "5c": 4.667,
+   "5d": 3.125,
+   "6": 3.0
+  }
+ },
+ "names_on_screen_frames": "n/a: shot 4 and end card are PLACEHOLDERS (real preview pending)"
+}
