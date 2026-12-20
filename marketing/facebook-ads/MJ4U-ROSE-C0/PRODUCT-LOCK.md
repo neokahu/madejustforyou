@@ -153,3 +153,6 @@ With §2's lines, a held or in-box clip that also needs the PRINT line spends **
 ### 9.10 Held-out on one palm (producer ruling 2026-12-18, K04 2a)
 - **Ruling:** an upright one-palm hold while holding the dome OUT toward someone is a natural hold, not a tray carry. The two-palm HELD rule applies to holding it at the chest.
 - **Extra STATE line (HELD-OUT-ONE, 15 words):** "Held upright and level on one open palm, held out toward him at arm's length." Used instead of HELD or HELD-OUT, still exactly one STATE line per prompt. First used on K04 CLIP-2a.
+
+### 9.11 SUPERSEDES 9.8 (owner 2026-12-20): the lamp carries its real text
+Text-free plates made the lamp look unlike the product (owner on K21: "the product in video has no text and look a bit different"). From now on every concept uses the owner's real product image (with text) as the product reference for first frames and as @image2 for BOTSD clips, plus the size card as a separate reference. Pass rule: note lines and "FOREVER YOURS" spelled right at 2x; the small names line may be soft script but must never read as other words at 1x. Method and evidence: `research/reference/video-team/adapters/README.md` § Known model behaviour; `K21/gatec/qa/K21-TEXT-TEST-3.jpg`. P-CLEAN-* plates are retired.

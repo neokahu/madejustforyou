@@ -66,7 +66,8 @@ Evidence: `marketing/facebook-ads/MJ4U-ROSE-C0/K21/05-NOTES.md`, `K04/05-NOTES.m
 **Nano Banana Pro (frames)**
 - Draws a held product 1.2-1.6x too big, and grows small red boxes (<~18% of frame width) 1.5-2.75x. Draw the box at ~0.36 of the visible top surface; stand the product at the depth of the nearest face (0.85-1.15 of head height as seen). For held shots write a smaller size ("about half her head height") and check; if a size-right frame loses the print, restore the print with a tight crop-region edit of the product only.
 - The word "button" makes it draw a separate puck: write "fingertip on the rear rim of the base".
-- Copies a blurred text area literally (smeary blobs on the product). For a product with printed text, use a **clean text-free plate**: lettering removed by an edit that continues the material behind it, never blurred.
+- Copies a blurred text area literally (smeary blobs on the product): never blur text on a reference.
+- **Products with printed text (owner 2026-12-20): pass the REAL product photo, text included, as the product reference** for the first frame AND as a second image (@image2) to the BOTSD clip, with a line that the printed lettering stays sharp and unchanged (the MJ4U-111 candle-warmer method). Large text (titles, note lines) holds; tiny script names come out soft, which is acceptable at phone size if they never read as other words; the sharp real names show in the edit-built close-up and end card. Check the frame's text at 2x before clipping (NBP at 1K spelled it right ~1 in 3 tries). Do NOT strip the text (a text-free lamp no longer looks like the product: owner rejected it on K21). Evidence: `products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/qa/K21-TEXT-TEST-3.jpg`.
 - One generative pass for the first frame; never composite a separately generated product back in (it reads pasted: flat light, no contact shadow).
 - PlenxAI allows 8 concurrent jobs; some come back at 1K (partial refund).
 
