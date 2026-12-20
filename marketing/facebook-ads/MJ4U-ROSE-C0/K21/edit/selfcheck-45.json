@@ -1,9 +1,9 @@
 {
  "arms": {
   "A": {
-   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H17_E0_45_v02.mp4",
-   "bytes": 26555932,
-   "sha256": "e956319f9dd24341ae43633560fc96215c6af78d3ef4658b788bbf18b78828d9",
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H17_E0_45_v03.mp4",
+   "bytes": 26749580,
+   "sha256": "f3e9d2ddd5da0c3b91677d2487424a96b49fee42115932974d98869305fe2023",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -36,6 +36,7 @@
     169,
     241,
     294,
+    342,
     433,
     491,
     567,
@@ -55,15 +56,15 @@
     663,
     768
    ],
-   "cuts_missing": [
-    341
-   ],
+   "cuts_missing": [],
    "cuts_extra": [],
    "dup_frames_in_clip_segments": {
     "HA": 0,
     "2": 0,
     "3a": 0,
     "3b": 0,
+    "4a": 0,
+    "4b": 0,
     "5a": 0,
     "5b": 0,
     "5c": 0
@@ -73,22 +74,22 @@
      "67": 19.885,
      "168": 23.391,
      "240": 16.274,
-     "293": 20.253,
-     "341": 9.499,
-     "432": 15.5,
+     "293": 20.008,
+     "341": 12.032,
+     "432": 16.923,
      "490": 17.419,
      "566": 20.289,
      "663": 21.585,
-     "768": 24.457
+     "768": 24.925
     },
     "max_elsewhere": 3.619,
-    "min_cut_over_max_elsewhere": 2.62
+    "min_cut_over_max_elsewhere": 3.32
    }
   },
   "B": {
-   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H19_E0_45_v02.mp4",
-   "bytes": 26414751,
-   "sha256": "d8b43f0dfa664d65f46d20a760a706154cb5ed8082544f8bc4cb0b01e81ea83f",
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H19_E0_45_v03.mp4",
+   "bytes": 26608399,
+   "sha256": "b8695b5f697a5b8a6fe966a72e590ec25dd7710ccc36565a5442df27546f0359",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -121,6 +122,7 @@
     169,
     241,
     294,
+    342,
     433,
     491,
     567,
@@ -140,15 +142,15 @@
     663,
     768
    ],
-   "cuts_missing": [
-    341
-   ],
+   "cuts_missing": [],
    "cuts_extra": [],
    "dup_frames_in_clip_segments": {
     "HB": 0,
     "2": 0,
     "3a": 0,
     "3b": 0,
+    "4a": 0,
+    "4b": 0,
     "5a": 0,
     "5b": 0,
     "5c": 0
@@ -158,16 +160,16 @@
      "67": 23.585,
      "168": 23.391,
      "240": 16.274,
-     "293": 20.253,
-     "341": 9.499,
-     "432": 15.5,
+     "293": 20.008,
+     "341": 12.032,
+     "432": 16.923,
      "490": 17.419,
      "566": 20.289,
      "663": 21.585,
-     "768": 24.457
+     "768": 24.925
     },
     "max_elsewhere": 3.969,
-    "min_cut_over_max_elsewhere": 2.39
+    "min_cut_over_max_elsewhere": 3.03
    }
   }
  },

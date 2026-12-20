@@ -1,9 +1,9 @@
 {
  "arms": {
   "A": {
-   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H17_E0_916_v02.mp4",
-   "bytes": 32197442,
-   "sha256": "40b5d0536544423e0a3e8bcb1035061bd07880dc468edda76020189bbd384db5",
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H17_E0_916_v03.mp4",
+   "bytes": 31374694,
+   "sha256": "098f59f7021780004c6217cdbb7da8e6d8a7ed562ac6699e186c5db997ad337c",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -61,9 +61,9 @@
    "cuts_extra": []
   },
   "B": {
-   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H19_E0_916_v02.mp4",
-   "bytes": 31924869,
-   "sha256": "315b80cc83537a0772a11c48a78e35621cec7185177036793ebdef66fd918b8c",
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H19_E0_916_v03.mp4",
+   "bytes": 31102121,
+   "sha256": "7cd06fe2dbe98d656f9192b4e602f1da496a5aa3101244825da763da1fbccbf9",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -352,7 +352,7 @@
       907,
       1508
      ],
-     "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4b1's plate ends above the LOWER band"
+     "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)"
     },
     {
      "lines": [
@@ -473,7 +473,7 @@
       907,
       1508
      ],
-     "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4b1's plate ends above the LOWER band"
+     "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)"
     },
     {
      "lines": [
@@ -752,6 +752,8 @@
    "2": 0,
    "3a": 0,
    "3b": 0,
+   "4a": 0,
+   "4b": 0,
    "5a": 0,
    "5b": 0,
    "5c": 0
@@ -761,6 +763,8 @@
    "2": 0,
    "3a": 0,
    "3b": 0,
+   "4a": 0,
+   "4b": 0,
    "5a": 0,
    "5b": 0,
    "5c": 0
@@ -768,13 +772,11 @@
  },
  "names_on_screen_frames": {
   "A": {
-   "4b1": 48,
-   "4b2": 91,
+   "4b": 91,
    "6": 72
   },
   "B": {
-   "4b1": 48,
-   "4b2": 91,
+   "4b": 91,
    "6": 72
   }
  },
@@ -784,32 +786,32 @@
     "67": 19.107,
     "168": 23.071,
     "240": 14.871,
-    "293": 17.749,
-    "341": 8.512,
-    "432": 14.03,
+    "293": 17.29,
+    "341": 8.478,
+    "432": 14.157,
     "490": 16.187,
     "566": 24.249,
     "663": 19.612,
-    "768": 19.52
+    "768": 21.018
    },
    "max_elsewhere": 2.395,
-   "min_cut_over_max_elsewhere": 3.55
+   "min_cut_over_max_elsewhere": 3.54
   },
   "B": {
    "at_planned_cuts": {
     "67": 23.164,
     "168": 23.071,
     "240": 14.871,
-    "293": 17.749,
-    "341": 8.512,
-    "432": 14.03,
+    "293": 17.29,
+    "341": 8.478,
+    "432": 14.157,
     "490": 16.187,
     "566": 24.249,
     "663": 19.612,
-    "768": 19.52
+    "768": 21.018
    },
    "max_elsewhere": 2.246,
-   "min_cut_over_max_elsewhere": 3.79
+   "min_cut_over_max_elsewhere": 3.77
   }
  }
 }

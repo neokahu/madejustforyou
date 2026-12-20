@@ -10,8 +10,10 @@ music_bed.py makes the bed, reframe_45.py makes the 4:5. This file only adds wha
   - the dome is protected from captions by "caption_protect" / "caption_protect_keys" (time-keyed rects); the
     suncatcher SIFT detector in caption_zones is switched off (it matches MJ4U-003 designs, not this product)
   - edit-built vase card text for hook A (PIL, handwriting font, composited on the generated blank card)
-  - real-photo plate (refs/product/P-HERO.png) for the names close-up (4b) and the end card: sharp photo below the
-    caption band, over a blurred, dimmed enlargement of itself; this is the only place the real artwork appears
+  - real-photo plate (v03: designs/K21.png, the owner's 2048 px photo; v01-v02: refs/product/P-HERO.png) for the
+    craft macro (4a), the names close-up (4b) and the end card: the sharp photo clear of the caption band, over a
+    blurred, dimmed enlargement of itself, rendered per frame at <= 1.0 output px per photo px (no upscale); this is
+    the only place the real artwork appears
   - check2: README §2a caption rules, duplicate-frame scan, names-on-screen frames, safe zones, recipe.md
 
 Run from the repo root with the rea-video venv (Pillow, numpy, OpenCV):
@@ -37,7 +39,7 @@ RECIPE = HERE / "k21-recipe.json"
 MEDIA = ROOT / "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21"
 CUTS = MEDIA / "cuts"
 PREP = CUTS / "_prep"
-PHOTO = ROOT / "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/product/P-HERO.png"
+PHOTO = ROOT / "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/designs/K21.png"   # v03: owner full-res photo (v01-v02: refs/product/P-HERO.png)
 
 S = copy.deepcopy(K.SHARED)
 S["caption"]["size"] = 76            # round standard (BRIEF Gate A): 76 px house style
@@ -83,48 +85,144 @@ def base(self, i):
 
 K.Segment.base = base
 
-# ---------------------------------------------------------------- real-photo plate (4b canvas + end card)
+# ---------------------------------------------------------------- real-photo plate (4a, 4b, end card)
+# v03: the owner's full-resolution photo designs/K21.png (2048 x 2048, lit; same design as the old 654 px P-HERO).
+# Every real-photo frame is rendered from the photo per frame (2x supersample, then one LANCZOS downscale), never
+# above 1.0 output px per photo px: no upscale anywhere. Photo landmarks (photo px, measured 2026-12-20 on a 20 px
+# grid): dome glass top y 44 · note "I MET YOU".."I'M KEEPING YOU" y 418-695, x 760-1300 · printed couple y 790-1500 ·
+# "FOREVER YOURS" y 1505-1650 · names "William & Sophia" y 1663-1722, x 815-1228 (413 px) · base bottom y 2000.
+NAMES_BOTTOM = (1021.5, 1722)        # photo px: the push anchor that keeps the names fixed on screen
 EC = {"text": "Personalize yours", "text_size": 76, "text_center_y": 322,
       "logo": "library/brand/logo/lockup-horizontal.png", "logo_w": 560, "logo_center_y": 438,
       "logo_pill": {"pad_x": 28, "pad_y": 16, "rgba": [46, 40, 34, 150], "radius": 22},
-      "fg_w": 889, "panel_c_src": [327, 392], "panel_c_out": [540, 1093], "zoom": [1.0, 1.06],
-      "bg_blur": 34, "bg_dim": 0.40, "fg_feather": 36, "dur_s": 3.0}
-# v02 (07 final QA, E34): the names beat is two real-photo shots. 4b1 = the whole lamp, wide, above the LOWER band
-# (C3 stays LOWER from 3b); 4b2 = closer crop (note lines, couple, names) below the TOP band (C4).
-# canvases are built at 2x so the kit's push resamples once. crop = photo px (x0, y0, x1, y1).
-CROP_CLOSE = (0, 135, 654, 784)
-CANVASES = {
-    "K21-4b1-plate-2x.png":    {"fg_w": 840, "top_y": 270, "crop": None},          # 9:16 plate y 270-1277
-    "K21-4b2-plate-2x.png":    {"fg_w": 1000, "top_y": 560, "crop": CROP_CLOSE},   # 9:16 plate y 560-1552
-    "K21-4b1-plate-45-2x.png": {"fg_w": 784, "top_y": 345, "crop": None},          # 4:5 window y0 285: 4:5 y 60-1000
-    "K21-4b2-plate-45-2x.png": {"fg_w": 932, "top_y": 575, "crop": CROP_CLOSE},    # 4:5 window y0 285: 4:5 y 290-1215
+      # v03: whole photo 840 px wide (0.410 out px per photo px, 0.435 at the 1.06 end), names bottom held at y 1236
+      # (Meta bottom 35 % starts at 1248), dome top 524 -> 506 (logo pill ends at 488). Top feather 10 px: the dome
+      # top is only 44 photo px under the photo edge.
+      "fg_w": 840, "panel_c_src": list(NAMES_BOTTOM), "panel_c_out": [540, 1236], "zoom": [1.0, 1.06],
+      "bg_blur": 34, "bg_dim": 0.40, "fg_feather": [36, 10, 36, 36], "dur_s": 3.0}
+EC_SS = 2            # v02: end card rendered at 2x, linear push (07 S3: v01's smooth push stepped at f837/f838)
+# 4:5 end card (1080x1350): text and logo as v02; whole photo 990 px wide (0.483 -> 0.512), names bottom held at
+# y 1188 (bottom 10 % starts at 1215), dome top 386 -> 328 (logo pill ends at 312).
+EC45 = {"text_center_y": 150, "logo_center_y": 262, "fg_w": 990, "panel_c_out": [540, 1188]}
+
+# v03 real-photo shots, rendered to lossless clips in cuts/_prep (the kit plays them as clips with no added move).
+# crop = photo px (x0, y0, x1, y1); fg_w = crop width on screen at z = 1; c_src (crop px) sits on c_out (output px),
+# c_out runs linearly from its first to its second value, zoom about c_out runs linearly; feather (l, t, r, b) px.
+PHOTO_SHOTS = {
+    # 4a craft macro (restored): between the note and "FOREVER", no lettering in frame. 1.00 out px per photo px
+    # (native), plate y 470-1250 (C3 LOWER card from 1313 stays clear), lateral pan right 65 px = 6 % of the width
+    # (shot list K21-4a). The same clip serves the 4:5 (window y0 285: plate 4:5 y 185-965, low card from 1030).
+    "4a": {"file": "K21-4a-plate-v03.mkv", "crop": (360, 712, 1680, 1492), "fg_w": 1320, "c_src": [625, 390],
+           "c_out": [[540, 860], [475, 860]], "zoom": [1.0, 1.0], "feather": [36, 36, 36, 36]},
+    # 4b names: note, couple, "Forever Yours", names, full width (0.527 -> 0.559 out px per photo px). Push 1.00 ->
+    # 1.06 about the names bottom, held at y 1236 (out of Meta's bottom 35 %). Plate top 514 -> 470 (C4 TOP box ends
+    # at 464); the note starts 66 photo px under the plate top (feather 18 px, fully opaque on the note).
+    "4b": {"file": "K21-4b-plate-v03.mkv", "crop": (0, 352, 2048, 2048), "fg_w": 1080, "c_src": [1021.5, 1370],
+           "c_out": [[540, 1236], [540, 1236]], "zoom": [1.0, 1.06], "feather": [18, 18, 18, 18]},
+    # 4b in 4:5: same crop, 1276 px wide (0.623 -> 0.660; the photo's room edges fall outside the frame), names
+    # bottom held at 4:5 y 1180 (canvas 1465 = 1180 + window 285), plate top 4:5 335 -> 275 (TOP box ends at 264).
+    "4b-45": {"file": "K21-4b-plate-45-v03.mkv", "crop": (0, 352, 2048, 2048), "fg_w": 1276, "c_src": [1021.5, 1370],
+              "c_out": [[540, 1465], [540, 1465]], "zoom": [1.0, 1.06], "feather": [18, 18, 18, 18]},
 }
 PLATE_45_CROP_Y0 = 285
-EC45 = {"text_center_y": 150, "logo_center_y": 262, "fg_w": 734, "panel_c_out": [540, 770]}   # end card, plate 4:5 y 330-1210
-EC_SS = 2            # v02: end card rendered at 2x, linear push (07 S3: v01's smooth push stepped at f837/f838)
+
+_PHOTO_CACHE = {}
 
 
-def plate(W, H, fg_w, c_src, c_out, z=1.0, blur=34, dim=0.40, feather=36, ss=1, crop=None):
+def _photo():
+    if "im" not in _PHOTO_CACHE:
+        _PHOTO_CACHE["im"] = Image.open(PHOTO).convert("RGB")
+    return _PHOTO_CACHE["im"]
+
+
+def _bg(W2, H2, blur, dim):
+    key = ("bg", W2, H2, blur, dim)
+    if key not in _PHOTO_CACHE:
+        full = _photo()
+        bgs = max(W2 / full.width, H2 / full.height) * 1.08
+        bg = full.resize((round(full.width * bgs), round(full.height * bgs)), Image.LANCZOS).filter(ImageFilter.GaussianBlur(blur))
+        bg = Image.blend(bg, Image.new("RGB", bg.size, (0, 0, 0)), dim)
+        _PHOTO_CACHE[key] = bg.crop(((bg.width - W2) // 2, (bg.height - H2) // 2, (bg.width - W2) // 2 + W2, (bg.height - H2) // 2 + H2))
+    return _PHOTO_CACHE[key]
+
+
+def _ramp(n, f_lo, f_hi):
+    """1-D alpha across n photo px: a blurred step at each end (edge inset f, sigma f/2), like a Gaussian-blurred
+    inset rectangle, with its own width per edge."""
+    from math import erf, sqrt
+    d = np.arange(n, dtype=np.float64) + 0.5
+    def step(x, f):
+        if f <= 0:
+            return np.ones_like(x)
+        return 0.5 * (1 + np.vectorize(erf)((x - f) / (f / 2 * sqrt(2))))
+    return step(d, f_lo) * step(n - d, f_hi)
+
+
+def _sharp(crop, fg_w, feather):
+    key = ("fg", crop, fg_w, tuple(feather))
+    if key not in _PHOTO_CACHE:
+        full = _photo()
+        art = full.crop(crop) if crop else full
+        k = art.width / fg_w                             # photo px per output px at z = 1
+        fl, ft, fr_, fb = (v * k for v in feather)
+        a = np.outer(_ramp(art.height, ft, fb), _ramp(art.width, fl, fr_))
+        rgba = art.convert("RGBA")
+        rgba.putalpha(Image.fromarray(np.clip(a * 255 + 0.5, 0, 255).astype(np.uint8)))
+        _PHOTO_CACHE[key] = rgba
+    return _PHOTO_CACHE[key]
+
+
+def plate(W, H, fg_w, c_src, c_out, z=1.0, blur=34, dim=0.40, feather=36, ss=1, crop=None, bg_shift=(0.0, 0.0)):
     """the real photo (optionally cropped, photo px) sharp at width fg_w*z, its point c_src (cropped px) on output
     c_out (zoom about c_out), over a blurred, dimmed cover-fit enlargement of the whole photo (zoomed about the same
-    point). The sharp layer is placed with a sub-pixel affine (no integer rounding steps). ss = supersample factor."""
-    full = Image.open(PHOTO).convert("RGB")
-    art = full.crop(crop) if crop else full
+    point, moved by bg_shift output px). The sharp layer is placed with a sub-pixel affine (no integer rounding
+    steps). ss = supersample factor. feather: one value or (left, top, right, bottom), output px at z = 1."""
+    if isinstance(feather, (int, float)):
+        feather = [feather] * 4
+    rgba = _sharp(tuple(crop) if crop else None, fg_w, feather)
     W2, H2 = W * ss, H * ss
-    bgs = max(W2 / full.width, H2 / full.height) * 1.08
-    bg = full.resize((round(full.width * bgs), round(full.height * bgs)), Image.LANCZOS).filter(ImageFilter.GaussianBlur(blur * ss))
-    bg = Image.blend(bg, Image.new("RGB", bg.size, (0, 0, 0)), dim)
-    bg = bg.crop(((bg.width - W2) // 2, (bg.height - H2) // 2, (bg.width - W2) // 2 + W2, (bg.height - H2) // 2 + H2))
+    bg = _bg(W2, H2, blur * ss, dim)
     ax, ay = c_out[0] * ss, c_out[1] * ss
-    fr = bg.transform((W2, H2), Image.AFFINE, (1 / z, 0, ax - ax / z, 0, 1 / z, ay - ay / z), resample=Image.BICUBIC).convert("RGBA")
-    s = fg_w * ss * z / art.width                       # output px per photo px
-    f = feather / (fg_w / art.width)                    # feather in photo px (constant on screen at z=1)
-    m = Image.new("L", art.size, 0)
-    ImageDraw.Draw(m).rectangle((f, f, art.width - f, art.height - f), fill=255)
-    rgba = art.convert("RGBA"); rgba.putalpha(m.filter(ImageFilter.GaussianBlur(f / 2)))
+    bx, by = ax - bg_shift[0] * ss, ay - bg_shift[1] * ss          # the bg point that lands on c_out
+    fr = bg.transform((W2, H2), Image.AFFINE, (1 / z, 0, bx - ax / z, 0, 1 / z, by - ay / z), resample=Image.BICUBIC).convert("RGBA")
+    s = fg_w * ss * z / rgba.width                      # 2x-canvas px per photo px
     lay = rgba.transform((W2, H2), Image.AFFINE, (1 / s, 0, c_src[0] - ax / s, 0, 1 / s, c_src[1] - ay / s), resample=Image.BICUBIC)
     fr.alpha_composite(lay)
     return fr
+
+
+def render_photo_clip(sid, n, out):
+    """PHOTO_SHOTS[sid] as an n-frame 1080x1920 ffv1 clip: per frame, rendered at 2x and LANCZOS-downscaled once."""
+    L = PHOTO_SHOTS[sid]
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{K.W}x{K.H}", "-r", str(K.FPS),
+                          "-i", "-", "-c:v", "ffv1", "-pix_fmt", "rgb24", str(out)], stdin=subprocess.PIPE)
+    (c0, c1), (z0, z1) = L["c_out"], L["zoom"]
+    for i in range(n):
+        u = i / max(1, n - 1)                            # linear: constant speed, moving on the first and last frame
+        co = [K.lerp(c0[0], c1[0], u), K.lerp(c0[1], c1[1], u)]
+        fr = plate(K.W, K.H, L["fg_w"], L["c_src"], co, K.lerp(z0, z1, u), 34, 0.40, L["feather"], ss=2, crop=L["crop"],
+                   bg_shift=(co[0] - c0[0], co[1] - c0[1]))
+        p.stdin.write(fr.resize((K.W, K.H), Image.LANCZOS).convert("RGB").tobytes())
+    p.stdin.close()
+    if p.wait() != 0:
+        sys.exit("encode failed: " + str(out))
+    print(out.name, n, "frames")
+
+
+def photo_geometry(sid_or_ec, z, c_out=None):
+    """where the crop's landmarks land on screen at zoom z (output px): plate rect, names box, note top."""
+    if isinstance(sid_or_ec, str):
+        L = PHOTO_SHOTS[sid_or_ec]
+        crop, fg_w, c_src = L["crop"], L["fg_w"], L["c_src"]
+        c_out = c_out or L["c_out"][0]
+    else:
+        e = sid_or_ec
+        crop, fg_w, c_src, c_out = (0, 0, 2048, 2048), e["fg_w"], e["panel_c_src"], e["panel_c_out"]
+    s = fg_w * z / (crop[2] - crop[0])
+    to = lambda x, y: (c_out[0] + (x - crop[0] - c_src[0]) * s, c_out[1] + (y - crop[1] - c_src[1]) * s)
+    return {"scale_out_per_photo_px": round(s, 4), "plate": [round(v, 1) for v in (*to(crop[0], crop[1]), *to(crop[2], crop[3]))],
+            "names_box": [round(v, 1) for v in (*to(815, 1663), *to(1228, 1722))], "names_w_px": round(413 * s, 1),
+            "note_top_y": round(to(760, 418)[1], 1), "dome_top_y": round(to(1022, 44)[1], 1)}
 
 
 R = type("R", (), {})()          # namespace reframe_45.endcard45 expects (R.EC, R.endcard_file)
@@ -132,7 +230,7 @@ R.EC = EC
 
 
 def endcard_file():
-    key = hashlib.sha256((K.sha256(PHOTO) + K.sha256(ROOT / EC["logo"]) + json.dumps(R.EC, sort_keys=True) + "rose-v2").encode()).hexdigest()[:10]
+    key = hashlib.sha256((K.sha256(PHOTO) + K.sha256(ROOT / EC["logo"]) + json.dumps(R.EC, sort_keys=True) + "rose-v3").encode()).hexdigest()[:10]
     return PREP / f"endcard_ROSE-K21_{key}_1080x1920_24fps.mkv"
 
 
@@ -140,7 +238,7 @@ R.endcard_file = endcard_file
 
 
 def build_endcard(_render_rel=None):
-    """end card 32.00-35.00: real photo plate (same layout as 4b), push-in 1.00 -> 1.06 about the plate centre,
+    """end card 32.00-35.00: real photo plate (whole photo), push-in 1.00 -> 1.06 about the names (held in place),
     "Personalize yours" + store lockup (logo pill) fixed in the band above the plate (round standard)."""
     out = R.endcard_file()
     if out.exists():
@@ -226,15 +324,17 @@ def card_text_png(out):
 
 
 def prep():
+    """HA card text + the v03 real-photo clips (4a, 4b, 4b in 4:5), each exactly as long as its slot in the body."""
     PREP.mkdir(parents=True, exist_ok=True)
     card_text_png(PREP / "HA-card-text.png")
-    full = Image.open(PHOTO)
-    for name, c in CANVASES.items():
-        w, h = (c["crop"][2] - c["crop"][0], c["crop"][3] - c["crop"][1]) if c["crop"] else full.size
-        ph = c["fg_w"] * h / w
-        plate(1080, 1920, c["fg_w"], [w / 2, h / 2], [540, c["top_y"] + ph / 2], 1.0, ss=2, crop=c["crop"]).convert("RGB").save(PREP / name)
-        print(name, "plate rect (1x):", [round(540 - c["fg_w"] / 2, 1), c["top_y"], round(540 + c["fg_w"] / 2, 1), round(c["top_y"] + ph, 1)],
-              "scale", round(c["fg_w"] / w, 3))
+    r = K.load_recipe(RECIPE)
+    tl = next(iter(r["_arms"].values()))["tl"]
+    n = {e["seg"]: e["f1"] - e["f0"] for e in tl}
+    for sid, L in PHOTO_SHOTS.items():
+        render_photo_clip(sid, n[sid.split("-")[0]], PREP / L["file"])
+        print(" ", sid, "z start", json.dumps(photo_geometry(sid, L["zoom"][0])), "\n  ", sid, "z end", json.dumps(photo_geometry(sid, L["zoom"][1], L["c_out"][1])))
+    for tag, e in (("end card 9:16", EC), ("end card 4:5", dict(EC, **EC45))):
+        print(" ", tag, "z start", json.dumps(photo_geometry(e, e["zoom"][0])), "\n  ", tag, "z end", json.dumps(photo_geometry(e, e["zoom"][1])))
 
 
 # ---------------------------------------------------------------- checks beyond the kit
@@ -251,8 +351,8 @@ def dup_frames(path, segs):
 
 def cut_scores(path, planned):
     """scdet score (threshold 0) on every frame: the score at each planned cut vs the highest score anywhere else.
-    A same-subject cut (4b1 -> 4b2, two framings of one photo) can sit under the kit's 12 threshold and still be a
-    clean hard cut: it must stand far above every non-cut frame."""
+    A same-subject cut (v02's 4b1 -> 4b2, two framings of one photo) can sit under the kit's 12 threshold and still
+    be a clean hard cut: it must stand far above every non-cut frame."""
     err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-vf", "scdet=threshold=0,metadata=print:key=lavfi.scd.score",
                           "-f", "null", "-"], capture_output=True, text=True).stderr
     sc = [float(x) for x in re.findall(r"lavfi.scd.score=([\d.]+)", err)]
@@ -296,7 +396,7 @@ def check2():
         segs = [(e["seg"], e["f0"], e["f1"]) for e in a["tl"] if r["segments"][e["seg"]]["type"] == "clip"]
         sc["dup_frames_in_clip_segments"][k] = dup_frames(K.out_name(r, a), segs)
         sc.setdefault("cut_scores", {})[k] = cut_scores(K.out_name(r, a), sorted({e["f0"] for e in a["tl"]} - {0}))
-        sc["names_on_screen_frames"][k] = {e["seg"]: e["f1"] - e["f0"] for e in a["tl"] if e["seg"] in ("4b1", "4b2", "6")}
+        sc["names_on_screen_frames"][k] = {e["seg"]: e["f1"] - e["f0"] for e in a["tl"] if e["seg"] in ("4b", "6")}
     (HERE / "selfcheck-916.json").write_text(json.dumps(sc, indent=1))
     (HERE / "rough-selfcheck.json").unlink()
     print(json.dumps({k: sc[k] for k in ("dup_frames_in_clip_segments", "names_on_screen_frames", "cut_scores")}, indent=1))
@@ -304,8 +404,8 @@ def check2():
 
 def r45(cmd="build"):
     """4:5 (1080x1350) per-shot re-frame through MJ4U-003's reframe_45.py, with this file as the concept wrapper.
-    4b swaps to its own 4:5 plate canvas (fixed window y0 285, push anchored on the plate top) so the card band and
-    the photo both fit; every other shot keeps the 9:16 recipe and gets the detector's window."""
+    4a and 4b use a fixed window y0 285; 4b swaps to its own 4:5 photo clip (segments_45) so the card band and the
+    photo both fit; every other shot keeps the 9:16 recipe and gets the detector's window."""
     sp = importlib.util.spec_from_file_location("reframe_45", M003 / "reframe_45.py")
     RF = importlib.util.module_from_spec(sp); sp.loader.exec_module(RF)
     me = sys.modules[__name__]
@@ -324,7 +424,7 @@ def r45(cmd="build"):
 
     def overrides(r):
         o = _ov(r)
-        for sid in ("4b1", "4b2"):
+        for sid in ("4a", "4b"):
             o.setdefault("crop_y0", {})[sid] = PLATE_45_CROP_Y0
         return o
     RF.overrides = overrides

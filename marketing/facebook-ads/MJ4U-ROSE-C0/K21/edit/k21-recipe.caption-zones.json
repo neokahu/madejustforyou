@@ -195,7 +195,7 @@
      907,
      1508
     ],
-    "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4b1's plate ends above the LOWER band",
+    "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)",
     "samples": 14,
     "candidates": {
      "TOP": {
@@ -206,10 +206,10 @@
        907,
        458
       ],
-      "face_overlap_px": 594398,
-      "protect_overlap_px": 838728,
+      "face_overlap_px": 688513,
+      "protect_overlap_px": 0,
       "eye_mouth_hits": 8,
-      "edge_density": 0.0498,
+      "edge_density": 0.0155,
       "overlap_times_s": [
        10.42,
        10.67,
@@ -219,10 +219,9 @@
        11.67,
        11.92,
        12.17,
-       12.42,
        12.67,
-       12.92,
-       13.17
+       13.17,
+       13.58
       ]
      },
      "LOWER": {
@@ -289,9 +288,9 @@
        1508
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 2093420,
+      "protect_overlap_px": 1123836,
       "eye_mouth_hits": 0,
-      "edge_density": 0.04,
+      "edge_density": 0.0041,
       "overlap_times_s": [
        14.42,
        14.67,
@@ -625,7 +624,7 @@
      907,
      1508
     ],
-    "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4b1's plate ends above the LOWER band",
+    "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)",
     "samples": 14,
     "candidates": {
      "TOP": {
@@ -636,10 +635,10 @@
        907,
        458
       ],
-      "face_overlap_px": 594398,
-      "protect_overlap_px": 838728,
+      "face_overlap_px": 688513,
+      "protect_overlap_px": 0,
       "eye_mouth_hits": 8,
-      "edge_density": 0.0498,
+      "edge_density": 0.0155,
       "overlap_times_s": [
        10.42,
        10.67,
@@ -649,10 +648,9 @@
        11.67,
        11.92,
        12.17,
-       12.42,
        12.67,
-       12.92,
-       13.17
+       13.17,
+       13.58
       ]
      },
      "LOWER": {
@@ -719,9 +717,9 @@
        1508
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 2093420,
+      "protect_overlap_px": 1123836,
       "eye_mouth_hits": 0,
-      "edge_density": 0.04,
+      "edge_density": 0.0041,
       "overlap_times_s": [
        14.42,
        14.67,

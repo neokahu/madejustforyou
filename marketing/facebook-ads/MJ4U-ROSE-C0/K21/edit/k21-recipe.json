@@ -1,6 +1,6 @@
 {
  "concept": "K21",
- "version": "v02",
+ "version": "v03",
  "script": "marketing/facebook-ads/MJ4U-ROSE-C0/K21/script.md",
  "duration_s": 35.0,
  "band_center_y": 360,
@@ -298,65 +298,39 @@
   "6": {
    "type": "endcard"
   },
-  "4b1": {
-   "type": "still",
-   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4b1-plate-2x.png",
-   "move": {
-    "zoom": [
-     1.0,
-     1.04
-    ],
-    "src": [
-     1080,
-     2000
-    ],
-    "out": [
-     540,
-     1000
-    ],
-    "ease": "smooth",
-    "note": "wide: whole lamp, plate y 270-1277 -> 241-1288 at 1.04, above the LOWER card"
-   },
+  "4a": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4a-plate-v03.mkv",
+   "in_s": 0.0,
+   "out_s": 2.0,
    "caption_protect": [
     [
-     240,
-     540,
-     1920,
-     2554
+     0,
+     470,
+     1080,
+     1250
     ]
-   ]
+   ],
+   "note": "v03: restored craft macro of the real photo (designs/K21.png crop x 360-1680, y 712-1492: gold leaves, light strand, printed couple, dome edges; no lettering), 1.00 out px per photo px, lateral pan right 65 px linear. Rendered by build_k21.py prep (PHOTO_SHOTS['4a']); replaces v02's 4b1 slot 12.20-14.20"
   },
-  "4b2": {
-   "type": "still",
-   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4b2-plate-2x.png",
-   "move": {
-    "zoom": [
-     1.0,
-     1.08
-    ],
-    "src": [
-     1080,
-     2724
-    ],
-    "out": [
-     540,
-     1362
-    ],
-    "ease": "smooth",
-    "note": "closer: note lines, couple, names (photo crop y 135-784); push on the names (y ~1362); plate top 560 -> 496"
-   },
+  "4b": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4b-plate-v03.mkv",
+   "in_s": 0.0,
+   "out_s": 3.8,
    "caption_protect": [
     [
-     80,
-     1120,
-     2080,
-     3105
+     0,
+     470,
+     1080,
+     1420
     ]
-   ]
+   ],
+   "note": "v03: names close-up from designs/K21.png (crop y 352-2048: note, couple, Forever Yours, names), full width 0.527 -> 0.559 out px per photo px, push 1.00 -> 1.06 linear about the names bottom held at y 1236 (out of Meta's bottom 35 %); plate top 514 -> 470 under the C4 TOP box (ends 464). Rendered by build_k21.py prep (PHOTO_SHOTS['4b'])"
   }
  },
  "endcard": {
-  "render": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/product/P-HERO.png"
+  "render": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/designs/K21.png"
  },
  "arms": [
   {
@@ -421,12 +395,12 @@
    "end_s": 12.2
   },
   {
-   "seg": "4b1",
+   "seg": "4a",
    "start_s": 12.2,
    "end_s": 14.2
   },
   {
-   "seg": "4b2",
+   "seg": "4b",
    "start_s": 14.2,
    "end_s": 18.0
   },
@@ -484,7 +458,7 @@
    "end_s": 13.625,
    "size": 76,
    "force_zone": "LOWER",
-   "force_reason": "3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4b1's plate ends above the LOWER band",
+   "force_reason": "3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)",
    "note": "one band for the whole card (E61); off at f327 for 3.21 s at 24 fps"
   },
   {
@@ -518,59 +492,19 @@
    "note": "moved from 24.20-27.80 onto 5d (E65): on 5c no band is clear for 3.14 s (LOWER = the lit dome; TOP = the dome top, then William's head). 5d shows the dome alone in the vase's old spot: the line's picture. 3.2 s, 2.50 w/s, 0.2 s after the 5c->5d cut, 0.96 s before the end card"
   }
  ],
- "notes": "v02 after 07 final QA FAIL (K21/qa/QA-FINAL.md, 2026-12-18): new keepers 2 = CLIP-2-r3, 5a = CLIP-5a-r3; 4b split into 4b1/4b2 (E34); 5c trimmed to 4.04 s and 5d held 4.36 s (E34); C3 and C5 one band each (E61); C6 moved onto 5d (E65); 3b lifted so C2/C3 clear the dome base; end card linear push rendered at 2x (no stepping).",
+ "notes": "v03 (2026-12-20, owner's full-res photo designs/K21.png): only the real-photo parts change. 4a craft macro restored in v02's 4b1 slot (12.20-14.20); 4b (v02 4b2, 14.20-18.00) and the end card rebuilt from the 2048 px photo per frame at <= 1.0 out px per photo px, names held out of Meta's bottom 35 %. Every other segment, caption and the music are v02's. v02 notes: v02 after 07 final QA FAIL (K21/qa/QA-FINAL.md, 2026-12-18): new keepers 2 = CLIP-2-r3, 5a = CLIP-5a-r3; 4b split into 4b1/4b2 (E34); 5c trimmed to 4.04 s and 5d held 4.36 s (E34); C3 and C5 one band each (E61); C6 moved onto 5d (E65); 3b lifted so C2/C3 clear the dome base; end card linear push rendered at 2x (no stepping).",
  "segments_45": {
-  "4b1": {
-   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4b1-plate-45-2x.png",
-   "move": {
-    "zoom": [
-     1.0,
-     1.04
-    ],
-    "src": [
-     1080,
-     2200
-    ],
-    "out": [
-     540,
-     1100
-    ],
-    "ease": "smooth"
-   },
+  "4b": {
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4b-plate-45-v03.mkv",
    "caption_protect": [
     [
-     296,
-     690,
-     1864,
-     2570
-    ]
-   ]
-  },
-  "4b2": {
-   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4b2-plate-45-2x.png",
-   "move": {
-    "zoom": [
-     1.0,
-     1.06
-    ],
-    "src": [
+     0,
+     560,
      1080,
-     1150
-    ],
-    "out": [
-     540,
-     575
-    ],
-    "ease": "smooth"
-   },
-   "caption_protect": [
-    [
-     148,
-     1150,
-     2012,
-     3000
+     1720
     ]
-   ]
+   ],
+   "note": "v03 4:5 photo clip (PHOTO_SHOTS['4b-45']): 1276 px wide, names bottom held at 4:5 y 1180, plate top 4:5 335 -> 275 under the TOP box (ends 264); window y0 285"
   }
  }
 }
