@@ -384,3 +384,72 @@ If the owner allows it, H19 4:5 carries only S2 #1, like the other three files.
 9. Promise (names legible) at 14.21 s; the real photo is lit before the switch-on; frame 0 held 63 ms (carried).
 10. **The script's C5 zone says "LOW (as built)", but the cut is TOP.** TOP is the measured-clear zone, so 04 should correct the sheet. The C5/C6 timing changes also need 04's confirmation.
 11. **Not done:** real-time playback on a phone-sized screen, muted then unmuted. It must be done before any PASS.
+
+---
+
+# v07 final QA · 2026-12-21
+
+**What changed from v06:** one change, the C5 text, now "So Sophia switched it on, / and it glowed." over 5a, TOP, f423-f499.
+**Owner ruling (BRIEF.md 2026-12-21):** the H19 4:5 mid-frame hook card is allowed, for that one shot only.
+**Method:** I measured first and read the recipe afterwards.
+
+## Verdict
+
+| File | sha256 (12) | Verdict | S1 | S2 | S3 |
+|---|---|---|---|---|---|
+| `MJ4U-ROSE_C0_K21X1-H17_E0_916_v07.mp4` | c73f987a4350 | **PASS** | 0 | 0 | 9 |
+| `MJ4U-ROSE_C0_K21X1-H17_E0_45_v07.mp4` | c3a2e4843930 | **PASS** | 0 | 0 | 10 |
+| `MJ4U-ROSE_C0_K21X1-H19_E0_916_v07.mp4` | 0a4a67c843e7 | **PASS** | 0 | 0 | 10 |
+| `MJ4U-ROSE_C0_K21X1-H19_E0_45_v07.mp4` | a1c2ca424e7f | **PASS** | 0 | 0 | 10 |
+
+The hashes match the recipe.
+
+One condition remains open from v02 on: real-time playback on a phone-sized screen, muted then unmuted. I cannot run it here, so the owner or Producer watches each cut once before upload. Anything found there reopens this verdict.
+
+## Identical to v06 except C5 (measured)
+
+- **Decoded frames (framemd5):** v06 vs v07 differ only on f423-f499 in all four files (77 frames = C5's span). Audio is bit-identical to v06 in all four.
+- **Changed pixels sit only inside the caption band:** rows y 274-457 in 9:16 and y 83-273 in 4:5. No picture pixel outside the card changed.
+- So every v06 measurement outside C5 carries over unchanged:
+  - spec, loudness, cuts, shot lengths;
+  - the arms identical outside the hook;
+  - the other captions;
+  - lamp text at 2x, the real photo, identity, stills motion;
+  - the cold read of everything but C5.
+
+## C5 (new text)
+
+- **Picture under it, PASS** (E55 and CLAUDE.md "card over the shot that shows it").
+  - 5a shows exactly the line: her hand at the base pressing the switch (f423-f460), then the lamp lighting up (first glow ≈f462, fully lit by f470-f499, the glow on her face).
+  - "Switched it on" and "it glowed" both happen inside this one shot, while the card is up. No action is left to the next shot.
+- **Chain, PASS:** "the two of them, with both their names." →[therefore] "So Sophia switched it on, and it glowed." →[therefore] "This time, Friday came and the rose stayed." No pronoun ambiguity: "it" = the lamp she switched on.
+- **Budget, PASS:**
+  - 8 words, 40 characters, 3.21 s on screen (minimum 3.14), 2.49 w/s, 12.5 cps, 2 lines.
+  - 55 words per ad, at the 55 cap.
+  - Glyphs measured x 86-990, inside the 6% side zones (65-1015).
+- **Zone, PASS:**
+  - 9:16 TOP glyphs at y 285-444 (inside the top-14% line at 269). 4:5 glyphs at y 102-260.
+  - On every sampled frame (f423, f450, f470, f499; 4:5 f423, f475, f499) the card sits over the vase roses and the wall, clear of her face and the lamp. In 4:5 at f499 the card bottom meets the top of her hair, with her eyes well below.
+  - Hard on at the 4b→5a cut, hard off at the 5a→5b cut (gap 0 at both cuts, as in v06).
+
+## Owner item closed
+
+**H19 4:5 hook card mid-frame** (glyphs y 615-762): **owner pass** by the BRIEF ruling of 2026-12-21. It is clear of both faces and the lamp, as measured in v06.
+
+## S3 (carried from v06; reported, never blocks)
+
+1. 3a 4:5: William's crown is trimmed; his face is in frame.
+2. The hook B 9:16 card is over her hair and hairline; her eyes are clear.
+3. Arm B hook motion is low.
+4. **Cold read:** the H17 reader was unsure about roses vs dome by 3 s, and "a rose that stays" was read as an ornament (watch items for copy, 04).
+5. The 4a real-photo box has hard edges.
+6. The hook A card leads the wilt by about 0.8 s.
+7. "Friday came" rests on the card and the wardrobe change, and the 5d petal is a planned rhyme.
+8. Promise at 14.21 s; the real photo is lit before the switch-on; frame 0 is held 63 ms; the motion gate misses its targets.
+9. Caption-sheet zone and timing notes for 04 to confirm (C5 TOP, C5/C6 timings). The script now lists C5 as TOP.
+10. H19 4:5 only: the mid-frame card is an owner-ruled exception (recorded here for traceability).
+
+**Before upload:**
+- Real-time phone playback (above).
+- `ad-content.json` + `--validate-only` (E77/E77b).
+- Registry `qa_status` for the v07 rows from this report (E76).

@@ -1,0 +1,327 @@
+{
+ "By Friday, only one / rose still stood. @y1410": {
+  "bbox": [
+   182,
+   1325,
+   901,
+   1502
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "But for years, William's / roses died by Friday. @y1410": {
+  "bbox": [
+   113,
+   1324,
+   969,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "So this year, he wanted / one that stayed. @y1410": {
+  "bbox": [
+   110,
+   1324,
+   971,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "What he found held / more than a rose: @y1410": {
+  "bbox": [
+   177,
+   1324,
+   901,
+   1502
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "the two of them, with / both their names. @y360": {
+  "bbox": [
+   151,
+   274,
+   926,
+   452
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "So Sophia switched it on / and smiled. @y360": {
+  "bbox": [
+   83,
+   274,
+   998,
+   452
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "This time, Friday came / and the rose stayed. @y1410": {
+  "bbox": [
+   120,
+   1325,
+   960,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "William finally found / a rose that stays. @y360": {
+  "bbox": [
+   160,
+   274,
+   919,
+   467
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "_zones": {
+  "A": [
+   {
+    "lines": [
+     "By Friday, only one",
+     "rose still stood."
+    ],
+    "start_s": 0.2,
+    "end_s": 3.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     176,
+     1319,
+     907,
+     1508
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "But for years, William's",
+     "roses died by Friday."
+    ],
+    "start_s": 3.2,
+    "end_s": 6.7,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     107,
+     1318,
+     975,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So this year, he wanted",
+     "one that stayed."
+    ],
+    "start_s": 7.2,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     104,
+     1318,
+     977,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 10.4,
+    "end_s": 13.625,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     171,
+     1318,
+     907,
+     1508
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "the two of them, with",
+     "both their names."
+    ],
+    "start_s": 14.4,
+    "end_s": 17.625,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     145,
+     268,
+     932,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So Sophia switched it on",
+     "and smiled."
+    ],
+    "start_s": 17.625,
+    "end_s": 20.8333,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     77,
+     268,
+     1004,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "This time, Friday came",
+     "and the rose stayed."
+    ],
+    "start_s": 27.84,
+    "end_s": 31.04,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     114,
+     1319,
+     966,
+     1523
+    ],
+    "status": "clear"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "William finally found",
+     "a rose that stays."
+    ],
+    "start_s": 0.2,
+    "end_s": 3.2,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     154,
+     268,
+     925,
+     473
+    ],
+    "status": "FORCED: v05 HB-headroom: the TOP card sits over her hair and upper forehead only; her eyes (~y 560) stay below the card box (ends 464) on every frame (05 manifest); the detector's grown face box reaches into the strip, TOUCHES EYES/MOUTH"
+   },
+   {
+    "lines": [
+     "But for years, William's",
+     "roses died by Friday."
+    ],
+    "start_s": 3.2,
+    "end_s": 6.7,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     107,
+     1318,
+     975,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So this year, he wanted",
+     "one that stayed."
+    ],
+    "start_s": 7.2,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     104,
+     1318,
+     977,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 10.4,
+    "end_s": 13.625,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     171,
+     1318,
+     907,
+     1508
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "the two of them, with",
+     "both their names."
+    ],
+    "start_s": 14.4,
+    "end_s": 17.625,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     145,
+     268,
+     932,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So Sophia switched it on",
+     "and smiled."
+    ],
+    "start_s": 17.625,
+    "end_s": 20.8333,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     77,
+     268,
+     1004,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "This time, Friday came",
+     "and the rose stayed."
+    ],
+    "start_s": 27.84,
+    "end_s": 31.04,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     114,
+     1319,
+     966,
+     1523
+    ],
+    "status": "clear"
+   }
+  ]
+ },
+ "_zones_detail": "k21-recipe.caption-zones.json (per-zone overlap stats per card)"
+}

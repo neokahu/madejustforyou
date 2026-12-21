@@ -1,9 +1,9 @@
 {
  "arms": {
   "A": {
-   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H17_E0_916_v06.mp4",
-   "bytes": 28638949,
-   "sha256": "3fddf588709db32bed22a4888aada2ee4487debdad0534722d56c7bdb7beec11",
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H17_E0_916_v07.mp4",
+   "bytes": 28634745,
+   "sha256": "c73f987a4350bf2b0899458031524384bd48289d927bc8f91d097b97f9179683",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -64,9 +64,9 @@
    ]
   },
   "B": {
-   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H19_E0_916_v06.mp4",
-   "bytes": 29157858,
-   "sha256": "6dc9e4b65a518cba7f85b87cd49d5b23d8914fb972318575c474a347550b89b8",
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H19_E0_916_v07.mp4",
+   "bytes": 29153654,
+   "sha256": "0a4a67c843e768e9ce209b8e2ddc5efe41ecbe81eb6b817502ac296313e577c4",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -171,12 +171,12 @@
    "hook": false,
    "pace_ok": false
   },
-  "So Sophia switched it on / and smiled.": {
+  "So Sophia switched it on, / and it glowed.": {
    "verbatim_in_script": true,
    "on_s": 17.625,
    "off_s": 20.833333333333332,
-   "words": 7,
-   "w_per_s": 2.18,
+   "words": 8,
+   "w_per_s": 2.49,
    "hook": false,
    "pace_ok": false
   },
@@ -258,12 +258,12 @@
    "size": 76,
    "inside_safe": true
   },
-  "So Sophia switched it on / and smiled. @y360": {
+  "So Sophia switched it on, / and it glowed. @y360": {
    "bbox": [
-    83,
+    72,
     274,
-    998,
-    452
+    1006,
+    467
    ],
    "size": 76,
    "inside_safe": true
@@ -377,18 +377,18 @@
     },
     {
      "lines": [
-      "So Sophia switched it on",
-      "and smiled."
+      "So Sophia switched it on,",
+      "and it glowed."
      ],
      "start_s": 17.625,
      "end_s": 20.8333,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
-      77,
+      66,
       268,
-      1004,
-      458
+      1012,
+      473
      ],
      "status": "clear"
     },
@@ -498,18 +498,18 @@
     },
     {
      "lines": [
-      "So Sophia switched it on",
-      "and smiled."
+      "So Sophia switched it on,",
+      "and it glowed."
      ],
      "start_s": 17.625,
      "end_s": 20.8333,
      "zone": "TOP",
      "zone_center_y": 360,
      "bbox": [
-      77,
+      66,
       268,
-      1004,
-      458
+      1012,
+      473
      ],
      "status": "clear"
     },
@@ -612,16 +612,16 @@
     "ok": true
    },
    {
-    "text": "So Sophia switched it on / and smiled.",
+    "text": "So Sophia switched it on, / and it glowed.",
     "on_s": 17.625,
     "off_s": 20.833,
     "dur_s": 3.208,
-    "words": 7,
-    "w_per_s": 2.18,
-    "cps": 11.2,
-    "min_on_s": 2.81,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 12.5,
+    "min_on_s": 3.14,
     "lines": 2,
-    "max_line_chars": 24,
+    "max_line_chars": 25,
     "split_at_cut": false,
     "gap_before_s": 0.0,
     "ok": true
@@ -719,16 +719,16 @@
     "ok": true
    },
    {
-    "text": "So Sophia switched it on / and smiled.",
+    "text": "So Sophia switched it on, / and it glowed.",
     "on_s": 17.625,
     "off_s": 20.833,
     "dur_s": 3.208,
-    "words": 7,
-    "w_per_s": 2.18,
-    "cps": 11.2,
-    "min_on_s": 2.81,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 12.5,
+    "min_on_s": 3.14,
     "lines": 2,
-    "max_line_chars": 24,
+    "max_line_chars": 25,
     "split_at_cut": false,
     "gap_before_s": 0.0,
     "ok": true
@@ -793,8 +793,8 @@
     "240": 13.645,
     "293": 17.238,
     "341": 8.478,
-    "423": 16.588,
-    "500": 19.883,
+    "423": 16.757,
+    "500": 19.955,
     "586": 21.313,
     "648": 18.978,
     "768": 20.739
@@ -809,8 +809,8 @@
     "240": 13.645,
     "293": 17.238,
     "341": 8.478,
-    "423": 16.588,
-    "500": 19.883,
+    "423": 16.757,
+    "500": 19.955,
     "586": 21.313,
     "648": 18.978,
     "768": 20.739

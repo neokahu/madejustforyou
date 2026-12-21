@@ -1,0 +1,478 @@
+{
+ "concept": "K21",
+ "version": "v06",
+ "script": "marketing/facebook-ads/MJ4U-ROSE-C0/K21/script.md",
+ "duration_s": 35.0,
+ "band_center_y": 360,
+ "caption_box": null,
+ "hook_window_s": 3.2,
+ "video_route": "BOTSD Seedance 2.5 1080p (sd25hd), every clip; frames PlenxAI Nano Banana Pro 2K (CLIPS-MANIFEST.md)",
+ "music_src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/_MUSIC/ROSE-lyria-splice.wav",
+ "segments": {
+  "HA": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/clips/rebuild/CLIP-HA-rb-r2.mp4",
+   "in_s": 1.2,
+   "out_s": 4.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.1
+    ],
+    "src": [
+     318,
+     1920
+    ],
+    "out": [
+     318,
+     1920
+    ],
+    "ease": "smooth",
+    "note": "v04: 5 % push on the card (manifest), anchored on the bottom edge so the dome base (raw y 1335) rises to <=1306 and hook A stays LOWER"
+   },
+   "grade": {
+    "gain": [
+     1.08,
+     0.96,
+     0.8
+    ],
+    "gamma": 1.12,
+    "sat": 1.1,
+    "note": "daylight nightstand warmed and darkened toward 3b's lamp-lit oak (kept daylight: it is a morning a week later)"
+   },
+   "overlays": [
+    {
+     "image": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/HA-card-text.png",
+     "keys": [
+      {
+       "t": 0,
+       "cx": 318,
+       "cy": 800,
+       "w": 180
+      }
+     ],
+     "note": "edit-built card text on the generated blank card (v04 HA-rb-r2: card x 225-412, y 745-855)"
+    }
+   ],
+   "caption_protect": [
+    [
+     585,
+     745,
+     865,
+     1340
+    ],
+    [
+     222,
+     742,
+     415,
+     858
+    ]
+   ]
+  },
+  "HB": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/clips/rebuild/CLIP-HB-headroom-t1.mp4",
+   "in_s": 0.4,
+   "out_s": 3.6,
+   "move": {
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "src": [
+     540,
+     0
+    ],
+    "out": [
+     540,
+     0
+    ],
+    "ease": "smooth",
+    "note": "v05: headroom keeper; push 3 % anchored on the top edge (her eyes ~y 560 move down, never up into the TOP card); arm B hook runs 0.00-3.20 so the hook card never crosses onto shot 2"
+   },
+   "caption_protect": [
+    [
+     300,
+     1330,
+     760,
+     1920
+    ]
+   ]
+  },
+  "2": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/clips/rebuild/CLIP-2-rb-t1.mp4",
+   "in_s": 1.2166666666666668,
+   "out_s": 5.0,
+   "note": "v05: starts at src 0.8 + 10 frames (1.2167 s): continues 2h frame-exactly in arm A; arm B shows the same frames from f77"
+  },
+  "3a": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/clips/rebuild/CLIP-3a-rb-t1.mp4",
+   "in_s": 0.0,
+   "out_s": 3.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "src": [
+     240,
+     1920
+    ],
+    "out": [
+     240,
+     1920
+    ],
+    "ease": "smooth",
+    "note": "v04: push anchored on the bottom edge: the dome (raw names ~y 1300) rises above the LOWER card"
+   },
+   "caption_protect_keys": [
+    {
+     "t": 0.0,
+     "rect": [
+      30,
+      950,
+      260,
+      1305
+     ]
+    },
+    {
+     "t": 3.0,
+     "rect": [
+      30,
+      985,
+      260,
+      1335
+     ]
+    }
+   ]
+  },
+  "3b": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/clips/CLIP-3b-text-t1.mp4",
+   "in_s": 1.0,
+   "out_s": 3.2,
+   "move": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "src": [
+     540,
+     1920
+    ],
+    "out": [
+     540,
+     1920
+    ],
+    "ease": "smooth",
+    "note": "v04: manifest push 1.04, anchored on the bottom edge"
+   },
+   "caption_protect": [
+    [
+     320,
+     760,
+     560,
+     1215
+    ]
+   ]
+  },
+  "5a": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/clips/rebuild/CLIP-5a-rb-t1.mp4",
+   "in_s": 0.35,
+   "out_s": 3.5583,
+   "move": {
+    "zoom": [
+     1.05,
+     1.11
+    ],
+    "src": [
+     730,
+     0
+    ],
+    "out": [
+     730,
+     0
+    ],
+    "ease": "smooth",
+    "note": "v05: 6 % push from a 5 % punch-in, anchored on the top edge: her head moves down; on every C5 frame her face box (incl. the 35 % hair margin) stays under the TOP card"
+   },
+   "caption_protect": [
+    [
+     615,
+     825,
+     1005,
+     1475
+    ]
+   ]
+  },
+  "5b": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/clips/rebuild/CLIP-5b-close-t1.mp4",
+   "in_s": 0.4,
+   "out_s": 3.9833333333333334,
+   "note": "v06: CLIP-5b-close-t1 (lamp text holds at 2x, 05), wordless, 3.58 s; no added move"
+  },
+  "5c": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/clips/rebuild/CLIP-5c-rb-t1.mp4",
+   "in_s": 0.16666666666666652,
+   "out_s": 2.75,
+   "note": "v06: ends at src 2.75 (ad 27.00), before the note lines melt in the shrinking dome (07 v05: clean to f585, melting from f600 of v05); starts on the lit-dome macro (src 0.17)"
+  },
+  "5d": {
+   "type": "still",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/rebuild/ST-5d-rb-r2.png",
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "ease": "linear",
+    "note": "v06: 5.00 s hold (takes the time 5c gave up), linear push"
+   },
+   "caption_protect": [
+    [
+     880,
+     1180,
+     1200,
+     1790
+    ],
+    [
+     690,
+     1650,
+     890,
+     1790
+    ]
+   ]
+  },
+  "6": {
+   "type": "endcard"
+  },
+  "4a": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4a-plate-v03.mkv",
+   "in_s": 0.0,
+   "out_s": 2.0,
+   "caption_protect": [
+    [
+     0,
+     470,
+     1080,
+     1250
+    ]
+   ],
+   "note": "v03: restored craft macro of the real photo (designs/K21.png crop x 360-1680, y 712-1492: gold leaves, light strand, printed couple, dome edges; no lettering), 1.00 out px per photo px, lateral pan right 65 px linear. Rendered by build_k21.py prep (PHOTO_SHOTS['4a']); replaces v02's 4b1 slot 12.20-14.20"
+  },
+  "4b": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4b-plate-v05.mkv",
+   "in_s": 0.0,
+   "out_s": 3.8,
+   "caption_protect": [
+    [
+     0,
+     470,
+     1080,
+     1420
+    ]
+   ],
+   "note": "v03: names close-up from designs/K21.png (crop y 352-2048: note, couple, Forever Yours, names), full width 0.527 -> 0.559 out px per photo px, push 1.00 -> 1.06 linear about the names bottom held at y 1236 (out of Meta's bottom 35 %); plate top 514 -> 470 under the C4 TOP box (ends 464). Rendered by build_k21.py prep (PHOTO_SHOTS['4b'])"
+  },
+  "2h": {
+   "type": "clip",
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/clips/rebuild/CLIP-2-rb-t1.mp4",
+   "in_s": 0.8,
+   "out_s": 1.2,
+   "continuous_with": "2",
+   "note": "v05: arm A only, shot 2 first 0.4 s (ad 2.80-3.20) as its own segment so arm B can hold HB to 3.20; joins shot 2 seamlessly (same clip, contiguous source time): not a cut"
+  }
+ },
+ "endcard": {
+  "render": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/designs/K21.png"
+ },
+ "arms": [
+  {
+   "id": "A",
+   "ad_key": "MJ4U-ROSE_C0_K21X1-H17_E0",
+   "timeline": [
+    {
+     "seg": "HA",
+     "start_s": 0.0,
+     "end_s": 2.8
+    },
+    {
+     "seg": "2h",
+     "start_s": 2.8,
+     "end_s": 3.2
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "By Friday, only one",
+      "rose still stood."
+     ],
+     "start_s": 0.2,
+     "end_s": 3.2,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "ad_key": "MJ4U-ROSE_C0_K21X1-H19_E0",
+   "timeline": [
+    {
+     "seg": "HB",
+     "start_s": 0.0,
+     "end_s": 3.2
+    }
+   ],
+   "captions": [
+    {
+     "lines": [
+      "William finally found",
+      "a rose that stays."
+     ],
+     "start_s": 0.2,
+     "end_s": 3.2,
+     "size": 76,
+     "force_zone": "TOP",
+     "force_reason": "v05 HB-headroom: the TOP card sits over her hair and upper forehead only; her eyes (~y 560) stay below the card box (ends 464) on every frame (05 manifest); the detector's grown face box reaches into the strip"
+    }
+   ]
+  }
+ ],
+ "body_timeline": [
+  {
+   "seg": "2",
+   "start_s": 3.2,
+   "end_s": 7.0
+  },
+  {
+   "seg": "3a",
+   "start_s": 7.0,
+   "end_s": 10.0
+  },
+  {
+   "seg": "3b",
+   "start_s": 10.0,
+   "end_s": 12.2
+  },
+  {
+   "seg": "4a",
+   "start_s": 12.2,
+   "end_s": 14.2
+  },
+  {
+   "seg": "4b",
+   "start_s": 14.2,
+   "end_s": 17.625
+  },
+  {
+   "seg": "5a",
+   "start_s": 17.625,
+   "end_s": 20.8333
+  },
+  {
+   "seg": "5b",
+   "start_s": 20.8333,
+   "end_s": 24.416633333333333
+  },
+  {
+   "seg": "5c",
+   "start_s": 24.416633333333333,
+   "end_s": 27.0
+  },
+  {
+   "seg": "5d",
+   "start_s": 27.0,
+   "end_s": 32.0
+  },
+  {
+   "seg": "6",
+   "start_s": 32.0,
+   "end_s": 35.0
+  }
+ ],
+ "body_captions": [
+  {
+   "lines": [
+    "But for years, William's",
+    "roses died by Friday."
+   ],
+   "start_s": 3.2,
+   "end_s": 6.7,
+   "size": 76
+  },
+  {
+   "lines": [
+    "So this year, he wanted",
+    "one that stayed."
+   ],
+   "start_s": 7.2,
+   "end_s": 10.4,
+   "size": 76
+  },
+  {
+   "lines": [
+    "What he found held",
+    "more than a rose:"
+   ],
+   "start_s": 10.4,
+   "end_s": 13.625,
+   "size": 76,
+   "force_zone": "LOWER",
+   "force_reason": "3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)",
+   "note": "one band for the whole card (E61); off at f327 for 3.21 s at 24 fps"
+  },
+  {
+   "lines": [
+    "the two of them, with",
+    "both their names."
+   ],
+   "start_s": 14.4,
+   "end_s": 17.625,
+   "size": 76,
+   "note": "off at f423 for 3.21 s at 24 fps"
+  },
+  {
+   "lines": [
+    "So Sophia switched it on",
+    "and smiled."
+   ],
+   "start_s": 17.625,
+   "end_s": 20.8333,
+   "size": 76,
+   "note": "v06: script.md C5 rewritten by 04 (QA v05 S2 #1): says only what 5a shows; TOP over 5a only (17.625-20.833), measured clear"
+  },
+  {
+   "lines": [
+    "This time, Friday came",
+    "and the rose stayed."
+   ],
+   "start_s": 27.84,
+   "end_s": 31.04,
+   "size": 76,
+   "note": "moved from 24.20-27.80 onto 5d (E65): on 5c no band is clear for 3.14 s (LOWER = the lit dome; TOP = the dome top, then William's head). 5d shows the dome alone in the vase's old spot: the line's picture. 3.2 s, 2.50 w/s, 0.2 s after the 5c->5d cut, 0.96 s before the end card"
+  }
+ ],
+ "notes": "v06 (2026-12-21, v05 final-QA S2 fixes): C5 'So Sophia switched it on / and smiled.' over 5a; 5b = CLIP-5b-close-t1 (3.58 s); 5c ends at src 2.75 before the lettering melts (2.58 s); 5d holds 5.00 s; 4:5 HB re-windowed to show the lamp base and her hand; 4:5 C2/C3 above the bottom-10 % line. v05 notes: v05 (2026-12-21): HB = CLIP-HB-headroom-t1 with the hook B card TOP; arm B's hook shot runs 0.00-3.20 (arm A adds shot 2's first 0.4 s as segment 2h); C5 moved to TOP over 5a (17.625-20.833) with 5a extended earlier (src 0.35-3.56) and 4b shortened to 3.43 s; 5b wordless (2.75 s); no off-band card. v04 notes: v04 (2026-12-21): rebuild keepers (CLIPS-MANIFEST 2026-12-21: full-beard William, the lamp carries its real text) swapped into v03; v03's real-photo 4a/4b/end card, caption text and music kept. v03 notes: v03 (2026-12-20, owner's full-res photo designs/K21.png): only the real-photo parts change. 4a craft macro restored in v02's 4b1 slot (12.20-14.20); 4b (v02 4b2, 14.20-18.00) and the end card rebuilt from the 2048 px photo per frame at <= 1.0 out px per photo px, names held out of Meta's bottom 35 %. Every other segment, caption and the music are v02's. v02 notes: v02 after 07 final QA FAIL (K21/qa/QA-FINAL.md, 2026-12-18): new keepers 2 = CLIP-2-r3, 5a = CLIP-5a-r3; 4b split into 4b1/4b2 (E34); 5c trimmed to 4.04 s and 5d held 4.36 s (E34); C3 and C5 one band each (E61); C6 moved onto 5d (E65); 3b lifted so C2/C3 clear the dome base; end card linear push rendered at 2x (no stepping).",
+ "segments_45": {
+  "4b": {
+   "src": "products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/_prep/K21-4b-plate-45-v05.mkv",
+   "caption_protect": [
+    [
+     0,
+     560,
+     1080,
+     1720
+    ]
+   ],
+   "note": "v03 4:5 photo clip (PHOTO_SHOTS['4b-45']): 1276 px wide, names bottom held at 4:5 y 1180, plate top 4:5 335 -> 275 under the TOP box (ends 264); window y0 285"
+  }
+ }
+}

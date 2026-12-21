@@ -303,18 +303,18 @@
    },
    {
     "lines": [
-     "So Sophia switched it on",
-     "and smiled."
+     "So Sophia switched it on,",
+     "and it glowed."
     ],
     "start_s": 17.625,
     "end_s": 20.8333,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     77,
+     66,
      268,
-     1004,
-     458
+     1012,
+     473
     ],
     "status": "clear",
     "samples": 14,
@@ -322,29 +322,29 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       77,
+       66,
        268,
-       1004,
-       458
+       1012,
+       473
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0305,
+      "edge_density": 0.0297,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       77,
+       66,
        1318,
-       1004,
-       1508
+       1012,
+       1523
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 1059427,
+      "protect_overlap_px": 1166026,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0643,
+      "edge_density": 0.0629,
       "overlap_times_s": [
        17.62,
        17.88,
@@ -744,18 +744,18 @@
    },
    {
     "lines": [
-     "So Sophia switched it on",
-     "and smiled."
+     "So Sophia switched it on,",
+     "and it glowed."
     ],
     "start_s": 17.625,
     "end_s": 20.8333,
     "zone": "TOP",
     "zone_center_y": 360,
     "bbox": [
-     77,
+     66,
      268,
-     1004,
-     458
+     1012,
+     473
     ],
     "status": "clear",
     "samples": 14,
@@ -763,29 +763,29 @@
      "TOP": {
       "center_y": 360,
       "bbox": [
-       77,
+       66,
        268,
-       1004,
-       458
+       1012,
+       473
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0305,
+      "edge_density": 0.0297,
       "overlap_times_s": []
      },
      "LOWER": {
       "center_y": 1410,
       "bbox": [
-       77,
+       66,
        1318,
-       1004,
-       1508
+       1012,
+       1523
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 1059427,
+      "protect_overlap_px": 1166026,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0643,
+      "edge_density": 0.0629,
       "overlap_times_s": [
        17.62,
        17.88,

@@ -1,23 +1,32 @@
-# MJ4U-ROSE-C0 · K21 · build recipe (role 06) · v06
+# MJ4U-ROSE-C0 · K21 · build recipe (role 06) · v07
 
 Cell `MJ4U-ROSE_C0_K21X1` · 2026-12-21 · QA status: **PENDING (07)**.
-v06 = v05 with the v05 final-QA S2 fixes (`K21/qa/QA-FINAL.md`, v05 section). Edit only, no generation. v01-v05 are immutable; their rebuild records are in `K21/edit/v01/`…`v05/` (copy a folder's files back into `K21/edit/` to rebuild it).
-Rebuild v06: from the repo root, `PY=~/.local/share/rea-video/.venv/bin/python3`, then
+v07 = v06 with ONE change: C5's text is now "So Sophia switched it on, / and it glowed." (script.md, 04). Owner ruling 2026-12-21 (BRIEF.md): the H19 4:5 mid-frame hook card is allowed. v06 = v05 with the v05 final-QA S2 fixes (`K21/qa/QA-FINAL.md`, v05 section). Edit only, no generation. v01-v06 are immutable; their rebuild records are in `K21/edit/v01/`…`v06/` (copy a folder's files back into `K21/edit/` to rebuild it).
+Rebuild v07: from the repo root, `PY=~/.local/share/rea-video/.venv/bin/python3`, then
 `$PY marketing/facebook-ads/MJ4U-ROSE-C0/K21/edit/build_k21.py prep` → `build` → `check` → `contact` → `r45 build` → `check45`.
-Machine recipe: `K21/edit/k21-recipe.json` (version v06); 4:5 overrides `k21-recipe.reframe45-overrides.json`; sidecars and self-checks in `K21/edit/`. Tool (free text): Python 3 (rea-video venv) + Pillow + numpy + OpenCV (YuNet) + ffmpeg / libx264; the MJ4U-133 kit `rough.py`, MJ4U-003 `caption_zones.py` / `music_bed.py` / `reframe_45.py`, wrapper `build_k21.py`. The `_prep` lossless clips re-render to identical decoded frames (container bytes vary), so they are identified by decoded MD5.
+Machine recipe: `K21/edit/k21-recipe.json` (version v07); 4:5 overrides `k21-recipe.reframe45-overrides.json`; sidecars and self-checks in `K21/edit/`. Tool (free text): Python 3 (rea-video venv) + Pillow + numpy + OpenCV (YuNet) + ffmpeg / libx264; the MJ4U-133 kit `rough.py`, MJ4U-003 `caption_zones.py` / `music_bed.py` / `reframe_45.py`, wrapper `build_k21.py`. The `_prep` lossless clips re-render to identical decoded frames (container bytes vary), so they are identified by decoded MD5.
 
 ## Deliverables (`products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/`)
 
 | Ad key | File | sha256 |
 |---|---|---|
-| `MJ4U-ROSE_C0_K21X1-H17_E0_v06` (arm A, built first) | `MJ4U-ROSE_C0_K21X1-H17_E0_916_v06.mp4` | 3fddf588709db32bed22a4888aada2ee4487debdad0534722d56c7bdb7beec11 |
-| | `MJ4U-ROSE_C0_K21X1-H17_E0_45_v06.mp4` | 77207f3227519ee853ceb5aedb5b4255fb03a1e33743b91bb3a85eaba16c2c72 |
-| `MJ4U-ROSE_C0_K21X1-H19_E0_v06` (arm B) | `MJ4U-ROSE_C0_K21X1-H19_E0_916_v06.mp4` | 6dc9e4b65a518cba7f85b87cd49d5b23d8914fb972318575c474a347550b89b8 |
-| | `MJ4U-ROSE_C0_K21X1-H19_E0_45_v06.mp4` | feaf5d09dcae519b6aaa4022d066be2ae3e6fab733a3197e7a44e63901043ec2 |
+| `MJ4U-ROSE_C0_K21X1-H17_E0_v07` (arm A, built first) | `MJ4U-ROSE_C0_K21X1-H17_E0_916_v07.mp4` | c73f987a4350bf2b0899458031524384bd48289d927bc8f91d097b97f9179683 |
+| | `MJ4U-ROSE_C0_K21X1-H17_E0_45_v07.mp4` | c3a2e4843930f09df4482bd4eb7811e95c9af5e13445a470e3c6fe0a29d6c279 |
+| `MJ4U-ROSE_C0_K21X1-H19_E0_v07` (arm B) | `MJ4U-ROSE_C0_K21X1-H19_E0_916_v07.mp4` | 0a4a67c843e768e9ce209b8e2ddc5efe41ecbe81eb6b817502ac296313e577c4 |
+| | `MJ4U-ROSE_C0_K21X1-H19_E0_45_v07.mp4` | a1c2ca424e7f0c5a8784ce37217136fa551ab8b5cd9f56921e144697f67500f9 |
 
-Contact sheets (index only): `…_916_v06_contact.jpg` (first/last frame, every cut ±1, every caption on/off) and `…_45_v06-contact.jpg` (one frame per second).
+Contact sheets (index only): `…_916_v07_contact.jpg` (first/last frame, every cut ±1, every caption on/off) and `…_45_v07-contact.jpg` (one frame per second).
 
-## What changed from v05 (QA v05 S2 fixes)
+## What changed from v06
+
+| Item | v06 | v07 | Measured |
+|---|---|---|---|
+| C5 text | "So Sophia switched it on / and smiled." | **"So Sophia switched it on, / and it glowed."** (935 / 523 px at 76 px). Same timing (17.625-20.833, 5a only) and band (TOP) | All 77 frames: card bottom ≥7 px above her face box incl. its 35 % hair margin, ≥162 px above the face, ≥301 px above her eyes (9:16). 4:5 (window 195): 6 / 161 / 300 px. README §2a: 7 w, 2.49 w/s, 12.5 cps, longest line 25 chars ✓ |
+| H19 4:5 mid-frame hook card (y 690) | open for the owner | **allowed** (owner ruling 2026-12-21, BRIEF.md); unchanged | — |
+
+Decoded diff v06 → v07: only f423-f499 (C5 on screen) differ, in all four files. Every other frame and the audio are identical to v06.
+
+## What changed from v05 to v06 (QA v05 S2 fixes)
 
 | QA item | v05 | v06 | Measured |
 |---|---|---|---|
@@ -67,7 +76,7 @@ The real artwork from the photo appears only in 4a, 4b and the end card. The gen
 | C2 So this year, he wanted / one that stayed. | 7.20-10.40 | 3a, 3b | LOWER, clear | low card **y 1130** |
 | C3 What he found held / more than a rose: | 10.40-13.625 | 3b, 4a | LOWER, clear | low card **y 1130** |
 | C4 the two of them, with / both their names. | 14.40-17.625 | 4b | TOP, clear | TOP |
-| C5 **So Sophia switched it on / and smiled.** | 17.625-20.833 | 5a only | TOP, clear (every frame) | TOP (every frame, measured; reframe_45's coarse flag is the vase roses) |
+| C5 **So Sophia switched it on, / and it glowed.** (v07) | 17.625-20.833 | 5a only | TOP, clear (every frame) | TOP (every frame, measured; reframe_45's coarse flag is the vase roses) |
 | C6 This time, Friday came / and the rose stayed. | 27.84-31.04 | 5d | LOWER, clear | LOWER |
 
 - **Rules:** one band per card in both formats. No card covers a face or the lamp's lettering. README §2a: all pass.
@@ -96,14 +105,14 @@ The real artwork from the photo appears only in 4a, 4b and the end card. The gen
 | lowest planned cut vs highest non-cut | 8.48 vs 3.50 (2.4×) | same | 12.03 vs 4.31 (2.8×) | same |
 | repeated frames inside clip segments | 0 | 0 | 0 | 0 |
 | frame diff A vs B | 77 frames, f0-f76, 0 after | | 77, f0-f76 | |
-| C5 TOP clearance, every frame (grown face box / face / eyes) | 22 / 177 / 316 px | same | 21 / 176 / 315 px | same |
+| C5 TOP clearance, every frame (grown face box / face / eyes), v07 text | 7 / 162 / 301 px | same | 6 / 161 / 300 px | same |
 | hook-B card, every frame | — | TOP, her eyes ≥100 px below | — | y 690: ≥26 px under William's face, ≥7 px above the dome rect |
 | 4:5 C2/C3 glyph rows | — | — | 1055-1201 (outline ≈1211 ≤ 1215) | same |
 | names on screen | 4b 82 frames, end card 72 | same | same | same |
 | motion gate (motion_qa.py, report only) | hook3 3.59, motion 4.78, cuts/s 0.26, static 34 % | 2.19 / 4.93 / 0.26 / 34 % | 4.06 / 5.52 / 0.29 / 16 % | 2.73 / 5.62 / 0.29 / 16 % |
 
 ## Open for 07 / the owner
-1. **H19 4:5 hook card is mid-frame (y 690).** It is the only band clear of faces and the lamp once the lamp base and her hand are in the window (the QA S2 #3 fix). The alternative is v05's window (card TOP, product cut off). Owner pick, or 05 restages a 4:5-safe hook.
+1. **H19 4:5 hook card mid-frame (y 690): ALLOWED** by the owner, 2026-12-21 (BRIEF.md).
 2. **5b lamp lettering is not re-graded by me at 2x**; I relied on 05's gate. 07 to confirm.
 3. **C5 zone:** script.md says "LOW (as built)". The built and measured band is TOP, because LOWER covers the lamp's note on 5a. 04 to update the sheet's zone column.
 4. **3a 4:5:** William's crown is trimmed; his eyes are ≈25 px from the top at the end of the shot (S3 class).
@@ -113,4 +122,4 @@ The real artwork from the photo appears only in 4a, 4b and the end card. The gen
    - Promise at 14.21 s.
    - The real photo is lit before the switch-on.
    - Real-time phone playback, muted then unmuted, is still to do.
-6. **Registry:** four v06 rows added to `products/_registry/ad-creatives.csv` (qa_status PENDING). Not done by 06 per the caller: Sheet re-push, media backup, commit.
+6. **Registry:** four v07 rows added to `products/_registry/ad-creatives.csv` (qa_status PENDING). Not done by 06 per the caller: Sheet re-push, media backup, commit.
