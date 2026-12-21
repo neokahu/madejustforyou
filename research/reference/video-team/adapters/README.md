@@ -58,6 +58,7 @@ Evidence: `marketing/facebook-ads/MJ4U-ROSE-C0/K21/05-NOTES.md`, `K04/05-NOTES.m
 - Completes a body above any forearm that enters from a frame edge (a half head in the corner). Keep whole people in frame with headroom; never "only his hands and forearms".
 - Adds wedding rings to couples. Treat a small ring as S3 continuity; fail only a prominent or flickering one.
 - Some submits fail "audio moderation" and are refunded: re-run unchanged.
+- A lamp with real text needs the dome ≥ ~20% of frame width in the clip; plan text shots tighter. At ~12% (K21 HB, dome ≈ 130 px of 1080) the note lines mushed into other words at 2x on both takes, and "keep the starting framing" did not help; the same lamp at ≥ ~20% (3a, 5a, 5b, HA) held every line. A tighter start frame (local crop of the approved frame + one NBP pass that re-renders the lamp from the real product photo) is the fix. Evidence: `products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/qa/CLIP-HB-rb-*-dome-strip.jpg` (2026-12-21).
 - 5 active jobs per account.
 - A product at the frame edge in a close-up gets redrawn (round globe, no print) unless the product plate goes in as a second image (K02 4a).
 - "Laugh" in a silent close-up prompt tripped the audio moderation twice; "a wide, delighted grin, silent" passed (K02 4a).
