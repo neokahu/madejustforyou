@@ -1,0 +1,817 @@
+{
+ "arms": {
+  "A": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H17_E0_916_v03.mp4",
+   "bytes": 31374694,
+   "sha256": "098f59f7021780004c6217cdbb7da8e6d8a7ed562ac6699e186c5db997ad337c",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191966,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -15.9,
+    "true_peak_dBTP": -3.6
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    68,
+    169,
+    241,
+    294,
+    433,
+    491,
+    567,
+    664,
+    769
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    67,
+    168,
+    240,
+    293,
+    341,
+    432,
+    490,
+    566,
+    663,
+    768
+   ],
+   "cuts_missing": [
+    341
+   ],
+   "cuts_extra": []
+  },
+  "B": {
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H19_E0_916_v03.mp4",
+   "bytes": 31102121,
+   "sha256": "7cd06fe2dbe98d656f9192b4e602f1da496a5aa3101244825da763da1fbccbf9",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "w": 1080,
+    "h": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "10321920/430343",
+    "frames": 840,
+    "sar": "1:1",
+    "field_order": "progressive",
+    "duration_s": 35.021403
+   },
+   "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "bit_rate": 191966,
+    "duration_s": 35.021333
+   },
+   "edit_list_box": false,
+   "loudness": {
+    "I_LUFS": -15.9,
+    "true_peak_dBTP": -3.6
+   },
+   "black": [],
+   "freeze": [],
+   "scene_cuts_frames": [
+    68,
+    169,
+    241,
+    294,
+    433,
+    491,
+    567,
+    664,
+    769
+   ],
+   "duration_ok": true,
+   "planned_cuts": [
+    67,
+    168,
+    240,
+    293,
+    341,
+    432,
+    490,
+    566,
+    663,
+    768
+   ],
+   "cuts_missing": [
+    341
+   ],
+   "cuts_extra": []
+  }
+ },
+ "captions_vs_script": {
+  "By Friday, only one / rose still stood.": {
+   "verbatim_in_script": true,
+   "on_s": 0.20833333333333334,
+   "off_s": 3.2083333333333335,
+   "words": 7,
+   "w_per_s": 2.33,
+   "hook": true,
+   "pace_ok": true
+  },
+  "But for years, William's / roses died by Friday.": {
+   "verbatim_in_script": true,
+   "on_s": 3.2083333333333335,
+   "off_s": 6.708333333333333,
+   "words": 8,
+   "w_per_s": 2.29,
+   "hook": false,
+   "pace_ok": false
+  },
+  "So this year, he wanted / one that stayed.": {
+   "verbatim_in_script": true,
+   "on_s": 7.208333333333333,
+   "off_s": 10.416666666666666,
+   "words": 8,
+   "w_per_s": 2.49,
+   "hook": false,
+   "pace_ok": false
+  },
+  "What he found held / more than a rose:": {
+   "verbatim_in_script": true,
+   "on_s": 10.416666666666666,
+   "off_s": 13.625,
+   "words": 8,
+   "w_per_s": 2.49,
+   "hook": false,
+   "pace_ok": false
+  },
+  "the two of them, with / both their names.": {
+   "verbatim_in_script": true,
+   "on_s": 14.416666666666666,
+   "off_s": 17.625,
+   "words": 8,
+   "w_per_s": 2.49,
+   "hook": false,
+   "pace_ok": false
+  },
+  "Sophia switched it on / and pulled him close.": {
+   "verbatim_in_script": true,
+   "on_s": 18.208333333333332,
+   "off_s": 21.583333333333332,
+   "words": 8,
+   "w_per_s": 2.37,
+   "hook": false,
+   "pace_ok": false
+  },
+  "This time, Friday came / and the rose stayed.": {
+   "verbatim_in_script": true,
+   "on_s": 27.833333333333332,
+   "off_s": 31.041666666666668,
+   "words": 8,
+   "w_per_s": 2.49,
+   "hook": false,
+   "pace_ok": false
+  },
+  "William finally found / a rose that stays.": {
+   "verbatim_in_script": true,
+   "on_s": 0.20833333333333334,
+   "off_s": 3.2083333333333335,
+   "words": 7,
+   "w_per_s": 2.33,
+   "hook": true,
+   "pace_ok": true
+  }
+ },
+ "planned_cuts": {},
+ "framediff_A_vs_B": {
+  "differing_frames": 77,
+  "first": 0,
+  "last": 76,
+  "last_s": 3.2083333333333335,
+  "hook_window_s": 3.2
+ },
+ "caption_layout": {
+  "By Friday, only one / rose still stood. @y1410": {
+   "bbox": [
+    182,
+    1325,
+    901,
+    1502
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "But for years, William's / roses died by Friday. @y1410": {
+   "bbox": [
+    113,
+    1324,
+    969,
+    1517
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "So this year, he wanted / one that stayed. @y1410": {
+   "bbox": [
+    110,
+    1324,
+    971,
+    1517
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "What he found held / more than a rose: @y1410": {
+   "bbox": [
+    177,
+    1324,
+    901,
+    1502
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "the two of them, with / both their names. @y360": {
+   "bbox": [
+    151,
+    274,
+    926,
+    452
+   ],
+   "size": 76,
+   "inside_safe": true
+  },
+  "Sophia switched it on / and pulled him close. @y1410": {
+   "bbox": [
+    142,
+    1324,
+    939,
+    1516
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "This time, Friday came / and the rose stayed. @y1410": {
+   "bbox": [
+    120,
+    1325,
+    960,
+    1517
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "William finally found / a rose that stays. @y1410": {
+   "bbox": [
+    160,
+    1324,
+    919,
+    1517
+   ],
+   "size": 76,
+   "inside_safe": false
+  },
+  "_zones": {
+   "A": [
+    {
+     "lines": [
+      "By Friday, only one",
+      "rose still stood."
+     ],
+     "start_s": 0.2,
+     "end_s": 3.2,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      176,
+      1319,
+      907,
+      1508
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "But for years, William's",
+      "roses died by Friday."
+     ],
+     "start_s": 3.2,
+     "end_s": 6.7,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      107,
+      1318,
+      975,
+      1523
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "So this year, he wanted",
+      "one that stayed."
+     ],
+     "start_s": 7.2,
+     "end_s": 10.4,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      104,
+      1318,
+      977,
+      1523
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "What he found held",
+      "more than a rose:"
+     ],
+     "start_s": 10.4,
+     "end_s": 13.625,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      171,
+      1318,
+      907,
+      1508
+     ],
+     "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)"
+    },
+    {
+     "lines": [
+      "the two of them, with",
+      "both their names."
+     ],
+     "start_s": 14.4,
+     "end_s": 17.625,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      145,
+      268,
+      932,
+      458
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Sophia switched it on",
+      "and pulled him close."
+     ],
+     "start_s": 18.2,
+     "end_s": 21.6,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      136,
+      1318,
+      945,
+      1522
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "This time, Friday came",
+      "and the rose stayed."
+     ],
+     "start_s": 27.84,
+     "end_s": 31.04,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      114,
+      1319,
+      966,
+      1523
+     ],
+     "status": "clear"
+    }
+   ],
+   "B": [
+    {
+     "lines": [
+      "William finally found",
+      "a rose that stays."
+     ],
+     "start_s": 0.2,
+     "end_s": 3.2,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      154,
+      1318,
+      925,
+      1523
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "But for years, William's",
+      "roses died by Friday."
+     ],
+     "start_s": 3.2,
+     "end_s": 6.7,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      107,
+      1318,
+      975,
+      1523
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "So this year, he wanted",
+      "one that stayed."
+     ],
+     "start_s": 7.2,
+     "end_s": 10.4,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      104,
+      1318,
+      977,
+      1523
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "What he found held",
+      "more than a rose:"
+     ],
+     "start_s": 10.4,
+     "end_s": 13.625,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      171,
+      1318,
+      907,
+      1508
+     ],
+     "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)"
+    },
+    {
+     "lines": [
+      "the two of them, with",
+      "both their names."
+     ],
+     "start_s": 14.4,
+     "end_s": 17.625,
+     "zone": "TOP",
+     "zone_center_y": 360,
+     "bbox": [
+      145,
+      268,
+      932,
+      458
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "Sophia switched it on",
+      "and pulled him close."
+     ],
+     "start_s": 18.2,
+     "end_s": 21.6,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      136,
+      1318,
+      945,
+      1522
+     ],
+     "status": "clear"
+    },
+    {
+     "lines": [
+      "This time, Friday came",
+      "and the rose stayed."
+     ],
+     "start_s": 27.84,
+     "end_s": 31.04,
+     "zone": "LOWER",
+     "zone_center_y": 1410,
+     "bbox": [
+      114,
+      1319,
+      966,
+      1523
+     ],
+     "status": "clear"
+    }
+   ]
+  },
+  "_zones_detail": "k21-recipe.caption-zones.json (per-zone overlap stats per card)"
+ },
+ "readme_2a_captions": {
+  "A": [
+   {
+    "text": "By Friday, only one / rose still stood.",
+    "on_s": 0.208,
+    "off_s": 3.208,
+    "dur_s": 3.0,
+    "words": 7,
+    "w_per_s": 2.33,
+    "cps": 12.3,
+    "min_on_s": 2.81,
+    "lines": 2,
+    "max_line_chars": 19,
+    "split_at_cut": false,
+    "gap_before_s": null,
+    "ok": true
+   },
+   {
+    "text": "But for years, William's / roses died by Friday.",
+    "on_s": 3.208,
+    "off_s": 6.708,
+    "dur_s": 3.5,
+    "words": 8,
+    "w_per_s": 2.29,
+    "cps": 13.1,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 24,
+    "split_at_cut": false,
+    "gap_before_s": 0.0,
+    "ok": true
+   },
+   {
+    "text": "So this year, he wanted / one that stayed.",
+    "on_s": 7.208,
+    "off_s": 10.417,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 12.5,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 23,
+    "split_at_cut": false,
+    "gap_before_s": 0.5,
+    "ok": true
+   },
+   {
+    "text": "What he found held / more than a rose:",
+    "on_s": 10.417,
+    "off_s": 13.625,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 11.2,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 18,
+    "split_at_cut": false,
+    "gap_before_s": 0.0,
+    "ok": true
+   },
+   {
+    "text": "the two of them, with / both their names.",
+    "on_s": 14.417,
+    "off_s": 17.625,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 12.2,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 21,
+    "split_at_cut": false,
+    "gap_before_s": 0.792,
+    "ok": true
+   },
+   {
+    "text": "Sophia switched it on / and pulled him close.",
+    "on_s": 18.208,
+    "off_s": 21.583,
+    "dur_s": 3.375,
+    "words": 8,
+    "w_per_s": 2.37,
+    "cps": 12.7,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 21,
+    "split_at_cut": false,
+    "gap_before_s": 0.583,
+    "ok": true
+   },
+   {
+    "text": "This time, Friday came / and the rose stayed.",
+    "on_s": 27.833,
+    "off_s": 31.042,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 13.4,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 22,
+    "split_at_cut": false,
+    "gap_before_s": 6.25,
+    "ok": true
+   }
+  ],
+  "B": [
+   {
+    "text": "William finally found / a rose that stays.",
+    "on_s": 0.208,
+    "off_s": 3.208,
+    "dur_s": 3.0,
+    "words": 7,
+    "w_per_s": 2.33,
+    "cps": 13.3,
+    "min_on_s": 2.81,
+    "lines": 2,
+    "max_line_chars": 21,
+    "split_at_cut": false,
+    "gap_before_s": null,
+    "ok": true
+   },
+   {
+    "text": "But for years, William's / roses died by Friday.",
+    "on_s": 3.208,
+    "off_s": 6.708,
+    "dur_s": 3.5,
+    "words": 8,
+    "w_per_s": 2.29,
+    "cps": 13.1,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 24,
+    "split_at_cut": false,
+    "gap_before_s": 0.0,
+    "ok": true
+   },
+   {
+    "text": "So this year, he wanted / one that stayed.",
+    "on_s": 7.208,
+    "off_s": 10.417,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 12.5,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 23,
+    "split_at_cut": false,
+    "gap_before_s": 0.5,
+    "ok": true
+   },
+   {
+    "text": "What he found held / more than a rose:",
+    "on_s": 10.417,
+    "off_s": 13.625,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 11.2,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 18,
+    "split_at_cut": false,
+    "gap_before_s": 0.0,
+    "ok": true
+   },
+   {
+    "text": "the two of them, with / both their names.",
+    "on_s": 14.417,
+    "off_s": 17.625,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 12.2,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 21,
+    "split_at_cut": false,
+    "gap_before_s": 0.792,
+    "ok": true
+   },
+   {
+    "text": "Sophia switched it on / and pulled him close.",
+    "on_s": 18.208,
+    "off_s": 21.583,
+    "dur_s": 3.375,
+    "words": 8,
+    "w_per_s": 2.37,
+    "cps": 12.7,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 21,
+    "split_at_cut": false,
+    "gap_before_s": 0.583,
+    "ok": true
+   },
+   {
+    "text": "This time, Friday came / and the rose stayed.",
+    "on_s": 27.833,
+    "off_s": 31.042,
+    "dur_s": 3.208,
+    "words": 8,
+    "w_per_s": 2.49,
+    "cps": 13.4,
+    "min_on_s": 3.14,
+    "lines": 2,
+    "max_line_chars": 22,
+    "split_at_cut": false,
+    "gap_before_s": 6.25,
+    "ok": true
+   }
+  ]
+ },
+ "dup_frames_in_clip_segments": {
+  "A": {
+   "HA": 0,
+   "2": 0,
+   "3a": 0,
+   "3b": 0,
+   "4a": 0,
+   "4b": 0,
+   "5a": 0,
+   "5b": 0,
+   "5c": 0
+  },
+  "B": {
+   "HB": 0,
+   "2": 0,
+   "3a": 0,
+   "3b": 0,
+   "4a": 0,
+   "4b": 0,
+   "5a": 0,
+   "5b": 0,
+   "5c": 0
+  }
+ },
+ "names_on_screen_frames": {
+  "A": {
+   "4b": 91,
+   "6": 72
+  },
+  "B": {
+   "4b": 91,
+   "6": 72
+  }
+ },
+ "cut_scores": {
+  "A": {
+   "at_planned_cuts": {
+    "67": 19.107,
+    "168": 23.071,
+    "240": 14.871,
+    "293": 17.29,
+    "341": 8.478,
+    "432": 14.157,
+    "490": 16.187,
+    "566": 24.249,
+    "663": 19.612,
+    "768": 21.018
+   },
+   "max_elsewhere": 2.395,
+   "min_cut_over_max_elsewhere": 3.54
+  },
+  "B": {
+   "at_planned_cuts": {
+    "67": 23.164,
+    "168": 23.071,
+    "240": 14.871,
+    "293": 17.29,
+    "341": 8.478,
+    "432": 14.157,
+    "490": 16.187,
+    "566": 24.249,
+    "663": 19.612,
+    "768": 21.018
+   },
+   "max_elsewhere": 2.246,
+   "min_cut_over_max_elsewhere": 3.77
+  }
+ }
+}

@@ -1,0 +1,869 @@
+{
+ "rule": "Rule: every caption card sits in one of two zones on 1080x1920, never the middle:\n  TOP    centre y 360  (box ~ y 270-450)\n  LOWER  centre y 1410 (box ~ y 1320-1500; owner-approved exception to the Meta bottom-35 % rule of thumb)\nFor each card the composed frames it covers are rendered WITHOUT captions (every 6 frames = 0.25 s, plus first and\nlast), faces are found with OpenCV YuNet (box grown by 25 % of face height, 35 % above for hair) and the suncatcher /\nartwork, the suncatcher on generated shots (SIFT match of the real design, designs/<concept>.png) and every\ndog/cat (OpenCV YOLOX-s, COCO) are protected (segment \"caption_protect\": [[x0,y0,x1,y1],...] in source pixels, moved with the segment's\nmove; real-artwork close-ups (shot-4 / names canvases, full-frame artwork clips) protect the dog\nsilhouette(s) + name line found in the design export automatically). The zone whose caption box\ntouches nothing across all samples wins; if both are clear, the one over emptier picture (lower edge density) wins,\nwith a small bonus for keeping the previous card's zone. If neither is clear, the zone with least overlap that keeps\noff every eye/mouth (YuNet landmarks + inner 60 % of the face box) is used and flagged.",
+ "zones": {
+  "TOP": 360,
+  "LOWER": 1410
+ },
+ "step_frames": 6,
+ "arms": {
+  "A": [
+   {
+    "lines": [
+     "By Friday, only one",
+     "rose still stood."
+    ],
+    "start_s": 0.2,
+    "end_s": 3.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     176,
+     1319,
+     907,
+     1508
+    ],
+    "status": "clear",
+    "samples": 13,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       176,
+       269,
+       907,
+       458
+      ],
+      "face_overlap_px": 159637,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 4,
+      "edge_density": 0.0021,
+      "overlap_times_s": [
+       2.96,
+       3.17
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       176,
+       1319,
+       907,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0128,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "But for years, William's",
+     "roses died by Friday."
+    ],
+    "start_s": 3.2,
+    "end_s": 6.7,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     107,
+     1318,
+     975,
+     1523
+    ],
+    "status": "clear",
+    "samples": 15,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       107,
+       268,
+       975,
+       473
+      ],
+      "face_overlap_px": 1420128,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 30,
+      "edge_density": 0.0082,
+      "overlap_times_s": [
+       3.21,
+       3.46,
+       3.71,
+       3.96,
+       4.21,
+       4.46,
+       4.71,
+       4.96,
+       5.21,
+       5.46,
+       5.71,
+       5.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       107,
+       1318,
+       975,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0052,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "So this year, he wanted",
+     "one that stayed."
+    ],
+    "start_s": 7.2,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     104,
+     1318,
+     977,
+     1523
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       104,
+       268,
+       977,
+       473
+      ],
+      "face_overlap_px": 866843,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 14,
+      "edge_density": 0.0097,
+      "overlap_times_s": [
+       7.21,
+       7.46,
+       7.71,
+       7.96,
+       8.21,
+       8.46,
+       8.71,
+       8.96,
+       9.21,
+       9.46,
+       9.71,
+       9.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       104,
+       1318,
+       977,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0071,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 10.4,
+    "end_s": 13.625,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     171,
+     1318,
+     907,
+     1508
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       171,
+       268,
+       907,
+       458
+      ],
+      "face_overlap_px": 647088,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 8,
+      "edge_density": 0.0041,
+      "overlap_times_s": [
+       10.42,
+       10.67,
+       10.92,
+       11.17,
+       11.42,
+       11.67,
+       11.92,
+       12.17,
+       12.67,
+       13.17,
+       13.58
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       171,
+       1318,
+       907,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0025,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "the two of them, with",
+     "both their names."
+    ],
+    "start_s": 14.4,
+    "end_s": 17.625,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     145,
+     268,
+     932,
+     458
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       145,
+       268,
+       932,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       145,
+       1318,
+       932,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 1123836,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0041,
+      "overlap_times_s": [
+       14.42,
+       14.67,
+       14.92,
+       15.17,
+       15.42,
+       15.67,
+       15.92,
+       16.17,
+       16.42,
+       16.67,
+       16.92,
+       17.17
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Sophia switched it on",
+     "and pulled him close."
+    ],
+    "start_s": 17.625,
+    "end_s": 20.8333,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     136,
+     268,
+     945,
+     472
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       136,
+       268,
+       945,
+       472
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0244,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       136,
+       1318,
+       945,
+       1522
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 968986,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0637,
+      "overlap_times_s": [
+       17.62,
+       17.88,
+       18.12,
+       18.38,
+       18.62,
+       18.88,
+       19.12,
+       19.38,
+       19.62,
+       19.88,
+       20.12,
+       20.38
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "This time, Friday came",
+     "and the rose stayed."
+    ],
+    "start_s": 27.84,
+    "end_s": 31.04,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     114,
+     1319,
+     966,
+     1523
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       114,
+       269,
+       966,
+       473
+      ],
+      "face_overlap_px": 1077746,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 14,
+      "edge_density": 0.0039,
+      "overlap_times_s": [
+       27.83,
+       28.08,
+       28.33,
+       28.58,
+       28.83,
+       29.08,
+       29.33,
+       29.58,
+       29.83,
+       30.08,
+       30.33,
+       30.58
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       114,
+       1319,
+       966,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0083,
+      "overlap_times_s": []
+     }
+    }
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "William finally found",
+     "a rose that stays."
+    ],
+    "start_s": 0.2,
+    "end_s": 3.2,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     154,
+     268,
+     925,
+     473
+    ],
+    "status": "FORCED: v05 HB-headroom: the TOP card sits over her hair and upper forehead only; her eyes (~y 560) stay below the card box (ends 464) on every frame (05 manifest); the detector's grown face box reaches into the strip, TOUCHES EYES/MOUTH",
+    "samples": 13,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       154,
+       268,
+       925,
+       473
+      ],
+      "face_overlap_px": 1116780,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 11,
+      "edge_density": 0.0316,
+      "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       1.96,
+       2.21,
+       2.46,
+       2.71,
+       2.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       154,
+       1318,
+       925,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 1041435,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0416,
+      "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       1.96,
+       2.21,
+       2.46,
+       2.71,
+       2.96
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "But for years, William's",
+     "roses died by Friday."
+    ],
+    "start_s": 3.2,
+    "end_s": 6.7,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     107,
+     1318,
+     975,
+     1523
+    ],
+    "status": "clear",
+    "samples": 15,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       107,
+       268,
+       975,
+       473
+      ],
+      "face_overlap_px": 1420128,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 30,
+      "edge_density": 0.0082,
+      "overlap_times_s": [
+       3.21,
+       3.46,
+       3.71,
+       3.96,
+       4.21,
+       4.46,
+       4.71,
+       4.96,
+       5.21,
+       5.46,
+       5.71,
+       5.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       107,
+       1318,
+       975,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0052,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "So this year, he wanted",
+     "one that stayed."
+    ],
+    "start_s": 7.2,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     104,
+     1318,
+     977,
+     1523
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       104,
+       268,
+       977,
+       473
+      ],
+      "face_overlap_px": 866843,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 14,
+      "edge_density": 0.0097,
+      "overlap_times_s": [
+       7.21,
+       7.46,
+       7.71,
+       7.96,
+       8.21,
+       8.46,
+       8.71,
+       8.96,
+       9.21,
+       9.46,
+       9.71,
+       9.96
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       104,
+       1318,
+       977,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0071,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 10.4,
+    "end_s": 13.625,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     171,
+     1318,
+     907,
+     1508
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       171,
+       268,
+       907,
+       458
+      ],
+      "face_overlap_px": 647088,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 8,
+      "edge_density": 0.0041,
+      "overlap_times_s": [
+       10.42,
+       10.67,
+       10.92,
+       11.17,
+       11.42,
+       11.67,
+       11.92,
+       12.17,
+       12.67,
+       13.17,
+       13.58
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       171,
+       1318,
+       907,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0025,
+      "overlap_times_s": []
+     }
+    }
+   },
+   {
+    "lines": [
+     "the two of them, with",
+     "both their names."
+    ],
+    "start_s": 14.4,
+    "end_s": 17.625,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     145,
+     268,
+     932,
+     458
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       145,
+       268,
+       932,
+       458
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       145,
+       1318,
+       932,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 1123836,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0041,
+      "overlap_times_s": [
+       14.42,
+       14.67,
+       14.92,
+       15.17,
+       15.42,
+       15.67,
+       15.92,
+       16.17,
+       16.42,
+       16.67,
+       16.92,
+       17.17
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "Sophia switched it on",
+     "and pulled him close."
+    ],
+    "start_s": 17.625,
+    "end_s": 20.8333,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     136,
+     268,
+     945,
+     472
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       136,
+       268,
+       945,
+       472
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0244,
+      "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       136,
+       1318,
+       945,
+       1522
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 968986,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0637,
+      "overlap_times_s": [
+       17.62,
+       17.88,
+       18.12,
+       18.38,
+       18.62,
+       18.88,
+       19.12,
+       19.38,
+       19.62,
+       19.88,
+       20.12,
+       20.38
+      ]
+     }
+    }
+   },
+   {
+    "lines": [
+     "This time, Friday came",
+     "and the rose stayed."
+    ],
+    "start_s": 27.84,
+    "end_s": 31.04,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     114,
+     1319,
+     966,
+     1523
+    ],
+    "status": "clear",
+    "samples": 14,
+    "candidates": {
+     "TOP": {
+      "center_y": 360,
+      "bbox": [
+       114,
+       269,
+       966,
+       473
+      ],
+      "face_overlap_px": 1077746,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 14,
+      "edge_density": 0.0039,
+      "overlap_times_s": [
+       27.83,
+       28.08,
+       28.33,
+       28.58,
+       28.83,
+       29.08,
+       29.33,
+       29.58,
+       29.83,
+       30.08,
+       30.33,
+       30.58
+      ]
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       114,
+       1319,
+       966,
+       1523
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 0,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0083,
+      "overlap_times_s": []
+     }
+    }
+   }
+  ]
+ }
+}

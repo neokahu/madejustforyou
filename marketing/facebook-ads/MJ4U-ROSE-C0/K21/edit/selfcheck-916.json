@@ -1,9 +1,9 @@
 {
  "arms": {
   "A": {
-   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H17_E0_916_v03.mp4",
-   "bytes": 31374694,
-   "sha256": "098f59f7021780004c6217cdbb7da8e6d8a7ed562ac6699e186c5db997ad337c",
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H17_E0_916_v06.mp4",
+   "bytes": 28638949,
+   "sha256": "3fddf588709db32bed22a4888aada2ee4487debdad0534722d56c7bdb7beec11",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -36,10 +36,10 @@
     169,
     241,
     294,
-    433,
-    491,
-    567,
-    664,
+    424,
+    501,
+    587,
+    649,
     769
    ],
    "duration_ok": true,
@@ -49,21 +49,24 @@
     240,
     293,
     341,
-    432,
-    490,
-    566,
-    663,
+    423,
+    500,
+    586,
+    648,
     768
    ],
    "cuts_missing": [
     341
    ],
-   "cuts_extra": []
+   "cuts_extra": [],
+   "joins_not_cuts": [
+    77
+   ]
   },
   "B": {
-   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H19_E0_916_v03.mp4",
-   "bytes": 31102121,
-   "sha256": "7cd06fe2dbe98d656f9192b4e602f1da496a5aa3101244825da763da1fbccbf9",
+   "file": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/cuts/MJ4U-ROSE_C0_K21X1-H19_E0_916_v06.mp4",
+   "bytes": 29157858,
+   "sha256": "6dc9e4b65a518cba7f85b87cd49d5b23d8914fb972318575c474a347550b89b8",
    "video": {
     "codec": "h264",
     "profile": "High",
@@ -92,33 +95,34 @@
    "black": [],
    "freeze": [],
    "scene_cuts_frames": [
-    68,
+    78,
     169,
     241,
     294,
-    433,
-    491,
-    567,
-    664,
+    424,
+    501,
+    587,
+    649,
     769
    ],
    "duration_ok": true,
    "planned_cuts": [
-    67,
+    77,
     168,
     240,
     293,
     341,
-    432,
-    490,
-    566,
-    663,
+    423,
+    500,
+    586,
+    648,
     768
    ],
    "cuts_missing": [
     341
    ],
-   "cuts_extra": []
+   "cuts_extra": [],
+   "joins_not_cuts": []
   }
  },
  "captions_vs_script": {
@@ -167,12 +171,12 @@
    "hook": false,
    "pace_ok": false
   },
-  "Sophia switched it on / and pulled him close.": {
+  "So Sophia switched it on / and smiled.": {
    "verbatim_in_script": true,
-   "on_s": 18.208333333333332,
-   "off_s": 21.583333333333332,
-   "words": 8,
-   "w_per_s": 2.37,
+   "on_s": 17.625,
+   "off_s": 20.833333333333332,
+   "words": 7,
+   "w_per_s": 2.18,
    "hook": false,
    "pace_ok": false
   },
@@ -254,15 +258,15 @@
    "size": 76,
    "inside_safe": true
   },
-  "Sophia switched it on / and pulled him close. @y1410": {
+  "So Sophia switched it on / and smiled. @y360": {
    "bbox": [
-    142,
-    1324,
-    939,
-    1516
+    83,
+    274,
+    998,
+    452
    ],
    "size": 76,
-   "inside_safe": false
+   "inside_safe": true
   },
   "This time, Friday came / and the rose stayed. @y1410": {
    "bbox": [
@@ -274,15 +278,15 @@
    "size": 76,
    "inside_safe": false
   },
-  "William finally found / a rose that stays. @y1410": {
+  "William finally found / a rose that stays. @y360": {
    "bbox": [
     160,
-    1324,
+    274,
     919,
-    1517
+    467
    ],
    "size": 76,
-   "inside_safe": false
+   "inside_safe": true
   },
   "_zones": {
    "A": [
@@ -352,7 +356,7 @@
       907,
       1508
      ],
-     "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)"
+     "status": "clear"
     },
     {
      "lines": [
@@ -373,18 +377,18 @@
     },
     {
      "lines": [
-      "Sophia switched it on",
-      "and pulled him close."
+      "So Sophia switched it on",
+      "and smiled."
      ],
-     "start_s": 18.2,
-     "end_s": 21.6,
-     "zone": "LOWER",
-     "zone_center_y": 1410,
+     "start_s": 17.625,
+     "end_s": 20.8333,
+     "zone": "TOP",
+     "zone_center_y": 360,
      "bbox": [
-      136,
-      1318,
-      945,
-      1522
+      77,
+      268,
+      1004,
+      458
      ],
      "status": "clear"
     },
@@ -414,15 +418,15 @@
      ],
      "start_s": 0.2,
      "end_s": 3.2,
-     "zone": "LOWER",
-     "zone_center_y": 1410,
+     "zone": "TOP",
+     "zone_center_y": 360,
      "bbox": [
       154,
-      1318,
+      268,
       925,
-      1523
+      473
      ],
-     "status": "clear"
+     "status": "FORCED: v05 HB-headroom: the TOP card sits over her hair and upper forehead only; her eyes (~y 560) stay below the card box (ends 464) on every frame (05 manifest); the detector's grown face box reaches into the strip, TOUCHES EYES/MOUTH"
     },
     {
      "lines": [
@@ -473,7 +477,7 @@
       907,
       1508
      ],
-     "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)"
+     "status": "clear"
     },
     {
      "lines": [
@@ -494,18 +498,18 @@
     },
     {
      "lines": [
-      "Sophia switched it on",
-      "and pulled him close."
+      "So Sophia switched it on",
+      "and smiled."
      ],
-     "start_s": 18.2,
-     "end_s": 21.6,
-     "zone": "LOWER",
-     "zone_center_y": 1410,
+     "start_s": 17.625,
+     "end_s": 20.8333,
+     "zone": "TOP",
+     "zone_center_y": 360,
      "bbox": [
-      136,
-      1318,
-      945,
-      1522
+      77,
+      268,
+      1004,
+      458
      ],
      "status": "clear"
     },
@@ -608,18 +612,18 @@
     "ok": true
    },
    {
-    "text": "Sophia switched it on / and pulled him close.",
-    "on_s": 18.208,
-    "off_s": 21.583,
-    "dur_s": 3.375,
-    "words": 8,
-    "w_per_s": 2.37,
-    "cps": 12.7,
-    "min_on_s": 3.14,
+    "text": "So Sophia switched it on / and smiled.",
+    "on_s": 17.625,
+    "off_s": 20.833,
+    "dur_s": 3.208,
+    "words": 7,
+    "w_per_s": 2.18,
+    "cps": 11.2,
+    "min_on_s": 2.81,
     "lines": 2,
-    "max_line_chars": 21,
+    "max_line_chars": 24,
     "split_at_cut": false,
-    "gap_before_s": 0.583,
+    "gap_before_s": 0.0,
     "ok": true
    },
    {
@@ -634,7 +638,7 @@
     "lines": 2,
     "max_line_chars": 22,
     "split_at_cut": false,
-    "gap_before_s": 6.25,
+    "gap_before_s": 7.0,
     "ok": true
    }
   ],
@@ -715,18 +719,18 @@
     "ok": true
    },
    {
-    "text": "Sophia switched it on / and pulled him close.",
-    "on_s": 18.208,
-    "off_s": 21.583,
-    "dur_s": 3.375,
-    "words": 8,
-    "w_per_s": 2.37,
-    "cps": 12.7,
-    "min_on_s": 3.14,
+    "text": "So Sophia switched it on / and smiled.",
+    "on_s": 17.625,
+    "off_s": 20.833,
+    "dur_s": 3.208,
+    "words": 7,
+    "w_per_s": 2.18,
+    "cps": 11.2,
+    "min_on_s": 2.81,
     "lines": 2,
-    "max_line_chars": 21,
+    "max_line_chars": 24,
     "split_at_cut": false,
-    "gap_before_s": 0.583,
+    "gap_before_s": 0.0,
     "ok": true
    },
    {
@@ -741,7 +745,7 @@
     "lines": 2,
     "max_line_chars": 22,
     "split_at_cut": false,
-    "gap_before_s": 6.25,
+    "gap_before_s": 7.0,
     "ok": true
    }
   ]
@@ -749,6 +753,7 @@
  "dup_frames_in_clip_segments": {
   "A": {
    "HA": 0,
+   "2h": 0,
    "2": 0,
    "3a": 0,
    "3b": 0,
@@ -772,46 +777,46 @@
  },
  "names_on_screen_frames": {
   "A": {
-   "4b": 91,
+   "4b": 82,
    "6": 72
   },
   "B": {
-   "4b": 91,
+   "4b": 82,
    "6": 72
   }
  },
  "cut_scores": {
   "A": {
    "at_planned_cuts": {
-    "67": 19.107,
-    "168": 23.071,
-    "240": 14.871,
-    "293": 17.29,
+    "67": 15.563,
+    "168": 17.837,
+    "240": 13.645,
+    "293": 17.238,
     "341": 8.478,
-    "432": 14.157,
-    "490": 16.187,
-    "566": 24.249,
-    "663": 19.612,
-    "768": 21.018
+    "423": 16.588,
+    "500": 19.883,
+    "586": 21.313,
+    "648": 18.978,
+    "768": 20.739
    },
-   "max_elsewhere": 2.395,
-   "min_cut_over_max_elsewhere": 3.54
+   "max_elsewhere": 3.497,
+   "min_cut_over_max_elsewhere": 2.42
   },
   "B": {
    "at_planned_cuts": {
-    "67": 23.164,
-    "168": 23.071,
-    "240": 14.871,
-    "293": 17.29,
+    "77": 27.725,
+    "168": 17.837,
+    "240": 13.645,
+    "293": 17.238,
     "341": 8.478,
-    "432": 14.157,
-    "490": 16.187,
-    "566": 24.249,
-    "663": 19.612,
-    "768": 21.018
+    "423": 16.588,
+    "500": 19.883,
+    "586": 21.313,
+    "648": 18.978,
+    "768": 20.739
    },
-   "max_elsewhere": 2.246,
-   "min_cut_over_max_elsewhere": 3.77
+   "max_elsewhere": 3.497,
+   "min_cut_over_max_elsewhere": 2.42
   }
  }
 }

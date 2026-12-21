@@ -66,3 +66,6 @@ Spend to date: ~$0.41 (+ ~$0.034 if PlenxAI billed the failed Seedream job).
 ## K04 — cut approved by the owner 2026-12-18 (v01-PREVIEW-PENDING)
 Owner approved the K04 cuts. Before upload: (1) ~~shot 5a wardrobe retake~~ dropped: owner 2026-12-18 "I dont see any color difference that too visible", 5a stays CLIP-5a-r2; (2) the real "Nina & Tom" preview for shot 4 and the end card, then v02 + 07 final QA. K04 cost $2.76, waste 27% (`scripts/waste_report.py`).
 Also approved: the frame-gate workflow (CLAUDE.md, vt-05 step 5).
+
+## Owner ruling 2026-12-21 (K21)
+H19 4:5 (Feed) hook card may sit mid-frame (y ~690 of 1350), between William's chin and the lamp top, covering no face or product: the only way to keep the lamp in frame in that shot. Exception for this one shot; the "never mid-frame" rule stands everywhere else.

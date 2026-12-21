@@ -174,3 +174,213 @@ I judge her the same woman. The cold reader came to the same view on her own (be
 ## Re-check scope
 
 T and I re-ran in full; C2, C3, C5, S1, S2 and V1 re-ran for the changed shots.
+
+---
+
+# v05 final QA · 2026-12-21
+
+**Judged against:**
+- the same criteria and owner rulings as v01/v02;
+- the owner rulings since v02:
+  - PRODUCT-LOCK §9.11: the lamp carries its real text. Note lines and "FOREVER YOURS" must be spelled right at 2x. The names line may be soft but must never read as other words at 1x.
+  - William has a full beard matching `refs/C1-William-V1..V3`.
+  - The real-photo shots (4a, 4b, end card) come from the full-res `designs/K21.png`.
+
+**Method:**
+- I measured all four v05 files first and read the v05 recipe afterwards.
+- Every frame was decoded (840 per file). Sheets cover every 0.5 s and every 0.25 s in the hooks.
+- I took 2x crops of every lamp at its sampled frames, face crops against the refs, and caption-glyph boxes measured in pixels.
+- The muted cold read was done by a separate agent that saw no script.
+
+## Verdict
+
+| File | sha256 (12) | Verdict | S1 | S2 | S3 |
+|---|---|---|---|---|---|
+| `MJ4U-ROSE_C0_K21X1-H17_E0_916_v05.mp4` | dd50732535ab | **FAIL** | 0 | 2 | 11 |
+| `MJ4U-ROSE_C0_K21X1-H17_E0_45_v05.mp4` | 9bb0590e7116 | **FAIL** | 0 | 3 | 12 |
+| `MJ4U-ROSE_C0_K21X1-H19_E0_916_v05.mp4` | e1216a2db125 | **FAIL** | 0 | 2 | 12 |
+| `MJ4U-ROSE_C0_K21X1-H19_E0_45_v05.mp4` | 03d13b67eeff | **FAIL** | 0 | 4 | 13 |
+
+The hashes match the recipe. The cell waits as a whole (E20). Only the owner can waive an S2.
+
+## Passed (measured)
+
+- **Spec and audio:**
+  - 1080x1920 / 1080x1350, H.264 High, 24/1, 840 frames, progressive, no `elst`.
+  - AAC 2 ch 48 kHz 192 kb/s. −15.9 LUFS, −3.6 dBTP.
+  - No black, freeze, silence or flash: luminance jumps happen only at cuts.
+- **Cuts:** scdet at threshold 6 finds them all.
+  - Arm A: 2.80 (HA→2h), 7.00, 10.00, 12.21, 14.21, 17.625, 20.83, 23.58, 27.625, 32.0.
+  - Arm A's 2h→2 join at 3.20 is continuous source and not a cut (checked by eye).
+  - Arm B: 3.21 (HB→2), then the same cuts.
+  - All body shots are 2-5 s and no two neighbours are equal.
+- **I1/I2:** the arms differ on f0-f76 only (contiguous) in both formats. Decoded audio is identical across arms and formats.
+- **Captions:**
+  - Measured on/off: hook 0.208-3.208 · C1 3.208-6.708 · C2 7.208-10.40 · C3 10.40-13.625 · C4 14.417-17.625 · C5 17.625-20.833 · C6 27.833-31.042 · end card 32.0.
+  - One band per card. Text verbatim. Reading budget, minimum times and gaps pass.
+  - In 9:16, TOP glyphs sit at y 285-432 (inside the top 14% line, y 269) and LOWER at y 1335-1482 (the owner's lower third).
+  - 9:16: no card covers a face or a lamp.
+- **Real photo (4a, 4b, end card):** from `K21.png`, sharp. Note lines, "FOREVER YOURS" and "William & Sophia" are exact and legible in 4b (82 frames) and the end card (72 frames).
+- **Generated lamps, owner pass rule §9.11:** spelled right at 2x on the sampled frames of HA, 3a, 3b, 5a, 5d and the early part of 5c (to ≈24.9 s). Names soft but never other words. 5b and late 5c fail (S2 below).
+- **William, owner ruling 2:** a full beard in every shot (shot 2, 3a, 3b, HB, 5b, 5c, 5d), matching `C1-William-V1..V3` in beard length and shape and in hairline. The beard reads redder under warm light in 3a, 5b and 5c (S3). PASS.
+- **Stills move:**
+  - Smallest frame-to-frame step: 4a 1.42/1.90, 4b 0.35/0.60, 5d 0.33/0.35, end card 0.33/0.51 (9:16 / 4:5). No stepping.
+  - The last frame moves.
+- **Music (E70):** owner manual pass. Prediction 219b4d2e… is recorded and unchanged.
+- **P5:** none.
+
+## Muted cold read (C6 / E27 / E59)
+
+A separate agent saw only contact sheets, sound off. It answered for the first 3 s before seeing the rest.
+
+**By 3 s:**
+- **X (H17, 9:16):** the dome rose lamp and a Valentine's gift to Sophia were identified. PASS.
+- **Y (H19, 9:16):** "couple in bed, dome on the nightstand… William finally found a rose that stays." PASS.
+- **Z (H19, 4:5):** "the crop cuts off most of the product (the dome), so in-feed it's barely visible" (S2 3 below).
+
+**Retell (E59), PASS:** "William's roses always die by Friday; this year he gives a personalized forever-rose dome… she turns it on, they embrace, and the rose stays." It read the note lines on the lamp. It called the names "too small to read" in the scene shots.
+
+**Identity:** the same two actors throughout.
+
+**It flagged on its own:**
+- "'pulled him close' plays over a solo shot; the embrace only appears at 21 s" (S2 1 below).
+- The caption leads the rose wilting in HA.
+- The man's shirt changes between 5b and 5c, read as no clear time-jump cue for "Friday came".
+- The dead petal beside the lamp in 5d undercuts "stayed".
+- The real-photo insert at ~13.5 s is a jarring style jump.
+
+## S2 defects
+
+```
+[S2] all 4 · 00:17.62–00:20.83 (C5) then 00:20.83–00:23.60 (5b) · E55 + CLAUDE.md "each card plays over the shot that shows what it says" · C5 "Sophia switched it on / and pulled him close." now plays over 5a only (her alone, the switch-on); the pull-close happens in 5b after the card is off. The owner's own example of this defect ("he laughed" over the close-up before the laugh shot, 2026-12-03). The cold reader found it independently. · 04 script (split or reword the beat) / Editor (one card over 5a+5b needs a band clear over both shots) / User · re-check T, I, C2, C3, C5, S2
+[S2] all 4 · 00:20.83–00:23.60 (5b, every sampled frame f501–f565) and ≈00:25.0–00:27.62 (late 5c, f600–f660) · PRODUCT-LOCK §9.11 owner pass rule (note lines spelled right at 2x) · 5b: "I LOVE YOU" and "I'M KEEPING YOU" are garbled at 2x on every sampled frame (letters melt and change frame to frame). Late 5c: as the dome shrinks in the pull-back, "I LOVE YOU" and "KEEPING" melt (crops f615–f660; f570–f585 are clean). At 1x the lines are ≈10–12 px tall and don't read as other words, so I grade this S2, not S1. The gate-C manifest calls 5c "correct as it shrinks"; I disagree for f600 on. · 05 shot (regenerate 5b; 5c: regenerate, or end the pull-back before ≈25.0 s and re-time) · re-check T, I, V3, S1
+[S2] B 4:5 · 00:00.00–00:03.20 (HB, window y0 200) · E72 (product / payoff light past the crop edge) + E27 · only the top of the dome (rose and note lines) shows at the bottom edge, cut through the middle; her switch-on hand and the lamp base are out of frame for the whole hook. The cold reader on the 4:5 opening: "the crop cuts off most of the product… barely visible". The 9:16 is fine. · Editor (window) / 05 shot (a 4:5-safe hook staging) · re-check T, I, V5, C3, C5, C6
+[S2] A 4:5, B 4:5 · 00:07.21–00:13.62 (C2, C3 low card) · E62 (4:5 keeps ≥10% bottom) · glyph box measured y 1115–1262 (outline to ≈1272) vs the 10% line at y 1215: 47–57 px into the bottom 10%. C1, C6 and the hook LOWER cards end at y 1176–1188 (inside). E62's 4:5 evidence is [WEAK] (Feed has no overlay there), but the sheet grades it S2, so the owner must waive it or the Editor fixes it. · Editor / User · re-check T, I, C3
+```
+
+## The editor's open items: rulings
+
+- **Hook B card over her hair and forehead:** S3. Glyphs at y 285-432; the second line sits on her hair and hairline, with brows and eyes ≥100 px below on every sampled frame (crops f5, f40, f76; 4:5 f5, f76). This is the same class as v01's hook-A hairline, which passed. A cold read did not flag it.
+- **Arm B hook stillness:** report only (E36). Frame 1 is not static (the push plus her hand reaching; she switches the lamp on at ≈0.75-1.0 s), so E28 passes. The recipe's hook3 values are 2.19 / 1.85.
+- **HB 4:5 showing only the dome top:** S2 (above).
+- **C5 on 5a only, 5b wordless:** S2 (above).
+- **4:5 low cards ≈90 px past the bottom-10% line:** measured 47-57 px for the glyphs (the editor's ≈90 px includes the box). S2 under E62 (above).
+- **3a 4:5 crown trim:** S3. The top of William's crown touches the frame top; his face and beard are fully in frame.
+
+## S3 (reported; never blocks)
+
+1. Hook B card over her hair and hairline (above).
+2. Arm B hook motion low (hook3 2.19 / 1.85).
+3. 3a 4:5 crown trim.
+4. **HB lamp:** a light flare hides the "P" of "KEEPING" on some frames (f60-f70); the letters it shows are right.
+5. **4a real-photo macro (12.21-14.21 s):** a sharp rectangle over a blurred enlargement of itself, with visible hard edges in 9:16. The cold reader felt a "jarring realistic-to-illustrated style jump".
+6. **Hook A:** the card says "only one rose still stood" from 0.21 s while the bouquet is still fresh until ≈1 s (cold read).
+7. **5c→5d "Friday came":** the time jump rests on the wardrobe change and the card alone. The cold reader saw no clear cue (v02's reader did follow it). The dead petal beside the lamp in 5d (a planned rhyme with H17) read to this reader as undercutting "stayed".
+8. **Sophia's look:** honey-blonde and freckled in HB, 3b and 5a vs platinum in shot 2, 5b and 5c. Read as one woman.
+9. **William's beard** reads redder under warm light (3a, 5b, 5c); same man.
+10. **Promise (names legible) at 14.21 s:** between 10 and 15 s.
+11. **Caption-sheet timing changes for 04 to confirm:** C5 17.625-20.833 (on 5a only) and C6 27.84-31.04.
+12. **Carried:**
+    - The lamp is lit in the real photo before the switch-on.
+    - Frame 0 is held 63 ms.
+    - Motion gate misses (report).
+13. **Not done:** real-time playback on a phone-sized screen, muted and unmuted. It must be done before any PASS.
+
+## Re-check
+
+A fix reruns all T and I items, plus C2/C3/C5 (captions), V3 (lamp text at 2x on every generated shot), V5 (4:5 edges) and S1/S2, and a fresh muted cold read.
+
+---
+
+# v06 final QA · 2026-12-21
+
+Same criteria and owner rulings as v05. I measured all four v06 files first, then read the v06 change table.
+
+**Re-run:**
+- all T and I items;
+- C2/C3/C5 (captions);
+- V3 (lamp text at 2x on every generated shot);
+- V5 (4:5 edges);
+- S1/S2;
+- a fresh muted cold read by a separate agent with no script.
+
+## Verdict
+
+| File | sha256 (12) | Verdict | S1 | S2 | S3 |
+|---|---|---|---|---|---|
+| `MJ4U-ROSE_C0_K21X1-H17_E0_916_v06.mp4` | 3fddf588709d | **FAIL** | 0 | 1 | 9 |
+| `MJ4U-ROSE_C0_K21X1-H17_E0_45_v06.mp4` | 77207f322751 | **FAIL** | 0 | 1 | 10 |
+| `MJ4U-ROSE_C0_K21X1-H19_E0_916_v06.mp4` | 6dc9e4b65a51 | **FAIL** | 0 | 1 | 10 |
+| `MJ4U-ROSE_C0_K21X1-H19_E0_45_v06.mp4` | feaf5d09dcae | **FAIL** | 0 | 1 + owner item | 10 |
+
+The hashes match the recipe. One new S2 sits in the shared body (C5 "and smiled"), so every file fails. The H19 4:5 mid-frame hook card is recorded as the owner-decision item below.
+
+## The v05 S2 defects
+
+1. **C5 over the wrong shot: not closed** (now S2 #1 below).
+   - The new text "So Sophia switched it on / and smiled." still plays over 5a only. The picture under it does not show a smile.
+   - Crops f425-f499: her cheek is on her arm with her mouth closed and a neutral to soft face (f425-f470). Then her mouth opens into an awe "O" as the lamp lights (f475-f499) and holds open to the cut.
+   - The smile arrives in 5b, after the card is off.
+2. **Lamp text at 2x: closed.**
+   - 5b (`CLIP-5b-close-t1`, 20.833-24.417, crops f501-f575): "I MET YOU / I LIKED YOU / I LOVE YOU / I'M KEEPING YOU" is spelled right on every crop; a light bloom sits on "LOVE" but the word reads. "FOREVER YOURS" is right, and the names are soft script that reads "William & Sophia".
+   - 5c (24.417-27.00, crops f590-f647): every line spelled right to the last frame. The cut ends before the melt.
+3. **H19 4:5 product past the edge: closed.** Window 520 keeps the whole lamp (base, note lines, "FOREVER YOURS") and her switch-on hand in frame from 0.00 s. The cold reader named the product from the 4:5 opening. The card position this needed is the owner item below.
+4. **4:5 C2/C3 in the bottom 10%: closed.** Glyphs measure y 1055-1202 on f175-f320, so the outline ends at about 1212, at or above the 1215 line. In 3a 4:5, William's eyes stay in frame (y 23-96) and his crown is trimmed (S3).
+
+## Passed (measured)
+
+- **Spec and audio:**
+  - 1080x1920 / 1080x1350, H.264 High, 24/1, 840 frames, progressive, no `elst`.
+  - AAC 2 ch 48 kHz 192 kb/s. −15.9 LUFS, −3.6 dBTP.
+  - No black, freeze, silence or flash.
+- **Cuts:** all found by scdet at threshold 6.
+  - Arm A: 2.80, 7.00, 10.00, 12.21, 14.21, 17.625, 20.83, 24.42, 27.00, 32.0. Arm B's first cut is 3.21.
+  - Shot lengths: 2.80/3.21 · 4.20/3.79 · 3.00 · 2.20 · 2.00 · 3.42 · 3.21 · 3.58 · 2.58 · 5.00 · 3.00. 5d is exactly 120 frames (5.000 s). All within 2-5 s, and no two neighbours are equal.
+- **I1/I2:** the arms differ on f0-f76 only in both formats. Audio is identical across arms and formats.
+- **Captions:**
+  - One band per card. 9:16 TOP glyphs at y 285-431 and LOWER at y 1335-1482. In 4:5, C5 TOP is at y 94-240 and C6 LOWER at y 1029-1176.
+  - Reading budget and gaps pass. 54 words per ad.
+  - In 9:16, no card covers a face or a lamp.
+- **Lamp text, owner rule §9.11:** passes at 2x on every generated shot (HA, HB, 3a, 3b, 5a, 5b, 5c, 5d). The real photo in 4a, 4b and the end card is exact.
+- **William's full beard** in every shot, matching the refs. Sophia is unchanged from v05.
+- **Stills move:** smallest frame-to-frame step is 4a 1.42/1.90, 4b 0.35/0.60, 5d 0.27/0.29, end card 0.33/0.51 (9:16 / 4:5).
+- **Music:** owner pass, prediction id recorded.
+
+## Muted cold read (fresh agent, contact sheets only, sound off)
+
+**By 3 s:**
+- **X (H17):** it identified a Valentine's gift from W. to Sophia, but read the dome as a "separate keepsake" next to dying roses and was unsure which object is sold.
+- **Y (H19, 9:16):** "a personalized light-up keepsake dome… a gift from William to his partner". PASS.
+- **Z (H19, 4:5):** same as Y. PASS (v05's "barely visible" is fixed).
+
+**Retell (E59), PASS:** roses die by Friday every year; this year he gives a personalized light-up dome with the two of them and "William & Sophia"; she switches it on; they fall asleep with it glowing; "the rose stayed". It read every line of the lamp text.
+
+**Unprompted, on the 18-21 s card:** "the picture does NOT clearly show a smile… her mouth gradually opens wider — reading as a yawn, grimace, or an odd open-mouthed expression… the smile is paid off by a different shot." This matches my crops. Its timestamps around 21-24 s are muddled (it says the card "repeats"; the files show one card only).
+
+## S2
+
+```
+[S2] all 4 · 00:17.62–00:20.83 (C5 over 5a) · E55 + CLAUDE.md "each card plays over the shot that shows what it says" · "So Sophia switched it on / and smiled." The switch-on shows; the smile does not. Under the card her mouth is closed and her face neutral (f425–f470), then opens into an awe "O" (f475–f499) held to the cut. The smile is in 5b (20.83 s on), after the card is off. The cold reader independently read it as "a yawn, grimace, or odd open-mouthed expression". · 04 script (a C5 that says only what 5a shows, e.g. her surprise or the switch-on alone, re-checked against README §2a and the chain) / Editor (only with a band clear over 5a+5b) / User · re-check T, I, C2, C5, S2, cold read
+```
+
+**Owner-decision item (CLAUDE.md "never mid-frame"; counts as S2 until the owner rules):**
+
+```
+[S2·owner] H19 4:5 · 00:00.21–00:03.21 · CLAUDE.md "captions… top strip or lower third… never mid-frame" + E63 · the hook-B card sits mid-frame, glyphs y 615–762 of 1350, between William's chin (face box bottom ≈523) and the dome top. It is clear of both faces and the lamp. No TOP/LOWER band is clear with the lamp in frame. · User (allow mid-frame for this hook, or choose a different trade-off) · re-check C3, C5, V5
+```
+
+If the owner allows it, H19 4:5 carries only S2 #1, like the other three files.
+
+## S3 (reported; never blocks)
+
+1. 3a 4:5: William's crown is trimmed at the frame top; his eyes and face are in frame.
+2. Hook B card (9:16) over her hair and hairline; eyes at least 100 px clear.
+3. Arm B hook motion low (report only).
+4. **H17 opening (cold read):** the reader was unsure whether the roses or the dome is the product until the body. Both v02 and v05 readers named the dome by 3 s; watch item.
+5. **Cold reader:** "a rose that stays" did not read as the rose inside the dome; it saw a "cartoon-couple ornament". Earlier readers called it "a preserved rose under a glass dome"; watch item for the copy, 04.
+6. 4a real-photo box with hard edges in 9:16 (carried).
+7. Hook A card leads the wilt by about 0.8 s (carried).
+8. **"Friday came":** the time jump rests on the card and the wardrobe change. The 5d petal is a planned rhyme (carried).
+9. Promise (names legible) at 14.21 s; the real photo is lit before the switch-on; frame 0 held 63 ms (carried).
+10. **The script's C5 zone says "LOW (as built)", but the cut is TOP.** TOP is the measured-clear zone, so 04 should correct the sheet. The C5/C6 timing changes also need 04's confirmation.
+11. **Not done:** real-time playback on a phone-sized screen, muted then unmuted. It must be done before any PASS.

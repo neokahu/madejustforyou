@@ -33,10 +33,10 @@
        907,
        458
       ],
-      "face_overlap_px": 100339,
+      "face_overlap_px": 159637,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 2,
-      "edge_density": 0.0055,
+      "eye_mouth_hits": 4,
+      "edge_density": 0.0021,
       "overlap_times_s": [
        2.96,
        3.17
@@ -53,7 +53,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0146,
+      "edge_density": 0.0128,
       "overlap_times_s": []
      }
     }
@@ -84,10 +84,10 @@
        975,
        473
       ],
-      "face_overlap_px": 1204180,
+      "face_overlap_px": 1420128,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 30,
-      "edge_density": 0.0175,
+      "edge_density": 0.0082,
       "overlap_times_s": [
        3.21,
        3.46,
@@ -114,7 +114,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0164,
+      "edge_density": 0.0052,
       "overlap_times_s": []
      }
     }
@@ -145,10 +145,10 @@
        977,
        473
       ],
-      "face_overlap_px": 830444,
+      "face_overlap_px": 866843,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 15,
-      "edge_density": 0.0087,
+      "eye_mouth_hits": 14,
+      "edge_density": 0.0097,
       "overlap_times_s": [
        7.21,
        7.46,
@@ -175,7 +175,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0055,
+      "edge_density": 0.0071,
       "overlap_times_s": []
      }
     }
@@ -195,7 +195,7 @@
      907,
      1508
     ],
-    "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)",
+    "status": "clear",
     "samples": 14,
     "candidates": {
      "TOP": {
@@ -206,10 +206,10 @@
        907,
        458
       ],
-      "face_overlap_px": 688513,
+      "face_overlap_px": 647088,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 8,
-      "edge_density": 0.0155,
+      "edge_density": 0.0041,
       "overlap_times_s": [
        10.42,
        10.67,
@@ -232,18 +232,11 @@
        907,
        1508
       ],
-      "face_overlap_px": 40117,
+      "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0013,
-      "overlap_times_s": [
-       10.92,
-       11.17,
-       11.42,
-       11.67,
-       11.92,
-       12.17
-      ]
+      "edge_density": 0.0025,
+      "overlap_times_s": []
      }
     }
    },
@@ -310,56 +303,62 @@
    },
    {
     "lines": [
-     "Sophia switched it on",
-     "and pulled him close."
+     "So Sophia switched it on",
+     "and smiled."
     ],
-    "start_s": 18.2,
-    "end_s": 21.6,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "start_s": 17.625,
+    "end_s": 20.8333,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
-     136,
-     1318,
-     945,
-     1522
+     77,
+     268,
+     1004,
+     458
     ],
     "status": "clear",
-    "samples": 15,
+    "samples": 14,
     "candidates": {
      "TOP": {
       "center_y": 360,
       "bbox": [
-       136,
+       77,
        268,
-       945,
-       472
-      ],
-      "face_overlap_px": 461399,
-      "protect_overlap_px": 0,
-      "eye_mouth_hits": 12,
-      "edge_density": 0.0046,
-      "overlap_times_s": [
-       20.46,
-       20.71,
-       20.96,
-       21.21,
-       21.46,
-       21.54
-      ]
-     },
-     "LOWER": {
-      "center_y": 1410,
-      "bbox": [
-       136,
-       1318,
-       945,
-       1522
+       1004,
+       458
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0053,
+      "edge_density": 0.0305,
       "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       77,
+       1318,
+       1004,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 1059427,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0643,
+      "overlap_times_s": [
+       17.62,
+       17.88,
+       18.12,
+       18.38,
+       18.62,
+       18.88,
+       19.12,
+       19.38,
+       19.62,
+       19.88,
+       20.12,
+       20.38
+      ]
      }
     }
    },
@@ -389,10 +388,10 @@
        966,
        473
       ],
-      "face_overlap_px": 1039838,
+      "face_overlap_px": 1106067,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 14,
-      "edge_density": 0.0013,
+      "edge_density": 0.0039,
       "overlap_times_s": [
        27.83,
        28.08,
@@ -419,7 +418,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0075,
+      "edge_density": 0.0085,
       "overlap_times_s": []
      }
     }
@@ -433,15 +432,15 @@
     ],
     "start_s": 0.2,
     "end_s": 3.2,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      154,
-     1318,
+     268,
      925,
-     1523
+     473
     ],
-    "status": "clear",
+    "status": "FORCED: v05 HB-headroom: the TOP card sits over her hair and upper forehead only; her eyes (~y 560) stay below the card box (ends 464) on every frame (05 manifest); the detector's grown face box reaches into the strip, TOUCHES EYES/MOUTH",
     "samples": 13,
     "candidates": {
      "TOP": {
@@ -452,10 +451,10 @@
        925,
        473
       ],
-      "face_overlap_px": 847886,
+      "face_overlap_px": 1116780,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 15,
-      "edge_density": 0.0216,
+      "eye_mouth_hits": 11,
+      "edge_density": 0.0316,
       "overlap_times_s": [
        0.21,
        0.46,
@@ -480,10 +479,23 @@
        1523
       ],
       "face_overlap_px": 0,
-      "protect_overlap_px": 0,
+      "protect_overlap_px": 1041435,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0048,
-      "overlap_times_s": []
+      "edge_density": 0.0416,
+      "overlap_times_s": [
+       0.21,
+       0.46,
+       0.71,
+       0.96,
+       1.21,
+       1.46,
+       1.71,
+       1.96,
+       2.21,
+       2.46,
+       2.71,
+       2.96
+      ]
      }
     }
    },
@@ -513,10 +525,10 @@
        975,
        473
       ],
-      "face_overlap_px": 1204180,
+      "face_overlap_px": 1420128,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 30,
-      "edge_density": 0.0175,
+      "edge_density": 0.0082,
       "overlap_times_s": [
        3.21,
        3.46,
@@ -543,7 +555,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0164,
+      "edge_density": 0.0052,
       "overlap_times_s": []
      }
     }
@@ -574,10 +586,10 @@
        977,
        473
       ],
-      "face_overlap_px": 830444,
+      "face_overlap_px": 866843,
       "protect_overlap_px": 0,
-      "eye_mouth_hits": 15,
-      "edge_density": 0.0087,
+      "eye_mouth_hits": 14,
+      "edge_density": 0.0097,
       "overlap_times_s": [
        7.21,
        7.46,
@@ -604,7 +616,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0055,
+      "edge_density": 0.0071,
       "overlap_times_s": []
      }
     }
@@ -624,7 +636,7 @@
      907,
      1508
     ],
-    "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)",
+    "status": "clear",
     "samples": 14,
     "candidates": {
      "TOP": {
@@ -635,10 +647,10 @@
        907,
        458
       ],
-      "face_overlap_px": 688513,
+      "face_overlap_px": 647088,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 8,
-      "edge_density": 0.0155,
+      "edge_density": 0.0041,
       "overlap_times_s": [
        10.42,
        10.67,
@@ -661,18 +673,11 @@
        907,
        1508
       ],
-      "face_overlap_px": 40117,
+      "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0013,
-      "overlap_times_s": [
-       10.92,
-       11.17,
-       11.42,
-       11.67,
-       11.92,
-       12.17
-      ]
+      "edge_density": 0.0025,
+      "overlap_times_s": []
      }
     }
    },
@@ -739,56 +744,62 @@
    },
    {
     "lines": [
-     "Sophia switched it on",
-     "and pulled him close."
+     "So Sophia switched it on",
+     "and smiled."
     ],
-    "start_s": 18.2,
-    "end_s": 21.6,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "start_s": 17.625,
+    "end_s": 20.8333,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
-     136,
-     1318,
-     945,
-     1522
+     77,
+     268,
+     1004,
+     458
     ],
     "status": "clear",
-    "samples": 15,
+    "samples": 14,
     "candidates": {
      "TOP": {
       "center_y": 360,
       "bbox": [
-       136,
+       77,
        268,
-       945,
-       472
-      ],
-      "face_overlap_px": 461399,
-      "protect_overlap_px": 0,
-      "eye_mouth_hits": 12,
-      "edge_density": 0.0046,
-      "overlap_times_s": [
-       20.46,
-       20.71,
-       20.96,
-       21.21,
-       21.46,
-       21.54
-      ]
-     },
-     "LOWER": {
-      "center_y": 1410,
-      "bbox": [
-       136,
-       1318,
-       945,
-       1522
+       1004,
+       458
       ],
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0053,
+      "edge_density": 0.0305,
       "overlap_times_s": []
+     },
+     "LOWER": {
+      "center_y": 1410,
+      "bbox": [
+       77,
+       1318,
+       1004,
+       1508
+      ],
+      "face_overlap_px": 0,
+      "protect_overlap_px": 1059427,
+      "eye_mouth_hits": 0,
+      "edge_density": 0.0643,
+      "overlap_times_s": [
+       17.62,
+       17.88,
+       18.12,
+       18.38,
+       18.62,
+       18.88,
+       19.12,
+       19.38,
+       19.62,
+       19.88,
+       20.12,
+       20.38
+      ]
      }
     }
    },
@@ -818,10 +829,10 @@
        966,
        473
       ],
-      "face_overlap_px": 1039838,
+      "face_overlap_px": 1106067,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 14,
-      "edge_density": 0.0013,
+      "edge_density": 0.0039,
       "overlap_times_s": [
        27.83,
        28.08,
@@ -848,7 +859,7 @@
       "face_overlap_px": 0,
       "protect_overlap_px": 0,
       "eye_mouth_hits": 0,
-      "edge_density": 0.0075,
+      "edge_density": 0.0085,
       "overlap_times_s": []
      }
     }

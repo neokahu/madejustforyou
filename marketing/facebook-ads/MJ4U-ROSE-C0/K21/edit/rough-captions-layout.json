@@ -49,15 +49,15 @@
   "size": 76,
   "inside_safe": true
  },
- "Sophia switched it on / and pulled him close. @y1410": {
+ "So Sophia switched it on / and smiled. @y360": {
   "bbox": [
-   142,
-   1324,
-   939,
-   1516
+   83,
+   274,
+   998,
+   452
   ],
   "size": 76,
-  "inside_safe": false
+  "inside_safe": true
  },
  "This time, Friday came / and the rose stayed. @y1410": {
   "bbox": [
@@ -69,15 +69,15 @@
   "size": 76,
   "inside_safe": false
  },
- "William finally found / a rose that stays. @y1410": {
+ "William finally found / a rose that stays. @y360": {
   "bbox": [
    160,
-   1324,
+   274,
    919,
-   1517
+   467
   ],
   "size": 76,
-  "inside_safe": false
+  "inside_safe": true
  },
  "_zones": {
   "A": [
@@ -147,7 +147,7 @@
      907,
      1508
     ],
-    "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)"
+    "status": "clear"
    },
    {
     "lines": [
@@ -168,18 +168,18 @@
    },
    {
     "lines": [
-     "Sophia switched it on",
-     "and pulled him close."
+     "So Sophia switched it on",
+     "and smiled."
     ],
-    "start_s": 18.2,
-    "end_s": 21.6,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "start_s": 17.625,
+    "end_s": 20.8333,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
-     136,
-     1318,
-     945,
-     1522
+     77,
+     268,
+     1004,
+     458
     ],
     "status": "clear"
    },
@@ -209,15 +209,15 @@
     ],
     "start_s": 0.2,
     "end_s": 3.2,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
      154,
-     1318,
+     268,
      925,
-     1523
+     473
     ],
-    "status": "clear"
+    "status": "FORCED: v05 HB-headroom: the TOP card sits over her hair and upper forehead only; her eyes (~y 560) stay below the card box (ends 464) on every frame (05 manifest); the detector's grown face box reaches into the strip, TOUCHES EYES/MOUTH"
    },
    {
     "lines": [
@@ -268,7 +268,7 @@
      907,
      1508
     ],
-    "status": "FORCED: 3b: TOP covers Sophia's eyes; LOWER sits on William's hands (YuNet's 'face' there is his hand, false positive); 4a's plate ends above the LOWER band (v03; v02: 4b1)"
+    "status": "clear"
    },
    {
     "lines": [
@@ -289,18 +289,18 @@
    },
    {
     "lines": [
-     "Sophia switched it on",
-     "and pulled him close."
+     "So Sophia switched it on",
+     "and smiled."
     ],
-    "start_s": 18.2,
-    "end_s": 21.6,
-    "zone": "LOWER",
-    "zone_center_y": 1410,
+    "start_s": 17.625,
+    "end_s": 20.8333,
+    "zone": "TOP",
+    "zone_center_y": 360,
     "bbox": [
-     136,
-     1318,
-     945,
-     1522
+     77,
+     268,
+     1004,
+     458
     ],
     "status": "clear"
    },

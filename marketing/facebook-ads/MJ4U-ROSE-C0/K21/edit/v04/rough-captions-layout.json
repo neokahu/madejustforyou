@@ -1,0 +1,327 @@
+{
+ "By Friday, only one / rose still stood. @y1410": {
+  "bbox": [
+   182,
+   1325,
+   901,
+   1502
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "But for years, William's / roses died by Friday. @y1410": {
+  "bbox": [
+   113,
+   1324,
+   969,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "So this year, he wanted / one that stayed. @y1410": {
+  "bbox": [
+   110,
+   1324,
+   971,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "What he found held / more than a rose: @y1410": {
+  "bbox": [
+   177,
+   1324,
+   901,
+   1502
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "the two of them, with / both their names. @y360": {
+  "bbox": [
+   151,
+   274,
+   926,
+   452
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "Sophia switched it on / and pulled him close. @y1590": {
+  "bbox": [
+   142,
+   1504,
+   939,
+   1696
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "This time, Friday came / and the rose stayed. @y1410": {
+  "bbox": [
+   120,
+   1325,
+   960,
+   1517
+  ],
+  "size": 76,
+  "inside_safe": false
+ },
+ "William finally found / a rose that stays. @y1040": {
+  "bbox": [
+   160,
+   954,
+   919,
+   1147
+  ],
+  "size": 76,
+  "inside_safe": true
+ },
+ "_zones": {
+  "A": [
+   {
+    "lines": [
+     "By Friday, only one",
+     "rose still stood."
+    ],
+    "start_s": 0.2,
+    "end_s": 3.2,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     176,
+     1319,
+     907,
+     1508
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "But for years, William's",
+     "roses died by Friday."
+    ],
+    "start_s": 3.2,
+    "end_s": 6.7,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     107,
+     1318,
+     975,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So this year, he wanted",
+     "one that stayed."
+    ],
+    "start_s": 7.2,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     104,
+     1318,
+     977,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 10.4,
+    "end_s": 13.625,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     171,
+     1318,
+     907,
+     1508
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "the two of them, with",
+     "both their names."
+    ],
+    "start_s": 14.4,
+    "end_s": 17.625,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     145,
+     268,
+     932,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Sophia switched it on",
+     "and pulled him close."
+    ],
+    "start_s": 18.2,
+    "end_s": 21.6,
+    "zone": "CENTRE1590",
+    "zone_center_y": 1590,
+    "bbox": [
+     136,
+     1498,
+     945,
+     1702
+    ],
+    "status": "FORCED centre y 1590: v04 5a/5b rebuild: TOP covers William's eyes in 5b (20.40-21.60) and LOWER covers the lamp's FOREVER YOURS / names in 5a and 5b; the band under both lamps (5a base lifted by the bottom-anchored push) is clear on every sample | detector at this centre: face 0 px2 (eye/mouth hits 0), protect 0 px2, times []"
+   },
+   {
+    "lines": [
+     "This time, Friday came",
+     "and the rose stayed."
+    ],
+    "start_s": 27.84,
+    "end_s": 31.04,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     114,
+     1319,
+     966,
+     1523
+    ],
+    "status": "clear"
+   }
+  ],
+  "B": [
+   {
+    "lines": [
+     "William finally found",
+     "a rose that stays."
+    ],
+    "start_s": 0.2,
+    "end_s": 3.2,
+    "zone": "CENTRE1040",
+    "zone_center_y": 1040,
+    "bbox": [
+     154,
+     948,
+     925,
+     1153
+    ],
+    "status": "FORCED centre y 1040: v04 HB-rb-r3: her face fills the top strip (TOP covers her mouth) and the lit lamp fills the lower third (LOWER covers its note); the only band clear of both faces and the lamp is between William's chin (raw y ~870) and the dome top (~1155 after the push); one centre for HB and shot 2's first 0.4 s (detector hits there are William's grown face box and false positives on her arm; checked by eye) | detector at this centre: face 906847 px2 (eye/mouth hits 16), protect 0 px2, times [0.21, 0.46, 0.71, 0.96, 1.21, 1.46, 1.71, 1.96, 2.21, 2.46, 2.71]"
+   },
+   {
+    "lines": [
+     "But for years, William's",
+     "roses died by Friday."
+    ],
+    "start_s": 3.2,
+    "end_s": 6.7,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     107,
+     1318,
+     975,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "So this year, he wanted",
+     "one that stayed."
+    ],
+    "start_s": 7.2,
+    "end_s": 10.4,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     104,
+     1318,
+     977,
+     1523
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "What he found held",
+     "more than a rose:"
+    ],
+    "start_s": 10.4,
+    "end_s": 13.625,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     171,
+     1318,
+     907,
+     1508
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "the two of them, with",
+     "both their names."
+    ],
+    "start_s": 14.4,
+    "end_s": 17.625,
+    "zone": "TOP",
+    "zone_center_y": 360,
+    "bbox": [
+     145,
+     268,
+     932,
+     458
+    ],
+    "status": "clear"
+   },
+   {
+    "lines": [
+     "Sophia switched it on",
+     "and pulled him close."
+    ],
+    "start_s": 18.2,
+    "end_s": 21.6,
+    "zone": "CENTRE1590",
+    "zone_center_y": 1590,
+    "bbox": [
+     136,
+     1498,
+     945,
+     1702
+    ],
+    "status": "FORCED centre y 1590: v04 5a/5b rebuild: TOP covers William's eyes in 5b (20.40-21.60) and LOWER covers the lamp's FOREVER YOURS / names in 5a and 5b; the band under both lamps (5a base lifted by the bottom-anchored push) is clear on every sample | detector at this centre: face 0 px2 (eye/mouth hits 0), protect 0 px2, times []"
+   },
+   {
+    "lines": [
+     "This time, Friday came",
+     "and the rose stayed."
+    ],
+    "start_s": 27.84,
+    "end_s": 31.04,
+    "zone": "LOWER",
+    "zone_center_y": 1410,
+    "bbox": [
+     114,
+     1319,
+     966,
+     1523
+    ],
+    "status": "clear"
+   }
+  ]
+ },
+ "_zones_detail": "k21-recipe.caption-zones.json (per-zone overlap stats per card)"
+}

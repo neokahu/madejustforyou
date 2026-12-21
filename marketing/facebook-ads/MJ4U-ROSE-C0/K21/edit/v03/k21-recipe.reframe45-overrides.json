@@ -1,0 +1,56 @@
+{
+ "notes": "v02 (2026-12-18). 3a: window y0 210 keeps William's eyes (the detector's 255 cut his face at the nose). 5b: no static crop in 4:5, window y0 300 (William's crown trimmed, eyes in). Low cards (centre 1125, box ~1030-1220, bottom inside the 10% margin) where the default LOWER box (bottom 1200) touched the dome base: hook B over HB/2, C2 over 3a/3b, C3 over 3b, C5 over 5b (07 S3 2026-12-18). v03: 4a (same clip as 9:16) and 4b (own 4:5 photo clip) use window y0 285 (build_k21.py); C3's low card now spans 3b and 4a.",
+ "crop_y0": {
+  "3a": 210,
+  "5b": 300
+ },
+ "move": {
+  "5b": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "ease": "smooth",
+   "note": "4:5 only: no static crop"
+  }
+ },
+ "zone": [
+  {
+   "start_s": 0.2,
+   "arm": "B",
+   "zone": "LOWER",
+   "seg_center_y": {
+    "HB": 1125,
+    "2": 1125
+   },
+   "reason": "clears the dome base in HB"
+  },
+  {
+   "start_s": 7.2,
+   "zone": "LOWER",
+   "seg_center_y": {
+    "3a": 1125,
+    "3b": 1125
+   },
+   "reason": "under the dome in 3a's tighter window"
+  },
+  {
+   "start_s": 10.4,
+   "zone": "LOWER",
+   "seg_center_y": {
+    "3b": 1125,
+    "4a": 1125
+   },
+   "reason": "clears the dome base in 3b (07 S3)"
+  },
+  {
+   "start_s": 18.2,
+   "zone": "LOWER",
+   "seg_center_y": {
+    "5a": 1125,
+    "5b": 1125
+   },
+   "reason": "one band for the card; under the dome base in 5b"
+  }
+ ]
+}

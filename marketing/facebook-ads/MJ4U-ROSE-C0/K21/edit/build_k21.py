@@ -117,11 +117,11 @@ PHOTO_SHOTS = {
     # 4b names: note, couple, "Forever Yours", names, full width (0.527 -> 0.559 out px per photo px). Push 1.00 ->
     # 1.06 about the names bottom, held at y 1236 (out of Meta's bottom 35 %). Plate top 514 -> 470 (C4 TOP box ends
     # at 464); the note starts 66 photo px under the plate top (feather 18 px, fully opaque on the note).
-    "4b": {"file": "K21-4b-plate-v03.mkv", "crop": (0, 352, 2048, 2048), "fg_w": 1080, "c_src": [1021.5, 1370],
+    "4b": {"file": "K21-4b-plate-v05.mkv", "crop": (0, 352, 2048, 2048), "fg_w": 1080, "c_src": [1021.5, 1370],
            "c_out": [[540, 1236], [540, 1236]], "zoom": [1.0, 1.06], "feather": [18, 18, 18, 18]},
     # 4b in 4:5: same crop, 1276 px wide (0.623 -> 0.660; the photo's room edges fall outside the frame), names
     # bottom held at 4:5 y 1180 (canvas 1465 = 1180 + window 285), plate top 4:5 335 -> 275 (TOP box ends at 264).
-    "4b-45": {"file": "K21-4b-plate-45-v03.mkv", "crop": (0, 352, 2048, 2048), "fg_w": 1276, "c_src": [1021.5, 1370],
+    "4b-45": {"file": "K21-4b-plate-45-v05.mkv", "crop": (0, 352, 2048, 2048), "fg_w": 1276, "c_src": [1021.5, 1370],
               "c_out": [[540, 1465], [540, 1465]], "zoom": [1.0, 1.06], "feather": [18, 18, 18, 18]},
 }
 PLATE_45_CROP_Y0 = 285
@@ -295,6 +295,56 @@ def protect_rects(seg, li):
 
 
 CZ.protect_rects = protect_rects
+_orig_assign = CZ.assign
+
+
+def assign_forced_centres(K_, recipe_path, debug_dir=None):
+    """v04: a card may carry "force_center_y" (9:16 px) when neither TOP nor LOWER is clear of faces and the lamp's
+    lettering on every frame under it (HB: her face fills the top strip, the lamp the lower third). The kit's
+    detector is re-run at that centre and its numbers are written to the sidecar row with the reason; the card keeps
+    that one centre for its whole time on screen."""
+    res = _orig_assign(K_, recipe_path, debug_dir)
+    os.environ["CZ_DISABLE"] = "1"
+    try:
+        r = K_.load_recipe(recipe_path)
+    finally:
+        os.environ.pop("CZ_DISABLE", None)
+    for aid, a in r["_arms"].items():
+        for c in a["caps"]:
+            fy = c.get("force_center_y")
+            if fy is None:
+                continue
+            needs = set()
+            for n in CZ.sample_frames(c):
+                e = next(e for e in a["tl"] if e["f0"] <= n < e["f1"])
+                needs.add((e["seg"], n - e["f0"]))
+            frames = CZ.render_samples(K_, r, needs)
+            bb = CZ.zone_bbox(K_, c, fy)
+            fo = po = em = 0
+            hits = set()
+            for n in CZ.sample_frames(c):
+                e = next(e for e in a["tl"] if e["f0"] <= n < e["f1"])
+                rgb, prot = frames[(e["seg"], n - e["f0"])]
+                for f in CZ.faces(rgb):
+                    ov = CZ.inter(f["box"], bb)
+                    if ov > 0:
+                        fo += ov; hits.add(round(n / K_.FPS, 2))
+                    em += CZ.touches_eyes_mouth(f, bb)
+                for pr in prot:
+                    ov = CZ.inter(pr, bb)
+                    if ov > 0:
+                        po += ov; hits.add(round(n / K_.FPS, 2))
+            for row in res["arms"][aid]:
+                if tuple(row["lines"]) == tuple(c["lines"]) and row["start_s"] == c["start_s"]:
+                    row.update(zone=f"CENTRE{fy}", zone_center_y=fy, bbox=[round(v) for v in bb],
+                               status=f"FORCED centre y {fy}: {c.get('force_reason', '')} | detector at this centre: face {round(fo)} px2"
+                                      f" (eye/mouth hits {em}), protect {round(po)} px2, times {sorted(hits)[:12]}")
+                    print(f"  {r['concept']} {aid} {c['start_s']:5.2f} {row['status'][:220]}")
+    CZ.sidecar(recipe_path).write_text(json.dumps(res, indent=1))
+    return res
+
+
+CZ.assign = assign_forced_centres
 CZ.install(K)
 
 _mb = importlib.util.spec_from_file_location("music_bed", M003 / "music_bed.py")
@@ -338,6 +388,20 @@ def prep():
 
 
 # ---------------------------------------------------------------- checks beyond the kit
+def joins(r, a):
+    """frames where a segment flagged "continuous_with" hands over to that segment (same clip, contiguous source
+    time): a split for timeline bookkeeping, not a cut (v05: arm A's shot-2 head "2h" -> "2")."""
+    out = set()
+    for x, y in zip(a["tl"], a["tl"][1:]):
+        if r["segments"][x["seg"]].get("continuous_with") == y["seg"]:
+            out.add(y["f0"])
+    return out
+
+
+def planned_cuts(r, a):
+    return sorted({e["f0"] for e in a["tl"]} - {0} - joins(r, a))
+
+
 def dup_frames(path, segs):
     """consecutive identical decoded frames inside each moving clip segment (the BOTSD clips are 24 fps motion in a
     60 fps container: a bad sampling phase would show as repeats)."""
@@ -395,7 +459,13 @@ def check2():
     for k, a in r["_arms"].items():
         segs = [(e["seg"], e["f0"], e["f1"]) for e in a["tl"] if r["segments"][e["seg"]]["type"] == "clip"]
         sc["dup_frames_in_clip_segments"][k] = dup_frames(K.out_name(r, a), segs)
-        sc.setdefault("cut_scores", {})[k] = cut_scores(K.out_name(r, a), sorted({e["f0"] for e in a["tl"]} - {0}))
+        pc = planned_cuts(r, a)
+        m = sc["arms"][k]
+        m["planned_cuts"] = pc
+        m["joins_not_cuts"] = sorted(joins(r, a))
+        m["cuts_missing"] = [c for c in pc if not any(abs(c - d) <= 1 for d in m["scene_cuts_frames"])]
+        m["cuts_extra"] = [d for d in m["scene_cuts_frames"] if not any(abs(c - d) <= 1 for c in pc)]
+        sc.setdefault("cut_scores", {})[k] = cut_scores(K.out_name(r, a), pc)
         sc["names_on_screen_frames"][k] = {e["seg"]: e["f1"] - e["f0"] for e in a["tl"] if e["seg"] in ("4b", "6")}
     (HERE / "selfcheck-916.json").write_text(json.dumps(sc, indent=1))
     (HERE / "rough-selfcheck.json").unlink()
@@ -442,7 +512,7 @@ def check45():
     for k, a in r["_arms"].items():
         m = K.measure(paths[k])
         m["duration_ok"] = abs(m["video"]["frames"] - K.NFR) <= 1
-        planned = sorted({e["f0"] for e in a["tl"]} - {0})
+        planned = planned_cuts(r, a)
         m["planned_cuts"] = planned
         m["cuts_missing"] = [c for c in planned if not any(abs(c - d) <= 1 for d in m["scene_cuts_frames"])]
         m["cuts_extra"] = [d for d in m["scene_cuts_frames"] if not any(abs(c - d) <= 1 for c in planned)]

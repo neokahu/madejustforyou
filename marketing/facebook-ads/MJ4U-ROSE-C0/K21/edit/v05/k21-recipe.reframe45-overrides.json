@@ -1,0 +1,59 @@
+{
+ "notes": "v05 (2026-12-21): HB window y0 200 and 5a window 195 so the 4:5 TOP box covers the same rows as the 9:16 TOP strip (raw 274-464): hook B and C5 TOP in both formats. C2/C3 stay at 4:5 y 1190 under the lamp (3a window 240, no push; 3b window 215). 5b wordless. v04 notes: v04 (2026-12-21, rebuild keepers): 4:5 cannot hold the faces at the top and the lettered lamp low in HB, 3a and 5b with a card in the standard bands, so: HB window y0 60 with a top-anchored 4:5 push (her eyes stay in) and the hook-B card at 4:5 y 990 (between William's chin and the dome) on HB and shot 2; C2 and C3 at 4:5 y 1190 on 3a/3b and 3b/4a (no added push in 4:5, window 240: eyes in, card under the lamp's names) and 3b; C5 at 4:5 y 1205 on 5a (window 380) and 5b (window 300) under the lamp base. These low cards go past the 4:5 bottom-10 % line (1215) by up to ~90 px; nothing covers a face or the lamp's lettering. 3b window 215 (lifts the dome's names above the low card while he sets it down; her eyes stay in). v03 notes: v02 (2026-12-18). 3a: window y0 210 keeps William's eyes (the detector's 255 cut his face at the nose). 5b: no static crop in 4:5, window y0 300 (William's crown trimmed, eyes in). Low cards (centre 1125, box ~1030-1220, bottom inside the 10% margin) where the default LOWER box (bottom 1200) touched the dome base: hook B over HB/2, C2 over 3a/3b, C3 over 3b, C5 over 5b (07 S3 2026-12-18). v03: 4a (same clip as 9:16) and 4b (own 4:5 photo clip) use window y0 285 (build_k21.py); C3's low card now spans 3b and 4a.",
+ "crop_y0": {
+  "HB": 200,
+  "3a": 240,
+  "5a": 195,
+  "5b": 300,
+  "3b": 215
+ },
+ "move": {
+  "5b": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "ease": "smooth",
+   "note": "4:5 only: no static crop"
+  },
+  "3a": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "ease": "smooth",
+   "note": "4:5 only: no added push (a push moves his eyes out or the lamp's names into the card)"
+  }
+ },
+ "zone": [
+  {
+   "start_s": 0.2,
+   "arm": "B",
+   "zone": "TOP",
+   "reason": "v05: HB-headroom, hook B over HB only (0.20-3.20); window 200 puts the TOP box on raw y 274-464, over her hair/forehead; eyes at raw ~575"
+  },
+  {
+   "start_s": 7.2,
+   "zone": "LOWER",
+   "seg_center_y": {
+    "3a": 1190,
+    "3b": 1190
+   },
+   "reason": "v04: under the lamp's names in 3a (window 240), over hands/table in 3b"
+  },
+  {
+   "start_s": 10.4,
+   "zone": "LOWER",
+   "seg_center_y": {
+    "3b": 1190,
+    "4a": 1190
+   },
+   "reason": "v04: under the lamp base in 3b (at 1125 the card's first line touched the dome base and names); 4a plate ends at 4:5 y 965"
+  },
+  {
+   "start_s": 17.625,
+   "zone": "TOP",
+   "reason": "v05: C5 TOP over 5a only; window 200: TOP box raw 274-464, her grown face box starts at raw >=474 on every sample"
+  }
+ ]
+}
