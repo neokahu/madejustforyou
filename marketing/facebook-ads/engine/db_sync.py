@@ -89,10 +89,25 @@ def clean(v, kind=str):
 
 
 def rows(path: Path) -> list[dict]:
-    return list(csv.DictReader(open(path, newline=""))) if path.exists() else []
+    out = list(csv.DictReader(open(path, newline=""))) if path.exists() else []
+    for i, r in enumerate(out, 2):          # an unquoted comma gives an extra, unnamed column
+        if None in r:
+            sys.exit(f"{path.name} line {i}: more columns than the header (unquoted comma?): {r[None]}")
+    return out
 
 
 # ---------- seed ----------
+def registered_test(rs: list[dict], name: str) -> list[dict]:
+    """Rows whose test is in tests.csv. A build still in progress (its test not registered yet) is skipped and named,
+    so it can't stop the daily Meta pull (it did 2026-12-18..22: PFN-COUPLE-C0 hooks without a tests.csv row)."""
+    known = {r["test_id"] for r in rows(LED / "tests.csv")}
+    keep = [r for r in rs if not clean(r.get("test_id")) or r["test_id"] in known]
+    missing = sorted({r["test_id"] for r in rs} - known - {"", None})
+    if missing:
+        print(f"  {name}: skipped {len(rs) - len(keep)} rows of unregistered tests (add them to tests.csv): {', '.join(missing)}")
+    return keep
+
+
 def seed(db: DB):
     econ = json.load(open(HERE / "config/products.json"))["products"]
     prods = []
@@ -126,14 +141,14 @@ def seed(db: DB):
                          "critic_score": clean(r["critic_score"], float), "critic_spread": clean(r["critic_spread"], float),
                          "onset_s": clean(r.get("onset_s"), float), "caption_on_s": clean(r.get("caption_on_s"), float),
                          "caption_words": clean(r.get("caption_words"), int), "truth_frame_s": clean(r.get("truth_frame_s"), float)}
-                        for r in rows(LED / "hooks.csv")], "hook_id")
+                        for r in registered_test(rows(LED / "hooks.csv"), "hooks.csv")], "hook_id")
     cell_map = {r["cell_id"]: r for r in rows(LED / "cells.csv")}
-    ads, cr = {}, []
+    ads, cr, bad_names = {}, [], []
     for r in rows(REG / "ad-creatives.csv"):
         cid = r["creative_id"]
         key = ad_key_of(cid)
-        if not key:
-            sys.exit(f"ad-creatives.csv: creative_id {cid!r} doesn't follow the naming convention (README §4a)")
+        if not key:                          # skip and name it: one misnamed build must not stop the daily pull
+            bad_names.append(cid); continue
         ad = ads.setdefault(key, {"ad_key": key, "product_id": r["product_id"], "test_id": clean(r["test_id"]),
                                   "cell_id": clean(r["cell_id"]), "hook_id": clean(r["hook_id"]),
                                   "concept_code": clean(r["concept"]), "variant": clean(r["variant"]),
@@ -150,6 +165,9 @@ def seed(db: DB):
                    "drive_path": clean(r["drive_path"]), "sha256": clean(r["sha256"]), "recipe": clean(r["recipe"]),
                    "qa_status": clean(r["qa_status"]), "qa_report": clean(r["qa_report"]), "waivers": clean(r["waivers"]),
                    "notes": clean(r["notes"])})
+    if bad_names:
+        print(f"  ad-creatives.csv: skipped {len(bad_names)} creatives that don't follow the naming convention (README §4a): "
+              + ", ".join(bad_names[:10]))
     for a in ads.values():
         if not a.get("meta_ad_id"):
             a.pop("meta_ad_id", None)      # keep the id `media` found on Meta; the CSV may not know it yet
@@ -192,30 +210,32 @@ INVALID_FIELD_RE = re.compile(r"\(#100\)\s*([a-z0-9_]+) is not valid for fields 
 def typed_from_raw(d: dict) -> dict:
     """The ONE transform from a raw Meta insights row to the typed columns the dashboard reads.
     Change counting rules here, then run `db_sync.py rebuild` to re-derive every stored day from `raw`."""
+    video_3s, thruplays = int(acts(d, "actions", ("video_view",))), int(first(d, "video_thruplay_watched_actions"))
     return {
-        "meta_ad_id": d["ad_id"], "date": d["date_start"], "ad_name": d.get("ad_name"),
+        "platform": "meta", "platform_ad_id": d["ad_id"], "date": d["date_start"], "ad_name": d.get("ad_name"),
         "adset_id": d.get("adset_id"), "campaign_id": d.get("campaign_id"),
         "impressions": int(float(d.get("impressions", 0))), "reach": int(float(d.get("reach", 0))),
         "spend": float(d.get("spend", 0)), "link_clicks": int(float(d.get("inline_link_clicks", 0))),
-        "video_plays": int(first(d, "video_play_actions")), "video_3s": int(acts(d, "actions", ("video_view",))),
+        "video_plays": int(first(d, "video_play_actions")), "video_3s": video_3s,
         **{f"video_p{p}": int(first(d, f"video_p{p}_watched_actions")) for p in (25, 50, 75, 95, 100)},
-        "thruplays": int(first(d, "video_thruplay_watched_actions")),
+        "thruplays": thruplays, "hook_views": video_3s, "hold_views": thruplays,   # generic columns (migration 014)
+        "currency": d.get("account_currency"),
         "avg_watch_s": first(d, "video_avg_time_watched_actions") or None,
         "add_to_cart": int(acts(d, "actions", ATC)), "checkouts": int(acts(d, "actions", CHK)),
         "purchases": int(acts(d, "actions", PUR)), "purchase_value": acts(d, "action_values", PUR)}
 
 
 def rebuild(db: DB):
-    """Re-derive every typed metric column from the stored raw Meta rows. No Meta calls."""
+    """Re-derive every typed metric column from the stored raw Meta rows. No Meta calls. (TikTok: tiktok_sync.py rebuild)"""
     rows, n = [], 0
     while True:
-        page = db.select("ad_metrics_daily", f"select=meta_ad_id,date,ad_key,raw&raw=not.is.null&order=meta_ad_id,date&limit=1000&offset={n}")
+        page = db.select("ad_metrics_daily", f"select=platform_ad_id,date,ad_key,raw&platform=eq.meta&raw=not.is.null&order=platform_ad_id,date&limit=1000&offset={n}")
         rows += page; n += len(page)
         if len(page) < 1000:
             break
     out = [{**typed_from_raw(r["raw"]), "ad_key": r["ad_key"]} for r in rows]
     if out:
-        db.upsert("ad_metrics_daily", out, "meta_ad_id,date")
+        db.upsert("ad_metrics_daily", out, "platform,platform_ad_id,date")
     print(f"  rebuild: {len(out)} ad-days re-derived from stored raw rows")
 
 
@@ -255,7 +275,7 @@ def pull(db: DB, env: dict, days: int):
             break
         page = json.loads(urllib.request.urlopen(nxt, timeout=120).read())
     if out:
-        db.upsert("ad_metrics_daily", out, "meta_ad_id,date")
+        db.upsert("ad_metrics_daily", out, "platform,platform_ad_id,date")
     db.ad_days = len(out)
     print(f"  {len(out)} ad-days stored {since}..{until} ({len(fields)} insight fields; dropped by API: {', '.join(dropped) or 'none'})")
     if skipped:

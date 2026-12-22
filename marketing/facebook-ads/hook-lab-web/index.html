@@ -15,13 +15,14 @@
     <div>
       <div class="eyebrow">MadeJustForYou · paid video tests</div>
       <h1>Hook Lab</h1>
-      <p class="lede">Which hooks, concepts and formats stop the scroll and sell. Every number is pooled from Meta's daily results and linked back to how the ad was built. Dates are the ad account's day (Pacific time).</p>
+      <p class="lede">Which hooks, concepts and formats stop the scroll and sell. Every number is pooled from the platform's daily results and linked back to how the ad was built. One platform at a time: Meta and TikTok measure a "view" differently. Dates are the ad account's day.</p>
       <nav style="display:flex;gap:14px;font:13px var(--body)" aria-label="Pages"><span style="font-weight:600">Dashboard</span><a href="/codes" style="color:var(--accent);text-decoration:none">Codes: what every code means</a></nav>
     </div>
     <div style="display:grid;gap:6px;justify-items:end"><div class="synced" id="synced">Loading…</div><div class="who"><span id="whoami"></span><button class="linkbtn" id="signout" type="button">Sign out</button></div></div>
   </header>
 
-  <div class="filters" role="group" aria-label="Date range">
+  <div class="filters" role="group" aria-label="Platform and date range">
+    <div class="tabs" id="platforms" role="group" aria-label="Platform"></div>
     <div class="tabs" id="presets"></div>
     <label for="dFrom">From <input type="date" id="dFrom"></label>
     <label for="dTo">To <input type="date" id="dTo"></label>
@@ -37,10 +38,8 @@
     </div>
     <div class="panel">
       <div class="legend">
-        <span>Hook rate = 3-second views ÷ impressions. The bar is the 95% range the true rate is likely in.</span>
-        <span><i style="color:var(--bad)"></i>kill 18%</span>
-        <span><i></i>red 21%</span>
-        <span><i style="color:var(--good)"></i>advance 28%</span>
+        <span id="hookdef">Hook rate = 3-second views ÷ impressions.</span> <span>The bar is the 95% range the true rate is likely in.</span>
+        <span id="gatelegend"></span>
       </div>
       <div class="rows" id="groups" style="margin-top:8px"></div>
       <p class="note" id="groupnote"></p>
@@ -93,27 +92,46 @@ function phi(x){ const t=1/(1+0.2316419*x), d=0.3989423*Math.exp(-x*x/2);
 function needN(p1,p2){ const d=Math.abs(p2-p1); if(!d) return null; // per arm, 95% / 80% power
   return Math.ceil(Math.pow(1.96+0.8416,2)*(p1*(1-p1)+p2*(1-p2))/(d*d)); }
 
-let DATA=null, ADS=[], groupBy="format", sortKey="impressions", sortDir=-1, preset="all";
-const SUMS=["impressions","spend","video_3s","thruplays","link_clicks","add_to_cart","purchases","purchase_value"];
+let DATA=null, ADS=[], groupBy="format", sortKey="impressions", sortDir=-1, preset="all", platform="meta";
+const SUMS=["impressions","spend","hook_views","hold_views","link_clicks","add_to_cart","purchases","purchase_value"];
+// What each platform's generic hook/hold columns mean (migration 014). Gates were set on Meta 3-second views only.
+const PLATFORMS={meta:{label:"Meta",hook:"3-second views",hold:"ThruPlays",gates:{hook_kill:0.18,hook_red:0.21,hook_advance:0.28}},
+  tiktok:{label:"TikTok",hook:"2-second views",hold:"6-second views",gates:null}};
+const P=()=>PLATFORMS[platform];
+function renderPlatforms(){
+  $("#platforms").innerHTML=Object.entries(PLATFORMS).map(([k,p])=>`<button type="button" data-k="${k}" aria-pressed="${k===platform}">${p.label}</button>`).join("");
+  $("#platforms").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{ platform=b.dataset.k;
+    try{localStorage.setItem("hl-platform",platform)}catch(x){} renderPlatforms(); preset==="custom"?applyRange():setPreset(preset); }));
+  $("#hookdef").textContent=`Hook rate = ${P().hook} ÷ impressions. Hold rate = ${P().hold} ÷ ${P().hook}.`;
+  const g=P().gates; $("#gatelegend").innerHTML = g ? `<span><i style="color:var(--bad)"></i>kill ${pct(g.hook_kill,0)}</span> <span><i></i>red ${pct(g.hook_red,0)}</span> <span><i style="color:var(--good)"></i>advance ${pct(g.hook_advance,0)}</span>`
+    : `<span>No kill/advance gates for ${P().label} yet: Meta's gates are for 3-second views.</span>`;
+}
+// The platform's own copy of an ad (status, cover, preview), shown in place of Meta's when that platform is picked.
+function onPlatform(a){
+  if(platform==="meta") return {...a, status_text:a.meta_status};
+  const p=DATA.platformAds.find(x=>x.platform===platform && x.ad_key===a.ad_key)||{};
+  return {...a, status_text:p.status||null, thumbnail_url:p.thumbnail_url||null, preview_url:null, post_url:null,
+    video_url:p.preview_url||null, video_length_s:p.video_length_s||null}; }
 
 // Rebuild every ad's metrics from the daily rows inside the chosen date range.
 function applyRange(){
   const from=$("#dFrom").value, to=$("#dTo").value, by={};
-  DATA.daily.forEach(d=>{ if((from && d.date<from) || (to && d.date>to) || !d.ad_key) return;
+  const daily=DATA.daily.filter(d=>d.platform===platform);
+  daily.forEach(d=>{ if((from && d.date<from) || (to && d.date>to) || !d.ad_key) return;
     const r=by[d.ad_key]||(by[d.ad_key]={days:0}); r.days++; SUMS.forEach(k=>r[k]=(r[k]||0)+num(d[k])); });
-  ADS = DATA.ads.map(a=>{ const r=by[a.ad_key]||{}; const o={...a,days:r.days||0};
+  ADS = DATA.ads.map(a=>{ const r=by[a.ad_key]||{}; const o={...onPlatform(a),days:r.days||0};
     SUMS.forEach(k=>o[k]=r[k]||0);
-    o.hook_rate=o.impressions?o.video_3s/o.impressions:null; o.hold_rate=o.video_3s?o.thruplays/o.video_3s:null;
+    o.hook_rate=o.impressions?o.hook_views/o.impressions:null; o.hold_rate=o.hook_views?o.hold_views/o.hook_views:null;
     o.link_ctr=o.impressions?o.link_clicks/o.impressions:null; o.cost_per_atc=o.add_to_cart?o.spend/o.add_to_cart:null;
     o.roas=o.spend?o.purchase_value/o.spend:null; return o; });
-  const days=new Set(DATA.daily.filter(d=>(!from||d.date>=from)&&(!to||d.date<=to)).map(d=>d.date)).size;
-  $("#rangeinfo").textContent = days ? `${days} day${days>1?"s":""} with ad delivery in range` : "No ad delivery in this range";
+  const days=new Set(daily.filter(d=>(!from||d.date>=from)&&(!to||d.date<=to)).map(d=>d.date)).size;
+  $("#rangeinfo").textContent = days ? `${days} day${days>1?"s":""} with ${P().label} delivery in range` : `No ${P().label} delivery in this range`;
   renderStrip(); renderGroups(); renderCompare(); renderTable();
 }
 const PRESETS=[["all","All time",null],["7","Last 7 days",7],["14","Last 14 days",14],["30","Last 30 days",30],["90","Last 90 days",90]];
 function iso(d){ return d.toISOString().slice(0,10); }
 function setPreset(k){ preset=k; const p=PRESETS.find(x=>x[0]===k);
-  const dates=DATA.daily.map(d=>d.date).sort(); const first=dates[0]||"", last=dates[dates.length-1]||"";
+  const dates=DATA.daily.filter(d=>d.platform===platform).map(d=>d.date).sort(); const first=dates[0]||"", last=dates[dates.length-1]||"";
   if(!p || !p[2]){ $("#dFrom").value=first; $("#dTo").value=last; }
   else { const end=new Date(); end.setUTCDate(end.getUTCDate()-1); const start=new Date(end); start.setUTCDate(end.getUTCDate()-p[2]+1);
     $("#dFrom").value=iso(start); $("#dTo").value=iso(end); }
@@ -125,7 +143,7 @@ function renderPresets(){
 
 function gateChip(rate,n){
   if(!n || n<300) return '<span class="chip c-na">too few views</span>';
-  const g=DATA.gates; if(rate<g.hook_kill) return '<span class="chip c-bad">below kill</span>';
+  const g=P().gates; if(!g) return '<span class="chip c-na">no gate yet</span>'; if(rate<g.hook_kill) return '<span class="chip c-bad">below kill</span>';
   if(rate<g.hook_red) return '<span class="chip c-warn">red zone</span>';
   if(rate>=g.hook_advance) return '<span class="chip c-good">advance</span>';
   return '<span class="chip c-na">hold</span>';
@@ -157,24 +175,24 @@ function renderGroups(){
   const live = ADS.filter(a=>num(a.impressions)>0);
   const g = {};
   live.forEach(a=>{ const key=dimLabel(a,groupBy); const r=g[key]||(g[key]={ads:0,imp:0,v3:0,thru:0,lc:0,atc:0,pur:0,spend:0,val:0});
-    r.ads++; r.imp+=num(a.impressions); r.v3+=num(a.video_3s); r.thru+=num(a.thruplays); r.lc+=num(a.link_clicks);
+    r.ads++; r.imp+=num(a.impressions); r.v3+=num(a.hook_views); r.thru+=num(a.hold_views); r.lc+=num(a.link_clicks);
     r.atc+=num(a.add_to_cart); r.pur+=num(a.purchases); r.spend+=num(a.spend); r.val+=num(a.purchase_value); });
   const rows = Object.entries(g).sort((a,b)=>b[1].imp-a[1].imp);
   const max = Math.max(0.6, ...rows.map(([,r])=>wilson(r.v3,r.imp)[2]||0));
   const x = v => (v/max*100).toFixed(2)+"%";
-  const gates = DATA.gates;
+  const gates = P().gates;
   $("#groups").innerHTML = rows.length ? rows.map(([k,r])=>{
     const [p,lo,hi]=wilson(r.v3,r.imp);
     return `<div class="row">
       <div class="name">${esc(k)}<small>${r.ads} ad${r.ads>1?"s":""} · ${int(r.imp)} impressions</small></div>
       <div class="bar" role="img" aria-label="hook rate ${pct(p)}, likely between ${pct(lo)} and ${pct(hi)}">
-        <span class="gate kill" style="left:${x(gates.hook_kill)}"></span><span class="gate" style="left:${x(gates.hook_red)}"></span>
-        <span class="gate adv" style="left:${x(gates.hook_advance)}"></span>
+        ${gates?`<span class="gate kill" style="left:${x(gates.hook_kill)}"></span><span class="gate" style="left:${x(gates.hook_red)}"></span>
+        <span class="gate adv" style="left:${x(gates.hook_advance)}"></span>`:""}
         <span class="ci" style="left:${x(lo)};width:calc(${x(hi)} - ${x(lo)})"></span><span class="pt" style="left:${x(p)}"></span>
         <span class="val">${pct(p)}</span></div>
       <div class="nums"><span>hold <b>${pct(r.v3?r.thru/r.v3:null)}</b></span><span>CTR <b>${pct(r.imp?r.lc/r.imp:null,2)}</b></span>
         <span>$/ATC <b>${r.atc?money(r.spend/r.atc):"—"}</b></span><span>buys <b>${int(r.pur)}</b></span>${gateChip(p,r.imp)}</div>
-    </div>`;}).join("") : '<div class="empty">No ads with impressions yet.</div>';
+    </div>`;}).join("") : `<div class="empty">No ads with ${P().label} impressions yet.</div>`;
   const keys=Object.keys(g).filter(k=>k!=="untagged");
   if(keys.length>1){ const byKey={}; live.forEach(a=>{ const k=dimLabel(a,groupBy); (byKey[k]=byKey[k]||[]).push(a); });
     const aliased=ALIAS_DIMS.filter(d=>d!==groupBy && (groupBy!=="cep"||!["recipient","occasion"].includes(d))).filter(d=>{
@@ -221,7 +239,7 @@ function renderCompare(){
     const A=live[+$("#selA").value], B=live[+$("#selB").value];
     if(!A||!B){ $("#verdicts").innerHTML='<div class="empty">Needs two ads with impressions.</div>'; return; }
     $("#adcards").innerHTML=adCard(A,"Ad A")+adCard(B,"Ad B");
-    const metrics=[["Hook rate","video_3s","impressions"],["Hold rate","thruplays","video_3s"],["Link CTR","link_clicks","impressions"],["Add-to-cart per click","add_to_cart","link_clicks"]];
+    const metrics=[["Hook rate","hook_views","impressions"],["Hold rate","hold_views","hook_views"],["Link CTR","link_clicks","impressions"],["Add-to-cart per click","add_to_cart","link_clicks"]];
     $("#verdicts").innerHTML = metrics.map(([name,k,n])=>{
       const t=ztest(num(A[k]),num(A[n]),num(B[k]),num(B[n]));
       if(!t) return `<div class="verdict"><b>${name}</b><p>Not enough data on one side.</p></div>`;
@@ -230,7 +248,7 @@ function renderCompare(){
       if(t.pval<0.05){ chip=`<span class="chip ${t.diff>0?"c-good":"c-bad"}">real difference</span>`;
         text=`B is ${t.diff>0?"higher":"lower"}: ${pct(t.p2)} vs ${pct(t.p1)} (p = ${t.pval.toFixed(3)}).`; }
       else { chip='<span class="chip c-warn">could be noise</span>';
-        text=`${pct(t.p2)} vs ${pct(t.p1)} (p = ${t.pval.toFixed(2)}). `+(need?`To confirm a gap this size, each ad needs about ${int(need)} ${n==="impressions"?"impressions":n==="video_3s"?"3-second views":"clicks"}; the smaller side has ${int(have)}.`:"No measurable gap."); }
+        text=`${pct(t.p2)} vs ${pct(t.p1)} (p = ${t.pval.toFixed(2)}). `+(need?`To confirm a gap this size, each ad needs about ${int(need)} ${n==="impressions"?"impressions":n==="hook_views"?P().hook:"clicks"}; the smaller side has ${int(have)}.`:"No measurable gap."); }
       return `<div class="verdict"><b>${name}</b><p>${chip} ${text}</p></div>`; }).join("");
     $("#cmpnote").textContent = (A.test_id!==B.test_id) ? "These two ads come from different tests, so audience, budget or objective may differ. Treat the comparison as a hint, not a result."
       : "Same test. Read hook rate first: it's the only metric our budgets can confirm quickly. Purchases need far more data.";
@@ -250,7 +268,7 @@ function renderTable(){
     if(va==null) return 1; if(vb==null) return -1; return (isNaN(va)||isNaN(vb)? String(va).localeCompare(String(vb)) : va-vb)*sortDir; });
   t.querySelector("tbody").innerHTML = rows.map(a=>`<tr>
     <td class="full">${a.thumbnail_url?`<img class="thumb" src="${esc(a.thumbnail_url)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'<div class="thumb"></div>'}</td>
-    <td class="key">${esc(a.ad_key)}${a.meta_status?`<br><small style="color:var(--muted)">${esc(a.meta_status.toLowerCase().replace(/_/g," "))}</small>`:""}</td>
+    <td class="key">${esc(a.ad_key)}${a.status_text?`<br><small style="color:var(--muted)">${esc(a.status_text.toLowerCase().replace(/^ad_status_/,"").replace(/_/g," "))}</small>`:""}</td>
     <td class="full">${mediaLinks(a)}</td><td>${esc(a.test_id||"—")}</td><td>${esc(a.format||"—")}</td><td>${esc(a.trigger||"—")}</td>
     <td class="n">${int(num(a.impressions))}</td><td class="n">${money(num(a.spend))}</td><td class="n">${pct(a.hook_rate)}</td>
     <td class="n">${pct(a.hold_rate)}</td><td class="n">${pct(a.link_ctr,2)}</td><td class="n">${int(num(a.add_to_cart))}</td>
@@ -266,9 +284,9 @@ function renderTable(){
 
 function renderStrip(){
   const a=ADS, s=k=>a.reduce((t,x)=>t+num(x[k]),0);
-  const live=a.filter(x=>num(x.impressions)>0).length, imp=s("impressions"), v3=s("video_3s");
-  const cards=[[live+" / "+a.length,"ads with results / built"],[money(s("spend")),"total spend"],[int(imp),"impressions"],
-    [pct(imp?v3/imp:null),"pooled hook rate"],[int(s("add_to_cart")),"add-to-carts"],[int(s("purchases")),"purchases"]];
+  const live=a.filter(x=>num(x.impressions)>0).length, imp=s("impressions"), v3=s("hook_views");
+  const cards=[[live+" / "+a.length,"ads with results / built"],[money(s("spend")),`${P().label} spend`],[int(imp),"impressions"],
+    [pct(imp?v3/imp:null),`pooled hook rate (${P().hook})`],[int(s("add_to_cart")),"add-to-carts"],[int(s("purchases")),"purchases"]];
   $("#strip").innerHTML=cards.map(([b,l])=>`<div class="stat"><b>${b}</b><span>${l}</span></div>`).join("");
 }
 
@@ -283,25 +301,29 @@ async function fetchAll(table, cols, order){            // PostgREST returns ≤
 }
 async function loadData(){
   $("#synced").textContent="Loading live data…";
-  const [ads,daily,last,codes,runs]=await Promise.all([
+  const [ads,daily,last,codes,runs,platformAds]=await Promise.all([
     fetchAll("ad_performance","*"),
-    fetchAll("ad_metrics_daily","ad_key,date,impressions,spend,video_3s,thruplays,link_clicks,add_to_cart,purchases,purchase_value","date"),
+    fetchAll("ad_metrics_daily","platform,ad_key,date,impressions,spend,hook_views,hold_views,link_clicks,add_to_cart,purchases,purchase_value","date"),
     sb.from("ad_metrics_daily").select("pulled_at").order("pulled_at",{ascending:false}).limit(1),
     fetchAll("codebook","code,label"),
-    sb.from("sync_runs").select("finished_at,ok,message,command").order("run_id",{ascending:false}).limit(1)]);
+    sb.from("sync_runs").select("finished_at,ok,message,command").order("run_id",{ascending:false}).limit(20),
+    fetchAll("platform_ads","platform,ad_key,status,thumbnail_url,preview_url,video_length_s")]);
   LABELS=Object.fromEntries(codes.map(c=>[c.code,c.label]));
   if(!codes.length){ $("#synced").textContent="Signed in, but this email has no access to the data."; return; }
-  DATA={generated_at:last.data?.[0]?.pulled_at||new Date().toISOString(), gates:{hook_kill:0.18,hook_red:0.21,hook_advance:0.28}, ads, daily,
+  DATA={generated_at:last.data?.[0]?.pulled_at||new Date().toISOString(), ads, daily, platformAds,
     everLive:new Set(daily.filter(d=>num(d.impressions)>0).map(d=>d.ad_key))};
   try{ const g=localStorage.getItem("hl-group"); if(g && DIMS.some(x=>x[0]===g)) groupBy=g; }catch(e){}
   if(!DIMS.some(x=>x[0]===groupBy)) groupBy="format";
-  const run=runs.data?.[0], fmt=t=>new Date(t).toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"});
+  try{ const p=localStorage.getItem("hl-platform"); if(PLATFORMS[p]) platform=p; }catch(e){}
+  // Newest run of each sync (Meta "all", "tiktok all"...): a failure in any shows, not only in the last one to run.
+  const latest={}; (runs.data||[]).forEach(r=>{ const k=r.command.startsWith("tiktok")?"TikTok":"Meta"; if(!latest[k]) latest[k]=r; });
+  const failed=Object.entries(latest).find(([,r])=>!r.ok), run=failed?failed[1]:runs.data?.[0], fmt=t=>new Date(t).toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"});
   if(!run){ $("#synced").textContent="No sync has run yet."; }
-  else if(!run.ok){ $("#synced").innerHTML=`<span class="chip c-bad">Last sync failed</span> ${esc(fmt(run.finished_at))}: ${esc(run.message||"")}`; }
+  else if(!run.ok){ $("#synced").innerHTML=`<span class="chip c-bad">Last ${esc(failed[0])} sync failed</span> ${esc(fmt(run.finished_at))}: ${esc(run.message||"")}`; }
   else { const hrs=(Date.now()-new Date(run.finished_at))/36e5;
     $("#synced").innerHTML = hrs>36 ? `<span class="chip c-warn">Data is ${Math.round(hrs/24*10)/10} days old</span> Last sync ${esc(fmt(run.finished_at))}. The 3pm job may not be running (Mac off or asleep?).`
-      : `Synced with Meta ${esc(fmt(run.finished_at))}`; }
-  renderTabs(); renderCoverage(); $("#dFrom").onchange=$("#dTo").onchange=()=>{ preset="custom"; renderPresets(); applyRange(); };
+      : `Synced with ${Object.keys(latest).join(" and ")} ${esc(fmt(run.finished_at))}`; }
+  renderPlatforms(); renderTabs(); renderCoverage(); $("#dFrom").onchange=$("#dTo").onchange=()=>{ preset="custom"; renderPresets(); applyRange(); };
   setPreset("all");
 }
 function showApp(session){
