@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact figurine reference, Image 2 as the photo print and Image 3 as the workshop reference, create a high-angle over-the-shoulder phone photo from behind the painter's right shoulder, a dark t-shirt shoulder soft in the near foreground. On the paint-spattered workbench the figurine from Image 1 stands front view, unchanged; beside it the photo from Image 2 as a small 4x6 print, slightly curled, propped against a paint jar. The black-gloved hand holds a fine brush just beside the figurine. Warm ring light from above-left, cool window daylight from the right. The figurine keeps everything from Image 1: the man sits on the small brown wooden bench with its slatted back and armrest, the dog sits beside him, both on the white round base; a small hand-painted resin statue with a matte painted finish, about 12 cm tall. No labels or letters anywhere.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png",
+  "@file:products/photofigure-figurine/ads/inputs/source-photo-1728x2304.png",
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S2-r2.png"
+ ]
+}

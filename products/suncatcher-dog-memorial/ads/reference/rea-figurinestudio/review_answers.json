@@ -1,0 +1,437 @@
+{
+ "by": "claude",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-5.41",
+   "label_probs": {
+    "live_action": 0.8,
+    "ai_video": 0.2
+   },
+   "image_source": "filmed",
+   "evidence": [
+    "phone footage in a cluttered real workshop (paint pots, superhero statues on shelf), consistent geometry, water ripples and drips behave physically",
+    "a black-gloved hand pinches the head of a hyperreal painted figurine (man hugging a dog) and lifts it out of a clear plastic tub of water"
+   ],
+   "description": "Workshop. Black-gloved hand lifts a hyperrealistic full-colour figurine of a smiling man being licked by his dog out of a tub of water; wet sheen on the shirt. White rounded caption box: \"I could barely hold back tears making this one\", then \"Her husband and dog were killed in a car accident\".",
+   "narrative": {
+    "role": "hook",
+    "point": "Odd, intriguing image (a lifelike tiny man pulled out of water) plus a maker confession of emotion, then the tragedy that explains it."
+   },
+   "embedded_assets": [
+    "filmed workshop footage of the real product"
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "I could barely hold back tears making this one",
+    "Her husband and dog were killed in a car accident"
+   ]
+  },
+  {
+   "id": "shot_002",
+   "time": "5.41-11.24",
+   "label_probs": {
+    "live_action": 0.7,
+    "ai_video": 0.3
+   },
+   "image_source": "filmed",
+   "evidence": [
+    "tool says ai_video from pixel stats; frames show fine paint brush touching the nose of the figurine, ring light, paint bottles, brushes in a cup, consistent glove and figure geometry across 6 s: reads as real filmed craft footage",
+    "uncertain because the figurine is so lifelike; no morphing seen in sampled frames"
+   ],
+   "description": "Close-up: gloved hand paints skin tone on the figurine nose with a fine brush; ring light and statues behind. Caption: \"She brought me this photo and asked me to turn it into a figurine—so her family could always stay with her\".",
+   "narrative": {
+    "role": "context",
+    "point": "Process proof: the hand-painted detail work, while the caption tells the widow request."
+   },
+   "embedded_assets": [
+    "filmed craft footage"
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "She brought me this photo and asked me to turn it into a figurine—so her family could always stay with her"
+   ]
+  },
+  {
+   "id": "shot_003",
+   "time": "11.24-12.95",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "filmed",
+   "evidence": [
+    "handheld phone footage in a real home kitchen/living room; natural daylight; customer-style reaction clip"
+   ],
+   "description": "Blonde woman on a grey sofa looks down at the opened gift in her lap, touches her face, visibly emotional. Big caption card \"When she saw it...\" pops in centre with a soft chime.",
+   "narrative": {
+    "role": "emotion",
+    "point": "The reaction payoff: the widow sees the figurine."
+   },
+   "embedded_assets": [
+    "customer reaction footage (real person, needs consent)"
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "widow",
+    "emotion": "grief and being moved",
+    "intensity": "high",
+    "face": "eyes down, tearful",
+    "body": "hand to face, hunched over the gift",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "When she saw it..."
+   ]
+  },
+  {
+   "id": "shot_004",
+   "time": "12.95-13.71",
+   "label_probs": {
+    "live_action": 0.9,
+    "ai_video": 0.1
+   },
+   "image_source": "filmed",
+   "evidence": [
+    "same reaction clip continued (jump cut)"
+   ],
+   "description": "Same woman, still looking down at the gift, hands holding it. Caption switches to the CTA line.",
+   "narrative": {
+    "role": "emotion",
+    "point": "Lingers on the reaction while the CTA starts."
+   },
+   "embedded_assets": [
+    "customer reaction footage"
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "If you'd like a custom figurine to preserve a memory"
+   ]
+  },
+  {
+   "id": "shot_005",
+   "time": "13.71-17.78",
+   "label_probs": {
+    "live_action": 0.7,
+    "ai_video": 0.3
+   },
+   "image_source": "filmed",
+   "evidence": [
+    "slow push/arc on a gimbal or hand; figure on a clear acrylic round base on a concrete floor next to a framed print of the source photo; geometry stable; tool reads ai_video from pixel stats only"
+   ],
+   "description": "Final reveal: the finished figurine (man crouching, dog licking his chin) beside the original photo in an acrylic frame, workshop shelf with statues behind. Captions: \"If you'd like a custom figurine to preserve a memory\" then \"check the link in my bio\".",
+   "narrative": {
+    "role": "cta",
+    "point": "Side-by-side proof that the figurine matches the photo, then the CTA."
+   },
+   "embedded_assets": [
+    "filmed product beside the customer photo print"
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": ""
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   },
+   "overlay_text": [
+    "If you'd like a custom figurine to preserve a memory",
+    "check the link in my bio"
+   ]
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "Maker-POV story ad: a hyperreal memorial figurine of a man who died with his dog, made for his widow, ending on her tearful reaction and a photo-vs-figurine comparison.",
+  "hook": "0-3 s: a gloved hand lifts a tiny lifelike man-and-dog out of a tub of water, with the caption \"I could barely hold back tears making this one\".",
+  "highlights": [
+   "Maker confession hook (0 s): emotion from the creator, not the brand",
+   "Tragedy line at 3 s gives stakes in one sentence",
+   "Process close-up painting the face (5-11 s) proves handmade craft",
+   "\"When she saw it...\" reaction cut (11 s) is the emotional payoff",
+   "Photo vs figurine side-by-side (14 s) proves accuracy before CTA"
+  ]
+ },
+ "cast": {
+  "characters": [
+   {
+    "name": "the man (deceased husband)",
+    "looks": "30s, dark curly hair, beard, black t-shirt, shown only as the figurine and the photo"
+   },
+   {
+    "name": "the dog",
+    "looks": "tan short-haired mixed breed, licks his chin"
+   },
+   {
+    "name": "the widow",
+    "looks": "blonde wavy hair, black floral dress, on a grey sofa"
+   },
+   {
+    "name": "the maker",
+    "looks": "only black nitrile gloved hands"
+   }
+  ],
+  "scenes": [
+   "maker workshop with ring light, paint pots, brushes, superhero statues",
+   "customer home living room/kitchen"
+  ],
+  "props": [
+   "hyperreal full-colour figurine on clear acrylic base",
+   "framed print of the source photo",
+   "tub of water"
+  ],
+  "style": "raw phone footage, white rounded caption boxes, no grade"
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

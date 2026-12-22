@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 6,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow push-in toward the tub. The black-gloved fingers slowly lift the figurine straight up out of the opaque water: first the man's face, then his shoulders and the German Shepherd's head, then the dog's body, the wooden bench and finally the white round base rise above the surface, grey water streaming and dripping off them back into the tub. The figurine is the one in @image2, a small hand-painted resin statue with a matte painted finish; as each part emerges it matches @image2 exactly, unchanged, clean, no coating left on it, never turning into real people or a real dog, no deformation. Five fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S1-r3.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

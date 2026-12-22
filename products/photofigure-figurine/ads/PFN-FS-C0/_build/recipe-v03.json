@@ -1,0 +1,163 @@
+{
+ "name": "PFN-FS-C0_FS1",
+ "version": "v04",
+ "shots": [
+  {
+   "id": "S1",
+   "src": "../clips/_real/CLIP-S1-t1.mp4",
+   "in": 0.3,
+   "dur": 2.5,
+   "y45": 250
+  },
+  {
+   "id": "S1b",
+   "src": "../clips/_real/CLIP-S1b-t1.mp4",
+   "in": 0.3,
+   "dur": 3.1,
+   "y45": 285
+  },
+  {
+   "id": "S2a",
+   "src": "../clips/_real/CLIP-S2a-t1.mp4",
+   "in": 0.2,
+   "dur": 2.9,
+   "y45": 285
+  },
+  {
+   "id": "S2",
+   "src": "../clips/_real/CLIP-S2-t1.mp4",
+   "in": 1.0,
+   "dur": 2.9,
+   "y45": 285
+  },
+  {
+   "id": "W1",
+   "src": "../clips/_real/CLIP-W1-t1.mp4",
+   "in": 0.3,
+   "dur": 2.6,
+   "push": [
+    1.0,
+    1.12
+   ],
+   "anchor": [
+    0.45,
+    0.35
+   ],
+   "y45": 285
+  },
+  {
+   "id": "W2",
+   "src": "../clips/_real/CLIP-W2-t1.mp4",
+   "in": 0.3,
+   "dur": 2.2,
+   "y45": 285
+  },
+  {
+   "id": "W3",
+   "src": "../clips/_real/CLIP-W3-t1.mp4",
+   "in": 0.3,
+   "dur": 4.4,
+   "push": [
+    1.0,
+    1.08
+   ],
+   "anchor": [
+    0.5,
+    0.35
+   ],
+   "y45": 285
+  },
+  {
+   "id": "P",
+   "src": "../clips/_real/CLIP-P-r2.mp4",
+   "in": 0.3,
+   "dur": 3.8,
+   "xfade_in": 0.4,
+   "y45": 285
+  },
+  {
+   "id": "END",
+   "src": "../frames/FF-END-t1.png",
+   "dur": 2.4,
+   "push": [
+    1.0,
+    1.04
+   ],
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "y45": 285,
+   "logo": {
+    "src": "../../inputs/photofigure-italianno-red.png",
+    "x": 598,
+    "y": 639,
+    "w": 420
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "I almost cried making this one",
+   "start": 0.1,
+   "end": 2.75,
+   "y916": 1380,
+   "y45": 1100
+  },
+  {
+   "text": "She lost her husband and their dog.",
+   "start": 2.75,
+   "end": 5.6,
+   "y916": 1380,
+   "y45": 1100
+  },
+  {
+   "text": "She brought me their favorite photo",
+   "start": 5.6,
+   "end": 8.5,
+   "y916": 1380,
+   "y45": 1100
+  },
+  {
+   "text": "so they could stay with her forever.",
+   "start": 8.5,
+   "end": 11.4,
+   "y916": 1380,
+   "y45": 1100
+  },
+  {
+   "text": "When she saw it…",
+   "size": 76,
+   "start": 11.5,
+   "end": 14.2,
+   "y916": 270,
+   "y45": 120
+  },
+  {
+   "text": "she couldn't let them go.",
+   "start": 16.4,
+   "end": 19.2,
+   "y916": 1530,
+   "y45": 1245
+  },
+  {
+   "text": "Make one from any photo",
+   "start": 20.6,
+   "end": 23.4,
+   "y916": 1530,
+   "y45": 1295
+  },
+  {
+   "text": "Link in my bio",
+   "emoji": "❤️",
+   "start": 23.6,
+   "end": 26.4,
+   "y916": 380,
+   "y45": 120
+  }
+ ],
+ "music": {
+  "src": "../../../../suncatcher-dog-memorial/ads/MJ4U-003-C0/_MUSIC/K09-lyria.mp3",
+  "offset": 30.0
+ }
+}

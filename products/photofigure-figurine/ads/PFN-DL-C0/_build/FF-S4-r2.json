@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact figurine reference and Image 2 as the photo print, create a close-up phone photo on a dark wooden table. A large printed copy of the photo in Image 2 stands propped upright against the wall behind, slightly soft. In front of it a right hand, wrist and forearm entering from frame right, holds the figurine from Image 1 up off the table toward the camera, fingers under its white round base, front view, unchanged. The figurine is small, about 12 cm tall, shorter than the hand's palm plus fingers. The figurine keeps everything from Image 1: the man sits on the small brown wooden bench with its slatted back and armrest, the dog sits beside him, both on the white round base. Green plant leaves at the top right, warm window light. Real phone photo, five fingers.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png",
+  "@file:products/photofigure-figurine/ads/inputs/source-photo-1728x2304.png"
+ ]
+}

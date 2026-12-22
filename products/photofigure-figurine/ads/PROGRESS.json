@@ -1,0 +1,245 @@
+{
+ "builds": [
+  {
+   "id": "fs",
+   "name": "Water-lift ad (PFN-FS-C0) v07: reference 1:1 + gift box at the end",
+   "steps": [
+    {
+     "step": "Reference shots 1-4 (lift, painting, woman, figure + photo arc): clips",
+     "status": "done",
+     "start": "12:41",
+     "end": "14:13",
+     "note": "approved frames; clips rendered"
+    },
+    {
+     "step": "Box end shot: scene frame (golden hour, bokeh) + logo",
+     "status": "done",
+     "start": "14:30",
+     "end": "14:33",
+     "note": "motion-prompt #103 #105"
+    },
+    {
+     "step": "Gate filled (GATE.md: docs, shot plan, joins, captions)",
+     "status": "done",
+     "start": "14:33",
+     "end": "14:35"
+    },
+    {
+     "step": "Owner go on box frame",
+     "status": "done",
+     "start": "14:35",
+     "end": "14:35",
+     "note": "owner: render"
+    },
+    {
+     "step": "Render box clip (orbit #030, BOTSD)",
+     "status": "done",
+     "start": "14:35",
+     "end": "14:39",
+     "note": "235 s, $0.21"
+    },
+    {
+     "step": "Assemble v07 (dissolves 0.4 s + 0.6 s, captions, music, 9:16 + 4:5)",
+     "status": "done",
+     "start": "14:39",
+     "end": "14:40",
+     "note": "21.1 s, 9:16 + 4:5"
+    },
+    {
+     "step": "Owner review",
+     "status": "done",
+     "start": "14:40",
+     "note": "owner: approve",
+     "end": "14:52"
+    }
+   ]
+  },
+  {
+   "id": "couple",
+   "name": "Couple figure ad (PFN-COUPLE-C0): he gives her the figure, she is moved",
+   "steps": [
+    {
+     "step": "Script v2 written (hand-over story, 2 hooks, captions, shot list)",
+     "status": "done",
+     "start": "13:40",
+     "end": "14:20"
+    },
+    {
+     "step": "Owner approves script",
+     "status": "done",
+     "start": "14:39",
+     "end": "14:39",
+     "note": "owner: approve the couple script"
+    },
+    {
+     "step": "Make couple photo + couple figure here (helper agent)",
+     "status": "done",
+     "start": "14:47",
+     "note": "photo + figure made (BOTSD figure)",
+     "end": "14:48"
+    },
+    {
+     "step": "Owner approves couple photo + figure",
+     "status": "done",
+     "start": "14:48",
+     "note": "owner: approve",
+     "end": "14:49"
+    },
+    {
+     "step": "Gate filled (GATE.md)",
+     "status": "done",
+     "start": "14:51",
+     "end": "14:51",
+     "note": "GATE.md filled; OWNER-GO open"
+    },
+    {
+     "step": "Cast refs + first frames (all shots) generated",
+     "status": "done",
+     "start": "14:54",
+     "note": "4 cast refs + 11 first frames, 39 P; several off-model (see BUILD-LOG)",
+     "end": "14:59"
+    },
+    {
+     "step": "Owner go on frames",
+     "status": "running",
+     "start": "14:59",
+     "note": "frames sheet opened, waiting for owner go"
+    },
+    {
+     "step": "Render clips (BOTSD)",
+     "status": "todo"
+    },
+    {
+     "step": "Assemble 2 ads (A + B hooks) in 9:16 + 4:5",
+     "status": "todo"
+    },
+    {
+     "step": "Owner review",
+     "status": "todo"
+    }
+   ]
+  },
+  {
+   "id": "dl1",
+   "name": "Download.mp4 ad (PFN-DL-C0): scene 1 gel break-out fix",
+   "steps": [
+    {
+     "step": "Gate filled (GATE.md) for scene 1",
+     "status": "done",
+     "start": "14:53",
+     "end": "15:17",
+     "note": "pipeline brief/read passed, plan checks clean (held at plan, owner changes pending)"
+    },
+    {
+     "step": "3 stage frames (encased / half freed / fully free) shown to owner",
+     "status": "done",
+     "start": "14:54",
+     "note": "sheet opened",
+     "end": "14:58"
+    },
+    {
+     "step": "Owner go on frames",
+     "status": "running",
+     "start": "14:58",
+     "note": "waiting for owner go"
+    },
+    {
+     "step": "Render 2 clips (A: tear top half, B: free the rest)",
+     "status": "todo"
+    },
+    {
+     "step": "Rebuild the DL cut with the new scene 1 (9:16 + 4:5)",
+     "status": "todo"
+    },
+    {
+     "step": "Owner review",
+     "status": "todo"
+    }
+   ]
+  },
+  {
+   "id": "pipe-pfn-couple-c0",
+   "name": "PFN-COUPLE-C0: pipeline stages (scripts/pipeline)",
+   "steps": [
+    {
+     "step": "brief",
+     "status": "blocked",
+     "start": "15:11",
+     "note": "[brief] no shotlist.json in the build folder"
+    },
+    {
+     "step": "read",
+     "status": "todo"
+    },
+    {
+     "step": "plan",
+     "status": "todo"
+    },
+    {
+     "step": "frames",
+     "status": "todo"
+    },
+    {
+     "step": "frames-go",
+     "status": "todo"
+    },
+    {
+     "step": "clips",
+     "status": "todo"
+    },
+    {
+     "step": "edit",
+     "status": "todo"
+    },
+    {
+     "step": "review",
+     "status": "todo"
+    }
+   ]
+  },
+  {
+   "id": "pipe-pfn-dl-c0",
+   "name": "PFN-DL-C0: pipeline stages (scripts/pipeline)",
+   "steps": [
+    {
+     "step": "brief",
+     "status": "done",
+     "start": "15:15",
+     "end": "15:15"
+    },
+    {
+     "step": "read",
+     "status": "done",
+     "start": "15:15",
+     "end": "15:17"
+    },
+    {
+     "step": "plan",
+     "status": "blocked",
+     "start": "15:17",
+     "note": "[plan] shot S3: caption has 9 words (max 8): \"When he saw them together again… he broke down.\""
+    },
+    {
+     "step": "frames",
+     "status": "todo"
+    },
+    {
+     "step": "frames-go",
+     "status": "todo"
+    },
+    {
+     "step": "clips",
+     "status": "todo"
+    },
+    {
+     "step": "edit",
+     "status": "todo"
+    },
+    {
+     "step": "review",
+     "status": "todo"
+    }
+   ]
+  }
+ ]
+}

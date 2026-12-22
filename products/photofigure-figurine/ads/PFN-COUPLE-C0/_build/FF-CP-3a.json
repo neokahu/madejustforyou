@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "seedream-5.5",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "prompt": "References: Image 1 = HER (character); Image 2 = the gift box design (ignore the figurine inside it). Valentine's evening, a lamp-lit living room, grey sofa. Medium close-up on her from a low angle at the coffee table, a lit candle soft in the bottom-left foreground. The gift box on her knees at the bottom of frame, its plain deep-red back to camera, a deep-red satin ribbon with the bow on top. Her right fingers pinch one ribbon end. She glances up toward screen-left with a small curious smile. Light: warm lamp key from camera-right, cool blue-hour window behind. Upper fifth of the frame: plain wall, no faces. Photographic, shallow depth of field. No text or logos. No rings. Five fingers per hand.",
+ "images": [
+  "@file:cast/CAST-HER-front.png",
+  "@file:../PFN-FS-C0/box-options/BOX-C2-garden.png"
+ ]
+}

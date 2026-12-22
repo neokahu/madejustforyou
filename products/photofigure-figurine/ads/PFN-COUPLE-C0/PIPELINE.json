@@ -1,0 +1,16 @@
+{
+ "build": "products/photofigure-figurine/ads/PFN-COUPLE-C0",
+ "created": "2026-12-22 15:11",
+ "stage": "brief",
+ "ref": null,
+ "original": "script.md",
+ "history": [
+  {
+   "stage": "brief",
+   "at": "2026-12-22 15:11",
+   "by": "init"
+  }
+ ],
+ "owner_go": {},
+ "issues": []
+}

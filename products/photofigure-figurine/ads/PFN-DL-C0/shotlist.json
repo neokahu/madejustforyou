@@ -1,0 +1,183 @@
+{
+ "reference_shots": 5,
+ "reference": "products/suncatcher-dog-memorial/ads/reference/Download.mp4",
+ "analysis": "products/photofigure-figurine/ads/ANALYSIS-Download-figurine-memories3d.md",
+ "refs": [
+  {
+   "file": "products/photofigure-figurine/ads/inputs/figure-front-2048.png",
+   "shows": "the real figure, front view only: dad on a bench with the German Shepherd, painted resin on a white round base (product lock, owner-approved)"
+  },
+  {
+   "file": "products/photofigure-figurine/ads/inputs/source-photo-1728x2304.png",
+   "shows": "the source photo of dad and Henry the German Shepherd: dad's face for casting and the printed photo in S4/S5"
+  },
+  {
+   "file": "frames/FF-S1-t1.png",
+   "shows": "S1 frame 1: figure fully inside the amber gel block in gloved hands, slate table, plant behind (start frame and scene ref for frames 2 and 3)"
+  },
+  {
+   "file": "frames/FF-S1b-t1.png",
+   "shows": "S1 frame 2: gel torn off the top, head and dog bare, gel on the lower half (end of clip A, start of clip B)"
+  },
+  {
+   "file": "frames/FF-S1c-t1.png",
+   "shows": "S1 frame 3: figure fully free of gel in the gloved hands (end frame of clip B)"
+  },
+  {
+   "file": "frames/FF-S2-t1.png",
+   "shows": "S2 frame: dad at the granite counter opening the box (start frame, and scene/cast ref for S3)"
+  },
+  {
+   "file": "frames/FF-S3-t1.png",
+   "shows": "S3 frame: dad crying, daughter entering from the right"
+  },
+  {
+   "file": "frames/FF-S4-r2.png",
+   "shows": "S4 frame: a hand holds the figure in front of the printed source photo"
+  },
+  {
+   "file": "frames/FF-S5-r2.png",
+   "shows": "S5 frame: figure beside the framed photo, plain gift box behind (logo composited in the edit)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1A",
+   "source": "reference",
+   "time": [
+    0.0,
+    2.5
+   ],
+   "what": "Reference shot 1, first half: CU, gloved hands tear the amber gel down from the top of the dad + German Shepherd figure, chunks drop on the dark slate table, plant behind (frame 1 -> frame 2)",
+   "camera": "#027 Dolly in, slow 8% push across A and B, done in the edit; clip generated locked (#175) because the product is held",
+   "light": "L5 warm practical",
+   "join_in": "open",
+   "join_out": "cut-on-action",
+   "caption": {
+    "text": "My dad never stopped missing Henry…",
+    "emoji": "❤️",
+    "start": 0.0,
+    "end": 5.0,
+    "zone": "top strip y 250-470"
+   },
+   "kind": "clip",
+   "frame": "frames/FF-S1-t1.png",
+   "last_frame": "frames/FF-S1b-t1.png",
+   "clip": "clips/CLIP-S1A.mp4"
+  },
+  {
+   "id": "S1B",
+   "source": "reference: shot 1 second half, same shot built as clip B joined by a cut on action (GATE.md)",
+   "time": [
+    2.5,
+    5.0
+   ],
+   "what": "Reference shot 1, second half: the hands peel the last gel off the lower half and base, figure free and dry (frame 2 -> frame 3)",
+   "camera": "#027 Dolly in, the same edit push continues across the cut; clip generated locked (#175)",
+   "light": "L5 warm practical",
+   "join_in": "cut-on-action",
+   "join_out": "cut-on-action",
+   "kind": "clip",
+   "frame": "frames/FF-S1b-t1.png",
+   "last_frame": "frames/FF-S1c-t1.png",
+   "clip": "clips/CLIP-S1B.mp4"
+  },
+  {
+   "id": "S2",
+   "source": "reference",
+   "time": [
+    5.0,
+    9.0
+   ],
+   "what": "Reference shot 2: dad at a granite kitchen counter lifts the tissue from the shipping box, hand rises to his mouth (approved v01 clip reused)",
+   "camera": "#034 Handheld phone feel with a slow push-in, from the generated clip",
+   "light": "soft kitchen daylight from the window",
+   "join_in": "cut-on-action",
+   "join_out": "cut",
+   "caption": {
+    "text": "So I turned their favorite photo into this.",
+    "emoji": "🥺",
+    "start": 5.0,
+    "end": 9.0,
+    "zone": "lower third y 1300-1520"
+   },
+   "kind": "clip",
+   "frame": "frames/FF-S2-t1.png",
+   "clip": "clips/CLIP-S2-t1.mp4"
+  },
+  {
+   "id": "S3",
+   "source": "reference",
+   "time": [
+    9.0,
+    12.0
+   ],
+   "what": "Reference shot 3: dad cries, his daughter steps in from the right and holds him (approved v01 clip reused)",
+   "camera": "#029 Tracking, slow lateral drift right following her entrance",
+   "light": "soft kitchen daylight from the window",
+   "join_in": "cut",
+   "join_out": "cut",
+   "caption": [
+    {
+     "text": "When he saw them together again…",
+     "start": 9.0,
+     "end": 11.5,
+     "zone": "lower third y 1300-1520"
+    },
+    {
+     "text": "he broke down.",
+     "start": 11.5,
+     "end": 14.0,
+     "zone": "lower third y 1300-1520"
+    }
+   ],
+   "kind": "clip",
+   "frame": "frames/FF-S3-t1.png",
+   "clip": "clips/CLIP-S3-t1.mp4"
+  },
+  {
+   "id": "S4",
+   "source": "reference",
+   "time": [
+    12.0,
+    14.0
+   ],
+   "what": "Reference shot 4: a hand holds the figure up in front of the printed source photo of dad and Henry (approved v01 clip reused)",
+   "camera": "#027 Dolly in 1.04 -> 1.12 done in the edit; clip generated locked because the product is held",
+   "light": "soft daylight, warm",
+   "join_in": "cut",
+   "join_out": "dissolve 0.4 s",
+   "kind": "clip",
+   "frame": "frames/FF-S4-r2.png",
+   "clip": "clips/CLIP-S4-t1.mp4"
+  },
+  {
+   "id": "S5",
+   "source": "reference",
+   "time": [
+    14.0,
+    16.2
+   ],
+   "what": "Reference shot 5: the figure stands beside the framed photo, plain gift box behind, logo composited on the box in the edit; end card as a lit scene",
+   "camera": "#027 Dolly in, slow push toward the figure and box (to be generated as a clip from the approved frame; v01 used a still)",
+   "light": "warm practical lamp light",
+   "join_in": "dissolve 0.4 s",
+   "join_out": "end",
+   "caption": {
+    "text": "Get yours in my profile",
+    "emoji": "❤️",
+    "start": 14.0,
+    "end": 16.2,
+    "zone": "lower area y 1640, clear of figure and box"
+   },
+   "kind": "clip",
+   "frame": "frames/FF-S5-r2.png",
+   "clip": "clips/CLIP-S5.mp4"
+  }
+ ],
+ "music": {
+  "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/_MUSIC/K09-lyria.mp3",
+  "offset": 36.0
+ },
+ "notes": "Captions copied from _build/recipe.json v01 (card 3 runs 9-14 s across S3 and S4). S2-S4 reuse the approved v01 clips; S1A/S1B and S5 clips are still to be generated at the clips stage. Card 3 split into two cards (same words) because 9 words broke the 8-word cap."
+}

@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow orbit of the camera to the right around the gift box, about 20 degrees, keeping the box centred and the same size in frame, steady and smooth. Golden window light from the left glides across the red box and the walnut table; the fairy lights behind drift as soft bokeh. The box, its open flap and the figurine inside stay exactly as in @image1, unchanged; the red script lettering on the ivory band stays sharp and unchanged, every letter in place. No deformation.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-BOXHERO-logo.png"
+ ]
+}

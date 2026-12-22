@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact figurine reference and Image 2 as the photo print, create a phone photo on a dark wooden table. The figurine from Image 1 stands in the middle foreground, front view, unchanged, about 12 cm tall. Behind it at the left, the photo from Image 2 as an upright 8x10 print in a thin black frame; the figurine is about half the frame's height. Behind at the right, a cream gift box with a dark charcoal lid, its front face square to the camera and completely plain, nothing printed on it. The figurine keeps everything from Image 1: the man sits on the small brown wooden bench with its slatted back and armrest, the dog sits beside him, both on the white round base. Green plant leaves at the top right, warm soft light.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png",
+  "@file:products/photofigure-figurine/ads/inputs/source-photo-1728x2304.png"
+ ]
+}

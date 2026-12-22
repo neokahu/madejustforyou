@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact gift box design reference and Image 2 as the exact figurine reference, create a cinematic product photo, vertical, camera at table height, three-quarter front view. The open red window gift box from Image 1, small, about 18 cm tall, stands on a warm walnut side table by a window, front flap open to the left, the figurine from Image 2 standing inside on its painted garden backdrop, the blank ivory band above the window facing the camera. Golden hour: low warm sunlight through the window from the left rakes across the box and the table, a soft warm rim on the box edges, long soft shadows to the right. Behind, out of focus, warm fairy lights melt into large soft bokeh discs, a small glass vase of white roses at the back left. Shallow depth of field, warm and intimate, elegant. No letters or words anywhere.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/box-options/BOX-C2-garden.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

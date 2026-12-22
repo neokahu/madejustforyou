@@ -1,0 +1,212 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 0.0,
+      "t1": 2.8,
+      "text": "I could barely hold back tears/making this one",
+      "bbox": [
+        0.0944,
+        0.6867,
+        0.8,
+        0.068
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#000204",
+        "weight": 0.088
+      },
+      "style_zh": "black text, line height 3.4% (about 65px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 2.9,
+      "t1": 5.4,
+      "text": "Her husband and dog were/killed in a car accident",
+      "bbox": [
+        0.1319,
+        0.6875,
+        0.7278,
+        0.0656
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#000204",
+        "weight": 0.09
+      },
+      "style_zh": "black text, line height 3.3% (about 64px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "label",
+      "kind_zh": "text label",
+      "t0": 8.0,
+      "t1": 10.6,
+      "text": "asked me to turn it into a",
+      "bbox": [
+        0.1542,
+        0.6891,
+        0.6819,
+        0.0297
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#000204",
+        "weight": 0.101
+      },
+      "style_zh": "black text, line height 3.0% (about 57px)",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 11.3,
+      "t1": 13.5,
+      "text": "When she saw it...",
+      "bbox": [
+        0.1472,
+        0.6969,
+        0.7084,
+        0.0438
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#000204",
+        "weight": 0.112
+      },
+      "style_zh": "black text, line height 4.0% (about 76px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 13.5,
+      "t1": 16.4,
+      "text": "If you'd like a custom figurine to/preserve a memory",
+      "bbox": [
+        0.0639,
+        0.6852,
+        0.8709,
+        0.0719
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#000204",
+        "weight": 0.085
+      },
+      "style_zh": "black text, line height 3.5% (about 68px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "hard out"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_008",
+      "kind": "subtitle",
+      "kind_zh": "subtitle",
+      "t0": 16.4,
+      "t1": 17.8,
+      "text": "check the link in my bio",
+      "bbox": [
+        0.1819,
+        0.7,
+        0.6375,
+        0.0383
+      ],
+      "style": {
+        "fill_name": "black",
+        "fill": "#000204",
+        "box": true,
+        "box_name": "white",
+        "box_color": "#fdfdfd",
+        "weight": 0.08
+      },
+      "style_zh": "black text, white box, line height 3.8% (about 72px)",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "hard in"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 11.26,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "subtitle_in",
+        "what": "subtitle \"When she saw it.\" appears",
+        "dt": 0.04,
+        "ref": "text_005"
+      }
+    }
+  ]
+}

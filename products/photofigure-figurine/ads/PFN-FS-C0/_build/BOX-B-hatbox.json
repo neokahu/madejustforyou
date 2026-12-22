@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the exact figurine reference (keep it unchanged: the man on the small wooden bench, the German Shepherd, the white round base), create a premium packaging product photo, soft warm studio light, plain warm cream backdrop, front view. A round heirloom hatbox about 24 cm across, wrapped in textured ivory paper (#FAF7F0) with a thin gold foil rim on the lid edge and a wide deep red velvet ribbon band around the side, tied in a generous bow. The lid leans against the box, its flat top facing the camera, plain ivory inside a thin gold foil ring, empty. The figurine from Image 1 sits inside on a bed of cream silk. Nothing printed or written anywhere: no text, no logo, no letters. Elegant luxury gift packaging, photorealistic.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

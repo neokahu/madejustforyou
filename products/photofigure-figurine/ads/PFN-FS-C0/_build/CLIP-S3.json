@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow push-in toward the woman. She looks down into the open box, presses her hand harder to her forehead, her lips tremble and tears roll down her cheeks; then she lowers her hand, wipes one eye with her fingertips and keeps looking down at the gift, holding the box a little closer. Her face, hair and floral dress remain exactly as in @image1, unchanged; the box keeps its charcoal colour and red ribbon; five fingers per hand; natural phone video, visible skin texture.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S3-r2.png"
+ ]
+}

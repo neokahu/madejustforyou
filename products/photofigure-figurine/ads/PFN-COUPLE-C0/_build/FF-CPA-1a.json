@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "seedream-5.5",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "prompt": "References: Image 1 = HER (character); Image 2 = HIM (character); Image 3 = the couple figure (product, copy exactly); Image 4 = the gift box design (ignore the figurine inside it). Valentine's evening, a lamp-lit living room, grey sofa. Close-up two-shot, eye level, from the front-left. She sits screen-right, filling the right two-thirds. She has just lifted the couple figure: a small hand-painted resin statue, matte painted finish, about 12 cm tall, both standing on one plain white round base, his arm around her shoulders, her right hand on his chest, whole and front-on, a painted statue, never real people, upright on her open right palm at chest height, a little shorter than her hand and about half her head height, never flat like a tray. On her lap at the bottom edge: the open box, the deep-red window box, about 20 cm tall, as tall as her head from chin to crown, blank ivory band with a thin gold border on top, front flap hinged on the left and lined in charcoal velvet, painted-garden back wall, flap swung left, ribbon loose, nest empty. Her left fingertips at her chin; eyes wet and shining, deeply moved. He sits at the left edge, whole head in frame, soft profile turned to her, a nervous hopeful smile. Light: soft three-quarter key, catchlights, natural skin texture. Upper fifth of the frame: plain wall, no faces. Photographic, shallow depth of field. No text or logos. No rings. Five fingers per hand.",
+ "images": [
+  "@file:cast/CAST-HER-front.png",
+  "@file:cast/CAST-HIM-34.png",
+  "@file:inputs/couple-figure-front.png",
+  "@file:../PFN-FS-C0/box-options/BOX-C2-garden.png"
+ ]
+}

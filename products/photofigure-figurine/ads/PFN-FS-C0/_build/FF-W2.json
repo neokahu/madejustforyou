@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the woman and dress reference, Image 2 as the exact gift box reference and Image 3 as the exact figurine reference, create her point of view looking down at her lap: the box from Image 2 rests upright on her floral-dress lap, its acrylic window facing up toward the camera, framed close on the window so the figurine inside on its garden backdrop fills the middle of the frame, the ivory band out of frame; her two hands hold the sides of the box, a teardrop has just landed on the acrylic. Soft daylight. The box: tall rigid box in deep red (#BE0C1D) soft-touch paper, a clear acrylic window on its front, inside it a softly painted sunlit garden backdrop and the figurine standing on a charcoal velvet plinth, an ivory band with a thin gold line above the window, the front flap open to the side, lined in charcoal; exactly as in Image 2. The figurine keeps everything from Image 3: the man on the small wooden bench, the German Shepherd beside him, the white round base; a small hand-painted resin statue about 12 cm tall. Ten fingers.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S3-r2.png",
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/box-options/BOX-C2-garden.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

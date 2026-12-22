@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the base image and Image 2 as the exact figurine reference, edit Image 1. Keep the red window box, its open flap, the ivory band with its gold line, the acrylic window, the charcoal velvet plinth, the figurine from Image 2 and the light exactly as they are. Change only the back wall inside the box, behind the figurine: line it in deep charcoal velvet with a tall arch frame in thin raised gold foil around the figurine and a fine scatter of tiny gold foil stars across the velvet, subtle and elegant, softly lit. No letters or words anywhere.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/box-options/BOX-C-window.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

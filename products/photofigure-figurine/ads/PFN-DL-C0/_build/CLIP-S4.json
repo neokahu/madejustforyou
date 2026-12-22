@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom; keep the starting framing with the whole figurine and the photo in view. The hand slowly lifts the figurine a little closer to the camera, then holds it still beside the photo, a faint natural tremble in the fingers. The figurine is the one in @image2: it stays facing the camera, front view, and remains exactly as in @image2, unchanged throughout, no turning, no deformation. The photo behind does not change. Five fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/frames/FF-S4-r2.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

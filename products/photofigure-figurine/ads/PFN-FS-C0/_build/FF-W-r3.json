@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference and Image 2 as the exact figurine reference, edit Image 1. Keep the woman, her face, tears, hand on her forehead, her dress, the sofa, the room and the light exactly as they are. She is no longer holding the box: her other hand now rests the figurine from Image 2 on her lap, its white round base on her thigh, the figurine turned to face her, so she looks down at the man and the dog and the camera sees it from the side and slightly behind. The figurine is small, about 12 cm tall, shorter than her hand. The small red gift box from Image 1 stands open on the sofa beside her, empty. Ten fingers.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-W-r2.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom; keep the starting framing. Her thumbs stroke slowly along the edge of the box; a teardrop falls onto the clear acrylic window and slides down it. The figurine is the one in @image2 and remains exactly as in @image2, unchanged, a hand-painted resin statue; the red box keeps its shape and colour. Her hands and dress remain exactly as in @image1; five fingers per hand.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-W2-t1.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

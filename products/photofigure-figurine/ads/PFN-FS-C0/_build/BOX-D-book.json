@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the exact figurine reference (keep it unchanged: the man on the small wooden bench, the German Shepherd, the white round base), create a premium packaging product photo, soft warm studio light, plain warm cream backdrop, front view. A book-style magnetic keepsake box in cream linen (#FAF7F0), its front cover opened like a book to the left, the inside cover lined in charcoal velvet, the figurine from Image 1 standing in a fitted charcoal velvet cradle. The closed front cover face shows a blind-embossed laurel wreath border around a flat plain oval panel, empty. A small cream envelope sealed with a deep red wax seal leans against the box, and a red satin ribbon trails from the spine. Nothing printed or written anywhere: no text, no logo, no letters. Elegant luxury gift packaging, photorealistic.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

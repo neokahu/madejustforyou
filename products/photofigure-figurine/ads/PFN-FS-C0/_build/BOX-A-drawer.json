@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the exact figurine reference (keep it unchanged: the man on the small wooden bench, the German Shepherd, the white round base), create a premium packaging product photo, soft warm studio light, plain warm cream backdrop, front view. A rigid keepsake drawer box in deep charcoal linen-textured paper (#1E2525), about 22 cm wide: the drawer is pulled half open, lined in burgundy velvet, the figurine from Image 1 nestled inside it. A wide deep red satin ribbon pull-tab at the drawer front. On the box top, facing the camera, a flat plain rectangular cream panel framed by a thin raised gold foil border, empty inside. Nothing printed or written anywhere: no text, no logo, no letters. Elegant luxury gift packaging, photorealistic.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

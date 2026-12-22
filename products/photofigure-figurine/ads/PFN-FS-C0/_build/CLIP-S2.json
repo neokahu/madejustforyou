@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 6,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow push-in toward the figurine, keeping the whole figurine in view, never closer. The gloved hand makes small, careful brush strokes on the man's cheek, dabbing paint, lifting the brush a little and touching it down again; the ring light glows steadily. The figurine is the one in @image2, a small hand-painted resin statue with a matte painted finish: it stays still on the workbench and remains exactly as in @image2, unchanged throughout, never turning into a real person or a real dog, no deformation. Five fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S2-r2.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

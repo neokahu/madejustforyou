@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom; keep the starting over-the-shoulder framing. The gloved hand touches the fine brush to the man's cheek on the figurine, lifts it, holds it still beside the photo as if comparing, then dabs again; the painter's shoulder shifts slightly in the foreground. The figurine is the one in @image2 and remains exactly as in @image2, unchanged, a hand-painted resin statue; the photo print does not change. Five fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S2a-t1.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

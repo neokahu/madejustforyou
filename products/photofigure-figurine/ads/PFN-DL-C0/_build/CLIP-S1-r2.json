@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow push-in toward the gel block, keeping the whole block and the whole figurine in view, never a close-up. The two gloved hands pull the amber gel apart from the torn top corner, tearing off soft wobbly chunks that drop onto the slate table and bounce, until the front of the figurine is free of gel. The figurine is the one in @image2: a small hand-painted resin statue with a matte painted finish, the man on the wooden bench and the German Shepherd beside him on the white base. It remains exactly as in @image2, unchanged throughout, never turning into real people or a real dog, no deformation. Ten fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/frames/FF-S1-t1.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

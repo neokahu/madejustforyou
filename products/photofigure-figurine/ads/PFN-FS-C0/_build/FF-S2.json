@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact figurine reference, create a close-up phone photo at a workbench in a figure-painting workshop: a ring light glows above, paint bottles, brushes in jars and unpainted grey sculptures soft behind. The figurine from Image 1 stands on the workbench, front view, unchanged, about 12 cm tall, the whole figurine in frame. A hand in a black nitrile glove holds a fine brush, its tip touching the man's cheek. The figurine keeps everything from Image 1: the man sits on the small brown wooden bench with its slatted back and armrest, the dog sits beside him, both on the white round base; a small hand-painted resin statue with a matte painted finish. Shallow depth of field, real phone photo.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the gift box reference, keeping its exact design (cream linen lid, matte charcoal base with a dark velvet nest, wide deep red satin ribbon and bow, deckled cream tissue), create a candid phone photo in a bright open living room with a white kitchen behind. A woman about 70, shoulder-length silver-blonde hair, dark floral dress, sits on a dark grey sofa crying, head bowed, her right hand pressed to her forehead, eyes wet and red. On her lap rests the open charcoal box base from Image 1 with its red bow, tilted toward her so its inside is hidden from the camera; the cream lid lies beside her on the sofa; tissue folded back. She looks down into the box. Natural light, visible skin texture, ten fingers.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/BOX-REF-t1.png"
+ ]
+}

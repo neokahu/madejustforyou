@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the woman, room and light reference and Image 3 as the exact figurine reference, create a close phone photo, medium close-up, in the same living room: the same woman, about 70, silver-blonde hair, dark floral dress, holds the figurine from Image 3 against her chest with both hands, its front facing the camera, eyes closed, tears on her cheeks, a small trembling smile; the open red box from Image 2 on her lap below. The figurine is small, its height about two thirds of her face height. Warm window light from the left, rim light on her hair. The figurine keeps everything from Image 3: the man on the small wooden bench, the German Shepherd beside him, the white round base; a small hand-painted resin statue about 12 cm tall. Ten fingers, natural skin texture.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S3-r2.png",
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/box-options/BOX-C2-garden.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

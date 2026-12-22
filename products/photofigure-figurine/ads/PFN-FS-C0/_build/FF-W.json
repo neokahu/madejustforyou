@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the woman, sofa, room and light reference, Image 2 as the exact gift box design reference and Image 3 as the exact figurine reference, create a candid phone photo, medium shot, the same framing as Image 1: the same woman, about 70, silver-blonde hair, dark floral dress, sits on the dark grey sofa crying, her right hand pressed to her forehead, eyes wet, looking down at her lap. On her lap rests the small open gift box from Image 2, front flap open, its window facing the camera so the figurine from Image 3 is seen standing inside on its garden backdrop. The box is small: about 18 cm tall, no wider than her two hands side by side, its top below her chin. Soft window daylight from the left. Ten fingers, natural skin texture. No letters anywhere.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S3-r2.png",
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/box-options/BOX-C2-garden.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

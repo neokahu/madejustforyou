@@ -10,7 +10,7 @@
 - Size: no product spec on photofigure.net. The store's Realistic prompt describes the figure as "about 1:12 scale
   (12 cm tall)"; base size not stated anywhere.
 - Packaging/box: photofigure.net gives no box or packaging details (checked all 96 products, 2026-12-22).
-- Cost and time per run: ~/Desktop/photofigure-generated-images/video-ad-dad-dog/BUILD-LOG.md and the
+- Cost and time per run: ~/Desktop/projects/photofigure/assets/video-ad-dad-dog/BUILD-LOG.md and the
   shopify-live-previewer ledger (experiment pfn-video-ad-dad-dog).
 
 ## Logo (added 2026-12-22, for the gift box)

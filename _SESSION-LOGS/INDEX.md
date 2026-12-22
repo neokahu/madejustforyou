@@ -10,11 +10,26 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-22)
+## ⏸ RESUME HERE  (as of 2026-12-22, photofigure session)
+
+**Read first:** `scripts/pipeline/README.md` (pipeline is mandatory, guard blocks generation outside the stage), `research/reference/PIPELINE-LESSONS.md`, CLAUDE.md rules added 2026-12-22.
+
+**NEXT: build BOTH photofigure ads** (topic `topics/photofigure/README.md`):
+1. PFN-DL-C0 v02, `Download.mp4` replication with owner changes: `products/photofigure-figurine/ads/PFN-DL-C0/OWNER-NOTES-2026-12-22.md`.
+2. PFN-COUPLE-C0: redo all frames through the pipeline (empty box ref, `gpt-image-2.5-flare`, portraits every frame).
+
+Done: PFN-FS-C0 v07 OWNER APPROVED (`products/photofigure-figurine/ads/PFN-FS-C0/cuts/`). Open: dashboard global needs owner OK. BOTSD balance shared; PlenxAI out of credits.
+
+Full detail: `sessions/2026-12-22-photofigure-replications-pipeline.md`.
+
+_Previous:_
+
+## ⏸ (older) resume block  (as of 2026-12-22, rose lamp)
+
 
 **2026-12-22: Rose dome lamp test MJ4U-ROSE-C0 in production.** K21 "Roses that never made it to Friday" is **finished, v07 passed QA** (`products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/_CUTS/`). K04 and K02 are built but only as `*_v01-PREVIEW-PENDING` on PROVISIONAL generated lamps (owner was angry: built ahead of real product images, ~$5.60 spent on placeholders) — they wait on the owner dropping real personalizer previews into `designs/` per `designs/EXPORTS-NEEDED.md`, then need a shot-by-shot compare against the real lamp and a redo of any wrong shot (lamp must carry its real printed text). K01, K09, K10 not started, same block. Test total so far $14.15, 36% waste (`python3 scripts/waste_report.py MJ4U-ROSE-C0`). Full ruling log: `marketing/facebook-ads/MJ4U-ROSE-C0/BRIEF.md`. Topic: `topics/rose-dome-lamp/README.md`. Before any upload: owner phone check, `ad-content.json` + `upload_draft.py --validate-only`, full Meta plan confirmed with owner, Purchase optimization only.
 
-**NEXT: build `Download.mp4` replication HERE for a photofigure.net figure (owner 2026-12-22).** The shopify-live-previewer session only supplies inputs (figure images, source photo, size) into `products/photofigure-figurine/ads/inputs/`. Plan: `products/photofigure-figurine/ads/ANALYSIS-Download-figurine-memories3d.md` (shots map 1:1 to the original: gel-block break-out, dad opens box and cries, daughter hugs, figure beside photo, CTA). Owner ruled: keep first-person "my dad" captions (acted creator ad). Inputs + logo + rulings: `products/photofigure-figurine/ads/BUILD-LOG.md`. Rules: real product image first, frame gate, BOTSD video, BUILD-LOG.md with time + cost per stage.
+**2026-12-22: photofigure.net @thefigurinestudio replication BUILT (v01)** (the owner's reference; an earlier build on Download.mp4 was the wrong reference). Cuts `products/photofigure-figurine/ads/PFN-FS-C0/cuts/PFN-FS-C0_FS1_{916,45}_v01.mp4`, 17.8 s: figure lifted gradually out of opaque water, brush painting, widow with the designed gift box, figure + framed photo + box with the logo. $0.84, 5% waste. Couple-figurine script (owner's teammate idea) being written in `products/photofigure-figurine/ads/PFN-COUPLE-C0/` (script only; figures come from the other agent). Detail: `products/photofigure-figurine/ads/BUILD-LOG.md`. Not committed.
 **TikTok Ads automation (owner asked 2026-12-22):** mirror the FB setup with the official TikTok for Business MCP Server (https://business-api.tiktok.com/portal/docs/tiktok-ads-mcp-server/v1.3; ~400 Ads API tools; zero-code OAuth via the Claude Connector Directory, or a developer-app access token for the full tool set). Read its "How to connect Claude" and "Unavailable tools in the Claude Connector" pages first. From 2027-01-01 Sales campaigns must be Upgraded Smart+ (legacy manual flow create is removed). Owner CONNECTED the TikTok for Business connector on claude.ai (Settings → Plugins) 2026-12-22; it loads in a NEW Claude Code session (claude_ai_* tools). First: list its tools, check reporting + Smart+ create + video upload are present (some tools are unavailable in the Claude-directory version). Still needed from owner: ad account ID, TikTok pixel with Purchase on Shopify. Then: Smart+ draft uploader from ad-content.json, daily report sync to Supabase mj4u-ads, same kill/scale rules; all Meta rules apply (confirm every write, Purchase only, settled days).
 
 **New rules this session (apply to every build):** video always BOTSD `sd25hd`; music always AI (Lyria) + owner licence pass; frame gate before any clip (cut waste 48%→25-27%); max 2 retakes then change approach; `scripts/waste_report.py <test-id>`; no paid generation without a real sharp product reference (stop and ask); log time+cost per stage; printed-text products keep real text via a real photo passed into prompts; BOTSD quirks noted (reframes start frame, completes cut-off bodies, adds unasked rings, "laugh"/"button" pitfalls); prompt guard now covers BOTSD job files too; NBP red-box warning added for 3D-printed products; personalizer skin scale Fair < Light < Tan < Deep. BOTSD balance ~4,400-4,500 P (check `python3 ~/.claude/skills/botsd/scripts/botsd.py balance`); PlenxAI NBP often returns 1K instead of 2K.

@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom; keep the starting framing. She looks down at the box, her fingers press harder against her mouth, her eyes fill and tears roll down; her shoulders shake once as she cries, then she lifts her head slightly toward the window. The figurine is the one in @image2 and remains exactly as in @image2, unchanged, a hand-painted resin statue; the red box keeps its shape and colour. Her face, hair and dress remain exactly as in @image1; five fingers per hand; natural phone video, visible skin texture.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-W1-t1.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

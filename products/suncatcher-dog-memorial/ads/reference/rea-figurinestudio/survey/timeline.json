@@ -1,0 +1,479 @@
+{
+  "version": 4,
+  "source": {
+    "path": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/reference/figurinestudio-7643102173273902350.mp4",
+    "duration": 17.784,
+    "size": [
+      1080,
+      1920
+    ],
+    "fps": 29.914
+  },
+  "rounds": 2,
+  "shots_estimate": {
+    "answer": 6,
+    "range": [
+      5,
+      8
+    ]
+  },
+  "shots": 5,
+  "cuts": [
+    {
+      "t": 5.405,
+      "frame": 162,
+      "kind": "cut",
+      "span": [
+        5.405,
+        5.405
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 11.245,
+      "frame": 336,
+      "kind": "cut",
+      "span": [
+        11.245,
+        11.245
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 12.946,
+      "frame": 387,
+      "kind": "cut",
+      "span": [
+        12.946,
+        12.946
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    },
+    {
+      "t": 13.714,
+      "frame": 410,
+      "kind": "cut",
+      "span": [
+        13.714,
+        13.714
+      ],
+      "p": 1.0,
+      "by": "survey",
+      "round": 1
+    }
+  ],
+  "busy": [
+    [
+      0.934,
+      2.836
+    ],
+    [
+      5.205,
+      5.272
+    ],
+    [
+      14.882,
+      16.85
+    ]
+  ],
+  "scene_names": [
+    {
+      "t": 2.836,
+      "name": "photo of man with dog"
+    }
+  ],
+  "rhythm": {
+    "shot_lengths": [
+      5.405,
+      5.84,
+      1.701,
+      0.768,
+      4.071
+    ],
+    "mean_shot_s": 3.557,
+    "cuts_per_min": 13.5,
+    "change_step_s": 0.25,
+    "change": [
+      0.16,
+      0.07,
+      0.09,
+      0.07,
+      0.08,
+      0.08,
+      0.07,
+      0.09,
+      0.08,
+      0.07,
+      0.19,
+      0.19,
+      0.05,
+      0.07,
+      0.06,
+      0.06,
+      0.05,
+      0.05,
+      0.05,
+      0.06,
+      0.05,
+      0.98,
+      0.1,
+      0.07,
+      0.06,
+      0.07,
+      0.06,
+      0.07,
+      0.06,
+      0.07,
+      0.05,
+      0.06,
+      0.06,
+      0.05,
+      0.04,
+      0.04,
+      0.04,
+      0.03,
+      0.04,
+      0.04,
+      0.03,
+      0.04,
+      0.04,
+      0.04,
+      0.73,
+      0.04,
+      0.04,
+      0.05,
+      0.04,
+      0.03,
+      0.02,
+      0.2,
+      0.03,
+      0.16,
+      0.67,
+      0.04,
+      0.06,
+      0.05,
+      0.06,
+      0.06,
+      0.07,
+      0.07,
+      0.08,
+      0.08,
+      0.1,
+      0.15,
+      0.07,
+      0.08,
+      0.09,
+      0.09,
+      0.09,
+      0.0
+    ]
+  },
+  "keyframes": {
+    "1": [
+      {
+        "frame": 0,
+        "role": "first",
+        "by": "tool",
+        "t": 0.0
+      },
+      {
+        "frame": 15,
+        "role": "change",
+        "by": "tool",
+        "t": 0.501
+      },
+      {
+        "frame": 30,
+        "role": "change",
+        "by": "tool",
+        "t": 1.001
+      },
+      {
+        "frame": 45,
+        "role": "change",
+        "by": "tool",
+        "t": 1.502
+      },
+      {
+        "frame": 60,
+        "role": "change",
+        "by": "tool",
+        "t": 2.002
+      },
+      {
+        "frame": 75,
+        "role": "change",
+        "by": "tool",
+        "t": 2.503
+      },
+      {
+        "frame": 90,
+        "role": "change",
+        "by": "tool",
+        "t": 3.003
+      },
+      {
+        "frame": 105,
+        "role": "change",
+        "by": "tool",
+        "t": 3.504
+      },
+      {
+        "frame": 120,
+        "role": "change",
+        "by": "tool",
+        "t": 4.004
+      },
+      {
+        "frame": 135,
+        "role": "change",
+        "by": "tool",
+        "t": 4.505
+      },
+      {
+        "frame": 150,
+        "role": "change",
+        "by": "tool",
+        "t": 5.005
+      },
+      {
+        "frame": 161,
+        "role": "last",
+        "by": "tool",
+        "t": 5.372
+      }
+    ],
+    "2": [
+      {
+        "frame": 162,
+        "role": "first",
+        "by": "tool",
+        "t": 5.405
+      },
+      {
+        "frame": 192,
+        "role": "change",
+        "by": "tool",
+        "t": 6.406
+      },
+      {
+        "frame": 207,
+        "role": "change",
+        "by": "tool",
+        "t": 6.907
+      },
+      {
+        "frame": 222,
+        "role": "change",
+        "by": "tool",
+        "t": 7.407
+      },
+      {
+        "frame": 237,
+        "role": "change",
+        "by": "tool",
+        "t": 7.908
+      },
+      {
+        "frame": 252,
+        "role": "change",
+        "by": "tool",
+        "t": 8.442
+      },
+      {
+        "frame": 267,
+        "role": "change",
+        "by": "tool",
+        "t": 8.942
+      },
+      {
+        "frame": 282,
+        "role": "change",
+        "by": "tool",
+        "t": 9.443
+      },
+      {
+        "frame": 297,
+        "role": "change",
+        "by": "tool",
+        "t": 9.943
+      },
+      {
+        "frame": 312,
+        "role": "change",
+        "by": "tool",
+        "t": 10.444
+      },
+      {
+        "frame": 327,
+        "role": "change",
+        "by": "tool",
+        "t": 10.944
+      },
+      {
+        "frame": 335,
+        "role": "last",
+        "by": "tool",
+        "t": 11.211
+      }
+    ],
+    "3": [
+      {
+        "frame": 336,
+        "role": "first",
+        "by": "tool",
+        "t": 11.245
+      },
+      {
+        "frame": 352,
+        "role": "change",
+        "by": "tool",
+        "t": 11.778
+      },
+      {
+        "frame": 367,
+        "role": "change",
+        "by": "tool",
+        "t": 12.279
+      },
+      {
+        "frame": 377,
+        "role": "change",
+        "by": "tool",
+        "t": 12.613
+      },
+      {
+        "frame": 386,
+        "role": "last",
+        "by": "tool",
+        "t": 12.913
+      }
+    ],
+    "4": [
+      {
+        "frame": 387,
+        "role": "first",
+        "by": "tool",
+        "t": 12.946
+      },
+      {
+        "frame": 391,
+        "role": "change",
+        "by": "tool",
+        "t": 13.08
+      },
+      {
+        "frame": 394,
+        "role": "change",
+        "by": "tool",
+        "t": 13.18
+      },
+      {
+        "frame": 401,
+        "role": "change",
+        "by": "tool",
+        "t": 13.413
+      },
+      {
+        "frame": 407,
+        "role": "change",
+        "by": "tool",
+        "t": 13.614
+      },
+      {
+        "frame": 409,
+        "role": "last",
+        "by": "tool",
+        "t": 13.68
+      }
+    ],
+    "5": [
+      {
+        "frame": 410,
+        "role": "first",
+        "by": "tool",
+        "t": 13.714
+      },
+      {
+        "frame": 419,
+        "role": "change",
+        "by": "tool",
+        "t": 14.014
+      },
+      {
+        "frame": 435,
+        "role": "change",
+        "by": "tool",
+        "t": 14.548
+      },
+      {
+        "frame": 450,
+        "role": "change",
+        "by": "tool",
+        "t": 15.048
+      },
+      {
+        "frame": 465,
+        "role": "change",
+        "by": "tool",
+        "t": 15.549
+      },
+      {
+        "frame": 480,
+        "role": "change",
+        "by": "tool",
+        "t": 16.049
+      },
+      {
+        "frame": 495,
+        "role": "change",
+        "by": "tool",
+        "t": 16.55
+      },
+      {
+        "frame": 510,
+        "role": "change",
+        "by": "tool",
+        "t": 17.05
+      },
+      {
+        "frame": 529,
+        "role": "change",
+        "by": "tool",
+        "t": 17.684
+      },
+      {
+        "frame": 531,
+        "role": "last",
+        "by": "tool",
+        "t": 17.751
+      }
+    ]
+  },
+  "looks": [
+    {
+      "span": [
+        0.0,
+        17.785
+      ],
+      "answer": "live_action",
+      "p": {
+        "live_action": 0.75
+      },
+      "by": "",
+      "shots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "seedream-5.5",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "prompt": "Use Image 1 as the character reference for HIM (face, hair, beard, charcoal knit sweater). Use Image 2 as the character reference for HER seen three-quarter (face, auburn hair, freckles, dusty-pink cardigan). Their apartment on Valentine's evening: a warm lamp-lit living room, a soft grey sofa, a cool blue-hour window behind the sofa. Medium close-up on him over her right shoulder at eye level: her auburn hair and dusty-pink shoulder soft and out of focus at the right edge, low in the frame. He sits turned toward camera-right, face in the middle of the frame, eyes on her, a nervous smile just beginning to open into relief. His hands rest on his knees below the frame. Light: soft three-quarter key from camera-right, small bright catchlights in the eyes, natural skin texture with visible pores. Keep the top of the frame (the upper fifth) free of faces: plain warm wall or window there. Photographic, 35mm film look, shallow depth of field. No text, no letters, no logos, no watermark anywhere. Bare ring fingers, no rings, no jewellery. Five fingers on every hand.",
+ "images": [
+  "@file:cast/CAST-HIM-front.png",
+  "@file:cast/CAST-HER-34.png"
+ ]
+}

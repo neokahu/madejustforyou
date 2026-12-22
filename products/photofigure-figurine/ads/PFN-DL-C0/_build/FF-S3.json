@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the scene, lighting and the man's character reference, create the next moment in the same kitchen, camera a little closer, same counter, same open box of white tissue in front of him. The man in the same grey sweatshirt stands at the counter crying, his right hand pressed over his mouth, eyes wet and red, brows drawn up. His daughter, about 40, shoulder-length light brown hair, black long-sleeve top, has just stepped in from frame right beside him and wraps her arm around his shoulders, her face turned toward him, tender and teary. Both whole heads in frame with headroom. Natural phone photo, visible skin texture, ten fingers each.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/frames/FF-S2-t1.png"
+ ]
+}

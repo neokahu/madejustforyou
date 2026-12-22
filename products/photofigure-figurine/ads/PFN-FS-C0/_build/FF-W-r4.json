@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference and Image 2 as the gift box design reference, edit Image 1. Keep the woman, her face, tears, hand on her forehead, her dress, the sofa, the room and the light exactly as they are. Turn the small figurine on her lap around so it faces her: the man and the dog now look up toward her face, and the camera sees the figurine from behind and the side: the back of the man in his navy cardigan, the back of the small wooden bench and the dog's black saddle back, all on the white round base resting on her thigh under her hand. Replace the plain red tray on the sofa with the gift box from Image 2, standing open beside her, empty, small.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-W-r3.png",
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/box-options/BOX-C2-garden.png"
+ ]
+}

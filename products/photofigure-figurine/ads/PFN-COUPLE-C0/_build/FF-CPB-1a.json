@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5.5",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "prompt": "References: Image 1 = HIM (character); Image 2 = HER (character); Image 3 = the gift box design (ignore the figurine inside it). Valentine's evening, a lamp-lit living room, grey sofa. Her point of view from the sofa, medium shot, slightly low. He sits leaning toward her, a nervous hopeful half-smile, eyebrows lifted. He holds the closed gift box upright by its sides in both hands at his chest, front square to the lens: the deep-red window box, about 20 cm tall, as tall as her head from chin to crown, blank ivory band with a thin gold border on top, front flap hinged on the left and lined in charcoal velvet, painted-garden back wall, flap shut, a deep-red satin ribbon round it low down, bow at the lower front corner. The box is about as tall as his head. Her two hands, dusty-pink cuffs, rise from the bottom edge toward it. Light: warm lamp key from camera-right, cool blue-hour window behind. Upper fifth of the frame: plain wall, no faces. Photographic, shallow depth of field. No text or logos. No rings. Five fingers per hand.",
+ "images": [
+  "@file:cast/CAST-HIM-front.png",
+  "@file:cast/CAST-HER-front.png",
+  "@file:../PFN-FS-C0/box-options/BOX-C2-garden.png"
+ ]
+}

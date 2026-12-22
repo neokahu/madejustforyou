@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact figurine reference, Image 2 as the photo print and Image 3 as the workshop reference, create a phone photo in the same figure-painting workshop, camera at the height of the figurine, front view. On the paint-spattered workbench the figurine from Image 1 stands in the foreground at the left of centre; beside it at the right, the photo from Image 2 as an upright 8x10 print in a thin silver frame, the figurine about half the frame's height, both clearly the same man and dog. Shelves of plain paint bottles and unpainted grey sculptures soft behind. Warm window light from the left, gentle rim light on the figurine. The figurine keeps everything from Image 1: the man sits on the small brown wooden bench with its slatted back and armrest, the dog sits beside him, both on the white round base; a small hand-painted resin statue with a matte painted finish, about 12 cm tall. No labels or letters anywhere.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png",
+  "@file:products/photofigure-figurine/ads/inputs/source-photo-1728x2304.png",
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S2-r2.png"
+ ]
+}

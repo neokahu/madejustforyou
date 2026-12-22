@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow push-in toward the man. He lifts the tissue paper and looks down into the box; he goes still, his eyes widen, then he slowly brings his right hand up to cover his mouth, eyes filling with tears, brows drawn up. The box stays on the counter. His face, grey hair, stubble and grey sweatshirt remain exactly as in @image1; five fingers per hand; natural phone video, visible skin texture.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/frames/FF-S2-t1.png"
+ ]
+}

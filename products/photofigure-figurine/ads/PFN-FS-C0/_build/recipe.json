@@ -1,0 +1,112 @@
+{
+ "name": "PFN-FS-C0_FS1",
+ "version": "v02",
+ "shots": [
+  {
+   "id": "S1",
+   "src": "../clips/CLIP-S1-t1.mp4",
+   "in": 0.3,
+   "dur": 5.4,
+   "y45": 250
+  },
+  {
+   "id": "S2",
+   "src": "../clips/CLIP-S2-t1.mp4",
+   "in": 0.1,
+   "dur": 5.8,
+   "y45": 285
+  },
+  {
+   "id": "S3",
+   "src": "../clips/CLIP-S3-t1.mp4",
+   "in": 0.2,
+   "dur": 1.7,
+   "y45": 380
+  },
+  {
+   "id": "S4",
+   "src": "../clips/CLIP-S3-t1.mp4",
+   "in": 3.4,
+   "dur": 1.4,
+   "push": [
+    1.06,
+    1.06
+   ],
+   "anchor": [
+    0.55,
+    0.35
+   ],
+   "y45": 380
+  },
+  {
+   "id": "S5",
+   "src": "../frames/FF-S5-t1.png",
+   "dur": 4.7,
+   "push": [
+    1.0,
+    1.08
+   ],
+   "anchor": [
+    0.45,
+    0.6
+   ],
+   "y45": 330,
+   "logo": {
+    "src": "../../inputs/photofigure-italianno-red.png",
+    "x": 340,
+    "y": 690,
+    "w": 300
+   },
+   "xfade_in": 0.6
+  }
+ ],
+ "captions": [
+  {
+   "text": "I could barely hold back tears making this one",
+   "start": 0.0,
+   "end": 2.85,
+   "y916": 1380,
+   "y45": 1100
+  },
+  {
+   "text": "Her husband and dog were killed in a car accident",
+   "start": 2.85,
+   "end": 5.4,
+   "y916": 1380,
+   "y45": 1100
+  },
+  {
+   "text": "She brought me this photo and asked me to turn it into a figurine, so her family could always stay with her",
+   "start": 5.4,
+   "end": 11.2,
+   "y916": 400,
+   "y45": 200
+  },
+  {
+   "text": "When she saw it…",
+   "size": 76,
+   "start": 11.2,
+   "end": 14.0,
+   "y916": 1700,
+   "y45": 1265
+  },
+  {
+   "text": "If you'd like a custom figurine to preserve a memory",
+   "start": 14.3,
+   "end": 16.3,
+   "y916": 1660,
+   "y45": 1270
+  },
+  {
+   "text": "check the link in my bio",
+   "start": 16.3,
+   "end": 18.4,
+   "y916": 1660,
+   "y45": 1270
+  }
+ ],
+ "music": {
+  "src": "../../../../suncatcher-dog-memorial/ads/MJ4U-003-C0/_MUSIC/K09-lyria.mp3",
+  "offset": 34.0
+ }
+}

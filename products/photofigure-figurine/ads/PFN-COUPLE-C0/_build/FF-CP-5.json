@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "seedream-5.5",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "prompt": "References: Image 1 = HER (character); Image 2 = HIM (character); Image 3 = the couple figure (product, copy exactly). Valentine's evening, a lamp-lit living room, grey sofa. Medium close-up on her over his left shoulder, eye level; his ear and charcoal shoulder soft at the left edge. Her eyes wet and brimming, a trembling smile, left fingertips at her lips, looking at him. In her right hand at chest height: the couple figure: a small hand-painted resin statue, matte painted finish, about 12 cm tall, both standing on one plain white round base, his arm around her shoulders, her right hand on his chest, whole and front-on, a painted statue, never real people, upright on her open right palm at chest height, a little shorter than her hand and about half her head height, never flat like a tray. Light: soft three-quarter key, catchlights, natural skin texture. Upper fifth of the frame: plain wall, no faces. Photographic, shallow depth of field. No text or logos. No rings. Five fingers per hand.",
+ "images": [
+  "@file:cast/CAST-HER-front.png",
+  "@file:cast/CAST-HIM-34.png",
+  "@file:inputs/couple-figure-front.png"
+ ]
+}

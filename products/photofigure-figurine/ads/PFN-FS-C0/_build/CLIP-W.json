@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom; keep the starting framing. She looks down at the figurine on her lap, presses her hand harder to her forehead, her lips tremble and tears roll down her cheeks; her other hand gently strokes the figurine's base with her thumb. The figurine stays on her lap, turned toward her, exactly as in @image1, unchanged, a small hand-painted resin statue. Her face, hair and dress remain exactly as in @image1; five fingers per hand; natural phone video, visible skin texture.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-W-r5.png"
+ ]
+}

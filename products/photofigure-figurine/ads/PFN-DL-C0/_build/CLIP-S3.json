@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow push-in toward the two of them. The daughter pulls her father into a hug, both arms around his shoulders; he turns toward her and rests his forehead on her shoulder, his hand dropping from his mouth, his shoulders shaking as he cries. She closes her eyes and holds him tight, rubbing his back once. Their faces, hair and clothes remain exactly as in @image1, unchanged; the box stays on the counter; five fingers per hand; natural phone video, visible skin texture.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/frames/FF-S3-t1.png"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, edit Image 1. Keep the woman, her face, tears, hand on her forehead, her dress, the figurine on her lap and its angle, the sofa, the room and the light exactly as they are. Remove the red box on the sofa beside her completely: the grey sofa cushion there is empty, continuing naturally.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-W-r4.png"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, edit Image 1. Keep the tub, the black gloved hand, its grip on the man's head, the workshop and the light exactly as they are. Raise the water level to just below the man's chin and make the water fully opaque milky grey, like thinned clay slip, so nothing below the surface shows through: the dog, the bench, the man's body and the base are completely hidden under the water. Only the man's wet grey hair, forehead and face are above the surface, held between the fingertips; small ripples ring the fingers. Make the paint bottle labels plain, with no letters or brand names.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S1-r2.png"
+ ]
+}

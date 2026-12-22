@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow, clearly visible arc of the camera to the right around the figurine and the framed photo, about 30 degrees, keeping the starting framing size, never wider, from a front view to a three-quarter view, the background shelves sliding past behind them, steady and smooth. Window light glints softly on the frame glass. The figurine is the one in @image2 and remains exactly as in @image2, unchanged, a hand-painted resin statue, no deformation; the photo in the frame does not change. Shallow depth of field.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-P-r2.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

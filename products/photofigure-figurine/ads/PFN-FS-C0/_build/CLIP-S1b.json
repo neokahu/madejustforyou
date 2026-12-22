@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom, low angle; keep the starting framing. The gloved fingers hold the figurine still above the tub, then lift it a little higher, slowly; thin streams of water run off the white base and fall, drops rippling the milky water below. The figurine is the one in @image2 and remains exactly as in @image2, unchanged, a hand-painted resin statue, never turning into real people or a real dog, no deformation. Five fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S1b-t1.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

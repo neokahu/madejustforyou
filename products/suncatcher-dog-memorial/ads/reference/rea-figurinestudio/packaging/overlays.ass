@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,55,&H00040200,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_2,Sans,61,&H00040200,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: label_3,Sans,54,&H00040200,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_4,Sans,73,&H00040200,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_5,Sans,53,&H00040200,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_6,Sans,55,&H00040200,&H0000FFFF,&H00FDFDFD,&H00FDFDFD,0,0,0,0,100,100,0,-0,3,8,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.80,subtitle_1,,0,0,0,,{\pos(534,1384)}I could barely hold back tears\Nmaking this one
+Dialogue: 0,0:00:02.90,0:00:05.40,subtitle_2,,0,0,0,,{\pos(535,1383)}Her husband and dog were\Nkilled in a car accident
+Dialogue: 1,0:00:08.00,0:00:10.60,label_3,,0,0,0,,{\pos(535,1352)}asked me to turn it into a
+Dialogue: 0,0:00:11.30,0:00:13.50,subtitle_4,,0,0,0,,{\pos(542,1380)}When she saw it...
+Dialogue: 0,0:00:13.50,0:00:16.40,subtitle_5,,0,0,0,,{\pos(539,1385)}If you'd like a custom figurine to\Npreserve a memory
+Dialogue: 0,0:00:16.40,0:00:17.80,subtitle_6,,0,0,0,,{\pos(541,1381)}check the link in my bio

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the man's character reference (his face, short thinning grey hair, short grey stubble, blue eyes), create a candid evening phone photo in a family kitchen. The man, about 72, in a heather-grey crew-neck sweatshirt, stands behind a granite counter, filmed from across the counter at chest height. On the counter in front of him sits an open brown cardboard shipping box full of white tissue paper; both his hands lift a sheet of tissue as he looks down into the box, lips parted in surprise. A blue mug and a cream tumbler on the counter; warm pendant light, wooden cabinets behind. Natural phone photo, visible skin texture, ten fingers.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/source-photo-1728x2304.png"
+ ]
+}

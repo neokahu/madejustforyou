@@ -1,0 +1,10 @@
+{
+ "kind": "image",
+ "model": "seedream-5.5",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "images": [
+  "@file:inputs/couple-photo-pier.png"
+ ],
+ "prompt": "Plain soft warm-grey studio backdrop, soft even key light from the front-left, natural skin texture with visible pores. Portrait of the man on the left in Image 1 (about 28, short dark brown hair, neat short beard, warm olive skin, brown eyes, easy smile), exactly the same face, hair and beard as in Image 1, now wearing a plain charcoal crew-neck knit sweater. His head and shoulders are turned three-quarters toward camera-right, eyes following his nose, a calm warm half-smile. Head and shoulders, eye level, sharp focus, photographic. No text, no watermark, no jewellery, no rings."
+}

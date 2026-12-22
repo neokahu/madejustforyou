@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, edit Image 1. Keep the figurine, the framed photo, the workbench, the busts, the brushes and the light exactly as they are. Make every paint bottle on the shelves plain: blank white labels with no letters, logos or brand marks at all.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-P-t1.png"
+ ]
+}

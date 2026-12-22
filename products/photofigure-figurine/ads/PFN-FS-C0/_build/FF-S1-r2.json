@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact figurine reference, create a close-up phone photo in a cluttered figure-painting workshop: a deep clear plastic tub filled almost to the rim with opaque milky grey water, like thinned clay slip, on a workbench; plain unlabelled paint dropper bottles and unpainted grey sculptures on shelves behind, soft daylight. A hand in a black nitrile glove, its fingertips wet, grips the figurine from Image 1 by the man's head and shoulders, about 12 cm tall, the man's head about as wide as a fingertip. The figurine is almost fully under the water: only the man's wet grey hair and forehead have broken the surface between the fingers; his face, the dog, the bench and the base are completely hidden in the opaque water, nothing of them visible through it; small ripples spread around the fingers. The figurine keeps everything from Image 1: the man sits on the small brown wooden bench with its slatted back and armrest, the dog sits beside him, both on the white round base; a small hand-painted resin statue with a matte painted finish. Real phone photo.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

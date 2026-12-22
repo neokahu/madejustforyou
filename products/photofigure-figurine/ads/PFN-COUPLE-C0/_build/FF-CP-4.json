@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "gpt-image-2.5-flare",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "prompt": "References: Image 1 = the couple figure (product, copy exactly); Image 2 = the pier photo (the print); Image 3 = HER (character). Valentine's evening, a lamp-lit living room, grey sofa. Close-up, square-on, eye level. On her open right palm stands the couple figure: a small hand-painted resin statue, matte painted finish, about 12 cm tall, both standing on one plain white round base, his arm around her shoulders, her right hand on his chest, whole and front-on, a painted statue, never real people. Her left hand holds beside it a small wooden frame, about 18 cm tall, with the pier photo. The figure is about two-thirds the frame's height; both front-on, mid-frame. Her face soft and out of focus behind them, lips parted, eyes on the photo, recognition dawning. Light: soft three-quarter key, catchlights, natural skin texture. Upper fifth of the frame: plain wall, no faces. Photographic, shallow depth of field. No text or logos. No rings. Five fingers per hand.",
+ "images": [
+  "@file:inputs/couple-figure-front.png",
+  "@file:inputs/couple-photo-pier.png",
+  "@file:cast/CAST-HER-front.png"
+ ],
+ "quality": "high"
+}

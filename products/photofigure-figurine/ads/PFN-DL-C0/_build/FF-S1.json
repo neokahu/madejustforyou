@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact figurine reference, create a close-up phone photo. Two hands in clear disposable gloves grip a block of translucent amber support gel, about 14 cm wide, on a dark slate table. Inside the gel, seen clearly through it, stands the figurine from Image 1, upright, front view, unchanged. The gloved fingers have just torn away the top right corner of the gel; a few small amber gel crumbs lie on the table. A green potted plant behind, soft warm indoor light. Real phone photo, slight grain, ten fingers.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

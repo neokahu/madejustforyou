@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "gpt-image-2.5-flare",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "prompt": "References: Image 1 = the gift box design (ignore the figurine inside it); Image 2 = the couple figure (product, copy exactly); Image 3 = HER (character). Valentine's evening, a lamp-lit living room, grey sofa. Close-up looking down over her right shoulder into the gift box upright on her knees, the box about 45 percent of the frame width: the deep-red window box, about 20 cm tall, as tall as her head from chin to crown, blank ivory band with a thin gold border on top, front flap hinged on the left and lined in charcoal velvet, painted-garden back wall. Flap swung open to the left, velvet lining showing, loose ribbon on her knees. Inside on the velvet floor in front of the painted garden stands the couple figure: a small hand-painted resin statue, matte painted finish, about 12 cm tall, both standing on one plain white round base, his arm around her shoulders, her right hand on his chest, whole and front-on, a painted statue, never real people, a little over half the box's height. Ivory band blank. Her auburn hair soft at the right edge; her right hand at the open flap edge. Light: warm lamp key from camera-right, cool blue-hour window behind. Upper fifth of the frame: plain wall, no faces. Photographic, shallow depth of field. No text or logos. No rings. Five fingers per hand.",
+ "images": [
+  "@file:../PFN-FS-C0/box-options/BOX-C2-garden.png",
+  "@file:inputs/couple-figure-front.png",
+  "@file:cast/CAST-HER-34.png"
+ ],
+ "quality": "high"
+}

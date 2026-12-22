@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, edit Image 1. Keep the woman, her face, tears, hand on her forehead, her dress, the sofa, the room, the light and the small red gift box with the figurine inside exactly as they are. Remove the loose cream board lying on her lap under the box and the cream box on the sofa beside her: her lap shows only her floral dress under the red box, and the sofa beside her is empty. The red ribbon may stay draped over her knee.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-W-t1.png"
+ ]
+}

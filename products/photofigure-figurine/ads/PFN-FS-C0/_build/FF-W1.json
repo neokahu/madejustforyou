@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the woman, room and light reference, Image 2 as the exact gift box reference and Image 3 as the exact figurine reference, create a candid phone photo, medium shot, in the same bright living room: the same woman, about 70, silver-blonde hair, dark floral dress, sits on the dark grey sofa holding the box from Image 2 upright on her lap with both hands, its window turned toward her so the camera sees the plain red back of the box; she looks down into the window, crying, her right hand rising toward her mouth, eyes wet. Soft window daylight from the left, warm. The box: tall rigid box in deep red (#BE0C1D) soft-touch paper, a clear acrylic window on its front, inside it a softly painted sunlit garden backdrop and the figurine standing on a charcoal velvet plinth, an ivory band with a thin gold line above the window, the front flap open to the side, lined in charcoal; exactly as in Image 2. Ten fingers, natural skin texture.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S3-r2.png",
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/box-options/BOX-C2-garden.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

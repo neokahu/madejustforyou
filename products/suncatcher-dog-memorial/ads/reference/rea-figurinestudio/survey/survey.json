@@ -1,0 +1,44 @@
+{
+  "version": 4,
+  "source": {
+    "path": "/Users/neovh34/Desktop/projects/worktree/madejustforyou/video-ads/products/rose-dome-lamp-couples/ads/reference/figurinestudio-7643102173273902350.mp4",
+    "duration": 17.784,
+    "size": [
+      1080,
+      1920
+    ],
+    "fps": 29.914
+  },
+  "rounds": [
+    [
+      "overview"
+    ],
+    [
+      "r2_s01"
+    ]
+  ],
+  "shots_estimate": {
+    "answer": 6,
+    "range": [
+      5,
+      8
+    ]
+  },
+  "scene_names": {
+    "r2_s01": [
+      {
+        "t": 2.836,
+        "name": "photo of man with dog"
+      }
+    ]
+  },
+  "detail": [
+    "kf_01"
+  ],
+  "detail_for": [
+    162,
+    336,
+    387,
+    410
+  ]
+}

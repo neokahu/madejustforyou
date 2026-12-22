@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact figurine reference and Image 2 as the workshop, tub and glove reference, create a close phone photo from a low camera at table height beside the tub, looking slightly up. A black-gloved hand holds the figurine from Image 1 by the man's head just above the milky grey water, front view; the whole figurine is out of the water now, wet and glistening, thin streams of water dripping off the white base into the tub below, small ripples. Soft window daylight from the left side, the workshop behind darker and out of focus. The figurine keeps everything from Image 1: the man sits on the small brown wooden bench with its slatted back and armrest, the dog sits beside him, both on the white round base; a small hand-painted resin statue with a matte painted finish, about 12 cm tall. The man's head about as wide as a fingertip. No labels or letters anywhere.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png",
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-S1-r3.png"
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "name": "PFN-DL-C0_DL1",
+ "version": "v01",
+ "shots": [
+  {
+   "id": "S1",
+   "src": "../clips/CLIP-S1-r2.mp4",
+   "in": 0.0,
+   "dur": 4.0,
+   "push": [
+    1.0,
+    1.0
+   ],
+   "y45": 300
+  },
+  {
+   "id": "S2",
+   "src": "../clips/CLIP-S2-t1.mp4",
+   "in": 0.3,
+   "dur": 4.0,
+   "push": [
+    1.0,
+    1.0
+   ],
+   "y45": 150
+  },
+  {
+   "id": "S3",
+   "src": "../clips/CLIP-S3-t1.mp4",
+   "in": 0.6,
+   "dur": 3.4,
+   "push": [
+    1.0,
+    1.0
+   ],
+   "y45": 150
+  },
+  {
+   "id": "S4",
+   "src": "../clips/CLIP-S4-t1.mp4",
+   "in": 1.8,
+   "dur": 2.4,
+   "push": [
+    1.04,
+    1.12
+   ],
+   "anchor": [
+    0.45,
+    0.5
+   ],
+   "y45": 300
+  },
+  {
+   "id": "S5",
+   "src": "../frames/FF-S5-r2.png",
+   "dur": 2.4,
+   "fill": 1.15,
+   "crop_y": 348,
+   "push": [
+    1.0,
+    1.04
+   ],
+   "anchor": [
+    0.5,
+    0.75
+   ],
+   "y45": 330,
+   "logo": {
+    "src": "../../inputs/photofigure-italianno-small-red.png",
+    "x": 860,
+    "y": 625,
+    "w": 260
+   }
+  }
+ ],
+ "captions": [
+  {
+   "text": "My dad never stopped missing Henry…",
+   "emoji": "❤️",
+   "start": 0.0,
+   "end": 4.0,
+   "y916": 380,
+   "y45": 230
+  },
+  {
+   "text": "So I turned their favorite photo into this.",
+   "emoji": "🥺",
+   "start": 4.0,
+   "end": 8.0,
+   "y916": 1420,
+   "y45": 1150
+  },
+  {
+   "text": "When he saw them together again… he broke down.",
+   "emoji": "",
+   "start": 8.0,
+   "end": 13.8,
+   "y916": 1440,
+   "y45": 1170
+  },
+  {
+   "text": "Get yours in my profile",
+   "emoji": "❤️",
+   "start": 13.8,
+   "end": 16.2,
+   "y916": 1640,
+   "y45": 1270
+  }
+ ],
+ "music": {
+  "src": "../../../../suncatcher-dog-memorial/ads/MJ4U-003-C0/_MUSIC/K09-lyria.mp3",
+  "offset": 36.0
+ }
+}

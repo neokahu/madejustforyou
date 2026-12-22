@@ -63,6 +63,7 @@ Evidence: `marketing/facebook-ads/MJ4U-ROSE-C0/K21/05-NOTES.md`, `K04/05-NOTES.m
 - A product at the frame edge in a close-up gets redrawn (round globe, no print) unless the product plate goes in as a second image (K02 4a).
 - "Laugh" in a silent close-up prompt tripped the audio moderation twice; "a wide, delighted grin, silent" passed (K02 4a).
 - A hand moving over a clear dome can erase the glass: describe a cloth falling from above with the hand off the product (K02 2b).
+- A painted figurine in a generated close-up (a "Shot 2: close-up" after a wide) turns photoreal: a real tiny man and dog, no resin finish. Keep one wide shot with the whole figure in view and pin "a small hand-painted resin statue with a matte painted finish ... never turning into real people" (PFN-DL-C0 S1 t1 vs r2, 2026-12-22).
 
 **Nano Banana Pro (frames)**
 - Draws a held product 1.2-1.6x too big, and grows small red boxes (<~18% of frame width) 1.5-2.75x. Draw the box at ~0.36 of the visible top surface; stand the product at the depth of the nearest face (0.85-1.15 of head height as seen). For held shots write a smaller size ("about half her head height") and check; if a size-right frame loses the print, restore the print with a tight crop-region edit of the product only.

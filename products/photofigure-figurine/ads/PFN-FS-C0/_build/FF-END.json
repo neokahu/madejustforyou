@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, extend it to a tall 9:16 frame: continue the plain warm cream backdrop above and the cream surface below the box, with a soft shadow under it. Keep the red box, its open flap, the blank ivory band, the garden backdrop and the figurine inside exactly as they are, the same size, centred. No letters or words anywhere.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-FS-C0/box-options/BOX-C2-garden.png"
+ ]
+}

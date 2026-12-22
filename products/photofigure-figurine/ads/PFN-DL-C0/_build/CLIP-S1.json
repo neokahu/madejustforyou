@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow push-in toward the gel block. The two gloved hands pull the amber gel apart from the torn top corner, tearing off soft wobbly chunks that drop onto the slate table and bounce. Shot 2: locked camera, close-up. The gloved fingers peel the last gel from the front of the figurine, freeing it. The figurine is the one in @image2 and stays exactly as in @image2: the man on the wooden bench, the German Shepherd beside him, the white base; it remains unchanged throughout, no deformation, no morphing. Ten fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/frames/FF-S1-t1.png",
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

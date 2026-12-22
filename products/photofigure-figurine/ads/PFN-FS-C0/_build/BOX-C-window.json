@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "4k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the exact figurine reference (keep it unchanged: the man on the small wooden bench, the German Shepherd, the white round base), create a premium packaging product photo, soft warm studio light, plain warm cream backdrop, front view. A tall magnetic-flap presentation box in deep brand red (#BE0C1D) soft-touch paper with a clear acrylic window on the front, through which the figurine from Image 1 is seen standing on a charcoal velvet plinth. Above the window, a flat plain ivory band square to the camera, framed by a thin gold foil line, empty. The flap is open to the side, lined in charcoal. Nothing printed or written anywhere: no text, no logo, no letters. Elegant luxury gift packaging, photorealistic.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/inputs/figure-front-2048.png"
+ ]
+}

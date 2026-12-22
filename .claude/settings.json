@@ -1,14 +1,48 @@
 {
   "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/pipeline/pipeline.py\" card",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
     "PreToolUse": [
       {
-        "matcher": "^Bash$|mcp__unifically__(generate_video|generate_image|edit_video|extend_video)|.*(submit_topview_canvas_generation_task|seedance|kling|veo3|wan_video|wan_image|hailuo|sora_video|atlas_generate|atlas_quick_generate|nano_banana|gpt_image|openai_4o_image|seedream|flux2_image|google_imagen4|ideogram_v3).*",
+        "matcher": "^Bash$|mcp__unifically__(generate_video|generate_image|edit_video|extend_video)|.*(submit_topview_canvas_generation_task|seedance|kling|veo3|wan_video|wan_image|hailuo|sora_video|atlas_generate|atlas_quick_generate|nano_banana|gpt_image|openai_4o_image|seedream|flux2_image|google_imagen4|ideogram_v3).*|mcp__plugin_chatcut_chatcut__(submit_image|submit_video|submit_video_remake|submit_avatar_video)|mcp__atlascloud__atlas_(generate_image|generate_video|quick_generate)|mcp__plenx__.*generat.*|mcp__kie.*",
         "hooks": [
           {
             "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR/research/scripts/generation-prompt-guard.py\"",
             "timeout": 5,
             "statusMessage": "Checking prompt against the documented method..."
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/dashboard/log_event.py\"",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/dashboard/log_event.py\"",
+            "timeout": 3
           }
         ]
       }

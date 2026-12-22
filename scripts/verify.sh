@@ -63,6 +63,9 @@ botsd='{"tool_name":"Bash","tool_input":{"command":"python3 ~/.claude/skills/bot
 echo "$botsd" | python3 "$guard" | grep -q '"permissionDecision": "deny"' || fail "guard did not block a bad BOTSD video prompt"
 echo "ok: blocks bad prompts on TopView/Atlas/kie MCP, Unifically, the kie CLI, PlenxAI and BOTSD job files; ignores other tools"
 
+step "Layer 2: video pipeline (stage checks, guard refuses every route outside the allowed stage)"
+python3 scripts/pipeline/pipeline.py selftest || fail "pipeline selftest"
+
 step "Layer 2: waste report counts rejected jobs as waste (CLAUDE.md frame-gate rule)"
 wl="$(mktemp -d)/ledger.csv"
 printf 'test_id,concept,media_type,status,charge_status,price_usd\nT,K01,video,keeper,charged,0.20\nT,K01,video,rejected,charged,0.20\nT,K01,video,failed-refunded,refunded,0.20\nT,K01,image,rejected,charged,0.01\n' > "$wl"

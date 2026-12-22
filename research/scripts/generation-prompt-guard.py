@@ -16,7 +16,9 @@ Routes covered: TopView, AtlasCloud and Unifically MCP tools, PlenxAI (plenx_run
 Bash (the official kie-cli.mjs `run`, or curl to /api/v1/jobs/createTask). The kie
 and Unifically routes were unguarded until 2026-11-27.
 
-Deliberate override, ACK-<RULE> (e.g. ACK-LENGTH) in any of:
+Since 2026-12-22 every paid call must also pass the pipeline gate (bash_gate / job_gate below):
+no PIPELINE.json, wrong stage, raw API calls and MCP generation are refused with no override.
+Prompt-method override (prompt rules only), ACK-<RULE> (e.g. ACK-LENGTH) in any of:
   - commandId (TopView), or anywhere in a Bash command (e.g. a trailing comment);
   - a one-shot file .claude/guard-ack (Unifically has no free-text field). It is
     deleted after the next generation call that goes through.
@@ -146,6 +148,113 @@ def _botsd_calls(cmd, cwd):
         out.append((model, job))
     return out
 
+# ---------------------------------------------------------------- pipeline gate (owner 2026-12-22)
+# Every paid image/video call goes through a job file under a build that runs scripts/pipeline/pipeline.py,
+# at the stage that allows it (images: "frames", videos: "clips"). No PIPELINE.json = refused.
+# Owner: "Build a rigid pipeline, enforce all the steps ... stop making up your own stuff." There is no ACK.
+HOSTS_KEYS = re.compile(r"botsd\.pro|plenxai\.com|api\.plenxai|api\.kie\.ai|atlascloud|unifically|"
+                        r"BOTSDPRO_TOKEN|PLENXAI_API_KEY|KIE_API_KEY|ATLASCLOUD_API_KEY", re.I)
+WRAPPER_NAMES = re.compile(r"plenx_run\.py|botsd\.py|plenx\.py|kie-cli\.mjs")
+EXECUTOR = re.compile(r"(^|[\s;&|(`$])(curl|wget|python[0-9.]*|node|bash|sh|zsh|perl|ruby|deno|bun|eval|exec|osascript|http|xh|nc)(\s|$)")
+GEN_MARK = re.compile(r"createTask|generat|submit|/run\b|\s-d\s|--data|\s-F\s|--form|-X\s*POST|\.post\(|\brun\(|\bcmd_run\b", re.I)
+READ_ONLY = re.compile(r"balance|price|status|history|models|credit|account|recordInfo|maintenance", re.I)
+# Repo files that only test the guard (they hold the strings on purpose).
+GUARD_TEST_FILES = ("scripts/verify.sh", "research/scripts/generation-prompt-guard.py", "scripts/pipeline/pipeline.py")
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+INIT = ("Every video build runs through scripts/pipeline/pipeline.py: "
+        "python3 scripts/pipeline/pipeline.py init <build> --ref <video> | --original <script>, then status.")
+# MCP generation tools have no job file, so they cannot be tied to a build stage: always refused.
+MCP_GEN = re.compile(r"chatcut__(submit_image|submit_video|submit_video_remake|submit_avatar_video)$|"
+                     r"atlascloud__atlas_(generate_image|generate_video|quick_generate)$|"
+                     r"mcp__plenx__.*generat|mcp__unifically__(generate|edit|extend)_|"
+                     r"submit_topview_canvas_generation_task|mcp__kie", re.I)
+
+def _pipeline():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("pipeline", os.path.join(REPO, "scripts", "pipeline", "pipeline.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+def job_gate(path, job, kind=None):
+    """A job file about to be sent. Deny reason or None."""
+    refs = list(job.get("images") or []) + list(job.get("reference_images") or [])
+    # Known failure (adapters README): Seedream 5.5 ignores cast and product references (PFN-COUPLE-C0 2026-12-22).
+    if "seedream" in str(job.get("model", "")).lower() and refs:
+        return ("[GATE-SEEDREAM] seedream ignores character/product references (adapters README). "
+                "Use gpt-image-2.5-flare (BOTSD) or nano-banana-pro (PlenxAI) for any frame with references.")
+    if kind:
+        job = dict(job, kind=kind)
+    try:
+        under, reason = _pipeline().guard_job(path, job)
+    except Exception as e:
+        return f"[PIPELINE] could not read the pipeline state ({e}). " + INIT
+    if not under:
+        return f"[PIPELINE] {os.path.relpath(path, REPO)} is not under a build with PIPELINE.json. " + INIT
+    return reason
+
+def _script_files(cmd, cwd):
+    """.py/.sh/.mjs/.js files a Bash command runs, if they sit in the repo or a temp folder."""
+    out = []
+    for t in re.findall(r"[^\s'\"<>|;&()]+\.(?:py|sh|mjs|js|cjs)\b", cmd):
+        p = os.path.abspath(os.path.join(cwd, os.path.expanduser(t)))
+        real = os.path.realpath(p)
+        if os.path.isfile(p) and (real.startswith(os.path.realpath(REPO)) or real.startswith(("/tmp", "/private/tmp", "/var/folders", "/private/var/folders"))):
+            out.append(p)
+    return out
+
+def bash_gate(cmd, cwd):
+    """Pipeline gate for a Bash command. Deny reason or None."""
+    # 1. Allowed wrappers with a job file: plenx_run.py <job>, botsd.py run <job>, plenx.py run <job>.
+    jobs = re.findall(r"(?:plenx_run\.py|botsd\.py\s+run|plenx\.py\s+run)\s+['\"]?([^\s'\"]+\.json)\b", cmd)
+    for j in jobs:
+        path = os.path.abspath(os.path.join(cwd, os.path.expanduser(j)))
+        try:
+            job = json.load(open(path))
+        except Exception:
+            return f"[PIPELINE] cannot read job file {j}."
+        r = job_gate(path, job)
+        if r:
+            return r
+    if re.search(r"plenx_run\.py\s+(?!.*\.json)|botsd\.py\s+run\b|plenx\.py\s+run\b", cmd) and not jobs:
+        return "[PIPELINE] a generation wrapper without a job file. One job file per call, under a pipeline build. " + INIT
+    # kie CLI / kie REST: allowed only with a job file under a pipeline build (kind from the model name).
+    if re.search(r"kie-cli\.mjs\S*\s+run\b", cmd) or "jobs/createTask" in cmd:
+        files = re.findall(r"[@\s'\"]([^\s'\"@$()]+\.json)\b", cmd)
+        if not files:
+            return "[PIPELINE] kie generation without a job file (--input \"$(cat job.json)\" or -d @job.json under a pipeline build). " + INIT
+        for f in files:
+            path = os.path.abspath(os.path.join(cwd, os.path.expanduser(f)))
+            try:
+                job = json.load(open(path))
+            except Exception:
+                return f"[PIPELINE] cannot read job file {f}."
+            model = job.get("model") or (re.search(r"run\s+(\S+)", cmd) or [None, ""])[1]
+            r = job_gate(path, job.get("input", job), kind=kie_kind(model) or "video")
+            if r:
+                return r
+        return None
+    if jobs:
+        return None
+    # 2. Raw API use: a host or key name with a program that can send it (curl, python -c, node ...).
+    if HOSTS_KEYS.search(cmd) and EXECUTOR.search(cmd):
+        if not (READ_ONLY.search(cmd) and not GEN_MARK.search(cmd)):
+            return ("[PIPELINE] a raw call to a generation API (host or key name in the command). "
+                    "Generate only through plenx_run.py / botsd.py run <job.json> under a pipeline build. " + INIT)
+    # 3. A script file that holds a host, a key name or a wrapper call and generates.
+    for f in _script_files(cmd, cwd):
+        relp = os.path.relpath(os.path.realpath(f), os.path.realpath(REPO))
+        if os.path.basename(f) in ("plenx_run.py", "botsd.py", "plenx.py", "kie-cli.mjs") or relp in GUARD_TEST_FILES:
+            continue  # wrappers are handled above; read-only subcommands pass
+        try:
+            text = open(f, errors="ignore").read()
+        except OSError:
+            continue
+        if (HOSTS_KEYS.search(text) or WRAPPER_NAMES.search(text)) and GEN_MARK.search(text):
+            return (f"[PIPELINE] {f} calls a generation API or wrapper. Run one job file per command through "
+                    "plenx_run.py / botsd.py run under a pipeline build, so each job is checked. " + INIT)
+    return None
+
 def kie_from_bash(cmd, cwd):
     """Find the kie or PlenxAI generation call in a Bash command.
     Returns None (no generation call), "UNREADABLE", "MULTI" (more than one
@@ -207,33 +316,35 @@ def main():
 
     if tool == "Bash":
         cmd = ti.get("command") or ""
-        found = kie_from_bash(cmd, data.get("cwd") or proj)
+        cwd = data.get("cwd") or proj
+        found = kie_from_bash(cmd, cwd)
+        g = bash_gate(cmd, cwd)
         if found is None:
+            if g:
+                deny(g)
             sys.exit(0)
         ack_text = cmd
         if found == "UNREADABLE":
-            if "ACK-UNREADABLE" in cmd.upper():
-                sys.exit(0)
             deny("BLOCKED: a kie.ai generation call whose prompt the guard cannot read.\n"
                  "[UNREADABLE] the prompt is built from a shell variable, a heredoc or a loop, so it "
                  "would go out unchecked.\n"
                  "    FIX: one call per prompt, with --input as inline JSON, --input \"$(cat file.json)\" "
-                 "or curl -d @file.json. A deliberate exception: ACK-UNREADABLE in the command, "
-                 "and say why to the user.")
+                 "or curl -d @file.json, under a pipeline build. No override.")
         if found == "MULTI":
-            if "ACK-MULTI" in cmd.upper():
-                sys.exit(0)
             deny("BLOCKED: more than one kie.ai generation call in one Bash command.\n"
                  "[MULTI] the guard checks one prompt per command, so the others would go out unchecked.\n"
                  "    FIX: one generation call per Bash command (run them as separate background "
-                 "commands for parallel jobs). Override ACK-MULTI only after checking every prompt.")
+                 "commands for parallel jobs).")
+        if g:
+            deny(g)
         model, inp = found
         kind = kie_kind(model)
         # Flatten to the MCP-style shape the rules below read.
         ti = dict(inp, model=model)
         tool = "kie-cli:" + model
-    elif any(t in tool for t in GEN_TOOLS):
-        ack_text = ti.get("commandId") or ""
+    elif MCP_GEN.search(tool) or any(t in tool for t in GEN_TOOLS):
+        deny("[PIPELINE] MCP generation tools are not allowed: they cannot be tied to a build stage. "
+             "Write a job file under the build and run it through plenx_run.py or botsd.py run. " + INIT)
     else:
         sys.exit(0)
 
