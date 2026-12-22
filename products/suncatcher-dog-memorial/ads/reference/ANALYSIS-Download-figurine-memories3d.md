@@ -15,3 +15,6 @@ Mechanism: tactile "freed from the mould" process hook → real reaction → fam
 Assets: real design export for a German Shepherd exists (`products/suncatcher-dog-memorial/ads/MJ4U-003-C0/designs/` e.g. "Alex"); confirm the name to use ("Henry" or another) and get the export with that name.
 Open owner decisions: (1) caption 2 wording (product is breed + name, not a photo); (2) first-person "my dad / I turned" reads as a real customer (our no-fake-testimonial rule): keep as acted creator-style or switch to third person.
 Rules: video BOTSD sd25hd; frame gate; real product reference only; product lock; captions in safe zones; product appears only with a story reason; casting matches captions.
+
+## Record time AND cost (owner 2026-12-22)
+Keep `BUILD-LOG.md` beside the build with a timestamp (`date -u +%FT%TZ`) at the start and end of each stage: analysis, script/captions, references, frames + frame gate, clips, edit, final QA. Report per stage and total: wall-clock time, owner waiting time (separately), number of jobs, cost and waste (`python3 scripts/waste_report.py <test-id>`).
