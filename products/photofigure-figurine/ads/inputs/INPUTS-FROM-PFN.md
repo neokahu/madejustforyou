@@ -12,3 +12,11 @@
 - Packaging/box: photofigure.net gives no box or packaging details (checked all 96 products, 2026-12-22).
 - Cost and time per run: ~/Desktop/photofigure-generated-images/video-ad-dad-dog/BUILD-LOG.md and the
   shopify-live-previewer ledger (experiment pfn-video-ad-dad-dog).
+
+## Logo (added 2026-12-22, for the gift box)
+- `photofigure-italianno-red.svg` / `.png`: the photofigure.net wordmark "Photo Figure" in Italianno script, brand red
+  #BE0C1D, transparent background, PNG 2400 px wide. Thin master: use on the box lid and large prints.
+- `photofigure-italianno-small-red.svg` / `.png`: same, slightly heavier strokes: use where the logo is small
+  (side of the box, a sticker, a card), anything under ~120 px tall on screen.
+- Keep clear space of at least the capital "P"'s height on every side. Don't stretch, recolour or redraw it; the
+  vector SVG is the source. The box colours that go with it: cream #FAF7F0, dark #1E2525.
