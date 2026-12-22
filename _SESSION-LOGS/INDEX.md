@@ -10,7 +10,21 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-17)
+## ⏸ IN PROGRESS — RESUME HERE  (as of 2026-12-22)
+
+**2026-12-22: Rose dome lamp test MJ4U-ROSE-C0 in production.** K21 "Roses that never made it to Friday" is **finished, v07 passed QA** (`products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/_CUTS/`). K04 and K02 are built but only as `*_v01-PREVIEW-PENDING` on PROVISIONAL generated lamps (owner was angry: built ahead of real product images, ~$5.60 spent on placeholders) — they wait on the owner dropping real personalizer previews into `designs/` per `designs/EXPORTS-NEEDED.md`, then need a shot-by-shot compare against the real lamp and a redo of any wrong shot (lamp must carry its real printed text). K01, K09, K10 not started, same block. Test total so far $14.15, 36% waste (`python3 scripts/waste_report.py MJ4U-ROSE-C0`). Full ruling log: `marketing/facebook-ads/MJ4U-ROSE-C0/BRIEF.md`. Topic: `topics/rose-dome-lamp/README.md`. Before any upload: owner phone check, `ad-content.json` + `upload_draft.py --validate-only`, full Meta plan confirmed with owner, Purchase optimization only.
+
+**Suncatcher (MJ4U-003): new reference target, nothing generated yet.** Owner wants `Download.mp4` (@figurine.memories3d, 16 s gel-block break-out → dad cries opening box → daughter hugs → figurine beside photo → CTA) replicated exactly with the product swapped to the dog memorial suncatcher (film-peel reveal as the hook equivalent). Two owner decisions open first: caption must not say "photo"; need a ruling on "my dad" first-person phrasing (conflicts with the no-fake-customer rule). Analysis: `products/suncatcher-dog-memorial/ads/reference/ANALYSIS-Download-figurine-memories3d.md`. Keep a `BUILD-LOG.md` (time + cost per stage) once this starts. Topic: `topics/suncatcher-build/README.md`.
+
+**New rules this session (apply to every build):** video always BOTSD `sd25hd`; music always AI (Lyria) + owner licence pass; frame gate before any clip (cut waste 48%→25-27%); max 2 retakes then change approach; `scripts/waste_report.py <test-id>`; no paid generation without a real sharp product reference (stop and ask); log time+cost per stage; printed-text products keep real text via a real photo passed into prompts; BOTSD quirks noted (reframes start frame, completes cut-off bodies, adds unasked rings, "laugh"/"button" pitfalls); prompt guard now covers BOTSD job files too; NBP red-box warning added for 3D-printed products; personalizer skin scale Fair < Light < Tan < Deep. BOTSD balance ~4,400-4,500 P (check `python3 ~/.claude/skills/botsd/scripts/botsd.py balance`); PlenxAI NBP often returns 1K instead of 2K.
+
+**Suggested skills next session:** `botsd` · `plenxai` · `rea-video` · `motion-prompt` · `short-form-video-captions` · `session-handoff` at wrap-up.
+
+Full detail: `sessions/2026-12-22-rose-lamp-c0-and-suncatcher-reference.md`.
+
+_Previous:_
+
+## ⏸ (older) resume block  (as of 2026-12-17)
 
 **2026-12-17: Nothing in flight here. NEXT session: build a video ad for the Valentine's Day product (confirm which MJ4U product with the owner first). Read `sessions/2026-12-17-meta-api-qa-final.md`. Also open: MJ4U-003 C0 final QA FAILED on all 24 files (`marketing/facebook-ads/MJ4U-003-C0/QA-FINAL-2026-12-09.md`), ads still PAUSED, owner to decide fixes + music licence. Meta token in `.env` is now the Employee system user (works for the Meta Ads MCP); Min ROAS is blocked until business verification.**
 
@@ -57,7 +71,8 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Area | State (1–2 lines) |
 |---|---|
-| Suncatcher MJ4U-003 | C0: all 10 ads approved 2026-12-05 (cine look, caption chains, shared Lyria track); 12 ads uploaded PAUSED (campaign 120253958320800556), in Hook Lab + Drive Task 12107; next owner sets live |
+| Suncatcher MJ4U-003 | C0: all 10 ads approved 2026-12-05 (cine look, caption chains, shared Lyria track); 12 ads uploaded PAUSED (campaign 120253958320800556), in Hook Lab + Drive Task 12107; next owner sets live. New reference target Download.mp4 for a future build, 2 owner decisions open |
+| Rose dome lamp MJ4U-ROSE | C0: K21 finished + QA passed; K04/K02 built on placeholder lamps, blocked on real previews; K01/K09/K10 not started; $14.15 spent, 36% waste |
 | Blanket MJ4U-012 | D1–D5 passed; no scripts, no character sets; child/adult casting open |
 | MJ4U-111 candle warmer | Ads live since 2026-08-09; checkout verified working + real orders (2026-10-08) |
 | Platforms | 2026-11-27: AtlasCloud ~$21, kie.ai 1,682 cr ($8.41, official skill/CLI), Unifically ~$2.86 (MCP). See video-gen-cost-alternatives-2026-11.md |
@@ -87,6 +102,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 | Character references | [topics/character-references](topics/character-references/README.md) |
 | Prompt-guard hook | [topics/prompt-guard-hook](topics/prompt-guard-hook/README.md) |
 | Suncatcher build | [topics/suncatcher-build](topics/suncatcher-build/README.md) |
+| Rose dome lamp | [topics/rose-dome-lamp](topics/rose-dome-lamp/README.md) |
 | Blanket build | [topics/blanket-build](topics/blanket-build/README.md) |
 | Testing-plan page | [topics/testing-plan-page](topics/testing-plan-page/README.md) |
 | Translation tooling | [topics/translation-tooling](topics/translation-tooling/README.md) |
@@ -102,6 +118,7 @@ Full detail: `sessions/2026-11-29-mj4u-003-c0-gate-b.md` (RESUME HERE); before t
 
 | Date | Log | Topics |
 |---|---|---|
+| 2026-12-22 | [rose-lamp-c0-and-suncatcher-reference](sessions/2026-12-22-rose-lamp-c0-and-suncatcher-reference.md) | rose-dome-lamp, suncatcher, platforms |
 | 2026-12-05 | [c0-all-approved-captions-music](sessions/2026-12-05-c0-all-approved-captions-music.md) | suncatcher, video-prompting, platforms |
 | 2026-12-03 | [c0-clips-and-35s-cuts](sessions/2026-12-03-c0-clips-and-35s-cuts.md) | suncatcher, video-prompting |
 | 2026-12-02 | [plenx-k06-and-5-concept-frames](sessions/2026-12-02-plenx-k06-and-5-concept-frames.md) | suncatcher, platforms, video-prompting |
