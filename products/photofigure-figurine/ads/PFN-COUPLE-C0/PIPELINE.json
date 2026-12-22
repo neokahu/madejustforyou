@@ -122,6 +122,11 @@
    "at": "2026-12-22 19:31",
    "what": "sample CP-5 refused: recipe held-figure-in-scene requires nano-banana-pro, but the PIPELINE-SIZECARD rule requires a GPT Image model (and a size card as Image 1) for every held-product frame; the two rules cannot both pass",
    "rule": "the held-product size-card rule must exempt (or be replaced by) the approved held-figure-in-scene recipe"
+  },
+  {
+   "at": "2026-12-23 00:44",
+   "what": "held couple figure looked pasted or wrong-sized until the owner's method: one pass with 3 refs (figure as Image 1 full-res, woman, man) and a short scene prompt; approved 'good much better'",
+   "rule": "held figures: one pass, product + each person as separate refs, size tied to two cues at the same depth ('about as tall as the flat of her palm, about half the height of her face'); recipe held-figure-3ref-one-pass"
   }
  ]
 }
