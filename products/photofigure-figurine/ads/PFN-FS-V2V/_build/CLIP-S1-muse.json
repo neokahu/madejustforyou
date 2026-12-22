@@ -1,0 +1,13 @@
+{
+ "shot": "S1",
+ "prompt": "【Editing Goal】\nEdit the video @Video1. Replace the figurine lifted out of the water with the figurine from @Image1: a grey-haired man in a navy cardigan sitting on a small wooden bench with his arm around a German Shepherd, on a round white base. Keep the black-gloved hand as it is.\n\n【Role of the Source Video】\n@Video1 is the sole editing master and governs the scene, camera position, light, the hand's grip and lift, the way the water streams and drips off the figurine, the water surface, occlusion relationships and event order.\n\n【Role of the Target Material】\n@Image1 is used for the figurine's front view, its painted colours, the bench, the dog, the round white base and its size against the hand.\n\n【Edit Objects and Scope】\nFigurine: remove the original man and dog figurine completely. There is exactly one figurine in the whole video: the man on the bench with the German Shepherd on its round white base. It is a rigid hand-painted resin figurine with a matte painted finish, wet and glossy as it comes out of the water, never real people or a real dog. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it.\nStaging: the gloved hand lifts the figure straight up out of the water by the top of its head, the figure facing the maker and the camera behind him.\nThe water keeps the same murky colour, ripples, streams and drops as in @Video1.\nExcept for the objects explicitly modified above, all other visible props and background elements in @Video1 remain unchanged and are not to be replaced or removed: the plastic tub, the shelves, the paint bottles and the figures on the shelf.\n\n【Timeline Inheritance】\nThe new figurine fills the original figurine's place with the same timing, path, tilt and lift, rising out of the water at the same moments. The hand movement, water movement and the camera remain as in @Video1. No subtitles. No music, no narration.",
+ "reference_videos": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/REF-lift-0-5s-clean.mp4"
+ ],
+ "reference_images": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/figure-front-1280.jpg"
+ ],
+ "ratio": "9:16",
+ "resolution": "720p",
+ "duration": 5
+}

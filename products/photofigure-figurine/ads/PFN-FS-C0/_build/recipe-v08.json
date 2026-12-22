@@ -1,0 +1,115 @@
+{
+ "name": "PFN-FS-C0_FS1",
+ "version": "v08",
+ "shots": [
+  {
+   "id": "S1",
+   "src": "../clips/CLIP-S1-web-edit.mp4",
+   "in": 0.0,
+   "dur": 5.0,
+   "y45": 250
+  },
+  {
+   "id": "S2",
+   "src": "../clips/_real/CLIP-S2-t1.mp4",
+   "in": 0.1,
+   "dur": 5.8,
+   "y45": 285
+  },
+  {
+   "id": "W",
+   "src": "../clips/_real/CLIP-W-t1.mp4",
+   "in": 0.2,
+   "dur": 1.7,
+   "y45": 285
+  },
+  {
+   "id": "Wj",
+   "src": "../clips/_real/CLIP-W-t1.mp4",
+   "in": 3.4,
+   "dur": 0.8,
+   "push": [
+    1.07,
+    1.07
+   ],
+   "anchor": [
+    0.45,
+    0.4
+   ],
+   "y45": 285
+  },
+  {
+   "id": "P",
+   "src": "../clips/_real/CLIP-P-r2.mp4",
+   "in": 0.3,
+   "dur": 4.6,
+   "y45": 285,
+   "xfade_in": 0.4
+  },
+  {
+   "id": "BOX",
+   "src": "../clips/_real/CLIP-BOX-t1.mp4",
+   "in": 0.2,
+   "dur": 3.6,
+   "xfade_in": 0.6,
+   "y45": 285
+  }
+ ],
+ "captions": [
+  {
+   "text": "I almost cried making this one",
+   "start": 0.1,
+   "end": 2.75,
+   "y916": 1380,
+   "y45": 1100
+  },
+  {
+   "text": "She lost her husband and their dog.",
+   "start": 2.75,
+   "end": 5.6,
+   "y916": 1380,
+   "y45": 1100
+  },
+  {
+   "text": "She brought me their favorite photo",
+   "start": 5.0,
+   "end": 7.9,
+   "y916": 400,
+   "y45": 200
+  },
+  {
+   "text": "so they could stay with her forever.",
+   "start": 7.9,
+   "end": 10.8,
+   "y916": 400,
+   "y45": 200
+  },
+  {
+   "text": "When she saw it…",
+   "size": 76,
+   "start": 10.9,
+   "end": 13.3,
+   "y916": 270,
+   "y45": 120
+  },
+  {
+   "text": "Make one from any photo",
+   "start": 13.4,
+   "end": 16.8,
+   "y916": 1530,
+   "y45": 1295
+  },
+  {
+   "text": "Link in my bio",
+   "emoji": "❤️",
+   "start": 17.5,
+   "end": 19.9,
+   "y916": 380,
+   "y45": 120
+  }
+ ],
+ "music": {
+  "src": "../../../../suncatcher-dog-memorial/ads/MJ4U-003-C0/_MUSIC/K09-lyria.mp3",
+  "offset": 36.0
+ }
+}

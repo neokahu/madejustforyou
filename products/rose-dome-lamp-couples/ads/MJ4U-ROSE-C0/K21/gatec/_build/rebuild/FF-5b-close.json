@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, Image 2 as the exact product reference for the lamp, its print and its printed lettering, Image 3 as the close-up lettering reference for the font, line breaks and layout, and Images 4 and 5 as the man's character reference, edit Image 1. Keep the close framing, the lamp's size and position at the lower right, the woman, her face, hair, red top and smile, their joined hands, the bed and the moonlit room exactly as in Image 1. Move the man a little to the right, sitting close beside her at frame-left, so his whole face is inside the frame, turned toward her with a warm smile; his full, thick warm-brown beard as in Image 4 and his grey tee; his hand still holding hers. Re-render the lamp as the exact lamp from Image 2, glowing, printed front square to camera, every line of lettering crisp and sharp. The rose dome lamp: a small clear dome on a round black base, 21 cm tall, its base narrower than a face. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and the oak. The printed couple and every printed word on the dome's front stay exactly as in Image 2: crisp white letters, same lines, same order, sharp and in focus. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/_build/rebuild/PLATE-5b-close.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/designs/K21.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/_build/texttest/K21-lettering-crop.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V3.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V1.png"
+ ]
+}

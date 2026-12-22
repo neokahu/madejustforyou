@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background, Images 2 and 3 as the man's and the woman's character references and Image 4 as the lamp's structure reference, create a photograph. Medium shot at a kitchen counter on a bright morning, eye level, 35mm, vertical frame, clear space above both heads. he keeps the face and hair of Image 2, clean-shaven, in an oatmeal knit sweater; she keeps the face, red curls, cream sweater and purple scarf of Image 3, her round glasses pushed up in her curls. He stands behind the counter in the centre-left, leaning on his left forearm on the counter, a pen in his right hand touching a blank yellow sticky-note pad lying flat on the counter, his eyes down on the note. Right beside his right hand on the counter, at the same depth as his face, stands a low square plain white gift box, lid off, white inside, about half as tall as the lamp, with the lamp standing in it, its printed couple facing camera. Far behind him at the big window on the right she stands looking out, softly out of focus, her whole body in frame, her round glasses sitting up on top of her head in her curls. The lamp is small: its height is about two thirds of his head height. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Bright daylight from the window at frame-right. Natural skin texture, true-to-life colour. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/LOC-KIT.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C1-Ben-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C2-Clara-V2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-UNLIT-tight.png"
+ ]
+}

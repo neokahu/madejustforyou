@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom; keep the starting framing of @image1 with the whole lamp in view. The woman lifts the lamp out of the box with both hands and raises it upright to her chest, its base settling on her two cupped palms, curious anticipation on her face. The man draws his hands back and leans back to watch her face, his hands coming to rest on his knees. Natural motion blur, visible skin texture. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Held upright and level, its base resting on two cupped palms at the chest, its top below the chin, a little shorter than the forearm. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Their faces, hair and clothes remain exactly as in @image1; both stay whole in frame; five fingers per hand.",
+ "images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/gatec/frames/FF-3a.png"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "prompt": "Using Image 1 as the composition, pose and scale reference, keep the whole scene exactly as it is: the room, all seven family members, the dog, their poses and the open kraft box on Grandma's lap. Replace the flat pasted ornament standing in the box with the real wooden ornament from Images 2 and 3, at the same size and position as in Image 1: standing upright in the box, front facing the camera, its lower part behind the front wall of the box, red tissue around it, lit by the same warm room light with a soft shadow. Grandma's right hand rests on the left rim of the box beside it and her left hand holds the right side of the box. Keep every face, hat, sweater and the framing the same.",
+ "image_input": [
+  "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/6fc4dbde-2b2c-4727-a342-b7b7527a4f82.jpg",
+  "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/02a915f4-2081-4902-a0ee-857e02095f9c.jpg",
+  "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/7b2489e3-59a0-475f-8fc0-27af2d622439.jpg"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

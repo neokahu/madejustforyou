@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "shot": "CP-2",
+ "pass": "scene",
+ "prompt": "Using Image 1 as the room and both people (faces, hair, clothes) and the other images as the cast's exact faces, create a real vertical photo. Medium two-shot in profile at coffee-table height, grey sofa, Valentine's evening: he at frame-left, she at frame-right. The box is a plain deep-red box about 20 cm long with a deep-red satin ribbon. He has a nervous, hopeful smile; she is curious. A small wooden photo frame stands soft on the coffee table at bottom-left. Staging: the closed gift box lies flat on her lap, ribbon tied, cover shut; his hands have just let go of it and go to his knee; she rests both hands on the box and looks from it up to his face. Light: L5 practical: a warm table lamp off-screen at frame-right is the only key, soft and amber, with a cool blue-hour window soft behind. She wears her dusty-pink cardigan over a white top and he wears his charcoal knit sweater; both ring fingers bare, five fingers on each hand. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. No faces in the top sixth; the room continues there, no flat band. No text.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/FF-CP-2-v2-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/CAST-HER-34-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/CAST-HIM-front-1280.jpg"
+ ]
+}

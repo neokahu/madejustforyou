@@ -60,3 +60,6 @@ Owner: "replicate the ref video exactly", box ridiculously big, one crying shot 
 
 ### PFN-FS-C0 v07 APPROVED by the owner (2026-12-22)
 Cuts: `PFN-FS-C0/cuts/PFN-FS-C0_FS1_916_v07.mp4`, `_45_v07.mp4` (21.1 s): lift out of water · brush painting · widow with the figure on her lap · figure beside the framed photo (orbit) · gift box end shot at golden hour (orbit #030, #103, #105), dissolves 0.4 s + 0.6 s into the last two shots. Box end clip $0.21. Gate: `PFN-FS-C0/GATE.md` (all ticked, owner go). Not committed, not uploaded.
+
+### PFN-FS-C0 v08 and PFN-DL-C0 v06 APPROVED by the owner (2026-12-22)
+Owner: "jelly peeling and water lifting both ok". Openings replaced by owner-run BOTSD web video edits (Seedance 2.6 edit mode, ~20 P each). Cuts: `PFN-FS-C0/cuts/PFN-FS-C0_FS1_{916,45}_v08.mp4` (20.5 s), `PFN-DL-C0/cuts/PFN-DL-C0_DL1_{916,45}_v06.mp4` (16.2 s). Not uploaded.

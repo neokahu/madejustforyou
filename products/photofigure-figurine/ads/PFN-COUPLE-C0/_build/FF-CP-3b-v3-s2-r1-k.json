@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "shot": "CP-3b",
+ "input": {
+  "prompt": "Using Image 1 as the background and composition reference and Image 2 as the exact product, place the open gift box with the figurine inside from Image 2 exactly inside the red rectangle in Image 1, filling the rectangle edge to edge and no larger, the whole open box with its open cover, lying flat. Copy it exactly and unchanged; it is a hand-painted resin statue, never real people; its clothes belong only to the figurine. Staging: the box lies flat on her knees; she swings the front cover open to the left with her right hand and looks down through the window at the figure resting inside on its back, the figure facing up at her. Size: the box about 20 cm long and 13.5 cm wide, about one and a half times as wide as her hand, with the 12 cm couple figure lying inside. Light: L5 practical: a warm table lamp off-screen at frame-right is the only key, soft and amber, with a cool blue-hour window soft behind. She wears her dusty-pink cardigan over a white top and he wears his charcoal knit sweater. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. Remove the red rectangle completely. Keep everything else in Image 1 unchanged. No text.",
+  "image_input": [
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/RB-CP-3b-r1.jpg",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/PLATE-BOX-FLAT-1280.jpg"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ },
+ "method": "red-box"
+}

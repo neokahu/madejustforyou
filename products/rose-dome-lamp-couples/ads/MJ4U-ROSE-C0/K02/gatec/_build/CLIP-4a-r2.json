@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow push-in toward her face, ending about 10 percent closer, the top of the lamp's dome staying at the bottom edge. With her right hand she slides her round glasses down from her curls onto her nose, leans a little toward the lamp below, and her face turns from polite to surprised, then breaks into a laugh. Natural motion blur, visible skin texture. The rose dome lamp is the tall clear dome on a black base from @image2 and keeps its exact size, just under head height, its base narrower than a face. Held upright and level, its base resting on two cupped palms at the chest, its top below the chin, a little shorter than the forearm. Its lights are off; the rose shows in the room light. Her face, hair, glasses and clothes remain exactly as in @image1; she stays whole in frame; five fingers per hand.",
+ "images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/gatec/frames/FF-4a.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-UNLIT-tight.png"
+ ]
+}

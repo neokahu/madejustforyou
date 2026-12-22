@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background, Images 2 and 3 as the man's and the woman's character references and Image 4 as the lamp's structure reference, and Image 5 as the lamp's size reference, create a photograph. Medium shot in a bedroom at night beside the walnut nightstand, eye level, 50mm, vertical frame, clear space above her head. he keeps the face and hair of Image 2, clean-shaven, in a grey t-shirt; she keeps the face and red curls of Image 3, her round glasses on her nose, in a lilac sleep t-shirt. She sits on the edge of the bed at frame-left, leaning toward the nightstand at frame-right, her whole head and shoulders in frame, her right arm reaching around the left side of the dome, her index fingertip touching the back edge of the lamp's black base, her face close beside the lamp. The lamp stands on the nightstand at the same distance from camera as her face, printed front toward camera, a small blank yellow note tucked against the left side of its base. He lies in the bed behind her, softly out of focus, watching her with a smile. The lamp is small: its height is about two thirds of her head height. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Warm, dim amber light from off-screen camera-left; the walls evenly dim. Natural skin texture, true-to-life colour. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/LOC-BED.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C1-Ben-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C2-Clara-V1g.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-UNLIT-tight.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/SC-STAND-K02.png"
+ ]
+}

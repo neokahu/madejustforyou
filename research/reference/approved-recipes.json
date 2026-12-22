@@ -1,0 +1,29 @@
+{
+ "_why": "Owner 2026-12-22: 'include all research and lessons from other products ... the more you work, the more it appears you did not add any rules'. Every image job must copy one of these owner-approved jobs: same model, same or higher resolution, same method. Add a job here only after the owner approved its frame.",
+ "recipes": {
+  "held-figure-in-scene": {
+   "job": "products/photofigure-figurine/ads/PFN-FS-C0/_build/FF-W.json",
+   "approved": "owner approved PFN-FS-C0 v07 (widow with the figure box on her lap), 2026-12-22",
+   "method": "one pass",
+   "notes": "NBP 4K business server, full-res figure photo, short plain prompt (~120 words), size tied to her hands; fixes only as small edits of that frame"
+  },
+  "fix-edit-of-approved-frame": {
+   "job": "products/photofigure-figurine/ads/PFN-FS-C0/_build/FF-W-r2.json",
+   "approved": "owner approved PFN-FS-C0 v07",
+   "method": "edit",
+   "notes": "Image 1 = the approved frame, keep everything, change one named thing"
+  },
+  "product-scene-end-shot": {
+   "job": "products/photofigure-figurine/ads/PFN-FS-C0/_build/FF-BOXHERO.json",
+   "approved": "owner 'render' then FS v07 'approve', 2026-12-22",
+   "method": "one pass",
+   "notes": "NBP 4K, box design + figure refs, logo composited after"
+  },
+  "held-figure-3ref-one-pass": {
+   "job": "products/photofigure-figurine/ads/PFN-COUPLE-C0/_build/SAMPLE-CP-5-3ref-r2.json",
+   "approved": "owner 'good much better' on the CP-5 sample, 2026-12-23",
+   "method": "one pass",
+   "notes": "NBP 4K on kie, refs: figure (Image 1, full res) + woman + man portraits, short scene prompt; size tied to two cues at the same depth: 'about as tall as the flat of her palm, about half the height of her face'"
+  }
+ }
+}

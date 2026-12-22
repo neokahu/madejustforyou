@@ -1,0 +1,103 @@
+{
+ "name": "PFN-DL-C0_DL1",
+ "version": "v06",
+ "shots": [
+  {
+   "id": "S1",
+   "src": "../clips/CLIP-S1-web-edit.mp4",
+   "in": 0.0,
+   "dur": 5.0,
+   "y45": 300
+  },
+  {
+   "id": "S2",
+   "src": "../clips/CLIP-S2-v2.mp4",
+   "in": 0.0,
+   "dur": 4.0,
+   "y45": 200
+  },
+  {
+   "id": "S3",
+   "src": "../clips/CLIP-S3-v2.mp4",
+   "in": 0.5,
+   "dur": 3.0,
+   "y45": 200
+  },
+  {
+   "id": "S4",
+   "src": "../clips/CLIP-S4-v2.mp4",
+   "in": 0.5,
+   "dur": 2.0,
+   "y45": 300
+  },
+  {
+   "id": "S5",
+   "src": "../../PFN-FS-C0/clips/_real/CLIP-BOX-t1.mp4",
+   "in": 0.2,
+   "dur": 2.6,
+   "xfade_in": 0.4,
+   "y45": 285
+  }
+ ],
+ "captions": [
+  {
+   "text": "My dad never stopped missing Henry…",
+   "emoji": "❤️",
+   "start": 0.0,
+   "end": 5.0,
+   "y916": 380,
+   "y45": 230,
+   "style": "outline",
+   "size": 58,
+   "maxw": 900
+  },
+  {
+   "text": "So I turned their favorite photo into this.",
+   "emoji": "🥺",
+   "start": 5.0,
+   "end": 9.0,
+   "y916": 230,
+   "y45": 170,
+   "style": "outline",
+   "size": 58,
+   "maxw": 900
+  },
+  {
+   "text": "When he saw them together again…",
+   "emoji": "",
+   "start": 9.0,
+   "end": 11.5,
+   "y916": 230,
+   "y45": 170,
+   "style": "outline",
+   "size": 58,
+   "maxw": 900
+  },
+  {
+   "text": "he broke down.",
+   "emoji": "",
+   "start": 11.5,
+   "end": 14.0,
+   "y916": 230,
+   "y45": 170,
+   "style": "outline",
+   "size": 58,
+   "maxw": 900
+  },
+  {
+   "text": "Get yours in my profile",
+   "emoji": "❤️",
+   "start": 14.0,
+   "end": 16.2,
+   "y916": 1640,
+   "y45": 1270,
+   "style": "outline",
+   "size": 58,
+   "maxw": 900
+  }
+ ],
+ "music": {
+  "src": "../../../../suncatcher-dog-memorial/ads/MJ4U-003-C0/_MUSIC/K09-lyria.mp3",
+  "offset": 36.0
+ }
+}

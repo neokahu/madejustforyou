@@ -11,8 +11,8 @@ Docs enforced:
   research/reference/seedance-prompt-method.md          (named shots, one move, constraints)
   research/reference/ai-film-studio.md                  (scale anchor, best-of-N, draft first)
 
-Routes covered: TopView, AtlasCloud and Unifically MCP tools, PlenxAI (plenx_run.py) and BOTSD
-(botsd.py run) job files, plus kie.ai through
+Routes covered: TopView, AtlasCloud and Unifically MCP tools, PlenxAI (plenx_run.py), BOTSD
+(botsd.py run) and kie.ai (scripts/kie_run.py run, since 2026-12-22) job files, plus kie.ai through
 Bash (the official kie-cli.mjs `run`, or curl to /api/v1/jobs/createTask). The kie
 and Unifically routes were unguarded until 2026-11-27.
 
@@ -148,13 +148,55 @@ def _botsd_calls(cmd, cwd):
         out.append((model, job))
     return out
 
+def _load_job(p, cwd):
+    """A job file path from a command: relative to the hook cwd, else as given (absolute or repo-relative)."""
+    for c in (os.path.join(cwd, os.path.expanduser(p)), os.path.expanduser(p), os.path.join(REPO, p)):
+        if os.path.isfile(c):
+            return os.path.abspath(c), json.load(open(c))
+    raise FileNotFoundError(p)
+
+def kie_job_view(job):
+    """A kie_run.py job ({kind, model, shot, input:{...}}) in the shape the pipeline gate reads:
+    prompt = input.prompt, images = every reference in input order (@file: paths and URLs)."""
+    inp = job.get("input") if isinstance(job.get("input"), dict) else {}
+    refs = []
+    def walk(v):
+        if isinstance(v, str) and (v.startswith("@file:") or v.startswith(("http://", "https://"))):
+            refs.append(v)
+        elif isinstance(v, list):
+            for x in v:
+                walk(x)
+        elif isinstance(v, dict):
+            for x in v.values():
+                walk(x)
+    for k, v in inp.items():
+        if k != "prompt":
+            walk(v)
+    kind = job.get("kind") or kie_kind(job.get("model", "")) or "video"
+    return dict(job, kind=kind, prompt=inp.get("prompt", ""), images=refs)
+
+def _kie_run_calls(cmd, cwd):
+    """kie.ai jobs run through scripts/kie_run.py run <job.json> <out> (added 2026-12-22: owner chose
+    kie.ai Nano Banana Pro for images). The prompt sits in input.prompt."""
+    out = []
+    for m in re.finditer(r"kie_run\.py\s+run\s+['\"]?([^\s'\"]+\.json)\b", cmd):
+        try:
+            _, job = _load_job(m.group(1), cwd)
+        except Exception:
+            out.append("UNREADABLE")
+            continue
+        kind = kie_job_view(job)["kind"]
+        model = "kie:" + str(job.get("model", "")) + ("-image" if kind == "image" else "-video")
+        out.append((model, job.get("input") if isinstance(job.get("input"), dict) else {}))
+    return out
+
 # ---------------------------------------------------------------- pipeline gate (owner 2026-12-22)
 # Every paid image/video call goes through a job file under a build that runs scripts/pipeline/pipeline.py,
 # at the stage that allows it (images: "frames", videos: "clips"). No PIPELINE.json = refused.
 # Owner: "Build a rigid pipeline, enforce all the steps ... stop making up your own stuff." There is no ACK.
 HOSTS_KEYS = re.compile(r"botsd\.pro|plenxai\.com|api\.plenxai|api\.kie\.ai|atlascloud|unifically|"
                         r"BOTSDPRO_TOKEN|PLENXAI_API_KEY|KIE_API_KEY|ATLASCLOUD_API_KEY", re.I)
-WRAPPER_NAMES = re.compile(r"plenx_run\.py|botsd\.py|plenx\.py|kie-cli\.mjs")
+WRAPPER_NAMES = re.compile(r"plenx_run\.py|botsd\.py|plenx\.py|kie-cli\.mjs|kie_run\.py")
 EXECUTOR = re.compile(r"(^|[\s;&|(`$])(curl|wget|python[0-9.]*|node|bash|sh|zsh|perl|ruby|deno|bun|eval|exec|osascript|http|xh|nc)(\s|$)")
 GEN_MARK = re.compile(r"createTask|generat|submit|/run\b|\s-d\s|--data|\s-F\s|--form|-X\s*POST|\.post\(|\brun\(|\bcmd_run\b", re.I)
 READ_ONLY = re.compile(r"balance|price|status|history|models|credit|account|recordInfo|maintenance", re.I)
@@ -216,6 +258,19 @@ def bash_gate(cmd, cwd):
         r = job_gate(path, job)
         if r:
             return r
+    # kie_run.py run <job>: same gate, with the kie input mapped to prompt/images (kie_job_view).
+    kie_jobs = re.findall(r"kie_run\.py\s+run\s+['\"]?([^\s'\"]+\.json)\b", cmd)
+    for j in kie_jobs:
+        try:
+            path, job = _load_job(j, cwd)
+        except Exception:
+            return f"[PIPELINE] cannot read job file {j}."
+        r = job_gate(path, kie_job_view(job))
+        if r:
+            return r
+    if re.search(r"kie_run\.py\s+run\b", cmd) and not kie_jobs:
+        return "[PIPELINE] kie_run.py run without a job file. One job file per call, under a pipeline build. " + INIT
+    jobs = jobs + kie_jobs
     if re.search(r"plenx_run\.py\s+(?!.*\.json)|botsd\.py\s+run\b|plenx\.py\s+run\b", cmd) and not jobs:
         return "[PIPELINE] a generation wrapper without a job file. One job file per call, under a pipeline build. " + INIT
     # kie CLI / kie REST: allowed only with a job file under a pipeline build (kind from the model name).
@@ -240,11 +295,11 @@ def bash_gate(cmd, cwd):
     if HOSTS_KEYS.search(cmd) and EXECUTOR.search(cmd):
         if not (READ_ONLY.search(cmd) and not GEN_MARK.search(cmd)):
             return ("[PIPELINE] a raw call to a generation API (host or key name in the command). "
-                    "Generate only through plenx_run.py / botsd.py run <job.json> under a pipeline build. " + INIT)
+                    "Generate only through plenx_run.py / botsd.py run / kie_run.py run <job.json> under a pipeline build. " + INIT)
     # 3. A script file that holds a host, a key name or a wrapper call and generates.
     for f in _script_files(cmd, cwd):
         relp = os.path.relpath(os.path.realpath(f), os.path.realpath(REPO))
-        if os.path.basename(f) in ("plenx_run.py", "botsd.py", "plenx.py", "kie-cli.mjs") or relp in GUARD_TEST_FILES:
+        if os.path.basename(f) in ("plenx_run.py", "botsd.py", "plenx.py", "kie-cli.mjs", "kie_run.py") or relp in GUARD_TEST_FILES:
             continue  # wrappers are handled above; read-only subcommands pass
         try:
             text = open(f, errors="ignore").read()
@@ -259,7 +314,7 @@ def kie_from_bash(cmd, cwd):
     """Find the kie or PlenxAI generation call in a Bash command.
     Returns None (no generation call), "UNREADABLE", "MULTI" (more than one
     call: only one per command can be checked), or (model, input dict)."""
-    calls = _kie_calls(cmd, cwd) + _plenx_calls(cmd, cwd) + _botsd_calls(cmd, cwd)
+    calls = _kie_calls(cmd, cwd) + _plenx_calls(cmd, cwd) + _botsd_calls(cmd, cwd) + _kie_run_calls(cmd, cwd)
     if not calls:
         return None
     if "UNREADABLE" in calls:

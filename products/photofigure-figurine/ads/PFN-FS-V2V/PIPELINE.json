@@ -1,0 +1,52 @@
+{
+ "build": "products/photofigure-figurine/ads/PFN-FS-V2V",
+ "created": "2026-12-22 17:49",
+ "stage": "clips",
+ "ref": "products/suncatcher-dog-memorial/ads/reference/figurinestudio-7643102173273902350.mp4",
+ "original": null,
+ "history": [
+  {
+   "stage": "brief",
+   "at": "2026-12-22 17:49",
+   "by": "init"
+  },
+  {
+   "stage": "read",
+   "at": "2026-12-22 17:49",
+   "by": "advance"
+  },
+  {
+   "stage": "plan",
+   "at": "2026-12-22 17:49",
+   "by": "advance"
+  },
+  {
+   "stage": "frames",
+   "at": "2026-12-22 17:49",
+   "by": "advance"
+  },
+  {
+   "stage": "frames-go",
+   "at": "2026-12-22 17:49",
+   "by": "advance"
+  },
+  {
+   "stage": "clips",
+   "at": "2026-12-22 17:49",
+   "by": "owner-go"
+  }
+ ],
+ "owner_go": {
+  "frames-go": {
+   "words": "and for the water lifting video, do the same process, do video from video to see how it turn out",
+   "at": "2026-12-22 17:49"
+  }
+ },
+ "issues": [
+  {
+   "at": "2026-12-22 18:06",
+   "what": "kie Muse video 2.0 edit: the kie CLI task call aborted at its 30 s client timeout twice (no task id returned, balance unchanged at 999.45), and once the max-credits pre-check refused: no verified catalog price for muse/video-2-0",
+   "rule": "for kie video jobs with reference videos, raise the CLI fetch timeout and confirm a task id before any retry; skip the max-credits pre-check for muse/video-2-0 until the catalog lists it (known price 6 credits/s)"
+  }
+ ]
+}

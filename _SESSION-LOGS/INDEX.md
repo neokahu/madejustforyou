@@ -10,7 +10,16 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ RESUME HERE  (as of 2026-12-22, photofigure session)
+## ⏸ RESUME HERE  (as of 2026-12-23, photofigure)
+
+**Read first:** `sessions/2026-12-23-photofigure-v2v-rules-couple-sample.md` (self-contained), then `scripts/pipeline/CARD.md` (RULE ZERO sample first, RULE ONE approved recipes).
+
+**Approved:** PFN-DL-C0 v06 and PFN-FS-C0 v08 (openings = owner-run BOTSD web video edits). Not uploaded.
+**NEXT:** (1) PFN-COUPLE-C0: sample CP-5 approved; build the other frames with the same one-pass 3-reference recipe, one at a time, then sheets to the owner. (2) Redo the over-acted emotion shots with `research/reference/real-face-reactions-2026-12.md`, one sample first. (3) Plain pipeline pages for the script and video-to-video paths. (4) DONE 2026-12-23: rules at the moment of use (STAGE_RULES per stage, refusals quote the rule; step 3 = short rule card, full read only with "new_kind"). Was: turn rules into guard checks where possible; `pipeline.py status` prints the 5-10 rules for the current stage; keep the full read only for a new product type or shot kind; every guard refusal quotes the exact rule and doc line. Why: rules read at the start were forgotten mid-build (never-composite, scale doc), while the guard caught every mistake it could test.
+
+_Previous:_
+
+## ⏸ (older) RESUME  (as of 2026-12-22, photofigure session)
 
 **Read first:** `scripts/pipeline/README.md` (pipeline is mandatory, guard blocks generation outside the stage), `research/reference/PIPELINE-LESSONS.md`, CLAUDE.md rules added 2026-12-22.
 

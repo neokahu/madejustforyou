@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow push-in toward the woman at the window, ending about 8 percent closer, the man's shoulder staying at the left edge. The man looks up at her, then lowers his eyes and writes a short second line on the yellow note, lifting his pen hand clear of the note at the end. She turns her head from the window toward him with a small curious smile. Natural motion blur, visible skin texture. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. Their faces, hair and clothes remain exactly as in @image1; both stay whole in frame; five fingers per hand.",
+ "images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/gatec/frames/FF-2a.png"
+ ]
+}

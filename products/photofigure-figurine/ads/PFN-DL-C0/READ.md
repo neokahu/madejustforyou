@@ -49,3 +49,6 @@ applies: S5 becomes a generated clip with a #027 move (v01 used a still with an 
 > Readability treatments rank: **solid background box > text outline/stroke > drop shadow > font color alone.**
 > Universal cross-platform safe band: **~900×1400 centered** (design text/faces/CTA inside it).
 applies: white text with a black outline (no box) as v01, outline at least 2 px; each card placed in a safe zone clear of faces and the figure.
+
+## v02 re-read (2026-12-22, new session, all ten docs read in full)
+applies to v02: box refs EMPTY (PIPELINE-LESSONS couple box); gpt-image-2.5-flare for edits, no Seedream with refs (adapters README); S4 arc #030 is an owner request against the "no orbit around held product" default, so the figure is pinned to its size against the hand and the face stays out of frame; S5 end shot = lit scene with #030 orbit, logo composited on the frame before the clip (FS-C0 v07 method), joined by a 0.4 s dissolve (camera-and-transitions rule 7).

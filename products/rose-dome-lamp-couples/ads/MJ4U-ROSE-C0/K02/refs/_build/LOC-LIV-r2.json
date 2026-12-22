@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image, edit it: remove the floor lamp at the right edge of the room and continue the plain warm wall and floor where it stood. The warm golden light still falls on the sofa from an off-screen source at camera-right. Keep the sage-green sofa, cushions, throw, the blue dusk window, the coffee table edge and the framing exactly as in Image 1.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/LOC-LIV.png"
+ ]
+}

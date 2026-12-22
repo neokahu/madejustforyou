@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom; keep the starting framing of @image1 with the whole lamp in view. The woman leans in and reaches both hands toward the box, smiling, curious, her fingertips stopping at the box rim. The man holds the box steady in both hands, watching her face with a small hopeful smile. Natural motion blur, visible skin texture. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Their faces, hair and clothes remain exactly as in @image1; both stay whole in frame; five fingers per hand.",
+ "images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/gatec/frames/FF-HB.png"
+ ]
+}

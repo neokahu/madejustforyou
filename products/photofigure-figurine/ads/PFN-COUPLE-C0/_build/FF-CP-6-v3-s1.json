@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "shot": "CP-6",
+ "pass": "scene",
+ "prompt": "Using Image 1 as the room and both people (faces, hair, clothes) and the other images as the cast's exact faces, create a real vertical photo. Medium two-shot, eye level; her hair soft in the right foreground, his face beyond, smiling, eyes closed. Staging: she leans into his side on the sofa and rests her right hand on his chest, the figure standing on her palm and facing her so she can look down at it; seen over her right shoulder, its front shows at about three-quarter; his arm wraps her shoulders and his cheek rests on her hair. Size: the couple figure about 12 cm tall and 5.5 cm wide at its base, about a third as wide as her head, a little shorter than her hand from wrist to fingertips. In this pass her right hand rests open and EMPTY, palm up, on his chest: the figurine is added in the next pass. Light: L4 warm joy: warm lamp light from frame-right as the soft key, soft bounce fill from the cream wall, a thin warm rim light on their hair from behind, gentle 2:1 contrast. She wears her dusty-pink cardigan over a white top and he wears his charcoal knit sweater; both ring fingers bare, five fingers on each hand. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. Top sixth: plain wall, no faces. No text.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/FF-CP-2-v2-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/CAST-HER-34-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/CAST-HIM-front-1280.jpg"
+ ]
+}

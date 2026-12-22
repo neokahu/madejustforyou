@@ -1,0 +1,16 @@
+{
+ "atlas_prediction": "d3348662aed14309b202b51a902621c3",
+ "atlas_input": {
+  "model": "google/nano-banana-pro/edit",
+  "params": {
+   "prompt": "Using image 1 as the base photo, keep its composition, camera angle, lighting, blurred tree background and the ornament's size, position and outline exactly as they are. Using image 2 as the artwork reference for the ornament, make the six small name labels on the white snow ledge read Bailey, Mary, Jacob, Kobe, Susan, Luna from left to right, in the same brown rounded lettering, crisp and correctly spelled; the large wooden year 2026 stays as it is. Sharpen the printed figures to match image 2. Keep the gold cord, the wooden tab and the fir branch unchanged. Photographic, shallow depth of field.",
+   "images": [
+    "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/9f6f0081-ef66-4362-b2f7-f1c88dc26d9f.png",
+    "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/d2242d98-dd69-4fa9-854f-0ea3bbdbee57.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "resolution": "2k",
+   "output_format": "png"
+  }
+ }
+}

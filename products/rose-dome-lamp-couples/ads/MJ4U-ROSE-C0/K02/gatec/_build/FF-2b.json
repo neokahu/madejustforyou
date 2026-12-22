@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background, Image 2 as the man's character reference and Image 3 as the lamp's structure reference, create a photograph. Medium close-up of the man at the kitchen counter on a bright morning, three-quarter view, eye level, 50mm, vertical frame, clear space above his head. He keeps the face and sandy-blond side-parted hair of Image 2, clean-shaven, now in an oatmeal knit crewneck with the sleeves pushed up. On the counter in the lower right, right in front of him at the same depth as his face, stands an open plain white gift box with the lamp in it, printed front toward camera, the corner of a blank yellow note tucked beside the lamp inside the box. His right hand holds a striped dish towel by one corner just above the box,, a playful half-grin. The lamp is small: its height is about two thirds of his head height. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Daylight from a window at frame-right. Natural skin texture, true-to-life colour. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/LOC-KIT.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C1-Ben-V2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-UNLIT-tight.png"
+ ]
+}

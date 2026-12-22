@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "4:5",
+ "prompt": "Using Image 1 as the base image, edit only the small printed man's face on the front of the dome: he is clean-shaven, a smooth bare chin and jaw, same sandy-blond hair and kissing pose. Keep everything else exactly as in Image 1: the woman, the amethyst rose, the dome, the base, the leaves, the hearts, the light and the framing. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/product/P-CLEAN-K02-UNLIT.png"
+ ]
+}

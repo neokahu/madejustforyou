@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: locked camera, no zoom; keep the starting framing of @image1 with the whole lamp in view. The woman presses her fingertip on the rim of the lamp's black base and draws her hand back; right after the press the tiny lights inside the dome come on, warm like @image2. She smiles at the lit rose; the man behind her smiles at her. Natural motion blur, visible skin texture. The rose dome lamp keeps its exact size, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and surfaces. The printed couple stays small on the front; no lettering appears on the dome. Their faces, hair and clothes remain exactly as in @image1; both stay whole in frame; five fingers per hand.",
+ "images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/gatec/frames/FF-5b.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-LIT-tight.png"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the base image and character reference, edit it: the woman now wears her round tortoiseshell glasses on her nose, resting on her ears, the same glasses that were up in her curls; her curls fall free on top of her head. Keep her face, freckles, smile, red curls, cream sweater, purple scarf, the backdrop, the light and the framing exactly as in Image 1.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C2-Clara-V1.png"
+ ]
+}

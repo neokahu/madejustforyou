@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: very subtle handheld camera, a slight sway only; keep the starting framing of @image1, the empty headroom above their heads and the whole lamp in view. The woman pulls the man toward her by his hand and leans back into the pillows, laughing; he laughs and lets himself fall back beside her, his right arm landing across her waist. Natural motion blur, visible skin texture. The rose dome lamp is the clear dome on a black base from @image2 and keeps its exact size, just under head height, its base narrower than a face. Standing upright on the nightstand. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and surfaces. The lamp stays still on the nightstand. The printed lettering and the printed couple on the dome stay sharp and unchanged, exactly as in @image1, every line of white lettering in the same place. Their faces and his full beard remain exactly as in @image1; five fingers per hand.",
+ "images": [
+  "@file:frames/rebuild/FF-5b-headroom-crop.png",
+  "@file:../../designs/K21.png"
+ ]
+}

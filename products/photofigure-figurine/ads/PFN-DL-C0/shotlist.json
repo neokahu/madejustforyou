@@ -5,52 +5,172 @@
  "refs": [
   {
    "file": "products/photofigure-figurine/ads/inputs/figure-front-2048.png",
-   "shows": "the real figure, front view only: dad on a bench with the German Shepherd, painted resin on a white round base (product lock, owner-approved)"
+   "shows": "the real figure, front view only: dad on a bench with the German Shepherd, painted resin on a white round base (product lock, owner-approved)",
+   "product": true
   },
   {
    "file": "products/photofigure-figurine/ads/inputs/source-photo-1728x2304.png",
-   "shows": "the source photo of dad and Henry the German Shepherd: dad's face for casting and the printed photo in S4/S5"
+   "shows": "the source photo of dad and Henry the German Shepherd: dad's face for casting and the printed photo in S4/S5",
+   "product": false
   },
   {
    "file": "frames/FF-S1-t1.png",
-   "shows": "S1 frame 1: figure fully inside the amber gel block in gloved hands, slate table, plant behind (start frame and scene ref for frames 2 and 3)"
+   "shows": "S1 frame 1: figure fully inside the amber gel block in gloved hands, slate table, plant behind (start frame and scene ref for frames 2 and 3)",
+   "product": true
   },
   {
    "file": "frames/FF-S1b-t1.png",
-   "shows": "S1 frame 2: gel torn off the top, head and dog bare, gel on the lower half (end of clip A, start of clip B)"
+   "shows": "S1 frame 2: gel torn off the top, head and dog bare, gel on the lower half (end of clip A, start of clip B)",
+   "product": true
   },
   {
    "file": "frames/FF-S1c-t1.png",
-   "shows": "S1 frame 3: figure fully free of gel in the gloved hands (end frame of clip B)"
+   "shows": "S1 frame 3: figure fully free of gel in the gloved hands (end frame of clip B)",
+   "product": true
   },
   {
    "file": "frames/FF-S2-t1.png",
-   "shows": "S2 frame: dad at the granite counter opening the box (start frame, and scene/cast ref for S3)"
+   "shows": "S2 frame: dad at the granite counter opening the box (start frame, and scene/cast ref for S3)",
+   "product": false
   },
   {
    "file": "frames/FF-S3-t1.png",
-   "shows": "S3 frame: dad crying, daughter entering from the right"
+   "shows": "S3 frame: dad crying, daughter entering from the right",
+   "product": false
   },
   {
    "file": "frames/FF-S4-r2.png",
-   "shows": "S4 frame: a hand holds the figure in front of the printed source photo"
+   "shows": "S4 frame: a hand holds the figure in front of the printed source photo",
+   "product": true
   },
   {
-   "file": "frames/FF-S5-r2.png",
-   "shows": "S5 frame: figure beside the framed photo, plain gift box behind (logo composited in the edit)"
+   "file": "products/photofigure-figurine/ads/PFN-FS-C0/box-options/BOX-C2-garden.png",
+   "shows": "the photofigure red window gift box (open flap, ivory band, garden backdrop) WITH the old dad + dog figure inside: used ONLY as the base image of the edit that empties it (BOX-C2-empty)",
+   "product": true
+  },
+  {
+   "file": "refs/BOX-C2-empty.png",
+   "shows": "the photofigure red window gift box, EMPTY (no figure), front flap open on the left, blank ivory band with gold line, painted garden backdrop, charcoal plinth (box design reference)",
+   "product": false
+  },
+  {
+   "file": "refs/figure-front-1280.jpg",
+   "shows": "the real figure, front view (1280 px JPEG copy of inputs/figure-front-2048.png: BOTSD drops large refs)",
+   "product": true
+  },
+  {
+   "file": "refs/source-photo-1280.jpg",
+   "shows": "the source photo of dad and Henry (1280 px JPEG copy)",
+   "product": false
+  },
+  {
+   "file": "refs/BOX-C2-empty-1280.jpg",
+   "shows": "the photofigure red window gift box, EMPTY, blank ivory band (1280 px JPEG copy)",
+   "product": false
+  },
+  {
+   "file": "refs/FF-S2-t1-1280.jpg",
+   "shows": "v01 S2 frame: dad at the granite counter, kitchen, cast + scene base for the S2 edit (1280 px JPEG)",
+   "product": false
+  },
+  {
+   "file": "refs/FF-S3-t1-1280.jpg",
+   "shows": "v01 S3 frame: dad crying, daughter hugging, cast + scene base for the S3 edit (1280 px JPEG)",
+   "product": false
+  },
+  {
+   "file": "refs/FS-BOXHERO-t1-1280.jpg",
+   "shows": "owner-approved PFN-FS-C0 end shot: the red window gift box open on a walnut table at golden hour with THIS ad's exact dad + German Shepherd figure inside, blank ivory band (S5 base image)",
+   "product": true
+  },
+  {
+   "file": "refs/BOX-C2-figure-1280.jpg",
+   "shows": "the red window gift box with THIS ad's exact dad + German Shepherd figure inside (same product as inputs/figure-front), blank band: box + figure reference for S2/S3",
+   "product": true
+  },
+  {
+   "file": "products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-BOXHERO-logo.png",
+   "shows": "owner-approved FS end frame: open red gift box with this exact figure, real logo composited, golden hour (S5 frame, reused unchanged)",
+   "product": true
+  },
+  {
+   "file": "refs/PLATE-BOX-S2-1280.jpg",
+   "shows": "plate: the open red gift box on the granite kitchen counter with THIS exact figure standing in white tissue, lid open at the back, kitchen behind, no people (base image for S2 and S3)",
+   "product": true
+  },
+  {
+   "file": "refs/FF-S2-v6-1280.jpg",
+   "shows": "S2 v6 frame: dad in grey sweatshirt opening the small red box on the counter, the exact figure lying in tissue facing up at him (base for S3)",
+   "product": true
+  },
+  {
+   "file": "refs/RB-S2.jpg",
+   "shows": "S2 scene (dad at the counter) with a solid red box drawn where the gift box goes, sized against his hand",
+   "product": false,
+   "red_box": true
+  },
+  {
+   "file": "refs/NBP-PLATE-S2.jpg",
+   "shows": "NBP plate: the open red gift box with THIS exact figure lying on its back in tissue, face up",
+   "product": true
+  },
+  {
+   "file": "refs/FF-S2-v8.jpg",
+   "shows": "S2 v8 frame: dad at the counter, the open red box with THIS exact figure lying in tissue beside his hand (base for S3)",
+   "product": true
+  },
+  {
+   "file": "refs/clipstart/S1A.jpg",
+   "shows": "clip start/end frame S1A (JPEG copy of frames/FF-S1-t1.png, owner go 'ok go')",
+   "product": true
+  },
+  {
+   "file": "refs/clipstart/S1B.jpg",
+   "shows": "clip start/end frame S1B (JPEG copy of frames/FF-S1b-t1.png, owner go 'ok go')",
+   "product": true
+  },
+  {
+   "file": "refs/clipstart/S1C.jpg",
+   "shows": "clip start/end frame S1C (JPEG copy of frames/FF-S1c-t1.png, owner go 'ok go')",
+   "product": true
+  },
+  {
+   "file": "refs/clipstart/S2.jpg",
+   "shows": "clip start/end frame S2 (JPEG copy of frames/FF-S2-v8-logo.png, owner go 'ok go')",
+   "product": true
+  },
+  {
+   "file": "refs/clipstart/S3.jpg",
+   "shows": "clip start/end frame S3 (JPEG copy of frames/FF-S3-v8-logo.png, owner go 'ok go')",
+   "product": true
+  },
+  {
+   "file": "refs/clipstart/S4.jpg",
+   "shows": "clip start/end frame S4 (JPEG copy of frames/FF-S4-r2.png, owner go 'ok go')",
+   "product": true
+  },
+  {
+   "file": "refs/clipstart/S1A-last.jpg",
+   "shows": "the real last frame of clip S1A v3 (start of S1B, so the peel is one continuous action)",
+   "product": true
+  },
+  {
+   "file": "refs/video/REF-peel-0-5s-clean.mp4",
+   "shows": "Download.mp4 0-5 s (owner's reference peel), audio removed, TikTok watermark and caption removed: edit master",
+   "product": false
   }
  ],
  "shots": [
   {
-   "id": "S1A",
+   "id": "S1",
    "source": "reference",
    "time": [
     0.0,
-    2.5
+    5.0
    ],
-   "what": "Reference shot 1, first half: CU, gloved hands tear the amber gel down from the top of the dad + German Shepherd figure, chunks drop on the dark slate table, plant behind (frame 1 -> frame 2)",
-   "camera": "#027 Dolly in, slow 8% push across A and B, done in the edit; clip generated locked (#175) because the product is held",
-   "light": "L5 warm practical",
+   "what": "Reference shot 1, starting half peeled: head and dog already free, the gloved hands peel the rest of the amber gel off the lower half and base in one continuous pull until the figure stands free",
+   "camera": "#034 Handheld, inherited from the reference video (BOTSD web edit, owner-run)",
+   "light": "L5: a warm practical lamp off-screen at frame-left is the only key on the hands and the amber gel, soft shadow on the right, cool dim room behind",
    "join_in": "open",
    "join_out": "cut-on-action",
    "caption": {
@@ -61,26 +181,19 @@
     "zone": "top strip y 250-470"
    },
    "kind": "clip",
-   "frame": "frames/FF-S1-t1.png",
-   "last_frame": "frames/FF-S1b-t1.png",
-   "clip": "clips/CLIP-S1A.mp4"
-  },
-  {
-   "id": "S1B",
-   "source": "reference: shot 1 second half, same shot built as clip B joined by a cut on action (GATE.md)",
-   "time": [
-    2.5,
-    5.0
-   ],
-   "what": "Reference shot 1, second half: the hands peel the last gel off the lower half and base, figure free and dry (frame 2 -> frame 3)",
-   "camera": "#027 Dolly in, the same edit push continues across the cut; clip generated locked (#175)",
-   "light": "L5 warm practical",
-   "join_in": "cut-on-action",
-   "join_out": "cut-on-action",
-   "kind": "clip",
    "frame": "frames/FF-S1b-t1.png",
-   "last_frame": "frames/FF-S1c-t1.png",
-   "clip": "clips/CLIP-S1B.mp4"
+   "clip": "clips/CLIP-S1-web-edit.mp4",
+   "staging": "the maker holds the jelly block in both hands above the table and peels the jelly off, the figure facing the maker; torn jelly drops onto the table",
+   "product_box": [
+    115,
+    468,
+    653,
+    1018
+   ],
+   "size": "figure about 12 cm tall on a 13 cm base, shorter than the gloved hand's palm plus fingers",
+   "people": true,
+   "owner_approved_frame": "owner: \"accept the 3 frames\" (2026-12-22, OWNER-NOTES)",
+   "owner_request": "owner-request: seedance 6 allows to input video as ref. crop the jelly peeling part from original video, then test this prompt, of course modify it to fit to our current figure"
   },
   {
    "id": "S2",
@@ -89,9 +202,9 @@
     5.0,
     9.0
    ],
-   "what": "Reference shot 2: dad at a granite kitchen counter lifts the tissue from the shipping box, hand rises to his mouth (approved v01 clip reused)",
-   "camera": "#034 Handheld phone feel with a slow push-in, from the generated clip",
-   "light": "soft kitchen daylight from the window",
+   "what": "Reference shot 2, gift box version: dad at the granite kitchen counter swings open the front flap of the red photofigure window gift box (about 20 cm tall, blank ivory band), sees the figure through the window, his hand rises to his mouth",
+   "camera": "#027 Dolly in: slow push-in toward the box (handheld dropped: one move per shot)",
+   "light": "L5: the warm pendant lamps above the counter are the key from above and slightly behind him, a soft warm bounce from the white tissue on his face, darker cabinets behind, about 3:1",
    "join_in": "cut-on-action",
    "join_out": "cut",
    "caption": {
@@ -102,8 +215,29 @@
     "zone": "lower third y 1300-1520"
    },
    "kind": "clip",
-   "frame": "frames/FF-S2-t1.png",
-   "clip": "clips/CLIP-S2-t1.mp4"
+   "frame": "frames/FF-S2-v8-logo.png",
+   "clip": "clips/CLIP-S2-v2.mp4",
+   "owner_request": "owner-request: the scene he open the box need changes. need beautiful gift box.",
+   "staging": "a small red gift box sits flat on the counter beside the blue mug, lid open toward the back; the figure lies on its back in white tissue, its base toward him, so its face looks up at him as he leans over and lifts the lid; the camera sees it from the side",
+   "product_box": [
+    280,
+    800,
+    618,
+    1155
+   ],
+   "size": "box about 16 cm long and 8 cm deep, about twice the width of his hand resting beside it; figure about 12 cm tall lying in it",
+   "people": true,
+   "size_ratio": [
+    1.4,
+    2.3
+   ],
+   "anchor_box": [
+    95,
+    935,
+    265,
+    1045
+   ],
+   "logo": "real PhotoFigure wordmark in warm white composited on the box's front side (owner 2026-12-22: 'add the logo PhotoFigure', then 'try white font')"
   },
   {
    "id": "S3",
@@ -112,9 +246,9 @@
     9.0,
     12.0
    ],
-   "what": "Reference shot 3: dad cries, his daughter steps in from the right and holds him (approved v01 clip reused)",
+   "what": "Reference shot 3, gift box version: dad cries, his daughter steps in from the right and holds him; the open red gift box with the figure stands on the counter in front of him",
    "camera": "#029 Tracking, slow lateral drift right following her entrance",
-   "light": "soft kitchen daylight from the window",
+   "light": "L5: the warm pendant lamps above the counter are the key from above and slightly behind him, a soft warm bounce from the white tissue on his face, darker cabinets behind, about 3:1",
    "join_in": "cut",
    "join_out": "cut",
    "caption": [
@@ -132,8 +266,29 @@
     }
    ],
    "kind": "clip",
-   "frame": "frames/FF-S3-t1.png",
-   "clip": "clips/CLIP-S3-t1.mp4"
+   "frame": "frames/FF-S3-v8-logo.png",
+   "clip": "clips/CLIP-S3-v2.mp4",
+   "owner_request": "owner-request: the scene he open the box need changes. need beautiful gift box. (forced: the box is in this shot too, so it changes with S2 to keep continuity)",
+   "staging": "the same small open box flat on the counter beside the mug, the figure lying on its back facing up at him; he and his daughter stand behind it looking down into it, his hand over his mouth, her arm around him",
+   "product_box": [
+    518,
+    1520,
+    1152,
+    2120
+   ],
+   "size": "box about 16 cm long, about twice the width of his hand resting beside it",
+   "people": true,
+   "size_ratio": [
+    1.4,
+    2.3
+   ],
+   "anchor_box": [
+    160,
+    1745,
+    474,
+    1985
+   ],
+   "logo": "real PhotoFigure wordmark in warm white composited on the box's front side (owner 2026-12-22: 'add the logo PhotoFigure', then 'try white font')"
   },
   {
    "id": "S4",
@@ -143,13 +298,24 @@
     14.0
    ],
    "what": "Reference shot 4: a hand holds the figure up in front of the printed source photo of dad and Henry (approved v01 clip reused)",
-   "camera": "#027 Dolly in 1.04 -> 1.12 done in the edit; clip generated locked because the product is held",
-   "light": "soft daylight, warm",
+   "camera": "#030 Orbit: slow arc of about 15 degrees to the right around the held figure, generated (owner asked for more camera movement); the figure keeps its size against the hand",
+   "light": "L3: low late-afternoon sun from a window off-screen at camera-left, warm amber key on the hand and figure, soft shadows to the right",
    "join_in": "cut",
    "join_out": "dissolve 0.4 s",
    "kind": "clip",
    "frame": "frames/FF-S4-r2.png",
-   "clip": "clips/CLIP-S4-t1.mp4"
+   "clip": "clips/CLIP-S4-v2.mp4",
+   "owner_request": "owner-request: also the scene hand holding the figure. need more camera movement.",
+   "staging": "his hand lifts the figure up in front of the printed photo the way a person compares the two, the figure facing his own eyes, not held out for the lens",
+   "product_box": [
+    883,
+    1613,
+    2532,
+    3763
+   ],
+   "size": "figure about 12 cm tall, shorter than the hand's palm plus fingers",
+   "people": true,
+   "owner_approved_frame": "owner: v01 frame approved with the v01 cut; v02 only changes its camera move (\"the scene hand holding the figure. need more camera movement\")"
   },
   {
    "id": "S5",
@@ -158,9 +324,9 @@
     14.0,
     16.2
    ],
-   "what": "Reference shot 5: the figure stands beside the framed photo, plain gift box behind, logo composited on the box in the edit; end card as a lit scene",
-   "camera": "#027 Dolly in, slow push toward the figure and box (to be generated as a clip from the approved frame; v01 used a still)",
-   "light": "warm practical lamp light",
+   "what": "Reference shot 5, gift box version: the owner-approved PFN-FS-C0 end shot reused unchanged (open red gift box with this exact figure, logo on the band, golden hour), and its approved #030 orbit clip; no new generation, so the figure cannot drift",
+   "camera": "#030 Orbit about 20 degrees to the right, slow, box stays centred and the same size (as the approved PFN-FS-C0 box end shot)",
+   "light": "#103 golden hour: low warm sunlight from the window at frame-left rakes across the box and table, soft warm rim on the box edges; #105 bokeh fairy lights behind",
    "join_in": "dissolve 0.4 s",
    "join_out": "end",
    "caption": {
@@ -171,13 +337,30 @@
     "zone": "lower area y 1640, clear of figure and box"
    },
    "kind": "clip",
-   "frame": "frames/FF-S5-r2.png",
-   "clip": "clips/CLIP-S5.mp4"
+   "frame": "products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-BOXHERO-logo.png",
+   "clip": "products/photofigure-figurine/ads/PFN-FS-C0/clips/CLIP-BOX-t1.mp4",
+   "owner_request": "owner-request: also last sceene neeg gift box with logo.",
+   "staging": "the open gift box stands on the walnut side table where it was put down, the figure inside facing the room; no people, window light falls on it",
+   "product_box": [
+    1420,
+    2420,
+    2380,
+    3660
+   ],
+   "size": "box about 20 cm tall, about as tall as the vase of roses beside it",
+   "people": false,
+   "owner_approved_frame": "owner: \"render\" on FF-BOXHERO-logo (PFN-FS-C0 GATE, 2026-12-22), FS v07 \"approve\""
   }
  ],
  "music": {
   "src": "products/suncatcher-dog-memorial/ads/MJ4U-003-C0/_MUSIC/K09-lyria.mp3",
   "offset": 36.0
  },
- "notes": "Captions copied from _build/recipe.json v01 (card 3 runs 9-14 s across S3 and S4). S2-S4 reuse the approved v01 clips; S1A/S1B and S5 clips are still to be generated at the clips stage. Card 3 split into two cards (same words) because 9 words broke the 8-word cap."
+ "notes": "v02 (owner notes 2026-12-22): S2, S3 and S5 get the red photofigure window gift box (empty box ref made first, logo composited, never generated); S4 gets a generated #030 arc; S1A/S1B frames accepted by the owner, clips still to make. Changed shots keep source 'reference' (they are still the reference's shots, none added) and carry the owner's words in 'owner_request'. v01 shotlist in _build/shotlist-v01.json. S5 v3 (edit of the FS box frame adding a picture frame) drifted the figure: owner 'S5 drifted'. S5 now reuses the approved FS frame and clip unchanged.",
+ "version": "v02",
+ "product_master": "refs/figure-front-1280.jpg",
+ "cuts": {
+  "9x16": "cuts/PFN-DL-C0_DL1_916_v06.mp4",
+  "4x5": "cuts/PFN-DL-C0_DL1_45_v06.mp4"
+ }
 }

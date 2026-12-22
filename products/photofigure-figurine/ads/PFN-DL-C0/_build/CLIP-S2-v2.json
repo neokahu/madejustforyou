@@ -1,0 +1,12 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "shot": "S2",
+ "prompt": "Shot 1: slow push-in toward the box, keeping the box and his face in view. He lifts the lid fully back and leans a little closer, then his right hand rises slowly to his mouth, eyes filling. Staging: a small red gift box sits flat on the counter beside the blue mug, lid open toward the back; the figure lies on its back in white tissue, its base toward him, so its face looks up at him as he leans over and lifts the lid; the camera sees it from the side. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. The white script lettering on the box side stays sharp and unchanged. Five fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/clipstart/S2.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg"
+ ]
+}

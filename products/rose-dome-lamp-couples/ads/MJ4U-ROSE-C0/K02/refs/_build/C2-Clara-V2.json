@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "3:4",
+ "prompt": "Using Image 1 as the character reference, create a new photorealistic head-and-shoulders portrait photograph of exactly the same person: the woman from Image 1, same face, same age, same skin tone, same shoulder-length copper-red curls, same freckles, same round tortoiseshell glasses resting up in her curls, same cream sweater and purple scarf. Keep the face, hair and clothes identical to Image 1. Pose: three-quarter view, the face and nose turned toward the left edge of the image, eyes following the nose direction, a relaxed slight smile, head and shoulders centred with space above the head, the arms resting at the sides below the frame edge. Plain warm-grey studio backdrop, soft window light from camera-left, gentle fill, small catchlights, natural skin texture with visible pores, 85mm lens, true-to-life colour.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C2-Clara-V1.png"
+ ]
+}

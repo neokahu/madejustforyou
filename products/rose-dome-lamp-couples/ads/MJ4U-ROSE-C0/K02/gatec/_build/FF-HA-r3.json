@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and Image 2 as the lamp's structure reference, edit Image 1. The woman at the window: her round glasses are pushed up on top of her head, resting in her red curls above her forehead, her eyes bare. Make the white gift box and the lamp standing in it about 15 percent larger, the box still resting on the counter beside his writing hand, the lamp's printed couple facing camera. Keep the man, his pose, his pen, the yellow note pad, the kitchen, the light and the framing exactly as in Image 1, his hands bare. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/gatec/_build/FF-HA-r2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-UNLIT-tight.png"
+ ]
+}

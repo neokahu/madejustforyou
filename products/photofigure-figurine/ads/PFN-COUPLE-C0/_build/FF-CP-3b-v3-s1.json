@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "shot": "CP-3b",
+ "pass": "scene",
+ "prompt": "Using Image 1 as the room and both people (faces, hair, clothes) and the other images as the cast's exact faces, create a real vertical photo. High angle over her right shoulder down into her lap, her hair soft at the right edge; a loose deep-red ribbon on her lap. Staging: the box lies flat on her knees; she lifts the front cover open to the left with her right hand and looks down through the window at the figure resting inside on its back, the figure facing up at her. Size: the box about 20 cm long and 13.5 cm wide, about one and a half times as wide as her hand, with the 12 cm couple figure lying inside. In this pass her knees are bare of any box: the open box with the figurine is added in the next pass, between her hands. Light: L5 practical: a warm table lamp off-screen at frame-right is the only key, soft and amber, with a cool blue-hour window soft behind. She wears her dusty-pink cardigan over a white top and he wears his charcoal knit sweater; both ring fingers bare, five fingers on each hand. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. Top sixth: plain wall, no faces. No text.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/FF-CP-2-v2-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/CAST-HER-34-1280.jpg"
+ ]
+}

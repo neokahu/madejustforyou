@@ -79,3 +79,6 @@ The Seedream box placement gets the size right but not the contact: the fingers 
 - **5a re-made (v2):** the proven 5a test didn't match card 5a ("Mom finally took the collar down"). In v2, Mom lifts the collar off the hook.
 - **Rough cuts (06):** `products/.../K06/gatec/cuts/K06-A-rough.mp4`, `K06-B-rough.mp4`; recipe `K06/gatec/ROUGH-CUT.md`. Open items: the 5b caption covers the panel base (E65); H04 has no door swing; music is a placeholder; 768P upscaled (review only); no 4:5 yet; 07 QA not run.
 - **Spend this pass:** $2.13 (15 calls, all in the ledger). MJ4U-003 total ≈$29.50 of $80.
+
+## Owner ruling 2026-11-30: hanging placements look fake too
+Owner on the K06 H04 and 5d frames: "looking too fake, like pasting the panel on the wall, not natural." This overrules "placement stays only for hanging shots" above. **Seedream box placement is now rejected for every shot, hanging included.** Hanging frames come from a one-pass generation with the product reference attached (being tested on Muse Image: `products/.../K06/gatec/muse-test/RUN-SHEET.md`). The K06 rough cuts' H04 and 5d shots use the rejected frames and need new ones.

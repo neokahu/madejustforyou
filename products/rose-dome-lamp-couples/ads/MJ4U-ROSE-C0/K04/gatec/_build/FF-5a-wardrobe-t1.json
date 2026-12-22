@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference and Image 2 as the man's sweater reference, edit only the man's clothes in Image 1. His sweater becomes the plain charcoal grey crewneck knit from Image 2, cool dark grey with no brown tint, same loose fit, sleeves to the wrists. His trousers become dark charcoal, nearly black, slim straight trousers. Keep his face, beard, hair, smile, pose, hands and socks, the woman, her face, teal sweater and jeans, the bed, the walnut nightstand with its open drawer, book and charger, the doorway and the golden late-afternoon light exactly as in Image 1. Keep the rose dome lamp exactly as in Image 1: same size, position, ruby rose and small printed couple on the front, lights off; no lettering appears on the dome. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/gatec/frames/FF-5a.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K04/refs/C2-Tom-V1.png"
+ ]
+}

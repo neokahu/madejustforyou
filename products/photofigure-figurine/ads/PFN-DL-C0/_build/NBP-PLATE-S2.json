@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "1:1",
+ "shot": "S2",
+ "prompt": "Use Image 1 as the exact figurine, unchanged: same faces, colours, bench, dog and white base. Product photo of an open small gift box on a granite counter, seen from the side and a little above. Size: box about 14 cm long and 7 cm deep, lower than the blue mug and about one and a half mug widths long; figure about 12 cm tall lying in it. Staging: a small red gift box sits flat on the counter beside the blue mug, lid open toward the back; the figure lies on its back in white tissue, its base toward him, so its face looks up at him as he leans over and lifts the lid; the camera sees it from the side. No people in this step. Deep red soft-touch box, blank ivory band with a thin gold line on the open lid, white tissue. Light: L5: the warm pendant lamps above the counter are the key from above and slightly behind him, a soft warm bounce from the white tissue on his face, darker cabinets behind, about 3:1. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg"
+ ]
+}

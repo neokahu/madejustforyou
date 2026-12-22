@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "4:5",
+ "prompt": "Using Image 1 as the base image and the product structure reference, edit it. Restyle only the small printed 3D-cartoon couple on the front of the dome. Keep their pose exactly: the man carries the woman in front of him, her legs around his waist, her arms around his neck, kissing. The man becomes light-skinned with short sandy-blond hair and a clean-shaven face, in his grey t-shirt and blue jeans. The woman becomes light-skinned with shoulder-length bright copper-red curly hair, clearly visible round tortoiseshell glasses on her nose, and a purple top with her blue denim shorts. Keep the same soft cartoon 3D figurine style and the same size and position on the dome. Recolour the rose petals to a deep amethyst purple, same rose shape and petals. Keep everything else exactly as in Image 1: the dome, the black base, the gold leaves, the dark leaf, the small heart flecks, the LED wire, the light, the background and the framing. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/product/P-CLEAN-UNLIT.png"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Photorealistic interior photograph of an empty bright kitchen on a sunny morning, vertical frame, eye level, 35mm lens. A pale-wood counter runs across the lower part of the frame, bare and clean, a plain striped dish towel folded at its left end. White square wall tiles behind it, plain white cabinets above. At frame-right a big window with thin white frames fills the right wall, bright daylight pouring in across the counter, soft shadows falling toward camera-left. A small green herb pot on the sill. Fresh, airy, homely mood, plain surfaces with bare walls, natural textures, true-to-life colour, the look of a real home photo."
+}

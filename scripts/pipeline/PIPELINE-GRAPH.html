@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Ad Pipeline</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1d1f;--mute:#5f5f66;--line:#dcd9d1;--accent:#3b5bdb;--soft:#eef1fb;
+--a:#2f7d4f;--abg:#e7f4ec;--b:#3b5bdb;--bbg:#eaefff;--c:#b5550b;--cbg:#fdf0e3;
+--owner:#8a5a00;--ownerbg:#fff4cf;--ownerline:#e0b400;--gen:#6a3fb5;--genbg:#f1eafc;--deny:#b3261e;--denybg:#fdecea;--ok:#2e7d32}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141416;--card:#1d1d20;--ink:#ececef;--mute:#a3a3ab;--line:#34343a;--accent:#8ea2ff;--soft:#252a3d;
+--a:#6fcf97;--abg:#1c3326;--b:#8ea2ff;--bbg:#222a45;--c:#f2a35e;--cbg:#3a2a1a;--owner:#ffd666;--ownerbg:#3a3014;--ownerline:#c9a227;--gen:#c4a5ff;--genbg:#2c2340;--deny:#ff8a80;--denybg:#3a1f1d;--ok:#81c784}}
+:root[data-theme="dark"]{--bg:#141416;--card:#1d1d20;--ink:#ececef;--mute:#a3a3ab;--line:#34343a;--accent:#8ea2ff;--soft:#252a3d;
+--a:#6fcf97;--abg:#1c3326;--b:#8ea2ff;--bbg:#222a45;--c:#f2a35e;--cbg:#3a2a1a;--owner:#ffd666;--ownerbg:#3a3014;--ownerline:#c9a227;--gen:#c4a5ff;--genbg:#2c2340;--deny:#ff8a80;--denybg:#3a1f1d;--ok:#81c784}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:19px;margin:34px 0 10px}
+p.lead{color:var(--mute);margin:0 0 14px;max-width:820px}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.tag{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:600;border:1px solid transparent;white-space:nowrap}
+.t-owner{background:var(--ownerbg);color:var(--owner);border-color:var(--ownerline)}
+.t-gen{background:var(--genbg);color:var(--gen)}
+.t-deny{background:var(--denybg);color:var(--deny)}
+.t-a{background:var(--abg);color:var(--a)}.t-b{background:var(--bbg);color:var(--b)}.t-c{background:var(--cbg);color:var(--c)}
+.t-none{background:var(--soft);color:var(--mute)}
+/* entry lanes */
+.lanes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.lane{border-radius:12px;padding:14px;border:2px solid;background:var(--card);min-width:0}
+.lane.a{border-color:var(--a)}.lane.b{border-color:var(--b)}.lane.c{border-color:var(--c)}
+.lane h3{margin:0 0 2px;font-size:16px}
+.lane .cmd{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft);padding:4px 7px;border-radius:6px;display:block;margin:6px 0 8px;word-break:break-word}
+.lane ol{margin:0;padding-left:20px}.lane li{margin:3px 0}
+.lane .note{font-size:13px;color:var(--mute);margin-top:8px}
+.merge{text-align:center;margin:6px 0 0}
+.merge svg{width:100%;max-width:900px;height:70px;display:block;margin:0 auto}
+.merge .lbl{font-weight:700;font-size:14px}
+/* stage spine */
+.spine{position:relative}
+.stage{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0;margin:0;position:relative}
+.node{display:flex;flex-direction:column;align-items:center;padding-top:10px;position:relative}
+.node::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--line);transform:translateX(-50%)}
+.stage:first-child .node::before{top:22px}.stage:last-child .node::before{bottom:calc(100% - 22px)}
+.dot{position:relative;z-index:1;background:var(--card);border:3px solid var(--accent);border-radius:10px;padding:6px 10px;font-weight:700;font-size:14px;text-align:center;min-width:110px}
+.dot small{display:block;font-weight:500;font-size:11.5px;color:var(--mute)}
+.stage.owner .dot{border-color:var(--ownerline);background:var(--ownerbg);color:var(--owner);border-width:4px}
+.stage.gen .dot{border-color:var(--gen)}
+.stage.done .dot{border-color:var(--ok)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0 14px;min-width:0}
+.stage.owner .box{border:2px solid var(--ownerline);background:var(--ownerbg)}
+.box h3{margin:0 0 6px;font-size:15.5px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.col{min-width:0}
+.col h4{margin:2px 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.col ul{margin:0;padding-left:18px}.col li{margin:2px 0;font-size:14px}
+.pathnote{margin-top:8px;border-left:4px solid var(--c);background:var(--cbg);padding:7px 10px;border-radius:0 8px 8px 0;font-size:14px}
+.pathnote.b{border-color:var(--b);background:var(--bbg)}.pathnote.a{border-color:var(--a);background:var(--abg)}
+.big-owner{font-weight:800;letter-spacing:.02em}
+code{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft);padding:1px 5px;border-radius:5px;word-break:break-word}
+/* v2v detail */
+.v2v{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;padding:9px 10px;font-size:13.5px;min-width:0}
+.step b{display:block;margin-bottom:2px}
+.step b::before{counter-increment:s;content:counter(s) ". ";color:var(--c)}
+.step.bad{border-top-color:var(--deny)}
+.tmpl{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft);border-radius:8px;padding:10px;white-space:pre-wrap;margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+tr:last-child td{border-bottom:0}
+.always{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.always .box{margin:0}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;margin:0 0 10px}
+.meta div{font-size:13px;border-radius:8px;padding:6px 9px;min-width:0}
+.m-time{background:var(--soft)}.m-owner{background:var(--ownerbg);border:1px solid var(--ownerline)}.m-tools{background:var(--soft);color:var(--mute)}
+.meta b{color:var(--ink)}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700;border-top:2px solid var(--line)}
+.nodata{color:var(--mute);font-style:italic}
+footer{margin-top:30px;color:var(--mute);font-size:13px}
+@media (max-width:760px){
+ .lanes{grid-template-columns:1fr}
+ .merge svg{display:none}
+ .stage{grid-template-columns:1fr}
+ .node{align-items:flex-start;padding-top:6px}.node::before{display:none}
+ .dot{min-width:0}
+}
+.rules{margin:10px 0 0;padding:8px 12px;border-left:3px solid var(--acc);background:var(--bg);border-radius:6px;font-size:15px}.rules ul{margin:4px 0 0;padding-left:18px}.rules li{margin:2px 0}.rules .small{font-size:13px;opacity:.75}
+</style>
+</head>
+<body>
+<main>
+<h1>How we build a video ad</h1>
+<p class="lead">The exact steps <code>scripts/pipeline/pipeline.py</code> enforces, as of 2026-12-23. Each stage shows measured machine time, owner waiting time and the tools it uses; where nothing was timed it says "no data yet" (sources in section 6). A build lives in one folder with a <code>PIPELINE.json</code>. <code>advance</code> runs the checks and refuses with reasons. Every paid job goes through the generation guard, which asks the pipeline first. There is no override. Since 2026-12-23 each stage prints its own rules (with the doc line each comes from) when it starts, and every guard refusal ends with the rule it enforces.</p>
+<div class="legend">
+ <span class="tag t-owner">OWNER ONLY: Claude cannot pass this</span>
+ <span class="tag t-gen">paid generation allowed here</span>
+ <span class="tag t-none">no generation allowed</span>
+ <span class="tag t-deny">guard refuses</span>
+ <span class="tag t-a">A: from nothing</span><span class="tag t-b">B: replicate a ref</span><span class="tag t-c">C: video to video</span>
+</div>
+
+<h2>1. Three ways in</h2>
+<div class="lanes">
+ <div class="lane a">
+  <h3>A. From an approved script</h3>
+  <span class="cmd">pipeline.py init &lt;build&gt; --original &lt;script&gt;</span>
+  <ol>
+   <li>Owner has approved the script (story, captions as one therefore/but chain).</li>
+   <li>Every shot in <code>shotlist.json</code> is <code>"source": "script"</code> or <code>"script: &lt;beat&gt;"</code>.</li>
+   <li>Real product reference must exist (sharp, 1500 px or more). If not: stop and tell the owner.</li>
+  </ol>
+  <div class="note">Example: PFN-COUPLE-C0 (own script v2).</div>
+ </div>
+ <div class="lane b">
+  <h3>B. Replicate a reference video</h3>
+  <span class="cmd">pipeline.py init &lt;build&gt; --ref &lt;video&gt;</span>
+  <ol>
+   <li>Confirm the exact reference file with the owner first.</li>
+   <li>Copy its shot list 1:1: same shots, order, lengths, camera moves.</li>
+   <li><code>"reference_shots"</code> = number of shots in the ref; shots with <code>"source": "reference"</code> must equal it.</li>
+   <li>Any extra shot needs <code>"owner-request: &lt;owner's words&gt;"</code>.</li>
+  </ol>
+  <div class="note">Example: PFN-FS-C0 v07 (approved), PFN-DL-C0.</div>
+ </div>
+ <div class="lane c">
+  <h3>C. Video to video (what just worked)</h3>
+  <span class="cmd">pipeline.py init &lt;build&gt; --ref &lt;video&gt;</span>
+  <ol>
+   <li>Same as B, scoped to the shot(s) being swapped (<code>reference_shots: 1</code>).</li>
+   <li>The reference clip itself is the edit master; its first frame is the "frame".</li>
+   <li>The new product goes in at the clips stage as an edit, not as new footage.</li>
+  </ol>
+  <div class="note">Example: PFN-FS-V2V (water lift 0 to 5.3 s). Detail in section 3.</div>
+ </div>
+</div>
+<div class="merge" aria-hidden="true">
+ <svg viewBox="0 0 900 70" preserveAspectRatio="none">
+  <path d="M150 0 C150 40 450 30 450 66" fill="none" stroke="var(--a)" stroke-width="3"/>
+  <path d="M450 0 L450 66" fill="none" stroke="var(--b)" stroke-width="3"/>
+  <path d="M750 0 C750 40 450 30 450 66" fill="none" stroke="var(--c)" stroke-width="3"/>
+  <polygon points="442,58 458,58 450,70" fill="var(--ink)"/>
+ </svg>
+</div>
+<p class="merge lbl">All three merge at <b>brief</b> and run the same nine stages.</p>
+
+<h2>2. The nine stages</h2>
+<div class="spine">
+
+ <div class="stage">
+  <div class="node"><div class="dot">1. brief<small>no generation</small></div></div>
+  <div class="box"><h3>brief <span class="tag t-none">no generation</span></h3>
+   <div class="meta"><div class="m-time"><b>Machine time:</b> n=2 builds: 0 and 31 min (PFN-COUPLE-C0 read its docs inside brief). Passes in under a minute once the files exist.</div><div class="m-tools"><b>Tools:</b> <code>scripts/pipeline/pipeline.py</code> (init, status, advance), <code>shotlist.json</code>, rea-video (<code>~/.local/share/rea-video</code>) to break down a reference video</div></div>
+   <div class="cols">
+    <div class="col"><h4>Leave when</h4><ul>
+     <li>The reference video (B, C) or the approved script (A) file exists.</li>
+     <li><code>shotlist.json</code> exists.</li>
+     <li>B, C: reference shots count = <code>reference_shots</code>.</li>
+     <li>Every other shot is <code>owner-request: &lt;words&gt;</code> (A: <code>script</code>).</li>
+    </ul></div>
+    <div class="col"><h4>Why</h4><ul><li>PFN-FS-C0 was built on the wrong reference with invented shots.</li></ul></div>
+   </div>
+   <div class="rules"><b>Rules shown at this step</b> (printed by status, advance and <code>pipeline.py rules brief</code>):<ul><li>Replicate the reference 1:1: same shots, order, lengths, moves; nothing added <span class='small'>(CLAUDE.md)</span></li><li>Confirm the exact reference file before anything else <span class='small'>(CLAUDE.md)</span></li><li>No sharp real photo of this exact product variant: stop and tell the owner, spend nothing <span class='small'>(CLAUDE.md)</span></li><li>The product appears only where the story gives a reason <span class='small'>(CLAUDE.md)</span></li><li>Casting (gender, age, role) matches the caption pronouns <span class='small'>(CLAUDE.md)</span></li><li>Gift ads show family giving the gift, never the giftee alone <span class='small'>(CLAUDE.md)</span></li><li>Captions form one chain: therefore or but between every two cards <span class='small'>(CLAUDE.md)</span></li></ul></div>
+  </div>
+ </div>
+
+ <div class="stage">
+  <div class="node"><div class="dot">2. read<small>no generation</small></div></div>
+  <div class="box"><h3>read <span class="tag t-none">no generation</span></h3>
+   <div class="meta"><div class="m-time"><b>Machine time:</b> usually 1-2 min to pass (range 1-2, n=2), plus about 5 min on the short rule card. Check the short rule card (about 5 min); the full read only for a new kind of product or shot; the rules for each step show up at that step. Why: Owner 2026-12-23 on the old 30-min read: &ldquo;what the point of reading it but forget it and not following it?&rdquo;</div><div class="m-tools"><b>Tools:</b> <code>scripts/pipeline/pipeline.py</code> (checks quotes word for word), <code>READ.md</code> in the build</div></div>
+   <div class="cols">
+    <div class="col"><h4>Leave when</h4><ul>
+     <li><code>READ.md</code> quotes 2 exact lines each from CLAUDE.md, PIPELINE-LESSONS.md and CARD.md. If <code>shotlist.json</code> has <code>"new_kind"</code> (a new product type or shot kind), every doc in the full list is required.</li>
+     <li>Each has 2+ quotes (25+ chars) found word for word in that doc, and one <code>applies:</code> line.</li>
+    </ul></div>
+    <div class="col"><h4>Required docs</h4><ul>
+     <li>CLAUDE.md, video-team README, camera-and-transitions, cinematography, seedance and image-to-video prompt methods, adapters README (model routing), VIDEO-BUILD-GATE, PIPELINE-LESSONS, short-form caption design, product-scale-consistency.</li>
+    </ul></div>
+   </div>
+   <div class="rules"><b>Rules shown at this step</b> (printed by status, advance and <code>pipeline.py rules read</code>):<ul><li>Re-read the prompt method, routing table and visual director before any batch <span class='small'>(CLAUDE.md)</span></li><li>Route every job by the model routing table <span class='small'>(CLAUDE.md)</span></li><li>Lock the product lines once per concept and paste them word for word <span class='small'>(CLAUDE.md)</span></li><li>Size comes from images and is checked by numbers, not words <span class='small'>(research/reference/product-scale-consistency-2026-12.md)</span></li><li>Never composite a separately generated product into a frame <span class='small'>(research/reference/video-team/adapters/README.md)</span></li></ul></div>
+  </div>
+ </div>
+
+ <div class="stage">
+  <div class="node"><div class="dot">3. plan<small>no generation</small></div></div>
+  <div class="box"><h3>plan <span class="tag t-none">no generation</span></h3>
+   <div class="meta"><div class="m-time"><b>Machine time:</b> usually 2 min (range 0-11, n=5: PFN-DL-C0, PFN-FS-C0, PFN-COUPLE-C0).</div><div class="m-tools"><b>Tools:</b> <code>scripts/pipeline/pipeline.py</code> (caption, join, camera, size checks), motion-prompt skill (<code>~/.claude/skills/motion-prompt</code>) for #NNN moves</div></div>
+   <div class="cols">
+    <div class="col"><h4>Per shot</h4><ul>
+     <li><code>time</code> back to back, no gaps; <code>what</code> filled in.</li>
+     <li><code>camera</code>: a motion-prompt id <code>#NNN</code> or <code>locked: &lt;reason&gt;</code>.</li>
+     <li><code>light</code>: a setup L1 to L7 (or <code>#NNN</code>); <code>people</code>: true or false.</li>
+     <li><code>staging</code>: how a real person handles the product. Anything posed toward the camera is refused.</li>
+     <li><code>size</code>: real size in cm plus an anchor in frame (hand, mug, head); staging says which way it faces.</li>
+     <li>Joins match: each <code>join_in</code> = the previous <code>join_out</code>.</li>
+    </ul></div>
+    <div class="col"><h4>Captions and ending</h4><ul>
+     <li>Each card: 8 words max, 2.5 words/s max, on screen at least 1.5 s and 0.5 + 0.33 s per word.</li>
+     <li>Whole ad: 2.2 caption words per second max.</li>
+     <li>Last shot: a generated clip with a <code>#NNN</code> move, joined by a dissolve or cut-on-action.</li>
+     <li><code>refs</code>: every image a job may pass, with what it shows and <code>product</code>: true or false.</li>
+     <li>One <code>sample_shot</code> named (Rule Zero).</li>
+    </ul></div>
+   </div>
+   <div class="rules"><b>Rules shown at this step</b> (printed by status, advance and <code>pipeline.py rules plan</code>):<ul><li>Size: real size anchored to a body part or object in the same frame <span class='small'>(CLAUDE.md)</span></li><li>Staging: a natural hold, never carried flat like a tray or posed at the camera <span class='small'>(CLAUDE.md)</span></li><li>One named camera move per shot (one move is not no move) <span class='small'>(research/reference/seedance-prompt-method.md)</span></li><li>Hard cuts; at most one dissolve per ad, only at a time or memory jump <span class='small'>(research/reference/camera-and-transitions-2026-12.md)</span></li><li>Light names an L1-L7 setup with its source, side and colour <span class='small'>(research/reference/cinematography-for-ai-ads-2026-12.md)</span></li><li>Captions are full connected phrases, each over the shot that shows it <span class='small'>(CLAUDE.md)</span></li><li>Each shot gets the one emotion its beat needs; no stock sighs <span class='small'>(CLAUDE.md)</span></li></ul></div>
+  </div>
+ </div>
+
+ <div class="stage gen">
+  <div class="node"><div class="dot">4. frames<small>images only</small></div></div>
+  <div class="box"><h3>frames <span class="tag t-gen">image jobs allowed</span></h3>
+   <div class="meta"><div class="m-time"><b>Machine time:</b> stage usually 8 min (range 3-110, n=9). Per image job: BOTSD seedream-5.5 2k usually 90 s (68-120, n=11); BOTSD gpt-image-2.5-flare 2k usually 84 s (82-101, n=3); PlenxAI Nano Banana Pro business: no per-job timer, about 2-6 min per job under rate limits (26 jobs in about 110 min, PFN-COUPLE-C0 v3); kie.ai Nano Banana Pro: <span class="nodata">no data yet</span> (elapsed printed, not saved). Frames sheet + product compare: about 1 min (n=2).</div><div class="m-owner"><b>Owner waiting:</b> sample approval (Rule Zero): <span class="nodata">no data yet</span> (rule added 2026-12-22).</div><div class="m-tools"><b>Tools:</b> <code>research/scripts/generation-prompt-guard.py</code> (PreToolUse hook), <code>research/reference/approved-recipes.json</code>, <code>scripts/kie_run.py</code> (kie.ai), <code>scripts/plenx_run.py</code> + <code>~/.claude/skills/plenxai/scripts/plenx.py</code> (PlenxAI), <code>~/.claude/skills/botsd/scripts/botsd.py</code> (BOTSD), kie-models skill (<code>~/.claude/skills/kie-models</code>), <code>scripts/pipeline/compare_sheet.py</code>, Pillow venv <code>~/.local/share/rea-video/.venv</code>, per-build <code>_build/pfn_ledger.py</code> and <code>_build/kie_ledger.py</code></div></div>
+   <div class="cols">
+    <div class="col"><h4>Order of work</h4><ul>
+     <li><b>Sample first:</b> only the <code>sample_shot</code> can be generated.</li>
+     <li><span class="tag t-owner">OWNER: sample approval</span> <code>owner-go &lt;build&gt; "&lt;words&gt;" --key sample</code>. Then the rest.</li>
+     <li>Product scenes: plate of the product with no people (product = Image 1), then add people as an edit, then animate.</li>
+    </ul></div>
+    <div class="col"><h4>Model / route</h4><ul>
+     <li>Copy an owner-approved recipe (<code>approved-recipes.json</code>): held-figure-in-scene, fix-edit-of-approved-frame, product-scene-end-shot. All are Nano Banana Pro 4K.</li>
+     <li>Run as a job file: <code>kie_run.py run</code> (kie.ai Nano Banana Pro), <code>plenx_run.py</code> or <code>botsd.py run</code>.</li>
+    </ul></div>
+    <div class="col"><h4>Leave when</h4><ul>
+     <li>Every shot's <code>frame</code> file exists.</li>
+     <li><code>qa/FRAMES-FOR-OWNER.jpg</code> (one labelled sheet).</li>
+     <li><code>product_master</code> set; each product shot has <code>product_box</code> and <code>anchor_box</code>, and the measured ratio sits inside <code>size_ratio</code>.</li>
+     <li><code>qa/PRODUCT-COMPARE.jpg</code> newer than every frame.</li>
+    </ul></div>
+   </div>
+   <div class="pathnote">C: no image generation. The frame is the reference clip's own first frame.</div>
+   <div class="rules"><b>Rules shown at this step</b> (printed by status, advance and <code>pipeline.py rules frames</code>):<ul><li>Sample first: only the sample shot until the owner approves it <span class='small'>(scripts/pipeline/CARD.md)</span></li><li>Every image job copies an owner-approved recipe (model, resolution, method) <span class='small'>(research/reference/approved-recipes.json)</span></li><li>The product (or the size card) is Image 1 <span class='small'>(research/reference/product-scale-consistency-2026-12.md)</span></li><li>The prompt carries the shot&#x27;s size, staging and light lines word for word <span class='small'>(scripts/pipeline/CARD.md)</span></li><li>Held figure: one generative pass with hand contact, never placed or pasted <span class='small'>(research/reference/video-team/adapters/README.md)</span></li><li>Size gate: product width / anchor width is measured against size_ratio <span class='small'>(scripts/pipeline/CARD.md)</span></li><li>Never paste the real design over a panel the model drew <span class='small'>(CLAUDE.md)</span></li><li>Real skin, no AI-perfect words <span class='small'>(research/reference/cinematography-for-ai-ads-2026-12.md)</span></li><li>Reactions: medium close-up, over-the-shoulder or profile, never wide <span class='small'>(research/reference/real-face-reactions-2026-12.md)</span></li><li>Max 2 retakes per image, then change the approach; all frames to the owner as one sheet <span class='small'>(CLAUDE.md)</span></li></ul></div>
+  </div>
+ </div>
+
+ <div class="stage owner">
+  <div class="node"><div class="dot">5. frames-go<small>OWNER ONLY</small></div></div>
+  <div class="box"><h3><span class="big-owner">frames-go</span> <span class="tag t-owner">OWNER GATE 1 of 2</span></h3>
+   <div class="meta"><div class="m-owner"><b>Owner waiting:</b> usually 2.5 min (range 2-13, n=4, PFN-DL-C0 and PFN-COUPLE-C0; 3 of the 4 ended in "go back and fix").</div><div class="m-tools"><b>Tools:</b> <code>pipeline.py owner-go</code>, <code>qa/FRAMES-FOR-OWNER.jpg</code> shown with <code>open</code>, progress board <code>products/photofigure-figurine/ads/progress_board.py</code> + <code>PROGRESS.json</code></div></div>
+   <ul style="margin:0;padding-left:18px">
+    <li>The owner looks at the frames sheet and says go. Claude records the owner's exact words: <code>owner-go &lt;build&gt; "&lt;words&gt;"</code>.</li>
+    <li><code>advance</code> cannot pass this stage. No clip job runs until it is passed.</li>
+    <li>Owner checks: product size against heads, product on-model, stray objects or limbs, hands, caption space.</li>
+   </ul>
+   <div class="rules"><b>Rules shown at this step</b> (printed by status, advance and <code>pipeline.py rules frames-go</code>):<ul><li>Only the owner&#x27;s own words pass this gate <span class='small'>(CLAUDE.md)</span></li><li>No self-check rounds or self-initiated retakes: the owner checks <span class='small'>(CLAUDE.md)</span></li><li>What the owner looks for <span class='small'>(CLAUDE.md)</span></li></ul></div>
+  </div>
+ </div>
+
+ <div class="stage gen">
+  <div class="node"><div class="dot">6. clips<small>video only</small></div></div>
+  <div class="box"><h3>clips <span class="tag t-gen">video jobs allowed</span></h3>
+   <div class="meta"><div class="m-time"><b>Machine time:</b> stage usually 8 min (range 3-11, n=7). Per clip job: BOTSD sd25hd 1080p usually 202 s (124-294, n=43). Older routes: kie H3 99 s (83-131, n=9), AtlasCloud Seedance 2.0 Fast 126 s (85-191, n=52). Video to video in the BOTSD web app: <span class="nodata">no data yet</span> (owner runs it by hand).</div><div class="m-tools"><b>Tools:</b> <code>~/.claude/skills/botsd/scripts/botsd.py</code> with a job file, BOTSD web app (botsd.pro, edit mode) for path C, the generation guard, <code>marketing/facebook-ads/media-cost-ledger.csv</code> via <code>_build/pfn_ledger.py</code></div></div>
+   <div class="cols">
+    <div class="col"><h4>Model / route</h4><ul>
+     <li>A, B: BOTSD Seedance 2.5 1080p (<code>sd25hd</code>), image to video from the approved frame, via <code>botsd.py run &lt;job.json&gt;</code>.</li>
+     <li>C: BOTSD web app, edit mode (see section 3).</li>
+    </ul></div>
+    <div class="col"><h4>Prompt must carry</h4><ul>
+     <li>The stillness line word for word on any product shot: "The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; ..."</li>
+     <li>No edit push and no end-frame image on held or peeled shots.</li>
+     <li>Continuous action: clip B starts from clip A's real last frame.</li>
+    </ul></div>
+    <div class="col"><h4>Leave when</h4><ul><li>Every shot's <code>clip</code> file exists.</li></ul>
+     <h4 style="margin-top:8px">Retakes</h4><ul><li>Max 2 per clip, then change the approach. Redo a frame: <code>back &lt;build&gt; frames "&lt;why&gt;"</code> (clears the owner go).</li></ul></div>
+   </div>
+   <div class="rules"><b>Rules shown at this step</b> (printed by status, advance and <code>pipeline.py rules clips</code>):<ul><li>Clips only from approved frames <span class='small'>(CLAUDE.md)</span></li><li>Video always on BOTSD <span class='small'>(CLAUDE.md)</span></li><li>Product clips carry the exact stillness line <span class='small'>(scripts/pipeline/CARD.md)</span></li><li>Video prompt: 20-50 words, one move, describe only what moves <span class='small'>(research/reference/seedance-prompt-method.md)</span></li><li>Never write breaths or sighs into clip prompts <span class='small'>(CLAUDE.md)</span></li><li>Reactions start near neutral and build, never at the peak <span class='small'>(research/reference/real-face-reactions-2026-12.md)</span></li><li>Small emotion words only, with a negative boundary <span class='small'>(research/reference/real-face-reactions-2026-12.md)</span></li><li>Max 2 retakes per clip, then change the approach <span class='small'>(CLAUDE.md)</span></li></ul></div>
+  </div>
+ </div>
+
+ <div class="stage">
+  <div class="node"><div class="dot">7. edit<small>no generation</small></div></div>
+  <div class="box"><h3>edit <span class="tag t-none">no generation</span></h3>
+   <div class="meta"><div class="m-time"><b>Machine time:</b> cut build usually 2-3 min (n=2, PFN-DL-C0 and PFN-FS-C0). The stage itself passes in 0-1 min (n=5) because re-cuts get built while still in clips.</div><div class="m-tools"><b>Tools:</b> ffmpeg (<code>/opt/homebrew/bin/ffmpeg</code>: cut, delogo, xfade, loudnorm), per-build <code>_build/build_cut.py</code> / <code>build_cut_v2.py</code>, Pillow venv <code>~/.local/share/rea-video/.venv</code>, AI music (Lyria, reused)</div></div>
+   <div class="cols">
+    <div class="col"><h4>Leave when</h4><ul><li>A 9:16 and a 4:5 cut exist (<code>cuts/*9x16*.mp4</code>, <code>cuts/*4x5*.mp4</code>, or <code>shotlist.json "cuts"</code>).</li></ul></div>
+    <div class="col"><h4>House rules</h4><ul>
+     <li>Captions in a safe zone per shot (top strip or lower third), never over a face or the product.</li>
+     <li>Each card plays over the shot that shows it. Music is AI-generated.</li>
+     <li>Show the owner by opening the cuts folder.</li>
+    </ul></div>
+   </div>
+   <div class="rules"><b>Rules shown at this step</b> (printed by status, advance and <code>pipeline.py rules edit</code>):<ul><li>Hard cuts; one dissolve at most, only at a time or memory jump <span class='small'>(research/reference/camera-and-transitions-2026-12.md)</span></li><li>Each caption plays over the shot that shows what it says <span class='small'>(CLAUDE.md)</span></li><li>Captions sit in a safe zone per shot, never over a face or the product <span class='small'>(CLAUDE.md)</span></li><li>Real artwork only in the name close-up and the end card <span class='small'>(CLAUDE.md)</span></li><li>Music is AI-generated; licence check is an owner manual pass <span class='small'>(CLAUDE.md)</span></li><li>Deliver a 9:16 and a 4:5 cut <span class='small'>(scripts/pipeline/README.md)</span></li></ul></div>
+  </div>
+ </div>
+
+ <div class="stage owner">
+  <div class="node"><div class="dot">8. review<small>OWNER ONLY</small></div></div>
+  <div class="box"><h3><span class="big-owner">review</span> <span class="tag t-owner">OWNER GATE 2 of 2</span></h3>
+   <div class="meta"><div class="m-owner"><b>Owner waiting:</b> usually 10 min (range 3-46, n=5, PFN-DL-C0 review rounds).</div><div class="m-tools"><b>Tools:</b> <code>open</code> on the cuts folder, <code>pipeline.py owner-go</code></div></div>
+   <ul style="margin:0;padding-left:18px">
+    <li>The owner watches the cut and approves it in words: <code>owner-go &lt;build&gt; "&lt;words&gt;"</code>.</li>
+    <li>No self-QA rounds before this. The owner says what to fix.</li>
+   </ul>
+   <div class="rules"><b>Rules shown at this step</b> (printed by status, advance and <code>pipeline.py rules review</code>):<ul><li>Show the cuts by opening the cuts folder, not each video <span class='small'>(CLAUDE.md)</span></li><li>Re-read the captions alone as one chain on the finished cut <span class='small'>(CLAUDE.md)</span></li><li>Report cost and waste per concept <span class='small'>(CLAUDE.md)</span></li><li>Never ask the owner to review clips one by one <span class='small'>(CLAUDE.md)</span></li></ul></div>
+  </div>
+ </div>
+
+ <div class="stage done">
+  <div class="node"><div class="dot">9. done</div></div>
+  <div class="box"><h3>done</h3><div class="meta"><div class="m-tools"><b>Tools:</b> <code>scripts/waste_report.py</code>, <code>BUILD-LOG.md</code>, <code>pipeline.py issue</code> into <code>research/reference/PIPELINE-LESSONS.md</code>, dashboard <code>~/.claude/dashboard</code> (http://localhost:8787)</div></div><ul style="margin:0;padding-left:18px"><li>Log cost, waste and time per stage in <code>BUILD-LOG.md</code>. Anything that went wrong: <code>pipeline.py issue</code> (lands in PIPELINE-LESSONS.md) and add the check to <code>pipeline.py</code>.</li></ul></div>
+ </div>
+</div>
+
+<h2>3. Path C in detail: video to video</h2>
+<p class="lead">What worked on PFN-FS-V2V, 2026-12-22: keep the reference's hand, water, light and camera, swap only the figure.</p>
+<div class="v2v">
+ <div class="step"><b>Cut the shot</b>Trim the reference to the one shot (here 0 to 5.3 s) with ffmpeg.</div>
+ <div class="step"><b>Clean it</b>Strip the audio. Remove burned-in text with ffmpeg <code>delogo</code>. Save as the edit master (<code>refs/video/REF-lift-0-5s-clean.mp4</code>).</div>
+ <div class="step"><b>Prepare the figure</b>Real figure photo, front view, 1280 px JPEG under 1.5 MB, listed in <code>refs</code> with <code>product: true</code>.</div>
+ <div class="step"><b>Write the prompt</b>Use the owner's edit template (below). Include the stillness line word for word.</div>
+ <div class="step"><b>Run in BOTSD web app, edit mode</b>Upload master video + figure image, paste the prompt.</div>
+ <div class="step"><b>Drop the result</b>Save it as the shot's <code>clip</code> file (<code>clips/CLIP-S1-v2v.mp4</code>), then edit and review as usual.</div>
+</div>
+<div class="tmpl">【Editing Goal】           what to replace, with what; what to keep
+【Role of the Source Video】   the video is the editing master: scene, camera, light, hand grip, motion, order of events
+【Role of the Target Material】 the image gives the product's look, colours, parts and size against the hand
+【Edit Objects and Scope】     remove the old product fully; exactly one new product; rigid, never grows (stillness line)
+【Timeline Inheritance】       keep the source timing frame for frame</div>
+<div class="cols" style="margin-top:10px">
+ <div class="step bad"><b>Do not: BOTSD API</b>The API has no edit mode. With the video as a reference it returned the source almost unchanged and billed 38 P (19 output + 19 for the reference video).</div>
+ <div class="step bad"><b>Do not: kie Muse video 2.0</b>The kie CLI timed out at 30 s twice with no task id. Not usable for this yet.</div>
+</div>
+
+<h2>4. What the guard refuses</h2>
+<div class="always">
+ <div class="box"><h3><span class="tag t-deny">anywhere</span></h3><ul style="margin:0;padding-left:18px">
+  <li>A job file not under a build with <code>PIPELINE.json</code>.</li>
+  <li>Image jobs outside <b>frames</b>; video jobs outside <b>clips</b>.</li>
+  <li>MCP generation tools (ChatCut, AtlasCloud, PlenxAI MCP, TopView, kie MCP).</li>
+  <li>Raw API calls (curl, python, node with a model host or key), unless read-only.</li>
+  <li>Scripts that generate; wrappers run without a job file.</li>
+ </ul></div>
+ <div class="box"><h3><span class="tag t-deny">pipeline rules on each job</span></h3><ul style="margin:0;padding-left:18px">
+  <li><b>SAMPLE</b>: only the sample shot until the owner approves it.</li>
+  <li><b>RECIPE</b>: image jobs must name an approved recipe and match its model, resolution and method.</li>
+  <li><b>SHOT</b>: the job names its shotlist shot.</li>
+  <li><b>LOCK</b>: the prompt holds that shot's size, staging and light lines word for word.</li>
+  <li><b>REFS</b>: every reference is listed in <code>refs</code>. <b>REFSIZE</b>: none over 1.5 MB.</li>
+  <li><b>BASE</b>: the product is Image 1, never only a side reference.</li>
+ </ul></div>
+ <div class="box"><h3><span class="tag t-deny">realism and product</span></h3><ul style="margin:0;padding-left:18px">
+  <li><b>REAL</b>: people shots carry "natural skin texture"; "flawless", "8k", "airbrushed" and the like refused.</li>
+  <li><b>HELD</b>: product in hands: no red-box placement; prompt carries "fingers around its base, same light on hand and figurine".</li>
+  <li><b>SIZECARD</b>: held frames on GPT Image need the approved size card as Image 1 (the approved held-figure recipe is exempt).</li>
+  <li><b>STILL</b>: product video prompts carry the stillness line.</li>
+  <li><b>SEEDREAM</b>: Seedream with references refused.</li>
+ </ul></div>
+ <div class="box"><h3><span class="tag t-deny">prompt method</span></h3><ul style="margin:0;padding-left:18px">
+  <li>From the Seedance and image-to-video method docs: never re-describe the product (REDESCRIBE), length limits (LENGTH), one camera move (ONEMOVE, OPENMOVE), every hand placed (LIMB), reference roles (REFROLE), plus CONSTRAINT, NEGFRAME, SHOTS, TIMECODE, RES, NANOREL, GPTTERSE, SEEDQUOTE.</li>
+  <li>Only these method rules take a one-line <code>ACK-&lt;RULE&gt;</code> per job. Pipeline rules have no override.</li>
+ </ul></div>
+</div>
+
+<h2>5. Costs seen on 2026-12-22</h2>
+<div class="tw"><table>
+ <tr><th>Route</th><th>Use</th><th>Cost</th><th>Result</th></tr>
+ <tr><td>BOTSD web app, edit mode</td><td>video to video (C)</td><td>about 20 P per 5 s</td><td>Worked: figure swapped, hand and water kept</td></tr>
+ <tr><td>BOTSD API, video as reference</td><td>tried for C</td><td>38 P (19 + 19)</td><td>Did not edit; source came back unchanged</td></tr>
+ <tr><td>kie Muse video 2.0</td><td>tried for C</td><td>0 (no task created)</td><td>Client timed out twice</td></tr>
+ <tr><td>BOTSD Seedance 2.5 1080p (sd25hd)</td><td>clips (A, B)</td><td>about $0.175 per 4 s</td><td>Default video route</td></tr>
+ <tr><td>Nano Banana Pro 4K (approved recipes)</td><td>frames (A, B)</td><td>per recipe job</td><td>Owner-approved look (PFN-FS-C0 v07)</td></tr>
+ <tr><td>PFN-FS-C0 whole test</td><td>path B, approved v07 and v08</td><td>$4.00 (44 jobs)</td><td>40% waste ($1.59), see section 8</td></tr>
+</table></div>
+
+<h2>6. How long each step takes</h2>
+<p class="lead">"usually" is the median. Machine time = Claude plus the model servers. Owner time = waiting for the owner's words. Sources: <code>media-cost-ledger.csv</code> (elapsed_s, latency_s), <code>~/.cache/botsd/jobs.jsonl</code> and the last JSON line of each <code>_build</code> log, <code>PIPELINE.json</code> history of PFN-DL-C0 and PFN-COUPLE-C0, and the <code>BUILD-LOG.md</code> stage rows of the photofigure builds. PFN-FS-V2V was logged after the work, so its stage times are left out.</p>
+<div class="tw"><table>
+ <tr><th>Step</th><th>Who waits</th><th>Usually</th><th>Range</th><th class="num">n</th></tr>
+ <tr><td>brief</td><td>machine</td><td>under 1 min to pass</td><td>0-31 min</td><td class="num">2</td></tr>
+ <tr><td>read (doc reading not counted)</td><td>machine</td><td>1-2 min</td><td>1-2 min</td><td class="num">2</td></tr>
+ <tr><td>plan</td><td>machine</td><td>2 min</td><td>0-11 min</td><td class="num">5</td></tr>
+ <tr><td>frames, whole stage</td><td>machine</td><td>8 min</td><td>3-110 min</td><td class="num">9</td></tr>
+ <tr><td>frame job, BOTSD seedream-5.5 2k</td><td>machine</td><td>90 s</td><td>68-120 s</td><td class="num">11</td></tr>
+ <tr><td>frame job, BOTSD gpt-image-2.5-flare 2k</td><td>machine</td><td>84 s</td><td>82-101 s</td><td class="num">3</td></tr>
+ <tr><td>frame job, PlenxAI Nano Banana Pro business</td><td>machine</td><td>about 2-6 min (from the build log, no per-job timer)</td><td>26 jobs in about 110 min</td><td class="num">26</td></tr>
+ <tr><td>frame job, kie.ai Nano Banana Pro (recipe route)</td><td>machine</td><td class="nodata" colspan="3">no data yet</td></tr>
+ <tr><td>frame job, AtlasCloud Nano Banana Pro edit (old route)</td><td>machine</td><td>64 s</td><td>25-606 s</td><td class="num">204</td></tr>
+ <tr><td>frames sheet + product compare</td><td>machine</td><td>about 1 min</td><td>1 min</td><td class="num">2</td></tr>
+ <tr><td>sample approval (Rule Zero)</td><td>owner</td><td class="nodata" colspan="3">no data yet</td></tr>
+ <tr><td>frames-go</td><td>owner</td><td>2.5 min</td><td>2-13 min</td><td class="num">4</td></tr>
+ <tr><td>clips, whole stage</td><td>machine</td><td>8 min</td><td>3-11 min</td><td class="num">7</td></tr>
+ <tr><td>clip job, BOTSD sd25hd 1080p</td><td>machine</td><td>202 s</td><td>124-294 s</td><td class="num">43</td></tr>
+ <tr><td>clip job, kie H3 (old route)</td><td>machine</td><td>99 s</td><td>83-131 s</td><td class="num">9</td></tr>
+ <tr><td>video to video, BOTSD web app edit mode</td><td>owner runs it</td><td class="nodata" colspan="3">no data yet</td></tr>
+ <tr><td>edit, cut build</td><td>machine</td><td>2-3 min</td><td>2-3 min</td><td class="num">2</td></tr>
+ <tr><td>review</td><td>owner</td><td>10 min</td><td>3-46 min</td><td class="num">5</td></tr>
+ <tr class="tot"><td>PFN-DL-C0 end to end (brief to done)</td><td>both</td><td>3 h 0 min wall</td><td>machine about 1 h 40 min, owner about 1 h 20 min</td><td class="num">1</td></tr>
+</table></div>
+
+<h2>7. Tools and where they live</h2>
+<p class="lead">Repo: this one only, the <code>video-ads</code> worktree (<code>~/Desktop/projects/worktree/madejustforyou/video-ads</code>, branch <code>video-ads</code>). The theme repo is not used for ads. All paths below were checked on 2026-12-23; none is missing.</p>
+<div class="tw"><table>
+ <tr><th>Tool</th><th>Where</th><th>Used at</th></tr>
+ <tr><td>Pipeline</td><td><code>scripts/pipeline/pipeline.py</code>, <code>CARD.md</code>, <code>README.md</code></td><td>every stage</td></tr>
+ <tr><td>Generation guard (PreToolUse hook)</td><td><code>research/scripts/generation-prompt-guard.py</code></td><td>frames, clips</td></tr>
+ <tr><td>Approved recipes</td><td><code>research/reference/approved-recipes.json</code></td><td>frames</td></tr>
+ <tr><td>kie.ai runner</td><td><code>scripts/kie_run.py</code>; kie-models skill <code>~/.claude/skills/kie-models</code></td><td>frames</td></tr>
+ <tr><td>PlenxAI</td><td><code>scripts/plenx_run.py</code>, <code>~/.claude/skills/plenxai/scripts/plenx.py</code></td><td>frames</td></tr>
+ <tr><td>BOTSD (API)</td><td><code>~/.claude/skills/botsd/scripts/botsd.py</code>, job log <code>~/.cache/botsd/jobs.jsonl</code></td><td>frames, clips</td></tr>
+ <tr><td>BOTSD web app</td><td>botsd.pro, edit mode (owner, by hand)</td><td>clips, path C</td></tr>
+ <tr><td>Compare sheet</td><td><code>scripts/pipeline/compare_sheet.py</code></td><td>frames</td></tr>
+ <tr><td>ffmpeg</td><td><code>/opt/homebrew/bin/ffmpeg</code> (cut, delogo, xfade, loudnorm)</td><td>edit, path C</td></tr>
+ <tr><td>Pillow venv, rea-video</td><td><code>~/.local/share/rea-video/.venv</code></td><td>brief, frames, edit</td></tr>
+ <tr><td>Cut builders</td><td><code>products/photofigure-figurine/ads/PFN-DL-C0/_build/build_cut.py</code>, <code>build_cut_v2.py</code>; <code>PFN-FS-C0/_build/build_cut.py</code></td><td>edit</td></tr>
+ <tr><td>Ledger writers</td><td><code>_build/pfn_ledger.py</code> (PFN-DL-C0, PFN-FS-C0, PFN-COUPLE-C0, PFN-FS-V2V), <code>PFN-COUPLE-C0/_build/kie_ledger.py</code></td><td>frames, clips</td></tr>
+ <tr><td>Cost ledger</td><td><code>marketing/facebook-ads/media-cost-ledger.csv</code></td><td>frames, clips, done</td></tr>
+ <tr><td>Waste report</td><td><code>scripts/waste_report.py &lt;test-id&gt;</code></td><td>done</td></tr>
+ <tr><td>Progress board</td><td><code>products/photofigure-figurine/ads/progress_board.py</code> + <code>PROGRESS.json</code></td><td>gates</td></tr>
+ <tr><td>Dashboard</td><td><code>~/.claude/dashboard</code>, LaunchAgent com.neovh34.claude-dashboard, http://localhost:8787</td><td>done</td></tr>
+ <tr><td>Motion Prompt</td><td><code>~/.claude/skills/motion-prompt</code></td><td>plan</td></tr>
+ <tr><td>Web research</td><td>Tavily (MCP)</td><td>brief, read</td></tr>
+</table></div>
+
+<h2>8. Waste rate</h2>
+<p class="lead">From <code>python3 scripts/waste_report.py &lt;test-id&gt;</code> on 2026-12-23 (charged jobs; waste = cost of jobs marked rejected).</p>
+<div class="tw"><table>
+ <tr><th>Test</th><th class="num">Jobs</th><th class="num">Cost</th><th class="num">Rejected</th><th class="num">Waste $</th><th class="num">Waste %</th><th>Main cause (PIPELINE-LESSONS.md, CLAUDE.md)</th></tr>
+ <tr><td>PFN-FS-C0</td><td class="num">44</td><td class="num">$4.00</td><td class="num">19</td><td class="num">$1.59</td><td class="num">40%</td><td>Wrong reference and invented shots (v03-v04), then box size iterations.</td></tr>
+ <tr><td>PFN-DL-C0</td><td class="num">48</td><td class="num">$5.80</td><td class="num">15</td><td class="num">$1.27</td><td class="num">22%</td><td>Box posed toward the camera and drawn too big, figure drift when passed as a side reference, gel peel split into two clips.</td></tr>
+ <tr><td>PFN-COUPLE-C0</td><td class="num">72</td><td class="num">$3.41</td><td class="num">20</td><td class="num">$1.35</td><td class="num">40%</td><td>Seedream changed the cast, red-box placement looked pasted and grew the figure, held figures oversized on Nano Banana Pro.</td></tr>
+ <tr><td>MJ4U-ROSE-C0</td><td class="num">314</td><td class="num">$14.15</td><td class="num">124</td><td class="num">$5.11</td><td class="num">36%</td><td>K21 built with no frame gate (44% waste); K02 and K04 lamps built from a 714 px screenshot.</td></tr>
+ <tr><td>MJ4U-003-C0</td><td class="num">653</td><td class="num">$65.28</td><td class="num">97</td><td class="num">$7.94</td><td class="num">12%</td><td>Static, locked clips; panel size, hold and chain drifting between frames.</td></tr>
+ <tr><td>MJ4U-133-C0</td><td class="num">406</td><td class="num">$108.48</td><td class="num">19</td><td class="num">$3.03</td><td class="num">3%</td><td>Real design pasted over the generated panel; most rejects were not tagged then, so this rate is low.</td></tr>
+ <tr><td>MJ4U-133-UNIF</td><td class="num">15</td><td class="num">$2.64</td><td class="num">4</td><td class="num">$0.57</td><td class="num">22%</td><td>Model test (Seedance Mini on Unifically).</td></tr>
+ <tr><td>MJ4U-133-H3TEST</td><td class="num">12</td><td class="num">$3.76</td><td class="num">3</td><td class="num">$0.32</td><td class="num">9%</td><td>Model test (H3).</td></tr>
+ <tr><td>MJ4U-133-H3KIE</td><td class="num">10</td><td class="num">$1.94</td><td class="num">3</td><td class="num">$0.48</td><td class="num">25%</td><td>Model test (H3 on kie.ai).</td></tr>
+ <tr><td>MJ4U-133-NBPKIE</td><td class="num">5</td><td class="num">$0.45</td><td class="num">0</td><td class="num">$0.00</td><td class="num">0%</td><td>Model test (Nano Banana Pro on kie.ai).</td></tr>
+ <tr class="tot"><td>All tests</td><td class="num">1,579</td><td class="num">$209.91</td><td class="num">304</td><td class="num">$21.66</td><td class="num">10.3%</td><td>Photofigure tests alone: 164 jobs, $13.21, waste $4.21 (32%).</td></tr>
+</table></div>
+
+<footer>Source of truth: <code>scripts/pipeline/pipeline.py</code>, <code>scripts/pipeline/README.md</code>, <code>CARD.md</code>, <code>research/scripts/generation-prompt-guard.py</code>, <code>research/reference/approved-recipes.json</code>, <code>PIPELINE-LESSONS.md</code>. If the code changes, this page must be updated to match.</footer>
+</main>
+</body>
+</html>

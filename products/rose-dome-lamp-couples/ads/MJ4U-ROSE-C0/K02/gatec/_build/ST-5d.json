@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background, Images 2 and 3 as the man's and the woman's character references and Image 4 as the lamp's structure reference, and Image 5 as the lamp's size reference, create a photograph. Medium close-up of a couple lying in bed at night, foreheads together on the pillows, eyes closed, smiling, 85mm, vertical frame. he keeps the face and hair of Image 2, clean-shaven, in a grey t-shirt; she keeps the face and red curls of Image 3, her round glasses on her nose, in a lilac sleep t-shirt. Their two faces fill the left and centre of the frame, her hand resting against his cheek. The lamp stands on the walnut nightstand at frame-right right beside their heads, at the same depth as their faces, printed front toward camera, a small blank yellow note tucked against the left side of its base. The lamp is small: its height is about two thirds of her head height. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and surfaces. The printed couple stays small on the front; no lettering appears on the dome. The lamp's warm glow is the main light, from frame-right, the rest of the room dim. Natural skin texture, true-to-life colour. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/LOC-BED.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C1-Ben-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C2-Clara-V1g.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-LIT-tight.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/SC-STAND-K02.png"
+ ]
+}

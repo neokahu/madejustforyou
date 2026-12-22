@@ -14,7 +14,9 @@ KEY="$(grep -E '^KIE_AI_API_KEY=' "$HOME/.global-keys.env" | head -1 | cut -d= -
 
 for f in "$@"; do
   [ -f "$f" ] || { echo "missing: $f" >&2; exit 1; }
-  name="$(date +%s)-$(basename "$f")"
+  # KIE_UPLOAD_KEEPNAME=1 keeps the plain file name, so the URL basename matches the shotlist.json "refs" entry
+  # (the pipeline guard checks reference basenames).
+  if [ "${KIE_UPLOAD_KEEPNAME:-0}" = 1 ]; then name="$(basename "$f")"; else name="$(date +%s)-$(basename "$f")"; fi
   resp="$(curl -s -X POST 'https://kieai.redpandaai.co/api/file-stream-upload' \
     -H "Authorization: Bearer $KEY" \
     -F "file=@$f" -F "uploadPath=images/mj4u-refs" -F "fileName=$name")"

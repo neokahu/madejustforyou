@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "shot": "CP-4",
+ "input": {
+  "prompt": "Using Image 1 as the exact figurine (unchanged painted resin statue, never real people) and Image 2 as the scene and both people, Image 3 as her face, create one real vertical photo: her left hand holds the small wooden photo frame beside the figurine, her face soft behind. Staging: she holds the figure on her open right palm and the small photo frame in her left hand side by side, turned so both face him as she shows him, while her own eyes go from the photo to the figure. Size: the couple figure about 12 cm tall and 5.5 cm wide at its base, about two-thirds as wide as her palm, standing on her open right palm. The figurine sits physically in the hand: fingers wrap around its base, the same light falls on the hand and the figurine, soft contact shadows of the fingers on the base, matching focus and grain, part of one photo. Light: L6 tender close: soft warm lamp light at three-quarter from frame-right, small bright catchlights in the eyes, subtle shadow under the cheekbone, cool blue window soft behind. Pink cardigan on her, charcoal sweater on him. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. No text.",
+  "image_input": [
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/couple-figure-front-1280.jpg",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/SC-CP-4-1280.jpg",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/CAST-HER-front-1280.jpg"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ }
+}

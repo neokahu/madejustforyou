@@ -2,6 +2,9 @@
 
 Figure ads for photofigure.net, built in `products/photofigure-figurine/ads/`. Build log (time + cost per stage): `products/photofigure-figurine/ads/BUILD-LOG.md`. Inputs from the other session: `products/photofigure-figurine/ads/inputs/`.
 
+## State (2026-12-23)
+DL v06 and FS v08 APPROVED; COUPLE sample approved, frames next. Detail: `sessions/2026-12-23-photofigure-v2v-rules-couple-sample.md`.
+
 ## State (2026-12-22)
 | Build | Reference | State |
 |---|---|---|
@@ -17,6 +20,6 @@ Figure ads for photofigure.net, built in `products/photofigure-figurine/ads/`. B
 - Box refs must be EMPTY (a box ref holding a figure puts that figure into every frame).
 
 ## Open
-- Dashboard global for all sessions: needs the owner's OK (`~/.claude/settings.json` + LaunchAgent).
+- Done 2026-12-22: global dashboard of all Claude sessions and subagents at http://localhost:8787, LaunchAgent `com.neovh34.claude-dashboard` (starts at login, restarts if it stops). Code and docs in `~/.claude/dashboard/`; hook in the global `~/.claude/settings.json`.
 
 Sessions: `sessions/2026-12-22-photofigure-replications-pipeline.md`.

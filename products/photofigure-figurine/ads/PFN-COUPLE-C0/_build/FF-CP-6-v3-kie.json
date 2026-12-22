@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "shot": "CP-6",
+ "input": {
+  "prompt": "Using Image 1 as the exact figurine (unchanged painted resin statue, never real people) and Image 2 as the scene and both people, Image 3 as her face, create one real vertical photo: seen over her right shoulder. Staging: she leans into his side on the sofa and rests her right hand on his chest, the figure standing on her palm and facing her so she can look down at it; seen over her right shoulder, its front shows at about three-quarter; his arm wraps her shoulders and his cheek rests on her hair. Size: the couple figure about 12 cm tall and 5.5 cm wide at its base, very small: only about one fifth as wide as her head, about as tall as her fingers are long. The figurine sits physically in the hand: fingers wrap around its base, the same light falls on the hand and the figurine, soft contact shadows of the fingers on the base, matching focus and grain, part of one photo. Light: L4 warm joy: warm lamp light from frame-right as the soft key, soft bounce fill from the cream wall, a thin warm rim light on their hair from behind, gentle 2:1 contrast. Pink cardigan on her, charcoal sweater on him. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. No text.",
+  "image_input": [
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/couple-figure-front-1280.jpg",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/SC-CP-6-1280.jpg",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/CAST-HER-front-1280.jpg"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "2K",
+  "output_format": "png"
+ }
+}

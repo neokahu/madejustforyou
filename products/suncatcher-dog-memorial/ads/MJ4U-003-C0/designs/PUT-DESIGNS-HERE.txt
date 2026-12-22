@@ -1,0 +1,11 @@
+MJ4U-003-C0 · real personalizer exports (full resolution, PNG preferred)
+
+Name each file like this (any background is fine, but use 6 different ones):
+  K06-labrador-bear.png        Labrador Retriever (black) · "Bear"   · cool background
+  K01-golden-maple.png         Golden Retriever           · "Maple"  · warm background
+  K21-beagle-bailey.png        Beagle                     · "Bailey"
+  K03-four-dogs.png            Lady (German Shepherd), Buster (Labrador, NOT black), Rosie (Cocker Spaniel), Finn (Border Collie), left to right
+  K09-boxer-duke.png           Boxer                      · "Duke"
+  K11-cavalier-daisy.png       Cavalier King Charles Spaniel · "Daisy" · warm background
+
+If a breed is missing from the list, use the closest one and note it in the file name.

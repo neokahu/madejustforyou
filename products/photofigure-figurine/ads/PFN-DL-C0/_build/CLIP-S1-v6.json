@@ -1,0 +1,12 @@
+{
+ "model": "sd25hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "shot": "S1",
+ "prompt": "Shot 1: locked camera, no zoom, keep the whole figure in view. From the very first frame the gloved fingers are already pulling: they peel the soft amber gel off the lower half and the base in thick slabs that stretch, wobble and tear, wet glossy edges, one continuous unhurried pull after another, until the figure stands free and dry. The figure itself stays exactly still and the same size the whole time: no moving, no growing, no expanding. Only the gel and the hands move. Torn pieces drop and bounce on the table. Staging: same hands and table: the hands peel the last gel off while the figure stays on the table facing the maker; the maker looks down at it. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. Ten fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/clipstart/S1B.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg"
+ ]
+}

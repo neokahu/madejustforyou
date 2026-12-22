@@ -1,8 +1,9 @@
 FF-1A.png <- FF-1A.png
 FF-B3.png <- KIE-GPT2-B3-sz.png
-FF-B4.png <- KIE-GPT2-B4-v4.png
+FF-B4.png <- FF-B4-v6.png
 FF-B6b.png <- KIE-GPT2-B6b-v2.png
 ST-B4b.png <- ST-B4b.png
 ST-B6a.png <- ST-B6a.png
 ST-B6c.png <- ST-B6c-t2.png
 FF-1B.png <- FF-1B-v7.png
+FF-S2.png <- FF-S2-v7.png

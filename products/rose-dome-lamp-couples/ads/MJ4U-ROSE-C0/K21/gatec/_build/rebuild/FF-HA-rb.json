@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background and composition reference, Image 2 as the exact product reference for the lamp, its print and its printed lettering, and Image 3 as the lamp's size reference, edit Image 1. Place the exact lamp from Image 2 inside the red rectangle, filling it edge to edge and no larger, printed front square to camera; remove the red rectangle. The lamp stands upright on the nightstand to the right of the vase. The rose dome lamp: a small clear dome on a round black base, 21 cm tall, just under head height, its base narrower than a face. Its lights are off; the rose shows in the room light. The printed couple and every printed word on the dome's front stay exactly as in Image 2: crisp white letters, same lines, same order, sharp and in focus. Soft daylight from off-screen camera-left falls on its left side, with a soft contact shadow of the base on the pale oak. Keep the vase, its blank white card, the red roses, the nightstand, the wall and the curtain unchanged.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/_build/rebuild/PLATE-HA-marked.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/designs/K21.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/SC-STAND-K21.png"
+ ]
+}

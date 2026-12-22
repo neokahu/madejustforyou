@@ -1,0 +1,398 @@
+{
+ "version": "v2-frames-r2",
+ "script": "script.md (v2, owner approved 2026-12-22, council wording for cards 2 and 3)",
+ "shot_source_doc": "shotlist.md v2 (11 shots: 9 per arm, arm A and arm B differ only in the hook window 0.0-3.4 s)",
+ "arms_note": "pipeline.py checks one timeline, so \"shots\" is arm A in full (9 shots, 0-22 s). Arm B is the same ad with CPA-1a + CPA-1b replaced by the two shots in \"arm_b\" (same 0.0-3.4 s window); from 3.4 s both ads are frame-identical. Arm B shots are NOT seen by the plan/frames checks or compare_sheet.py (logged as a pipeline issue).",
+ "product_master": "refs/couple-figure-front-1280.jpg",
+ "refs": [
+  {
+   "file": "refs/couple-figure-front-1280.jpg",
+   "shows": "the real couple figure (owner-approved product): painted resin, him in navy overshirt + white tee + dark jeans, her in cream cable-knit sweater + light jeans, his arm round her shoulders, her right hand on his chest, one white round base, front view only, plain cream background (1280 px JPEG of inputs/couple-figure-front.png)",
+   "product": true
+  },
+  {
+   "file": "refs/couple-photo-pier-1280.jpg",
+   "shows": "the first-date pier photo the figure is made from (owner-approved): the same two people at dusk on a wooden pier, same clothes and pose as the figure; used only as the print inside the small photo frame (1280 px JPEG)",
+   "product": false
+  },
+  {
+   "file": "refs/BOX-C2-empty-1280.jpg",
+   "shows": "the photofigure red window gift box, EMPTY (no figure inside), front flap open on the left lined in charcoal velvet, blank ivory band with a thin gold border, painted-garden back wall, charcoal velvet floor (copied from PFN-DL-C0/refs; box design only)",
+   "product": false
+  },
+  {
+   "file": "refs/CAST-HER-front-1280.jpg",
+   "shows": "HER cast portrait, front: shoulder-length wavy auburn hair, light freckles, fair skin, green eyes, dusty-pink cardigan over a white top; nothing else",
+   "product": false
+  },
+  {
+   "file": "refs/CAST-HER-34-1280.jpg",
+   "shows": "HER cast portrait, three-quarter: same face, hair and dusty-pink cardigan; nothing else",
+   "product": false
+  },
+  {
+   "file": "refs/CAST-HIM-front-1280.jpg",
+   "shows": "HIM cast portrait, front: short dark brown hair, neat short beard, warm olive skin, brown eyes, charcoal crew-neck knit sweater; nothing else",
+   "product": false
+  },
+  {
+   "file": "refs/CAST-HIM-34-1280.jpg",
+   "shows": "HIM cast portrait, three-quarter: same face, beard and charcoal sweater; nothing else",
+   "product": false
+  },
+  {
+   "file": "refs/FF-CP-2-v2-1280.jpg",
+   "shows": "v2 CP-2 frame (people anchor): him in charcoal sweater left, her in dusty-pink cardigan right on the grey sofa, closed red box with ribbon flat on her lap, pier photo in a small frame on the coffee table; NO figure visible (1280 px JPEG)",
+   "product": false
+  },
+  {
+   "file": "refs/PLATE-BOX-FLAT-1280.jpg",
+   "shows": "v2 plate: the red window box seen from above, front cover open to the left, THIS ad's exact couple figure inside on the velvet in front of the painted garden, blank ivory band (1280 px JPEG; base for CP-3b and CP-7)",
+   "product": true
+  },
+  {
+   "file": "refs/FF-CP-5-v2-1280.jpg",
+   "shows": "v2 CP-5 frame t1: she holds THIS ad's exact couple figure upright on her palm at chest height (held-size reference only); NOTE she wears the figure's cream sweater instead of her pink cardigan, so it is passed only for the figure's size",
+   "product": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "CPA-1a",
+   "arm": "A",
+   "source": "script: A1a HOOK, arm A (shotlist.md CPA-1a)",
+   "time": [
+    0.0,
+    1.9
+   ],
+   "what": "Arm A hook: close two-shot on the sofa, Valentine's evening, lamp-lit. She holds the couple figure upright on her right palm at chest height, just lifted out of the open red box lying flat on her lap; eyes wet, left fingertips reach her lips as her eyes lift to him. He is at the left edge in soft profile, a nervous smile.",
+   "camera": "#027 Dolly in, slow push 1.00->1.07 ease-out in the edit, frame 1 to last; clip generated locked (#175) because the figure is held",
+   "light": "L6 tender close: soft three-quarter warm lamp key from the right, catchlights; cool blue-hour window soft behind",
+   "join_in": "open",
+   "join_out": "eyeline",
+   "caption": {
+    "text": "The moment he'd hoped for since ordering it.",
+    "lines": [
+     "The moment he'd hoped for",
+     "since ordering it."
+    ],
+    "start": 0.2,
+    "end": 3.4,
+    "zone": "top strip y 250-470"
+   },
+   "kind": "clip",
+   "frame": "frames/FF-CPA-1a-v2.png",
+   "clip": "clips/CLIP-CPA-1a.mp4",
+   "staging": "the red gift box lies flat on her lap with its front cover swung open to the left; she has just lifted the figure out and holds it upright on her open right palm close to her chest, looking at it and then up at him; he sits beside her watching her face; the figure faces her and him as she holds it",
+   "product_box": [
+    850,
+    960,
+    1100,
+    1560
+   ],
+   "size": "the couple figure about 12 cm tall, a little shorter than her hand from wrist to fingertips, about half her head height"
+  },
+  {
+   "id": "CPA-1b",
+   "arm": "A",
+   "source": "script: A1b HOOK, arm A (shotlist.md CPA-1b, D-1: figure held low, out of frame)",
+   "time": [
+    1.9,
+    3.4
+   ],
+   "what": "Arm A hook, reverse: over her right shoulder onto him, medium close-up; his nervous smile opens into a wide relieved smile, eyes on her.",
+   "camera": "locked: the reaction is the content; his face moves (#175 Locked-off)",
+   "light": "L6 tender close: warm lamp key on his face, catchlights; blue-hour window behind",
+   "join_in": "eyeline",
+   "join_out": "cut (step back in time)",
+   "kind": "clip",
+   "frame": "frames/FF-CPA-1b-v2.png",
+   "clip": "clips/CLIP-CPA-1b.mp4",
+   "staging": "she holds the figure low in her lap, below the frame line, while she looks at him; he sits turned toward her on the sofa, hands on his knees, looking into her eyes",
+   "no_product": "D-1 in shotlist.md: over her shoulder onto him the figure would show its back (front view only exists), so she holds it low, out of frame"
+  },
+  {
+   "id": "CP-2",
+   "arm": "shared",
+   "source": "script: beat 2 SET-UP, the hand-over (shotlist.md CP-2)",
+   "time": [
+    3.4,
+    6.7
+   ],
+   "what": "Medium two-shot in profile from the coffee-table side: the closed, ribboned red box has just been set flat on her lap; he rubs his knee once, eyes on her face, a nervous hopeful smile; she looks from the box to him, curious, half smiling. The pier photo in its small frame stands on the coffee table, soft.",
+   "camera": "locked: observation beat, his nerves carry it (#175 Locked-off)",
+   "light": "L5 practical: warm table lamp off-screen right as the key, cool blue-hour window behind the sofa",
+   "join_in": "cut (step back in time)",
+   "join_out": "eyeline",
+   "caption": {
+    "text": "But he wasn't sure it looked like them.",
+    "lines": [
+     "But he wasn't sure",
+     "it looked like them."
+    ],
+    "start": 3.45,
+    "end": 6.7,
+    "zone": "top strip y 250-470"
+   },
+   "kind": "clip",
+   "frame": "frames/FF-CP-2-v2.png",
+   "clip": "clips/CLIP-CP-2.mp4",
+   "staging": "the closed gift box lies flat on her lap, ribbon tied, cover shut; his hands have just let go of it and go to his knee; she rests both hands on the box and looks from it up to his face",
+   "no_product": "the box is closed (C1 option T: solid flap, as the box reference), so the figure inside is hidden"
+  },
+  {
+   "id": "CP-3a",
+   "arm": "shared",
+   "source": "script: beat 3a OPENS, ribbon (shotlist.md CP-3a, D-2 angle swap)",
+   "time": [
+    6.7,
+    8.1
+   ],
+   "what": "Medium close-up on her from a low angle past a soft lit candle on the coffee table: her fingers pull one ribbon end and the bow slides loose; she glances up at him with a small curious smile.",
+   "camera": "locked: her hands and face move (#175 Locked-off)",
+   "light": "L5 practical: warm lamp key, candle glow in the foreground, blue-hour window behind",
+   "join_in": "eyeline",
+   "join_out": "cut-on-action",
+   "caption": {
+    "text": "So she opened it slowly, watching his face.",
+    "lines": [
+     "So she opened it slowly,",
+     "watching his face."
+    ],
+    "start": 6.75,
+    "end": 9.95,
+    "zone": "top strip y 250-470"
+   },
+   "kind": "clip",
+   "frame": "frames/FF-CP-3a-v2.png",
+   "clip": "clips/CLIP-CP-3a.mp4",
+   "staging": "the closed box lies flat on her knees; she pulls one end of the ribbon with her right fingers while her left hand steadies the box, and glances up at him",
+   "no_product": "the box is still closed (ribbon only), so the figure is hidden"
+  },
+  {
+   "id": "CP-3b",
+   "arm": "shared",
+   "source": "script: beat 3b OPENS, figure in its nest (shotlist.md CP-3b, D-2 angle swap)",
+   "time": [
+    8.1,
+    10.0
+   ],
+   "what": "High angle over her right shoulder looking down into the red box lying flat on her knees: her right hand swings the front cover open to the left; behind the clear window the couple figure lies in its velvet nest in front of the painted garden, whole and front-on; the ivory band blank.",
+   "camera": "locked: the cover swing is the movement (#175 Locked-off)",
+   "light": "L5 practical: warm lamp light falling into the open box, soft shadows",
+   "join_in": "cut-on-action",
+   "join_out": "cut-on-action (ellipsis: her hand reaches into the open box)",
+   "kind": "clip",
+   "frame": "frames/FF-CP-3b-v2.png",
+   "clip": "clips/CLIP-CP-3b.mp4",
+   "staging": "the box lies flat on her knees; she lifts the front cover open to the left with her right hand and looks down through the window at the figure resting inside; the figure lies on its back in the box and faces up at her",
+   "product_box": [
+    680,
+    800,
+    1030,
+    1570
+   ],
+   "size": "the couple figure about 12 cm tall, inside the box about 20 cm long, a little over half the box's length, shorter than her forearm"
+  },
+  {
+   "id": "CP-4",
+   "arm": "shared",
+   "source": "script: beat 4 RECOGNITION (shotlist.md CP-4)",
+   "time": [
+    10.0,
+    12.9
+   ],
+   "what": "Close-up from his eyeline: the couple figure upright on her open right palm beside the small framed pier photo in her left hand, both legible, the same two people in the same pose; her face soft behind them, lips parting.",
+   "camera": "#027 Dolly in, slow push 1.00->1.09 ease-in-out in the edit toward the figure and the photo",
+   "light": "L6 tender close: soft warm three-quarter key, candlelight, catchlights",
+   "join_in": "cut-on-action (ellipsis: her hand reaches into the open box)",
+   "join_out": "eyeline",
+   "caption": {
+    "text": "It was them, from their first-date photo.",
+    "lines": [
+     "It was them,",
+     "from their first-date photo."
+    ],
+    "start": 10.05,
+    "end": 12.9,
+    "zone": "top strip y 250-470"
+   },
+   "kind": "still",
+   "frame": "frames/FF-CP-4-v2-photo.png",
+   "staging": "she holds the figure on her open right palm and the small photo frame in her left hand side by side, turned toward him to show him, while her own eyes go from the photo to the figure; the figure faces him, the person she is showing it to",
+   "frame_raw": "frames/FF-CP-4-v2.png",
+   "frame_note": "real pier photo corner-pinned into the frame (_build/pin_photo.py): the generated print was a copy of the figure",
+   "product_box": [
+    260,
+    750,
+    620,
+    1550
+   ],
+   "size": "the couple figure about 12 cm tall, about two-thirds of the height of the 18 cm photo frame beside it, shorter than her hand"
+  },
+  {
+   "id": "CP-5",
+   "arm": "shared",
+   "source": "script: beat 5 MOVED (shotlist.md CP-5, D-4)",
+   "time": [
+    12.9,
+    15.9
+   ],
+   "what": "Medium close-up on her over his left shoulder: eyes wet, left fingertips at her lips, the figure upright in her right hand at chest height; her eyes lift from the figure to his face and hold. J-cut music swell from 15.4.",
+   "camera": "locked: hold the reaction (#175 Locked-off)",
+   "light": "L6 tender close: soft three-quarter warm key, catchlights, natural skin texture",
+   "join_in": "eyeline",
+   "join_out": "cut-on-action",
+   "caption": {
+    "text": "Eyes filling, she looked up at him.",
+    "lines": [
+     "Eyes filling,",
+     "she looked up at him."
+    ],
+    "start": 12.95,
+    "end": 15.8,
+    "zone": "top strip y 250-470"
+   },
+   "kind": "clip",
+   "frame": "frames/FF-CP-5-r1.png",
+   "clip": "clips/CLIP-CP-5.mp4",
+   "staging": "she holds the figure upright in her right hand near her chest, turned toward him so he can see it, fingertips of her left hand at her lips; she looks up from it into his eyes; the figure faces him, toward whom she turns it",
+   "rejected": [
+    "frames/FF-CP-5-v2.png: she wore the figure's cream sweater"
+   ],
+   "product_box": [
+    810,
+    1200,
+    1150,
+    1950
+   ],
+   "size": "the couple figure about 12 cm tall, a little shorter than her hand from wrist to fingertips, about half her head height"
+  },
+  {
+   "id": "CP-6",
+   "arm": "shared",
+   "source": "script: beat 6 PEAK, the long hug (shotlist.md CP-6, D-3 pose echo)",
+   "time": [
+    15.9,
+    19.9
+   ],
+   "what": "Peak, the longest shot: medium-wide two-shot from the lamp side; on the sofa she leans into him, cheek to his chest, eyes closed, smiling and wet; his left arm wraps her shoulders, his cheek on her hair, a wide relieved smile; her right hand rests on his chest holding the figure upright between them, falling into the pier photo's pose.",
+   "camera": "#027 Dolly in reversed: slow pull-back 1.12->1.00 over 4.0 s in the edit, generated wide and locked",
+   "light": "L4 warm joy: warm lamp key, soft bounce fill, thin warm rim light on their hair from behind",
+   "join_in": "cut-on-action",
+   "join_out": "dissolve 0.5 s #044 (time jump: later that evening)",
+   "kind": "clip",
+   "frame": "frames/FF-CP-6-v2.png",
+   "clip": "clips/CLIP-CP-6.mp4",
+   "staging": "she leans into his side on the sofa and rests her right hand on his chest, the figure standing on her palm between them; his arm wraps her shoulders and his cheek rests on her hair; both look down at the figure, then close their eyes; the figure faces the two of them as they look down at it",
+   "product_box": [
+    515,
+    920,
+    725,
+    1350
+   ],
+   "size": "the couple figure about 12 cm tall, a little shorter than her hand, about half her head height"
+  },
+  {
+   "id": "CP-7",
+   "arm": "shared",
+   "source": "script: beat 7 END CARD / CTA (shotlist.md CP-7)",
+   "time": [
+    19.9,
+    22.4
+   ],
+   "what": "End card, later that evening: on the coffee table the red box lies open, the couple figure resting in its garden nest behind the window, the small framed pier photo beside it, two lit candles; the real Photo Figure wordmark composited on the ivory band in the edit (foil_logo.py), never generated.",
+   "camera": "#027 Dolly in, slow push 1.00->1.04 eased in the edit; clip generated locked so only the candle flames move",
+   "light": "candlelight plus the warm lamp, warm bokeh of the room behind",
+   "join_in": "dissolve 0.5 s #044 (time jump: later that evening)",
+   "join_out": "end (fade to black 0.3 s if the music resolves)",
+   "caption": {
+    "text": "Make one from your favorite photo.",
+    "lines": [
+     "Make one from",
+     "your favorite photo."
+    ],
+    "start": 19.9,
+    "end": 22.4,
+    "zone": "lower third y 1300-1520"
+   },
+   "kind": "clip",
+   "frame": "frames/FF-CP-7-v2-logo.png",
+   "frame_raw": "frames/FF-CP-7-v2.png",
+   "clip": "clips/CLIP-CP-7.mp4",
+   "staging": "the box lies flat on the coffee table where she set it down, front cover open to the left, the figure resting inside; the small photo frame lies propped beside it; no people, candles burning; the figure lies in the box facing up, as she left it",
+   "frame_note": "real pier photo corner-pinned (FF-CP-7-v2-photo.png), then the real wordmark composited with foil_logo.py (822,542,w250,red)",
+   "product_box": [
+    625,
+    685,
+    945,
+    1350
+   ],
+   "size": "the couple figure about 12 cm tall, inside the box about 20 cm long, a little over half the box's length, about as tall as the 18 cm photo frame beside it"
+  }
+ ],
+ "arm_b": {
+  "replaces": [
+   "CPA-1a",
+   "CPA-1b"
+  ],
+  "note": "Arm B (control, H46) = these two shots in 0.0-3.4 s, then CP-2 ... CP-7 unchanged. In arm B the join into CP-2 is cut-on-action (the box settles onto her lap).",
+  "shots": [
+   {
+    "id": "CPB-1a",
+    "arm": "B",
+    "source": "script: B1a HOOK, arm B (shotlist.md CPB-1a, C1 option T)",
+    "time": [
+     0.0,
+     2.1
+    ],
+    "what": "Arm B hook, her point of view from the sofa: he leans in and passes her the closed red box tied with a deep-red ribbon, a nervous hopeful half-smile; her hands in dusty-pink cuffs rise to take it.",
+    "camera": "#027 Dolly in, slow push 1.00->1.07 ease-out in the edit, frame 1 to last; clip generated locked",
+    "light": "L5 practical: warm lamp key from the right, cool blue-hour window behind him",
+    "join_in": "open",
+    "join_out": "cut-on-action",
+    "caption": {
+     "text": "He hoped she'd recognize the two of them.",
+     "lines": [
+      "He hoped she'd recognize",
+      "the two of them."
+     ],
+     "start": 0.2,
+     "end": 3.4,
+     "zone": "top strip y 250-470"
+    },
+    "kind": "clip",
+    "frame": "frames/FF-CPB-1a-v2.png",
+    "clip": "clips/CLIP-CPB-1a.mp4",
+    "staging": "he holds the closed box level in both hands by its sides, cover shut and ribbon tied, and passes it across to her; her hands come up from below to take it; he watches her face",
+    "no_product": "closed box (C1 option T): the figure is inside and hidden"
+   },
+   {
+    "id": "CPB-1b",
+    "arm": "B",
+    "source": "script: B1b HOOK, arm B (shotlist.md CPB-1b)",
+    "time": [
+     2.1,
+     3.4
+    ],
+    "what": "High over her right shoulder: four hands on the closed box between them, his fingers sliding away, his thumb lingering on the edge; his face soft beyond, nervous hope.",
+    "camera": "locked: the hand-over is the action (#175 Locked-off)",
+    "light": "L5 practical: warm lamp key, blue-hour window behind",
+    "join_in": "cut-on-action",
+    "join_out": "cut-on-action",
+    "kind": "clip",
+    "frame": "frames/FF-CPB-1b-v2.png",
+    "clip": "clips/CLIP-CPB-1b.mp4",
+    "staging": "the closed box rests level between them in her hands; his hands slide off its sides, his thumb lingering on the edge; she draws it down toward her lap while he looks at her face",
+    "no_product": "closed box (C1 option T): the figure is inside and hidden"
+   }
+  ]
+ },
+ "changes_from_shotlist_md": [
+  "Box staging (owner 2026-12-22, PFN-DL-C0: 'make the box lying down and man looking at it'): the window box lies flat on its back in every shot (on her lap, on her knees, on the coffee table); its front flap becomes a cover on top, hinged on the left. shotlist.md had it upright.",
+  "CP-6 -> CP-7 join: cross dissolve #044 0.5 s (pipeline: the join into the last shot is a dissolve or cut-on-action; GATE.md: the one time jump, later that evening).",
+  "CP-7 is a generated clip (candle flames only, edit push), not STILL+MOVE (pipeline: the last shot is a clip with a #NNN move).",
+  "Caption cards 2 and 3 use the council wording from script.md (shotlist.md still had the pre-council text).",
+  "Card 3 'So she opened it slowly, watching his face.' is 8 words, not 7 as script.md counted, so it needs 3.14 s and <=2.5 w/s (3.2 s). CP-3b grows from 1.5 s to 1.9 s (8.1-10.0) and card 3 runs 6.75-9.95; every later shot and card moves +0.4 s; runtime 22.4 s (43 words = 1.92 w/s); promise now paid at 10.0 s (target about 10 s). Wording unchanged."
+ ]
+}

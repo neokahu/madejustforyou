@@ -18,7 +18,7 @@ Every adapter must keep the principles in §4.2 of the role-05 research: positiv
 
 ## Model routing by task (owner rule, 2026-11-29): use this table, don't re-test
 
-**Platform override (owner 2026-12-05, video 2026-12-18):** images: PlenxAI Nano Banana Pro, fallback BOTSD Seedream 5.5. Video: **always BOTSD Seedance 2.5 1080p (`sd25hd`)** (owner 2026-12-18). BOTSD treats the input image as a strong reference, not a pixel-exact first frame. Run BOTSD jobs with the global `botsd` skill (`~/.claude/skills/botsd/`); API notes in `research/reference/botsd-api.md`.
+**Platform override (owner 2026-12-05, video 2026-12-18, images 2026-12-22):** images: kie.ai Nano Banana Pro (2K) through `scripts/kie_run.py` (owner 2026-12-22: "do the kie ai"); before that PlenxAI Nano Banana Pro, fallback BOTSD Seedream 5.5. Video: **always BOTSD Seedance 2.5 1080p (`sd25hd`)** (owner 2026-12-18). BOTSD treats the input image as a strong reference, not a pixel-exact first frame. Run BOTSD jobs with the global `botsd` skill (`~/.claude/skills/botsd/`); API notes in `research/reference/botsd-api.md`.
 
 Each job type goes to the model that has already passed it. Pick the row, run it, and spend nothing on a fresh comparison. Retest only when a row's model fails on a new product type, then update the row with the evidence. Platform order stays kie.ai → Unifically → AtlasCloud, with AtlasCloud as the last backup only.
 
@@ -64,6 +64,8 @@ Evidence: `marketing/facebook-ads/MJ4U-ROSE-C0/K21/05-NOTES.md`, `K04/05-NOTES.m
 - "Laugh" in a silent close-up prompt tripped the audio moderation twice; "a wide, delighted grin, silent" passed (K02 4a).
 - A hand moving over a clear dome can erase the glass: describe a cloth falling from above with the hand off the product (K02 2b).
 - A painted figurine in a generated close-up (a "Shot 2: close-up" after a wide) turns photoreal: a real tiny man and dog, no resin finish. Keep one wide shot with the whole figure in view and pin "a small hand-painted resin statue with a matte painted finish ... never turning into real people" (PFN-DL-C0 S1 t1 vs r2, 2026-12-22).
+
+- **Video-to-video edit is not available on the BOTSD API** (2026-12-22, PFN-DL-C0): sd26hd with a reference video as @image1 and an edit prompt returned the source clip almost unchanged, billed 38 P (19 P output + 19 P for the 5 s reference video). The API guide and /api/web/session show no edit-mode field; the web app's "sửa video" mode may differ.
 
 **Nano Banana Pro (frames)**
 - Draws a held product 1.2-1.6x too big, and grows small red boxes (<~18% of frame width) 1.5-2.75x. Draw the box at ~0.36 of the visible top surface; stand the product at the depth of the nearest face (0.85-1.15 of head height as seen). For held shots write a smaller size ("about half her head height") and check; if a size-right frame loses the print, restore the print with a tight crop-region edit of the product only.

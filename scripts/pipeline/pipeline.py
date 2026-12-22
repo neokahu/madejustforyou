@@ -16,6 +16,7 @@ shotlist.json "refs".
   python3 scripts/pipeline/pipeline.py owner-go <build> "<owner's words>"
   python3 scripts/pipeline/pipeline.py back <build> <stage> "<why>"
   python3 scripts/pipeline/pipeline.py issue <build> "<what went wrong>" --rule "<rule that prevents it>"
+  python3 scripts/pipeline/pipeline.py rules <stage> # the 5-10 rules that apply at that stage, with sources
   python3 scripts/pipeline/pipeline.py card          # the session card (SessionStart hook)
   python3 scripts/pipeline/pipeline.py selftest      # run by scripts/verify.sh
 
@@ -44,8 +45,34 @@ READ_DOCS = [
     "research/reference/VIDEO-BUILD-GATE.md",
     "research/reference/PIPELINE-LESSONS.md",
     "research/reference/short-form-caption-design.md",
+    "research/reference/product-scale-consistency-2026-12.md",
 ]
-MIN_QUOTE_CHARS = 25  # a quote shorter than this proves nothing
+# Owner 2026-12-23: "what the point of reading it but forget it and not following it?" The 30-min upfront read is cut:
+# a build quotes only the short rule card (SHORT_READ_DOCS); the rules for each step show up at that step (STAGE_RULES,
+# guard refusals). The full READ_DOCS read stays only when shotlist.json declares "new_kind": "<new product or shot kind>".
+# The full list as it stood before the scale doc joined it; a READ.md passing this still passes the short read.
+FULL_READ_BEFORE_2026_12_23 = [d for d in READ_DOCS if d != "research/reference/product-scale-consistency-2026-12.md"]
+SHORT_READ_DOCS = ["CLAUDE.md", "research/reference/PIPELINE-LESSONS.md", "scripts/pipeline/CARD.md"]
+MIN_QUOTE_CHARS = 25
+
+# Owner 2026-12-22 (PFN-DL-C0 v02): "make the box lying down and man looking at it. Every thing must look natural,
+# no one facing the box to camera like that" and "the last scene the image drift, it not the same man any more".
+STAGING_MIN_CHARS = 25
+POSED_RE = re.compile(r"\b(to|toward|towards|facing|faces|face|at)\s+(the\s+)?(camera|lens|viewer)\b|\bpresent(s|ed|ing)?\b.*\bcamera\b|\bdisplay(ed|s)?\s+(to|for)\b", re.I)
+SIZE_RE = re.compile(r"\d+(\.\d+)?\s*cm\b", re.I)
+ANCHOR_RE = re.compile(r"\b(than|as (big|tall|wide|long) as|about (the size|as)|hand|palm|head|forearm|mug|finger|shoulder)\b", re.I)
+FACING_RE = re.compile(r"\bfac(es|ing|e)\b", re.I)
+HELD_RE = re.compile(r"\b(hold|holds|holding|held|palm|in (his|her|their|both) hands?|cupped|lifts?|lifting)\b", re.I)
+# Short on purpose (owner-approved 2026-12-22 "do it"): the approved FS recipe used a ~120-word prompt; long required
+# lines pushed prompts past the documented 100-word limit.
+HELD_LINE = "fingers around its base, same light on hand and figurine"
+STILL_LINE = ("The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; "
+              "it never moves by itself, only where the hands move it.")
+LIGHT_ID_RE = re.compile(r"(\bL[1-7]\b|#\d{3}\b)")
+SKIN_LINE = "natural skin texture"
+IDEAL_RE = re.compile(r"\b(flawless|perfect skin|airbrushed|8k|unreal engine|hyperdetailed|ultra sharp|beautiful model|"
+                      r"glamou?r|porcelain skin|smooth skin)\b", re.I)
+REF_MAX_BYTES = 1_500_000  # BOTSD ignored 4-6 MB references (PFN-DL-C0 S2/S5 t1)  # a quote shorter than this proves nothing
 
 # video-team/README.md §2a caption rules
 CAP_MAX_WORDS, CAP_MAX_WPS, CAP_MIN_S, CAP_BASE_S, CAP_PER_WORD_S, AD_MAX_WPS = 8, 2.5, 1.5, 0.5, 0.33, 2.2
@@ -167,6 +194,15 @@ def _norm(s):
     return re.sub(r"\s+", " ", s.replace("’", "'").replace("“", '"').replace("”", '"')).strip()
 
 
+def read_docs_for(build):
+    """The docs READ.md must quote: the short rule card, or the full READ_DOCS when shotlist.json declares "new_kind"."""
+    try:
+        sl = json.load(open(os.path.join(build, "shotlist.json")))
+    except (OSError, ValueError):
+        sl = {}
+    return READ_DOCS if str(sl.get("new_kind", "")).strip() else SHORT_READ_DOCS
+
+
 def check_read(build, st):
     p = os.path.join(build, "READ.md")
     if not os.path.isfile(p):
@@ -183,8 +219,16 @@ def check_read(build, st):
                 sections[cur]["quotes"].append(q)
         elif cur and re.match(r"^\s*applies:\s*\S", line, re.I):
             sections[cur]["applies"] = True
+    docs = read_docs_for(build)
+    errs = _read_errs(sections, docs)
+    if errs and docs is SHORT_READ_DOCS and not _read_errs(sections, FULL_READ_BEFORE_2026_12_23):
+        return []  # a full read done before 2026-12-23 already covers the short card (PFN-DL-C0, PFN-FS-V2V, PFN-COUPLE-C0)
+    return errs
+
+
+def _read_errs(sections, docs):
     errs = []
-    for doc in READ_DOCS:
+    for doc in docs:
         path = os.path.join(REPO, doc)
         sec = sections.get(doc)
         if sec is None:
@@ -224,8 +268,28 @@ def check_plan(build, st):
         cam = str(s.get("camera", "")).strip()
         if not (CAMERA_RE.match(cam) or LOCKED_RE.match(cam)):
             errs.append(f"shot {sid}: camera must be a motion-prompt id \"#NNN ...\" or \"locked: <reason>\", got \"{cam}\"")
-        if not str(s.get("light", "")).strip():
-            errs.append(f"shot {sid}: \"light\" is empty")
+        if not LIGHT_ID_RE.search(str(s.get("light", ""))):
+            errs.append(f"shot {sid}: \"light\" must name a setup from cinematography-for-ai-ads 1.3 (L1-L7) or a #NNN "
+                        "light id, then the source, side, softness and colour (e.g. \"L5: a warm table lamp at frame-right "
+                        "is the only key, cool window behind\")")
+        if not isinstance(s.get("people"), bool):
+            errs.append(f"shot {sid}: needs \"people\": true/false (people shots get the skin realism line in every prompt)")
+        if not str(s.get("no_product", "")).strip():
+            sz = str(s.get("size", "")).strip()
+            if not SIZE_RE.search(sz) or not ANCHOR_RE.search(sz):
+                errs.append(f"shot {sid}: \"size\" must give the product's real size in cm AND anchor it to a body part or "
+                            "an object in the same frame (\"box about 18 cm long, shorter than his hand, lower than the mug\"). "
+                            "Owner 2026-12-22: 'the box looking too big'")
+            if not FACING_RE.search(stg_ := str(s.get("staging", ""))):
+                errs.append(f"shot {sid}: staging must say which way the product faces (toward the person handling it, "
+                            "never the viewer). Owner: 'facing the owner, not viewer'")
+        stg = str(s.get("staging", "")).strip()
+        if len(stg) < STAGING_MIN_CHARS:
+            errs.append(f"shot {sid}: \"staging\" missing: say how a real person handles the product here, where it lies "
+                        "and where they look (owner 2026-12-22: 'Every thing must look natural')")
+        elif POSED_RE.search(stg):
+            errs.append(f"shot {sid}: staging poses something toward the camera (\"{POSED_RE.search(stg).group(0)}\"): "
+                        "a gift box lies flat, the person looks into it; nothing faces the camera")
         for k in ("join_in", "join_out"):
             if not str(s.get(k, "")).strip():
                 errs.append(f"shot {sid}: \"{k}\" is empty")
@@ -249,6 +313,10 @@ def check_plan(build, st):
                 errs.append(f"shot {sid}: caption reads at {n/d:.2f} words/s (max {CAP_MAX_WPS}): \"{text}\"")
     if not shots:
         return ["shotlist.json has no shots"]
+    # camera-and-transitions 2026-12: "one dissolve per ad, only at a time or memory jump".
+    nd = sum("dissolve" in str(x.get("join_out", "")).lower() for x in shots[:-1])
+    if nd > 1:
+        errs.append(f"{nd} dissolves: one dissolve per ad at most, only at a time or memory jump; every other join is a cut")
     runtime = prev_end or 0
     if runtime and words_total / runtime > AD_MAX_WPS + 1e-6:
         errs.append(f"whole ad: {words_total} caption words in {runtime:.1f} s = {words_total/runtime:.2f} words/s (max {AD_MAX_WPS})")
@@ -270,6 +338,8 @@ def check_plan(build, st):
                 errs.append(f"refs entry needs file and shows: {r}")
             elif not os.path.isfile(resolve(build, f)):
                 errs.append(f"refs: file not found: {f}")
+            elif not isinstance(r.get("product"), bool):
+                errs.append(f"refs: {f} needs \"product\": true/false (does the image hold the exact product?)")
     return errs
 
 
@@ -284,6 +354,39 @@ def check_frames(build, st):
             errs.append(f"shot {s.get('id', i)}: frame file missing ({f or 'no \"frame\" path in shotlist.json'})")
     if not os.path.isfile(os.path.join(build, "qa", "FRAMES-FOR-OWNER.jpg")):
         errs.append("no qa/FRAMES-FOR-OWNER.jpg (one labelled sheet of every first frame, for the owner)")
+    # Owner 2026-12-22: "all figures look different in each scene? where all checking gate and lessons?"
+    # Every frame's product is cropped next to the real product photo on one sheet, built by compare_sheet.py.
+    shots = sl.get("shots") or []
+    if not str(sl.get("product_master", "")).strip() or not os.path.isfile(resolve(build, sl.get("product_master", ""))):
+        errs.append("shotlist.json needs \"product_master\": the real product photo every frame's product is compared to")
+    for i, s in enumerate(shots, 1):
+        box, why = s.get("product_box"), str(s.get("no_product", "")).strip()
+        if not (isinstance(box, list) and len(box) == 4) and not why:
+            errs.append(f"shot {s.get('id', i)}: needs \"product_box\": [x0, y0, x1, y1] (frame pixels around the product) "
+                        "or \"no_product\": \"<why the product is not in this frame>\"")
+        elif isinstance(box, list) and len(box) == 4:
+            # Owner 2026-12-22: "the box looking too big" / "enforce the rule to control size of objects".
+            # Measured on the frame: product width / anchor width must sit in the shot's planned range.
+            ab, rng = s.get("anchor_box"), s.get("size_ratio")
+            if str(s.get("owner_approved_frame", "")).strip().lower().startswith("owner:"):
+                continue  # reused frame the owner already approved, quoted as "owner: <words, date>"
+            if not (isinstance(ab, list) and len(ab) == 4 and isinstance(rng, list) and len(rng) == 2):
+                errs.append(f"shot {s.get('id', i)}: needs \"anchor_box\": [x0, y0, x1, y1] around the size anchor in the frame "
+                            "(the mug, the hand, the head) and \"size_ratio\": [min, max] = product width / anchor width "
+                            "from the real sizes; the gate measures it")
+            else:
+                aw = ab[2] - ab[0]
+                r = (box[2] - box[0]) / aw if aw > 0 else 0
+                if not (rng[0] <= r <= rng[1]):
+                    errs.append(f"shot {s.get('id', i)}: product is {r:.2f}x the anchor width, planned {rng[0]}-{rng[1]}: "
+                                "wrong size, regenerate (never resize by hand)")
+    cmp_ = os.path.join(build, "qa", "PRODUCT-COMPARE.jpg")
+    frames = [resolve(build, s["frame"]) for s in shots if s.get("frame") and os.path.isfile(resolve(build, s["frame"]))]
+    if not os.path.isfile(cmp_):
+        errs.append("no qa/PRODUCT-COMPARE.jpg: run scripts/pipeline/compare_sheet.py <build> (every frame's product beside "
+                    "the real product, same size) and show it to the owner with the frame sheet")
+    elif frames and os.path.getmtime(cmp_) < max(os.path.getmtime(f) for f in frames):
+        errs.append("qa/PRODUCT-COMPARE.jpg is older than a frame: re-run scripts/pipeline/compare_sheet.py <build>")
     return errs
 
 
@@ -332,6 +435,190 @@ def blockers(build, st, upto=None):
     for stage in STAGES[: STAGES.index(upto) + 1]:
         out += [f"[{stage}] {r}" for r in CHECKS[stage](build, st)]
     return out
+
+
+# ---------------------------------------------------------------- rules at the moment of use
+# Owner 2026-12-23: "is rulebook a waste of time, since you read it in beginning, then during the work you never read
+# it back and also forget it?" Each stage shows its own rules when it starts (advance, status, rules <stage>), and every
+# guard refusal names the rule it enforces. Each entry: (rule in plain words, source doc, exact line from that doc).
+# selftest checks every quote is in its doc word for word, like check_read does.
+_C = "CLAUDE.md"
+_CARD = "scripts/pipeline/CARD.md"
+_PR = "scripts/pipeline/README.md"
+_AD = "research/reference/video-team/adapters/README.md"
+_PS = "research/reference/product-scale-consistency-2026-12.md"
+_RF = "research/reference/real-face-reactions-2026-12.md"
+_SD = "research/reference/seedance-prompt-method.md"
+_CT = "research/reference/camera-and-transitions-2026-12.md"
+_CI = "research/reference/cinematography-for-ai-ads-2026-12.md"
+_RC = "research/reference/approved-recipes.json"
+_IV = "research/reference/image-to-video-prompt-method.md"
+_CD = "research/reference/short-form-caption-design.md"
+
+STAGE_RULES = {
+    "brief": [
+        ("Replicate the reference 1:1: same shots, order, lengths, moves; nothing added", _C,
+         "Same shots, order, durations and camera moves; add no shot, insert, extra reaction or end card it does not have."),
+        ("Confirm the exact reference file before anything else", _C, "Confirm the exact reference file first."),
+        ("No sharp real photo of this exact product variant: stop and tell the owner, spend nothing", _C,
+         "check that a real, sharp reference of that exact product variant exists"),
+        ("The product appears only where the story gives a reason", _C,
+         "every shot with the panel must answer \"why is it here, in this person's hands, now?\""),
+        ("Casting (gender, age, role) matches the caption pronouns", _C,
+         "Check every person shot's gender, age and role against the caption pronouns"),
+        ("Gift ads show family giving the gift, never the giftee alone", _C,
+         "Relatives giving the gift and happy-family memories, never the giftee alone."),
+        ("Captions form one chain: therefore or but between every two cards", _C,
+         "between every two cards you must be able to say \"therefore\""),
+    ],
+    "read": [
+        ("Re-read the prompt method, routing table and visual director before any batch", _C,
+         "Before any generation batch, re-read the prompt method, the routing table and `05-visual-director.md`"),
+        ("Route every job by the model routing table", _C, "Route each generation by the \"Model routing by task\" table"),
+        ("Lock the product lines once per concept and paste them word for word", _C,
+         "Per concept, one panel lock used word for word in every frame and clip prompt"),
+        ("Size comes from images and is checked by numbers, not words", _PS,
+         "Size is set by images and checked by numbers, not by words."),
+        ("Never composite a separately generated product into a frame", _AD,
+         "One generative pass for the first frame; never composite a separately generated product back in"),
+    ],
+    "plan": [
+        ("Size: real size anchored to a body part or object in the same frame", _C,
+         "real size anchored to the body (\"about as wide as his head\"; \"two and a half palms\" made it huge)"),
+        ("Staging: a natural hold, never carried flat like a tray or posed at the camera", _C,
+         "never carried flat like a tray"),
+        ("One named camera move per shot (one move is not no move)", _SD,
+         "One camera movement per shot does not mean no movement."),
+        ("Hard cuts; at most one dissolve per ad, only at a time or memory jump", _CT,
+         "No crossfade between ordinary scenes; one dissolve per ad, only at a time or memory jump, never in the hook window (E32)."),
+        ("Light names an L1-L7 setup with its source, side and colour", _CI,
+         "\"single soft daylight from a window at camera-right, cool overcast tone, deep shadow side, no fill, faint dust in the beam\""),
+        ("Captions are full connected phrases, each over the shot that shows it", _C,
+         "Each card plays over the shot that shows what it says"),
+        ("Each shot gets the one emotion its beat needs; no stock sighs", _C,
+         "Give each shot the one emotion its story beat needs"),
+    ],
+    "frames": [
+        ("Sample first: only the sample shot until the owner approves it", _CARD,
+         "doing some sample first. stop generate all waste of money"),
+        ("Every image job copies an owner-approved recipe (model, resolution, method)", _RC,
+         "Every image job must copy one of these owner-approved jobs: same model, same or higher resolution, same method."),
+        ("The product (or the size card) is Image 1", _PS,
+         "Pass the matching card as the first reference in every frame and clip call"),
+        ("The prompt carries the shot's size, staging and light lines word for word", _CARD,
+         "image prompt must contain that shot's size, staging and light lines word for word"),
+        ("Held figure: one generative pass with hand contact, never placed or pasted", _AD,
+         "never composite a separately generated product back in (it reads pasted: flat light, no contact shadow)."),
+        ("Size gate: product width / anchor width is measured against size_ratio", _CARD,
+         "frames gate MEASURES product_box / anchor_box against \"size_ratio\""),
+        ("Never paste the real design over a panel the model drew", _C, "Never paste the real design over a panel the model drew."),
+        ("Real skin, no AI-perfect words", _CI, "Avoid \"flawless\", \"perfect skin\", \"airbrushed\", \"8k\", \"unreal engine\"."),
+        ("Reactions: medium close-up, over-the-shoulder or profile, never wide", _RF,
+         "use medium close-up for reactions, or over-the-shoulder / profile for restraint"),
+        ("Max 2 retakes per image, then change the approach; all frames to the owner as one sheet", _C,
+         "Max 2 retakes per image or clip, then change the approach."),
+    ],
+    "frames-go": [
+        ("Only the owner's own words pass this gate", _C, "only the owner's words (`owner-go`) pass frames-go and review"),
+        ("No self-check rounds or self-initiated retakes: the owner checks", _C,
+         "No contact sheets, 2x crops or self-QA passes in between, and no self-initiated retakes: the owner checks and says what to fix."),
+        ("What the owner looks for", _C,
+         "product size vs heads, on-model, stray objects/limbs, hands, the caption's content visible"),
+    ],
+    "clips": [
+        ("Clips only from approved frames", _C, "then clips only from approved frames"),
+        ("Video always on BOTSD", _C, "\"always botsd for video\""),
+        ("Product clips carry the exact stillness line", _CARD,
+         "every product video prompt contains the exact stillness line (STILL_LINE)"),
+        ("Video prompt: 20-50 words, one move, describe only what moves", _SD, "The prompt is still 20–50 words, one move"),
+        ("Image-to-video: the frame already shows the product and text; the prompt says only what moves", _IV,
+         "The prompt's only job is **what moves** — camera, one subtle action, lighting shift, timing."),
+        ("Never write breaths or sighs into clip prompts", _C, "Never write breaths, sighs or \"breathes out\" into clip prompts"),
+        ("Reactions start near neutral and build, never at the peak", _RF,
+         "A clip must start at neutral or near-neutral and move toward the emotion; never start a clip at the apex."),
+        ("Small emotion words only, with a negative boundary", _RF,
+         "Write \"slight\", \"barely\", \"a few millimetres\", never \"deeply\", \"tears streaming\", \"sobbing\"."),
+        ("Max 2 retakes per clip, then change the approach", _C, "Max 2 retakes per image or clip, then change the approach."),
+    ],
+    "edit": [
+        ("Hard cuts; one dissolve at most, only at a time or memory jump", _CT,
+         "No crossfade between ordinary scenes; one dissolve per ad, only at a time or memory jump, never in the hook window (E32)."),
+        ("Each caption plays over the shot that shows what it says", _C, "Each card plays over the shot that shows what it says"),
+        ("Captions sit in a safe zone per shot, never over a face or the product", _C,
+         "Place each caption card per shot in one of two safe zones"),
+        ("Caption text on a solid dark box, or an 8-12 px black outline drawn outside; never colour alone", _CD,
+         "Text lives on a **fully-opaque dark box** (or, if boxless, a **8–12px black outline drawn outside**). Never color-only."),
+        ("Real artwork only in the name close-up and the end card", _C,
+         "The real artwork (`designs/*.png`) appears only in the name close-up and the end card."),
+        ("Music is AI-generated; licence check is an owner manual pass", _C, "Ad music is always AI-generated"),
+        ("Deliver a 9:16 and a 4:5 cut", _PR, "a 9:16 and a 4:5 cut exist"),
+    ],
+    "review": [
+        ("Show the cuts by opening the cuts folder, not each video", _C,
+         "shown by opening the cuts folder in Finder (`open <cuts folder>`), not by popping up each video"),
+        ("Re-read the captions alone as one chain on the finished cut", _C,
+         "Check this before any footage is made, and again on the finished cut."),
+        ("Report cost and waste per concept", _C, "report each concept's cost and waste (`python3 scripts/waste_report.py <test-id>`)"),
+        ("Never ask the owner to review clips one by one", _C, "Never end a turn asking the owner to review clips one by one."),
+    ],
+    "done": [],
+}
+
+# The rule behind each guard refusal tag: (rule, source doc, exact line). Printed at the end of every refusal.
+GUARD_RULES = {
+    "PIPELINE": ("image jobs only at frames, video jobs only at clips (after the owner's frame go)", _C,
+                 "then clips only from approved frames"),
+    "PIPELINE-SAMPLE": STAGE_RULES["frames"][0],
+    "PIPELINE-RECIPE": STAGE_RULES["frames"][1],
+    "PIPELINE-SIZECARD": ("held frames use the owner-approved size card as Image 1", _PS,
+                          "Pass the matching card as the first reference in every frame and clip call"),
+    "PIPELINE-SHOT": STAGE_RULES["read"][2],
+    "PIPELINE-LOCK": STAGE_RULES["read"][2],
+    "PIPELINE-REAL": STAGE_RULES["frames"][7],
+    "PIPELINE-STILL": STAGE_RULES["clips"][2],
+    "PIPELINE-REFS": ("every reference is listed in shotlist.json refs with what it shows", _CARD,
+                      "guard: every reference must be in shotlist.json refs with what it shows"),
+    "PIPELINE-HELD": STAGE_RULES["frames"][4],
+    "PIPELINE-BASE": ("the product is Image 1, never only a side reference", _CARD,
+                      "guard: Image 1 must be a ref with \"product\": true"),
+    "PIPELINE-REFSIZE": ("references stay under 1.5 MB", _CARD, "refs over 1.5 MB refused"),
+    "PIPELINE-SIGH": STAGE_RULES["clips"][5],
+    "PIPELINE-ACTING": STAGE_RULES["clips"][7],
+}
+# Owner/human checks that stay out of the guard (no cheap script test): story reason for the product, casting vs
+# pronouns, the therefore/but caption chain, the emotion per beat, one camera move in the prompt, 20-50 word video
+# prompts (the required lock lines alone pass 50), caption over the matching picture, safe-zone placement, retake count.
+SIGH_RE = re.compile(r"\b(sigh|sighs|sighing|sighed|breathes? out|exhales?|exhaling|deep breath)\b", re.I)
+OVERACT_RE = re.compile(r"\b(deeply|tears streaming|sobbing|sobs|devastated|extremely|bursts? into tears|wailing)\b", re.I)
+NEG_RE = re.compile(r"\bno\s+(grimace,\s*)?(no\s+)?(wide-open mouth,\s*)?(no\s+)?(sobbing|sobs|deep breath|sighs?|sighing)\b", re.I)
+
+
+def rule_line(tag):
+    r = GUARD_RULES.get(tag)
+    return f" Rule: {r[0]} (source: {r[1]}: \"{r[2]}\")" if r else ""
+
+
+def stage_rules_text(stage):
+    rules = STAGE_RULES.get(stage) or []
+    if not rules:
+        return f"Rules for this stage ({stage}): none beyond the earlier stages."
+    out = [f"Rules for this stage ({stage}):"]
+    for i, (rule, doc, quote) in enumerate(rules, 1):
+        out.append(f"  {i}. {rule}\n     source: {doc}: \"{quote}\"")
+    return "\n".join(out)
+
+
+def check_rule_sources():
+    """Every STAGE_RULES / GUARD_RULES quote is in its doc word for word (same normalising as check_read)."""
+    errs = []
+    for stage, rules in list(STAGE_RULES.items()) + [("guard", list(GUARD_RULES.values()))]:
+        for rule, doc, quote in rules:
+            path = os.path.join(REPO, doc)
+            if not os.path.isfile(path):
+                errs.append(f"{stage}: source doc missing: {doc}")
+            elif _norm(quote) not in _norm(open(path).read()):
+                errs.append(f"{stage}: quote not found in {doc}: {quote[:60]!r}")
+    return errs
 
 
 # ---------------------------------------------------------------- dashboard mirror
@@ -400,6 +687,16 @@ def find_state(path):
 
 
 def guard_job(job_path, job):
+    """Called by the generation guard for a PlenxAI/BOTSD/kie job file. Same answer as _guard_job, but every
+    refusal ends with the rule it enforces and the doc line it comes from (owner 2026-12-23)."""
+    inside, why = _guard_job(job_path, job)
+    if why:
+        m = re.match(r"^\[(PIPELINE[A-Z-]*)\]", why)
+        why = why.rstrip() + (rule_line(m.group(1)) if m else "")
+    return inside, why
+
+
+def _guard_job(job_path, job):
     """Called by the generation guard for a PlenxAI/BOTSD job file.
     Returns (True, deny reason or None) when the job is under a pipeline build, (False, None) otherwise."""
     build, st = find_state(os.path.abspath(job_path))
@@ -411,6 +708,96 @@ def guard_job(job_path, job):
     if stage != need:
         return True, (f"[PIPELINE] {rel(build)} is at stage \"{stage}\"; {'video' if is_video else 'image'} jobs run only in "
                       f"\"{need}\". Run: python3 scripts/pipeline/pipeline.py status {rel(build)}")
+    # Owner 2026-12-22: "why are you ignoring all the rules?" The prompt must carry the shot's locked lines verbatim,
+    # so size and staging rules reach the model instead of staying in a doc.
+    sl0, _ = shotlist(build)
+    arm_b = (sl0 or {}).get("arm_b") or {}
+    extra = arm_b.get("shots", []) if isinstance(arm_b, dict) else arm_b if isinstance(arm_b, list) else []
+    shots0 = {str(x.get("id")): x for x in list((sl0 or {}).get("shots") or []) + list(extra) if isinstance(x, dict)}
+    sid = str(job.get("shot", "")).strip()
+    # Owner 2026-12-22: "doing some sample first. stop generate all waste of money". Until the owner approves the
+    # sample (owner-go key "sample"), only the one shot named in shotlist.json "sample_shot" can be generated.
+    if not (st.get("owner_go") or {}).get("sample"):
+        samp = str((sl0 or {}).get("sample_shot", "")).strip()
+        if not samp:
+            return True, ("[PIPELINE-SAMPLE] name one \"sample_shot\" in shotlist.json; only that shot is generated until "
+                          "the owner approves it: pipeline.py owner-go <build> \"<words>\" --key sample")
+        if sid != samp:
+            return True, (f"[PIPELINE-SAMPLE] only the sample shot {samp} can be generated before the owner approves it "
+                          "(one sample, owner checks, then the rest)")
+    # Owner 2026-12-22: "include all research and lessons from other products ... you did not add any rules to
+    # prevent". Every image job copies an owner-approved recipe: same model, same or higher resolution, same method.
+    if not is_video:
+        try:
+            book = json.load(open(os.path.join(REPO, "research", "reference", "approved-recipes.json")))["recipes"]
+        except Exception:
+            book = {}
+        name = str(job.get("recipe", "")).strip()
+        if name not in book:
+            return True, ("[PIPELINE-RECIPE] image jobs must name \"recipe\": one of " + ", ".join(sorted(book))
+                          + " (research/reference/approved-recipes.json: owner-approved jobs). Copy that job's model, "
+                          "resolution and method; never invent a new method.")
+        rec = book[name]
+        try:
+            rj = json.load(open(os.path.join(REPO, rec["job"])))
+        except Exception:
+            rj = {}
+        order = ["1k", "2k", "4k"]
+        jres = str(job.get("resolution") or (job.get("input") or {}).get("resolution", "")).lower()
+        rres = str(rj.get("resolution", "")).lower()
+        if rj.get("model") and str(job.get("model", "")) != rj.get("model"):
+            return True, f"[PIPELINE-RECIPE] recipe {name} uses model {rj.get('model')}, this job uses {job.get('model')}"
+        if rres in order and jres in order and order.index(jres) < order.index(rres):
+            return True, f"[PIPELINE-RECIPE] recipe {name} runs at {rres}, this job at {jres}"
+        if job.get("method") == "red-box" and rec.get("method") != "red-box":
+            return True, f"[PIPELINE-RECIPE] recipe {name} is \"{rec.get('method')}\", not a placement pass: placed products read as pasted"
+    if sid == "SIZE-CARD":
+        # Concept-level size card (product-scale-consistency rule 1): GPT Image, the real product as Image 1,
+        # hand contact, real skin and a named light. The owner approves it before any held frame uses it.
+        p = _norm(str(job.get("prompt", ""))).lower()
+        imgs = [os.path.basename(str(x).replace("@file:", "")) for x in list(job.get("images") or []) + list(job.get("reference_images") or [])]
+        master = os.path.basename(str((sl0 or {}).get("product_master", "")))
+        if job.get("kind") != "image" or "gpt-image" not in str(job.get("model", "")).lower():
+            return True, "[PIPELINE-SIZECARD] the size card is an image job on a GPT Image model"
+        if not imgs or imgs[0] != master:
+            return True, f"[PIPELINE-SIZECARD] Image 1 of the size card must be the real product photo (product_master: {master})"
+        for need in (HELD_LINE, SKIN_LINE):
+            if _norm(need).lower() not in p:
+                return True, f"[PIPELINE-SIZECARD] the size card prompt must contain word for word: \"{need}\""
+        if not LIGHT_ID_RE.search(str(job.get("prompt", ""))):
+            return True, "[PIPELINE-SIZECARD] the size card prompt must name a light setup (L1-L7 or #NNN)"
+        return True, None
+    if sid not in shots0:
+        return True, (f"[PIPELINE-SHOT] the job needs \"shot\": one of {sorted(shots0)} (the shotlist.json shot it makes); "
+                      "its locked size and staging lines must be in the prompt word for word")
+    prompt_n = _norm(str(job.get("prompt", ""))).lower()
+    # Owner 2026-12-22: "rules about lighting ... making the human look natural and most human, not AI idealistic human".
+    bad = IDEAL_RE.search(prompt_n)
+    if bad:
+        return True, (f"[PIPELINE-REAL] \"{bad.group(0)}\" makes the AI-perfect look (cinematography-for-ai-ads 1.3): "
+                      "remove it; use the skin realism line instead")
+    # CLAUDE.md "Emotion varies with the beat; no stock sighs" and real-face-reactions rule 1: small emotion words only.
+    # Negative boundaries ("no sobbing", "no sighs") are allowed.
+    pos = NEG_RE.sub(" ", prompt_n)
+    if is_video and SIGH_RE.search(pos):
+        return True, (f"[PIPELINE-SIGH] \"{SIGH_RE.search(pos).group(0)}\" in a clip prompt: the model over-acts it into a visible "
+                      "sigh every shot. Give the beat its one emotion instead")
+    if OVERACT_RE.search(pos):
+        return True, (f"[PIPELINE-ACTING] \"{OVERACT_RE.search(pos).group(0)}\" makes the model over-act: write \"slight\", "
+                      "\"barely\", one small change, and a boundary like \"no grimace, no wide-open mouth, no sobbing\"")
+    if shots0[sid].get("people") and not is_video and _norm(SKIN_LINE).lower() not in prompt_n:
+        return True, (f"[PIPELINE-REAL] shot {sid} has people: the prompt must contain the skin realism line word for word: "
+                      f"\"{SKIN_LINE}\"")
+    # Image jobs carry all three lines. Video prompts stay 20-50 words and describe only what moves
+    # (image-to-video-prompt-method), so they carry the staging line only: the frame already holds size and light.
+    # Owner 2026-12-22: "must add command the figure stay exactly still, no moving, no expanding".
+    if is_video and not str(shots0[sid].get("no_product", "")).strip() and _norm(STILL_LINE).lower() not in prompt_n:
+        return True, (f"[PIPELINE-STILL] shot {sid} shows the product: the video prompt must contain word for word: \"{STILL_LINE}\"")
+    for key in (("staging",) if is_video else ("size", "staging", "light")):
+        line = _norm(str(shots0[sid].get(key, ""))).lower()
+        if line and line not in prompt_n:
+            return True, (f"[PIPELINE-LOCK] shot {sid} prompt does not contain its locked \"{key}\" line word for word: "
+                          f"\"{shots0[sid].get(key)}\". Paste it into the prompt; change it in shotlist.json, not by hand.")
     refs = list(job.get("images") or []) + list(job.get("reference_images") or [])
     if refs:
         sl, _ = shotlist(build)
@@ -420,6 +807,46 @@ def guard_job(job_path, job):
         if missing:
             return True, ("[PIPELINE-REFS] reference(s) not in shotlist.json \"refs\": " + ", ".join(missing)
                           + ". Open each image, check it shows only what the shot needs, add {file, shows}.")
+        prod = {os.path.basename(str(r.get("file", ""))): r.get("product") for r in (sl or {}).get("refs") or [] if isinstance(r, dict)}
+        names = [os.path.basename(str(r).replace("@file:", "")) for r in refs]
+        redbox = {os.path.basename(str(r.get("file", ""))) for r in (sl or {}).get("refs") or [] if isinstance(r, dict) and r.get("red_box")}
+        # Documented red-box scale plate (adapters README): Image 1 = the scene with a red box drawn at the measured size,
+        # Image 2 = the product plate. Allowed on Nano Banana Pro only, which follows Image 2 (flare does not).
+        # Owner 2026-12-22: "all images with human holding figure, figure looking too fake, like pasting into image".
+        # A placed product carries its own light and edges; never place a HELD product, generate the hold in one pass.
+        if job.get("method") == "red-box" and HELD_RE.search(str(shots0[sid].get("staging", ""))):
+            return True, (f"[PIPELINE-HELD] shot {sid} has the product in someone's hands: red-box placement reads as pasted. "
+                          "Generate the hold in one pass with the product as Image 1 and the hand contact in the prompt: "
+                          f"\"{HELD_LINE}\"")
+        held = (not is_video and not str(shots0[sid].get("no_product", "")).strip()
+                and HELD_RE.search(str(shots0[sid].get("staging", ""))))
+        # Owner 2026-12-22: "why all other just fine, check the dog memorial, candle warmer lamp". What worked there
+        # (product-scale-consistency-2026-12.md): GPT Image for held frames, an owner-approved size card as Image 1.
+        # Owner 2026-12-22 (explicit: "do it"): jobs copying an owner-approved recipe keep that recipe's model.
+        if held and job.get("recipe") not in ("held-figure-in-scene", "fix-edit-of-approved-frame") and "gpt-image" not in str(job.get("model", "")).lower():
+            return True, (f"[PIPELINE-SIZECARD] shot {sid} is a held-product frame: use a GPT Image model (holds held size "
+                          "best; Nano Banana Pro draws it bigger). product-scale-consistency-2026-12.md rule 5")
+        if held and job.get("recipe") not in ("held-figure-in-scene", "fix-edit-of-approved-frame"):
+            cards = {os.path.basename(str(r.get("file", ""))) for r in (sl0 or {}).get("refs") or [] if isinstance(r, dict) and r.get("size_card")}
+            first = os.path.basename(str((list(job.get("images") or []) + list(job.get("reference_images") or []) or [""])[0]).replace("@file:", ""))
+            if first not in cards:
+                return True, (f"[PIPELINE-SIZECARD] shot {sid}: Image 1 must be the owner-approved size card (a refs entry with "
+                              "\"size_card\": true: the cast holding the real product at true size, medium shot, head and both "
+                              "hands in frame). Build it first and get the owner's OK. product-scale-consistency rule 1-3")
+        if held and _norm(HELD_LINE).lower() not in prompt_n:
+            return True, f"[PIPELINE-HELD] shot {sid} is a held-product shot: the prompt must contain word for word: \"{HELD_LINE}\""
+        red_ok = (job.get("method") == "red-box" and "nano-banana" in str(job.get("model", "")) and names[0] in redbox
+                  and len(names) > 1 and prod.get(names[1]))
+        if not is_video and not red_ok and any(prod.get(n) for n in names) and not prod.get(names[0]):
+            return True, ("[PIPELINE-BASE] the product is only a side reference (image 2+); models ignore those and draw "
+                          "a different product. Image 1 must be a ref with \"product\": true (an approved frame or plate "
+                          "that already holds the exact product). Owner 2026-12-22: 'it not the same man any more'.")
+        for r in refs:
+            f = resolve(build, str(r).replace("@file:", ""))
+            botsd_model = str(job.get("model", "")).startswith(("sd2", "gpt-image-2.5", "seedream-5.5"))
+            if botsd_model and os.path.isfile(f) and os.path.getsize(f) > REF_MAX_BYTES:
+                return True, (f"[PIPELINE-REFSIZE] {os.path.basename(f)} is {os.path.getsize(f)//1024} KB: BOTSD ignores big "
+                              "references. Pass a <=1280 px JPEG copy (under 1.5 MB), listed in refs.")
     return True, None
 
 
@@ -465,6 +892,8 @@ def cmd_status(build):
         print(f"Checks pass. Next: pipeline.py {nxt} {st['build']}")
     allowed = {"frames": "image jobs", "clips": "video jobs"}.get(st["stage"], "no paid generation")
     print(f"Allowed now: {allowed}")
+    print()
+    print(stage_rules_text(st["stage"]))
     for i in st.get("issues", [])[-5:]:
         print(f"Issue {i['at']}: {i['what']} | rule: {i['rule']}")
 
@@ -489,6 +918,8 @@ def _move(build, st, stage, by):
     st.setdefault("history", []).append({"stage": stage, "at": now(), "by": by})
     save(build, st)
     print(f"{st['build']} is now at stage \"{stage}\".")
+    print()
+    print(stage_rules_text(stage))
 
 
 def cmd_owner_go(build, words):
@@ -565,23 +996,29 @@ def cmd_selftest():
     os.makedirs(os.path.join(b, "_build"))
     open(os.path.join(b, "ref.mp4"), "w").write("x")
     open(os.path.join(b, "ok.png"), "w").write("x")
+    open(os.path.join(b, "room.png"), "w").write("x")
     st = {"build": b, "stage": "plan", "ref": "ref.mp4", "history": [], "owner_go": {}, "issues": []}
     json.dump(st, open(os.path.join(b, "PIPELINE.json"), "w"))
-    sl = {"reference_shots": 2, "refs": [{"file": "ok.png", "shows": "the product alone"}], "shots": [
+    sl = {"reference_shots": 2, "sample_shot": "S1", "refs": [{"file": "ok.png", "shows": "the product alone", "product": True},
+                                         {"file": "room.png", "shows": "an empty room", "product": False}], "shots": [
         {"id": "S1", "source": "reference", "time": [0, 3], "what": "a", "camera": "#012 push", "light": "x",
+         "size": "box about 10 cm, smaller than the hand",
          "join_in": "open", "join_out": "hard", "caption": {"text": "one two three four five six seven eight nine", "start": 0, "end": 1}},
         {"id": "S2", "source": "reference", "time": [3, 6], "what": "b", "camera": "locked: still", "light": "x",
-         "join_in": "hard", "join_out": "end", "kind": "still"}]}
+         "join_in": "hard", "join_out": "end", "kind": "still",
+         "staging": "the gift box stands upright facing the camera while he cries", "size": "big box"}]}
     json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
     fails = []
     errs = check_plan(b, st)
-    for want in ("9 words", "last shot: join_in", "never a still", "needs a camera move"):
+    for want in ("9 words", "last shot: join_in", "never a still", "needs a camera move",
+                 "shot S1: \"staging\" missing", "staging poses something toward the camera", "shot S2: \"size\" must give"):
         if not any(want in e for e in errs):
             fails.append(f"plan check missed: {want}")
 
-    def run_guard(kind, refs):
+    def run_guard(kind, refs, prompt=None):
         job = os.path.join(b, "_build", "job.json")
-        json.dump({"kind": kind, "model": "nano-banana-pro", "prompt": "Using Image 1 as the product reference, a hand rests on a table.",
+        json.dump({"kind": kind, "model": "nano-banana-pro", "shot": "S1", "recipe": "fix-edit-of-approved-frame",
+                   "prompt": prompt or "Using Image 1 as the product reference, a hand rests on a table. box about 10 cm, smaller than the hand.",
                    "images": refs}, open(job, "w"))
         inp = json.dumps({"tool_name": "Bash", "cwd": tmp, "tool_input": {"command": f"python3 plenx_run.py {job}"}})
         return subprocess.run([sys.executable, guard], input=inp, capture_output=True, text=True).stdout
@@ -593,6 +1030,25 @@ def cmd_selftest():
         fails.append("guard refused an image job with a listed ref at stage frames")
     if "[PIPELINE-REFS]" not in run_guard("image", ["other.png"]):
         fails.append("guard let an unlisted reference through")
+    if "[PIPELINE-LOCK]" not in run_guard("image", ["ok.png"], prompt="Using Image 1 as the product, a big box."):
+        fails.append("guard let a prompt through without the shot's locked size line")
+    def run_kie(prompt=None):  # kie_run.py job: prompt and refs sit inside "input" (owner chose kie.ai 2026-12-22)
+        job = os.path.join(b, "_build", "kie-job.json")
+        json.dump({"kind": "image", "model": "nano-banana-pro", "shot": "S1", "recipe": "fix-edit-of-approved-frame", "input": {
+            "prompt": prompt or "Using Image 1 as the product reference, a hand rests on a table. box about 10 cm, smaller than the hand.",
+            "image_input": ["@file:ok.png"], "aspect_ratio": "9:16", "resolution": "4K"}}, open(job, "w"))
+        inp = json.dumps({"tool_name": "Bash", "cwd": tmp, "tool_input": {"command": f"python3 scripts/kie_run.py run {job} o.png"}})
+        return subprocess.run([sys.executable, guard], input=inp, capture_output=True, text=True).stdout
+    if "[PIPELINE" in run_kie() or "BLOCKED" in run_kie():
+        fails.append("guard refused a valid kie_run.py image job at stage frames")
+    if "[PIPELINE-LOCK]" not in run_kie(prompt="Using Image 1 as the product, a hand rests on a big box."):
+        fails.append("guard let a kie_run.py job through without the shot's locked size line")
+    if "[PIPELINE-REAL]" not in run_guard("image", ["ok.png"], prompt="Image 1 product. box about 10 cm, smaller than the hand. x. flawless skin"):
+        fails.append("guard let an AI-perfect word (flawless) through")
+    if "[PIPELINE-BASE]" not in run_guard("image", ["room.png", "ok.png"]):
+        fails.append("guard let the product through as a side reference (image 2)")
+    if "[PIPELINE" in run_guard("image", ["ok.png", "room.png"]):
+        fails.append("guard refused a job with the product as image 1")
     if "[PIPELINE]" not in run_guard("video", []):
         fails.append("guard let a video job through at stage frames")
     st["stage"] = "clips"; json.dump(st, open(os.path.join(b, "PIPELINE.json"), "w"))
@@ -605,6 +1061,8 @@ def cmd_selftest():
     host, key = "botsd" + ".pro", "PLENXAI" + "_API_KEY"
     outside = os.path.join(tmp, "job-outside.json")
     json.dump({"kind": "image", "model": "nano-banana-pro", "prompt": "x"}, open(outside, "w"))
+    outside_kie = os.path.join(tmp, "kie-outside.json")
+    json.dump({"kind": "image", "model": "nano-banana-pro", "shot": "S1", "input": {"prompt": "x"}}, open(outside_kie, "w"))
     gen_py = os.path.join(tmp, "gen.py")
     open(gen_py, "w").write(f"import requests\nrequests.post('https://{host}/api/v1/video', json={{}})\n")
     plain_py = os.path.join(tmp, "plain.py")
@@ -620,6 +1078,9 @@ def cmd_selftest():
         ("(b) kie-cli run inline prompt", "node ~/.claude/skills/kie-models/scripts/kie-cli.mjs run nano-banana-pro --prompt hi", True),
         ("(b) kie-cli list (read-only)", "node ~/.claude/skills/kie-models/scripts/kie-cli.mjs list --q h3", False),
         ("(b) botsd.py balance (read-only)", "python3 ~/.claude/skills/botsd/scripts/botsd.py balance", False),
+        ("no PIPELINE.json: kie_run.py run job", f"python3 scripts/kie_run.py run {outside_kie} o.png", True),
+        ("(b) kie_run.py run without a job file", "python3 scripts/kie_run.py run o.png", True),
+        ("(b) kie_run.py balance (read-only)", "python3 scripts/kie_run.py balance", False),
         ("(c) temp script that posts to a host", f"python3 {gen_py}", True),
         ("(c) temp script with no API", f"python3 {plain_py}", False),
     ]
@@ -642,6 +1103,41 @@ def cmd_selftest():
         rows.append(f"  {'BLOCKED' if got else 'allowed'}  {label}")
         if got != block:
             fails.append(f"{label}: expected {'blocked' if block else 'allowed'}")
+    # Rules at the moment of use (owner 2026-12-23): sources verbatim, status shows the stage rules, refusals quote them.
+    fails += [f"rule source: {e}" for e in check_rule_sources()]
+    for stg in STAGES[:-1]:
+        if not (STAGE_RULES.get(stg)) and stg != "done":
+            fails.append(f"no STAGE_RULES for {stg}")
+    out = subprocess.run([sys.executable, os.path.abspath(__file__), "status", b], capture_output=True, text=True).stdout
+    if "Rules for this stage (clips)" not in out:
+        fails.append("status did not print the rules for the current stage")
+    if "Rule:" not in run_guard("image", []) or "(source: " not in run_guard("image", []):
+        fails.append("a guard refusal did not quote its rule and source")
+    if "[PIPELINE-SIGH]" not in run_guard("video", [], prompt="She sighs and smiles at the figure."):
+        fails.append("guard let a sigh into a clip prompt")
+    if "[PIPELINE-ACTING]" not in run_guard("video", [], prompt="She looks down, tears streaming."):
+        fails.append("guard let an over-acting word through")
+    if "[PIPELINE-ACTING]" in run_guard("video", [], prompt="She looks down, a slight smile; no grimace, no wide-open mouth, no sobbing."):
+        fails.append("guard refused a negative boundary (no sobbing)")
+    sl2 = dict(sl, shots=[dict(sl["shots"][0], join_out="dissolve"), dict(sl["shots"][1], join_in="dissolve", join_out="dissolve"),
+                          dict(sl["shots"][1], id="S3", time=[6, 9], join_in="dissolve")])
+    json.dump(sl2, open(os.path.join(b, "shotlist.json"), "w"))
+    if not any("2 dissolves" in e for e in check_plan(b, st)):
+        fails.append("plan check missed two dissolves")
+    json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
+    # Short READ (owner 2026-12-23): 2 verbatim quotes from each SHORT_READ_DOCS doc pass; with "new_kind" the full read is needed.
+    def two_lines(doc):
+        lines = [l.strip().lstrip("#>-*| ").strip() for l in open(os.path.join(REPO, doc)).read().splitlines()]
+        lines = [l for l in lines if len(l) >= 40 and "`" not in l and _norm(l) in _norm(open(os.path.join(REPO, doc)).read())]
+        return lines[:2]
+    open(os.path.join(b, "READ.md"), "w").write("".join(
+        f"## {d}\n" + "".join(f"> {q}\n" for q in two_lines(d)) + "applies: test\n\n" for d in SHORT_READ_DOCS))
+    if check_read(b, st):
+        fails.append(f"short READ.md failed without new_kind: {check_read(b, st)[:1]}")
+    json.dump(dict(sl, new_kind="a new product type"), open(os.path.join(b, "shotlist.json"), "w"))
+    if not check_read(b, st):
+        fails.append("short READ.md passed although shotlist.json declares new_kind (full read required)")
+    json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
     if "-v" in sys.argv:
         print("\n".join(rows))
     if fails:
@@ -659,6 +1155,10 @@ def main():
         return cmd_card()
     if c == "selftest":
         return cmd_selftest()
+    if c == "rules":
+        if len(a) < 2 or a[1] not in STAGES:
+            sys.exit("rules <stage>: one of " + ", ".join(STAGES))
+        return print(stage_rules_text(a[1]))
     if c == "status" and len(a) == 1:
         found = sorted(glob.glob(os.path.join(REPO, "products", "*", "ads", "*", "PIPELINE.json"))
                        + glob.glob(os.path.join(REPO, "products", "*", "ads", "*", "*", "PIPELINE.json")))
@@ -676,6 +1176,13 @@ def main():
         cmd_status(build)
     elif c == "advance":
         cmd_advance(build)
+    elif c == "owner-go" and len(a) >= 5 and a[3] == "--key" and a[4] == "sample":
+        if len(a[2].split()) < 2:
+            sys.exit("REFUSED: quote the owner's own words about the sample.")
+        st = load(build)
+        st.setdefault("owner_go", {})["sample"] = {"at": now(), "words": a[2]}
+        save(build, st)
+        print(f"Owner approved the sample for {rel(build)}: \"{a[2]}\". The other shots can now be generated.")
     elif c == "owner-go" and len(a) >= 3:
         cmd_owner_go(build, a[2])
     elif c == "back" and len(a) >= 4:

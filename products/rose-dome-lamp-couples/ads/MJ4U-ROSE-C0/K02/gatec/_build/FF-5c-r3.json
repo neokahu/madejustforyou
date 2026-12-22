@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and Image 2 as the lamp's structure and texture reference, edit Image 1. Make the glowing lamp on the nightstand about 30 percent smaller, its base still resting in the same spot on the walnut top, its printed couple facing camera. Keep both people, their faces, glasses, clothes, poses and hands, the nightstand, the blank yellow note, the bed, the light and the framing exactly as in Image 1. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and surfaces. The printed couple stays small on the front; no lettering appears on the dome.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/gatec/_build/FF-5c-r2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-LIT-tight.png"
+ ]
+}

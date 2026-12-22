@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "gpt-image-2.5-flare",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "quality": "high",
+ "shot": "S2",
+ "prompt": "Use Image 1 as the exact figurine, unchanged. Use Image 2 as the man and the kitchen: same face, short thinning grey hair, grey stubble, blue eyes, and he wears his own grey crew-neck sweatshirt; the navy cardigan and checked shirt belong only to the figurine, never to him. Evening phone photo across the granite counter, looking down about 30 degrees, blue mug and cream tumbler on the counter. Size: box about 16 cm long and 7 cm deep, lower than the blue mug and about two mug widths long; figure about 12 cm tall lying in it. Staging: a small red gift box sits flat on the counter beside the blue mug, lid open toward the back; the figure lies on its back in white tissue, its base toward him, so its face looks up at him as he leans over and lifts the lid; the camera sees it from the side. Deep red soft-touch box, blank ivory band with a thin gold line on the lid. He looks down at the figurine, eyes wide, lips parted. Light: L5: the warm pendant lamps above the counter are the key from above and slightly behind him, a soft warm bounce from the white tissue on his face, darker cabinets behind, about 3:1. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. Five fingers on each hand.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/FF-S2-t1-1280.jpg"
+ ]
+}

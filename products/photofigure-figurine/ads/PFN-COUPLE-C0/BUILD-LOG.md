@@ -44,3 +44,15 @@ Time in UTC (`date -u +%FT%TZ`). Owner-waiting time kept separately. Script-only
 - CP-2, CP-6: her face drifts (brunette) from the cast ref. CP-2 box is open with the garden wall showing (should be closed).
 - CPB-1a/1b: box shown with open front (no flap shut), ribbon below; no figure visible.
 - OK: CPA-1b, CP-3a (closed box, ribbon, candle), CPB-1a framing and box size.
+
+## Frames redo v2 through scripts/pipeline (2026-12-22, BOTSD gpt-image-2.5-flare 2k high)
+| Stage | Start | End | Working time | Owner wait | Jobs | Cost | Notes |
+|---|---|---|---|---|---|---|---|
+| brief: shotlist.json from script v2 | 08:41Z | 08:42Z | ~1 min | - | 0 | $0 | arm A in shots (9), arm B hook in arm_b (2); pipeline has no arms (issue logged) |
+| read: READ.md (10 docs quoted) | 08:42Z | 08:43Z | ~1 min (+ reading) | - | 0 | $0 | |
+| plan | 08:43Z | 08:44Z | ~1 min | - | 0 | $0 | card 3 is 8 words (script said 7): CP-3b 1.5 -> 1.9 s, later shots +0.4 s, runtime 22.4 s |
+| frames | 08:44Z | 08:51Z | ~7 min wall | - | 13 | 65 P ($1.14) | CP-2 people anchor + box/figure plate first; 11 frames + 1 retake (CP-5 t1 wore the figure's cream sweater). Pier photo corner-pinned in CP-4/CP-7 (flare put the figure in the photo frame); real logo composited on CP-7. v1 frames moved to frames/_v1-rejected |
+| sheets shown | 08:51Z | 08:52Z | ~1 min | from 08:52Z | 0 | $0 | qa/FRAMES-FOR-OWNER.jpg + qa/PRODUCT-COMPARE.jpg opened; stage frames-go (owner go needed) |
+| v3 prep (owner: redo all frames through the new gates, NBP red-box on PlenxAI) | 08:55Z | 09:10Z | ~15 min | waiting for top-up | 0 | $0 | build sent back to frames; shotlist v3 fields (people, L-id light, size cm + anchor, facing, size_ratio); 11 scene jobs + redbox.py; all pass both guards except arm B (guard refuses ids outside "shots"); run order _build/RUN-V3.md |
+| v3 frames on PlenxAI NBP (business) | ~09:15Z | 11:05Z | ~110 min wall (mostly 2-6 min per job, one in flight, rate limits) | - | 26 charged + ~12 refused "Quá nhiều request" (not charged) | 52 credits, $0.148 | all came back 1K (768x1376, 2 credits). OK: CP-2, CPA-1b (band fixed), CPA-1a (0.44), CP-4 (0.77, real photo pinned). OUT of size range: CP-3b 2.6, CP-5 1.06 (also sides swapped, she looks older), CP-6 0.71, CP-7 1.32. Flat top band still on CP-3a, CPB-1a, CPB-1b. Place retakes (smaller drawn box) blocked by rate limit; stopped per coordinator rule. Sheets opened; build stays at "frames" |
+| **Total v2 frames** | 08:41Z | 08:52Z | **~11 min** | waiting | 13 | **65 P ($1.14)**, 1 retake (5 P waste) | BOTSD 3996 -> 3911 P (85 P drop includes 20 P from another session's jobs in the same window) |

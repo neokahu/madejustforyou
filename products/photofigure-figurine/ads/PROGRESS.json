@@ -1,6 +1,123 @@
 {
  "builds": [
   {
+   "id": "dl2",
+   "name": "Download.mp4 ad (PFN-DL-C0) v02: gift box, arc on the held figure, box end shot with logo",
+   "steps": [
+    {
+     "step": "Read all pipeline docs + apply owner notes to shotlist.json (plan checks)",
+     "status": "done",
+     "start": "15:30",
+     "end": "15:50"
+    },
+    {
+     "step": "Empty gift box reference (edit of C2, figure removed)",
+     "status": "done",
+     "start": "15:26",
+     "end": "15:26",
+     "note": "5 P, empty box ok"
+    },
+    {
+     "step": "New frames: S2 opens gift box, S3 hug with gift box, S5 box end shot + logo",
+     "status": "done",
+     "start": "15:45",
+     "note": "S2/S3 v8: NBP plate + red-box placement, size measured 1.99x / 2.02x his hand",
+     "end": "16:22"
+    },
+    {
+     "step": "Frame sheet (all shots) shown to owner",
+     "status": "done",
+     "start": "15:32",
+     "end": "16:22",
+     "note": "sheets opened"
+    },
+    {
+     "step": "Owner go on frames",
+     "status": "done",
+     "start": "16:22",
+     "note": "owner: ok go",
+     "end": "16:24"
+    },
+    {
+     "step": "Clips: S1A, S1B, S2, S3, S4 arc, S5 orbit (BOTSD sd25hd)",
+     "status": "running",
+     "start": "18:09",
+     "note": "kie Muse 2.0 water-lift edit: not made. kie task call timed out twice (30 s client limit), no task, 0 credits spent. Waiting on next step."
+    },
+    {
+     "step": "Assemble v02 9:16 + 4:5",
+     "status": "done",
+     "start": "16:32",
+     "end": "18:04",
+     "note": "v06: BOTSD web edit peel + S2-S5"
+    },
+    {
+     "step": "Owner review",
+     "status": "done",
+     "start": "18:04",
+     "note": "owner: jelly peeling and water lifting both ok",
+     "end": "18:15"
+    }
+   ]
+  },
+  {
+   "id": "couple2",
+   "name": "Couple figure ad (PFN-COUPLE-C0): redo all frames through the pipeline",
+   "steps": [
+    {
+     "step": "Brief: shotlist.json from the approved script v2",
+     "status": "done",
+     "start": "15:41",
+     "note": "shotlist.json from script v2: arm A in shots (9), arm B hook in arm_b (2); brief check passed",
+     "end": "15:42"
+    },
+    {
+     "step": "Read stage (READ.md quotes)",
+     "status": "done",
+     "start": "15:42",
+     "note": "READ.md: 10 docs quoted verbatim, read check passed",
+     "end": "15:43"
+    },
+    {
+     "step": "Plan checks (camera, light, joins, captions §2a, refs)",
+     "status": "done",
+     "start": "15:43",
+     "note": "plan checks pass; card 3 re-timed (8 words), runtime 22.4 s",
+     "end": "15:43"
+    },
+    {
+     "step": "Empty box ref + all first frames (gpt-image-2.5-flare, portraits every frame)",
+     "status": "blocked",
+     "start": "17:04",
+     "note": "size card waiting for owner OK"
+    },
+    {
+     "step": "Frame sheet shown to owner",
+     "status": "done",
+     "start": "15:51",
+     "end": "18:39",
+     "note": "v3 sheets opened with pass/fail per shot"
+    },
+    {
+     "step": "Owner go on frames",
+     "status": "todo",
+     "note": ""
+    },
+    {
+     "step": "Clips (BOTSD sd25hd)",
+     "status": "todo"
+    },
+    {
+     "step": "Assemble 9:16 + 4:5",
+     "status": "todo"
+    },
+    {
+     "step": "Owner review",
+     "status": "todo"
+    }
+   ]
+  },
+  {
    "id": "fs",
    "name": "Water-lift ad (PFN-FS-C0) v07: reference 1:1 + gift box at the end",
    "steps": [
@@ -163,25 +280,32 @@
    "steps": [
     {
      "step": "brief",
-     "status": "blocked",
+     "status": "done",
      "start": "15:11",
-     "note": "[brief] no shotlist.json in the build folder"
+     "end": "15:42"
     },
     {
      "step": "read",
-     "status": "todo"
+     "status": "done",
+     "start": "15:42",
+     "end": "15:43"
     },
     {
      "step": "plan",
-     "status": "todo"
+     "status": "done",
+     "start": "15:43",
+     "end": "16:04"
     },
     {
      "step": "frames",
-     "status": "todo"
+     "status": "blocked",
+     "start": "16:04",
+     "note": "[frames] shot CP-5: product is 0.55x the anchor width, planned 0.3-0.5: wrong size, regenerate (never resize by hand)"
     },
     {
      "step": "frames-go",
-     "status": "todo"
+     "status": "todo",
+     "start": "15:51"
     },
     {
      "step": "clips",
@@ -215,21 +339,81 @@
     },
     {
      "step": "plan",
-     "status": "blocked",
+     "status": "done",
      "start": "15:17",
-     "note": "[plan] shot S3: caption has 9 words (max 8): \"When he saw them together again… he broke down.\""
+     "end": "15:50"
     },
     {
      "step": "frames",
-     "status": "todo"
+     "status": "done",
+     "start": "15:50",
+     "end": "16:22"
     },
     {
      "step": "frames-go",
-     "status": "todo"
+     "status": "done",
+     "start": "16:22",
+     "end": "18:01"
     },
     {
      "step": "clips",
-     "status": "todo"
+     "status": "done",
+     "start": "18:01",
+     "end": "18:04"
+    },
+    {
+     "step": "edit",
+     "status": "done",
+     "start": "18:04",
+     "end": "18:04"
+    },
+    {
+     "step": "review",
+     "status": "done",
+     "start": "18:04",
+     "end": "18:15"
+    }
+   ]
+  },
+  {
+   "id": "pipe-pfn-fs-v2v",
+   "name": "PFN-FS-V2V: pipeline stages (scripts/pipeline)",
+   "steps": [
+    {
+     "step": "brief",
+     "status": "done",
+     "start": "17:49",
+     "end": "17:49"
+    },
+    {
+     "step": "read",
+     "status": "done",
+     "start": "17:49",
+     "end": "17:49"
+    },
+    {
+     "step": "plan",
+     "status": "done",
+     "start": "17:49",
+     "end": "17:49"
+    },
+    {
+     "step": "frames",
+     "status": "done",
+     "start": "17:49",
+     "end": "17:49"
+    },
+    {
+     "step": "frames-go",
+     "status": "done",
+     "start": "17:49",
+     "end": "17:49"
+    },
+    {
+     "step": "clips",
+     "status": "running",
+     "start": "17:49",
+     "note": "checks pass: run advance"
     },
     {
      "step": "edit",

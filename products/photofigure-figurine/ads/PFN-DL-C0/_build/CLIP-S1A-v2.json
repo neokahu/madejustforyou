@@ -1,0 +1,13 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "shot": "S1A",
+ "prompt": "Shot 1: locked camera, no zoom, keep the whole block in view. The gloved hands tear the amber gel down from the top, soft chunks drop onto the slate table, until the head and the dog's head are bare as in @image2. Staging: the figure stands in its gel block on the slate table facing the maker, gloved hands at its sides tear the gel off; the maker looks down at it on the table. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. Ten fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/clipstart/S1A.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/clipstart/S1B.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "gpt-image-2.5-flare",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "quality": "high",
+ "prompt": "Use Image 1 as the exact gift box design reference, Image 2 as the exact figurine reference and Image 3 as the photo in the frame. Cinematic product photo, vertical, camera at table height, three-quarter front view. On a warm walnut side table by a window: the open red window gift box from Image 1, about 20 cm tall, front flap open to the left, the small hand-painted resin figurine from Image 2 standing inside on the plinth, exactly as in Image 2 and unchanged (the seated man on the small wooden bench with the German Shepherd beside him, on the white round base), about 12 cm tall, the blank ivory band above the window facing the camera. Beside it on the right, a little behind, a black 8x10 picture frame holding the photo from Image 3, about as tall as the box. Golden hour: low warm sunlight from a window off-screen at camera-left rakes across the box and the table, soft warm rim on the box edges, long soft shadows to the right. Behind, out of focus, warm fairy lights as large soft bokeh discs. Shallow depth of field. No letters or words anywhere.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/BOX-C2-empty-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/source-photo-1280.jpg"
+ ]
+}

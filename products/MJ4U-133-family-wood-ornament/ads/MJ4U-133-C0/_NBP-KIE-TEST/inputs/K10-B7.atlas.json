@@ -1,0 +1,16 @@
+{
+ "atlas_prediction": "4d4d8e9b60a54f4cb4c3baefb4cce9a6",
+ "atlas_input": {
+  "model": "google/nano-banana-pro/edit",
+  "params": {
+   "prompt": "Edit image 1. Keep everything in image 1 exactly the same: the room, the golden late-afternoon light, Daniel (green Fair Isle sweater, grey trousers) and Grace (red Fair Isle sweater, red tartan trousers), their poses, the corgi Mochi seated on the rug looking up, the small fir tree in the woven basket, the camera position and framing. Add one thing only: the wooden ornament from images 2 and 3 hanging on a front branch of the fir tree, in the upper third of the tree, face to camera, by a thin gold cord through the hole in its top tab. Real size 5 inches (12.7 cm) wide: its width is about 0.85 of Grace's head width, slightly narrower than her face, a small ornament on the tree. It is exactly the design in images 2 and 3: one flat wooden cut-out with a man in a green sweater, a woman in a red sweater and a corgi, all three in Santa hats, seated on a white snow ledge above large wooden 2026 digits with small trees and snowmen. It is the only ornament on the tree. Nobody in the room wears a hat. Photorealistic photo, nothing else changes.",
+   "images": [
+    "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/66e06a3f-e146-43e3-bd27-6cb2018906d0.jpg",
+    "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/d8e400d0-6243-4ed5-b659-32867f3826a0.jpg",
+    "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/0af45587-4ef9-4a37-892b-0c1914776936.jpg"
+   ],
+   "aspect_ratio": "9:16",
+   "resolution": "2k"
+  }
+ }
+}

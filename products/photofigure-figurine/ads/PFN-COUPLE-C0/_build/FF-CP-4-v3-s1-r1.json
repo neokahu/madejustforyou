@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "shot": "CP-4",
+ "pass": "scene",
+ "prompt": "Using Image 1 as the room and both people (faces, hair, clothes) and the other images as the cast's exact faces, create a real vertical photo. Close-up at his eye height: a small wooden photo frame (about 13 by 18 cm, blank light print) in her left hand; her face soft behind, lips parting. Shallow depth of field. Staging: she holds the figure on her open right palm and the small photo frame in her left hand side by side, turned so both face him as she shows him, while her own eyes go from the photo to the figure. Size: the couple figure about 12 cm tall and 5.5 cm wide at its base, about two-thirds as wide as her palm, standing on her open right palm. Her right palm is open and EMPTY; the figurine comes in the next pass. Light: L6 tender close: soft warm lamp light at three-quarter from frame-right, small bright catchlights in the eyes, subtle shadow under the cheekbone, cool blue window soft behind. She wears her dusty-pink cardigan over a white top and he wears his charcoal knit sweater; both ring fingers bare, five fingers on each hand. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. No faces in the top sixth; the room continues there, no flat band. The frame's picture side faces him and us, not its back. No text.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/FF-CP-2-v2-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/CAST-HER-front-1280.jpg"
+ ]
+}

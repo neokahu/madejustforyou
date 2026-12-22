@@ -1,0 +1,8 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Photorealistic interior photograph of an empty bedroom at night, vertical frame, seen from the foot of the bed at eye level, 35mm lens. A double bed with cream linen bedding and two pillows against a warm taupe wall. A walnut nightstand with one drawer stands at frame-right beside the bed, its wide top bare and clear. Warm, dim amber light from an off-screen source at camera-left, deep soft shadows, the room intimate and quiet, warm tones throughout. Plain walls with bare surfaces, natural textures, true-to-life colour, the look of a real home photo."
+}

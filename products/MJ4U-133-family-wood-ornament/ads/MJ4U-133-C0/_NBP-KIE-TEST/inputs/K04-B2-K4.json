@@ -1,0 +1,9 @@
+{
+ "prompt": "Use image 1 as the composition reference. Edit only the hand: the same hand and red-band cuff now rest with the index fingertip on the bare wood just left of the ornament's left edge, beside the first printed figure (Grandpa), a finger-width clear of the ornament. Other fingers curled, palm toward the table, forearm trailing straight up along the left side of the frame to the top edge, clear of the ornament and its cord. Keep the ornament, cord, photo, phone, table, framing and light exactly as in image 1.",
+ "image_input": [
+  "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/372328c5-8309-4026-ad13-8a726dee3d12.png"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png"
+}

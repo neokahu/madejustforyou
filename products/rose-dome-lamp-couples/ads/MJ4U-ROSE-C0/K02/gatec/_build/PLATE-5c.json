@@ -1,0 +1,11 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image, edit Image 1: remove the glowing lamp and the yellow note from the walnut nightstand, leaving its top bare and clean. Keep the warm golden glow on their faces and the pillows, coming from frame-right, as in Image 1. Keep both people, their faces, glasses, clothes, poses, her hand resting against her cheek and his hand resting on his chest, the bed, the nightstand and the framing exactly as in Image 1.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/gatec/_rejected/FF-5c-r3.png"
+ ]
+}

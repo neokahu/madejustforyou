@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "gpt-image-2-image-to-image",
+ "shot": "SIZE-CARD",
+ "purpose": "size card (product-scale-consistency-2026-12.md rule 1): owner approves before any held frame",
+ "input": {
+  "prompt": "Using Image 1 as the exact figurine (unchanged painted resin statue, never real people) and Image 2 as the exact couple, their clothes and the room, create a real vertical photo. Medium shot from mid-chest up, 85 mm lens, camera about 2.5 m away, eye level. On the sofa she holds the small figurine upright in both hands at waist height, tilted back toward her eyes, looking down at it with a soft smile; he sits beside her at frame-left looking at it too. Her head and both her hands are in frame. Size: the figurine is small, about 12 cm tall and 5.5 cm wide at its base, at the same depth as her face it is about a third as wide as her face, a little shorter than her hand from wrist to fingertips. The figurine sits physically in the hand: fingers wrap around its base, the same light falls on the hand and the figurine, soft contact shadows of the fingers on the base, matching focus and grain, part of one photo. Light: L5 practical: a warm table lamp off-screen at frame-right is the only key, soft and amber, with a cool blue-hour window soft behind. Pink cardigan on her, charcoal sweater on him; the figurine's clothes are only on the figurine. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. No text.",
+  "input_urls": [
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/couple-figure-front-1280.jpg",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/FF-CP-2-v3-1280.jpg"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "2K"
+ }
+}

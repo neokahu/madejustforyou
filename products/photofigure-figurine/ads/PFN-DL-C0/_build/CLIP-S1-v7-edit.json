@@ -1,0 +1,12 @@
+{
+ "model": "sd26hd",
+ "seconds": 5,
+ "ratio": "9:16",
+ "resolution": "original",
+ "shot": "S1",
+ "prompt": "【Editing Goal】\nEdit the video @image1. Replace the figurine inside the jelly with the figurine from @image2: a grey-haired man in a navy cardigan sitting on a small wooden bench with his arm around a German Shepherd, on a round white base. Keep the gloved hands as they are.\n\n【Role of the Source Video】\n@image1 is the sole editing master and governs the scene, camera position, light, hand actions, the way the jelly stretches, tears and comes away, occlusion relationships, the cut between the two shots, and event order.\n\n【Role of the Target Material】\n@image2 is used for the figurine's front view, its painted colours, the bench, the dog, the round white base and its size in a hand.\n\n【Edit Objects and Scope】\nFigurine: remove the original figurine completely. There is exactly one figurine in the whole video: the man on the bench with the German Shepherd on its round white base. It is a rigid hand-painted resin figurine with a matte painted finish, about 12 cm tall, fitting inside the jelly block with jelly all around it, never real people or a real dog. Through the jelly it has a warm amber tint; once it is out, it shows its true colours. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it.\nStaging: the maker holds the jelly block in both hands above the table and peels the jelly off, the figure facing the maker; torn jelly drops onto the table.\nThe jelly keeps the same amber colour, thickness, bubbles and wet highlights as in @image1, clear and sharp over its whole surface.\nExcept for the objects explicitly modified above, all other visible props and background elements in @image1 remain unchanged and are not to be replaced or removed: the plant, the table and the wall.\n\n【Timeline Inheritance】\nThe new figurine fills the original figurine's place with the same timing, path, tilt and turns, and is covered and uncovered by the fingers and the jelly at the same moments. All hand movements, jelly movement, the camera and the cut remain as in @image1. No subtitles. No music, no narration.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/video/REF-peel-0-5s-clean.mp4",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg"
+ ]
+}

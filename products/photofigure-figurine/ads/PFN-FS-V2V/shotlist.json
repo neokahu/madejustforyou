@@ -1,0 +1,40 @@
+{
+ "reference_shots": 1,
+ "scope": "test of reference shot 1 only (water lift 0-5.3 s), owner request: and for the water lifting video, do the same process, do video from video to see how it turn out",
+ "reference": "products/suncatcher-dog-memorial/ads/reference/figurinestudio-7643102173273902350.mp4",
+ "product_master": "refs/figure-front-1280.jpg",
+ "refs": [
+  {
+   "file": "refs/video/REF-lift-0-5s-clean.mp4",
+   "shows": "figurinestudio reference 0-5.3 s, the water lift, audio and caption removed: edit master",
+   "product": false
+  },
+  {
+   "file": "refs/figure-front-1280.jpg",
+   "shows": "the real figure, front view: dad on a bench with the German Shepherd, white round base",
+   "product": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "source": "reference",
+   "time": [
+    0.0,
+    5.3
+   ],
+   "people": false,
+   "what": "Reference shot 1: a black-gloved hand lifts the figure slowly up out of the opaque water by its head, water streaming off it",
+   "camera": "#034 Handheld, inherited from the reference video (video edit)",
+   "light": "L5: the studio ring light above is the key from the front-top, warm practical shelf lights behind, inherited from the reference",
+   "staging": "the gloved hand lifts the figure straight up out of the water by the top of its head, the figure facing the maker and the camera behind him",
+   "size": "figure about 12 cm tall, about the size of the gloved hand",
+   "join_in": "open",
+   "join_out": "end",
+   "kind": "clip",
+   "frame": "frames/REF-first.png",
+   "no_product": "video-to-video test: the first frame is the reference's own figure, replaced in the edit",
+   "clip": "clips/CLIP-S1-v2v.mp4"
+  }
+ ]
+}

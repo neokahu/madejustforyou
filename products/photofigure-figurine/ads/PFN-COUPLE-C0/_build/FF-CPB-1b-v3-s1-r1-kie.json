@@ -1,0 +1,17 @@
+{
+ "prompt": "Using Image 1 as the room and both people (faces, hair, clothes) and the other images as the cast's exact faces, create a real vertical photo. High angle over her right shoulder, her hair and pink shoulder soft at the right edge: the closed plain deep-red box rests level between them at her chest height; her two hands hold its near end, his two hands slide off its far sides, his right thumb on the edge; his face soft beyond, eyes on her face. Exactly four hands. Staging: the closed box rests level between them in her hands; his hands slide off its sides, his thumb lingering on the edge; she draws it down toward her lap while he looks at her face. Light: L5 practical: a warm table lamp off-screen at frame-right is the only key, soft and amber, with a cool blue-hour window soft behind. She wears her dusty-pink cardigan over a white top and he wears his charcoal knit sweater; both ring fingers bare, five fingers on each hand. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. No faces in the top sixth; the room continues there, no flat band. No text.",
+ "image_input": [
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1797937867-FF-CP-2-v2-1280.jpg",
+  "https://tempfile.redpandaai.co/kieai/553341/images/mj4u-refs/1797937870-CAST-HIM-front-1280.jpg"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "png",
+ "shot": "CPB-1b",
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/FF-CP-2-v2-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/CAST-HIM-front-1280.jpg"
+ ]
+}

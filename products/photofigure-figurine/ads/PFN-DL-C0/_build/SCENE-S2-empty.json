@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "gpt-image-2.5-flare",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "quality": "high",
+ "shot": "S2",
+ "prompt": "Edit Image 1. Keep the man, his face, grey sweatshirt, the kitchen, the lamps, the granite counter, the blue mug, the cream tumbler, the camera and the light exactly the same. This step removes the cardboard box and the tissue only; the gift box is placed in the next step. Size: box about 14 cm long and 7 cm deep, lower than the blue mug and about one and a half mug widths long; figure about 12 cm tall lying in it. Staging: a small red gift box sits flat on the counter beside the blue mug, lid open toward the back; the figure lies on its back in white tissue, its base toward him, so its face looks up at him as he leans over and lifts the lid; the camera sees it from the side. His hands rest on the counter edge in front of him, he looks down at the empty spot beside the blue mug. Light: L5: the warm pendant lamps above the counter are the key from above and slightly behind him, a soft warm bounce from the white tissue on his face, darker cabinets behind, about 3:1. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/FF-S2-t1-1280.jpg"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "shot": "CP-5",
+ "recipe": "held-figure-in-scene",
+ "input": {
+  "prompt": "Using Image 1 as the exact figurine reference and Image 2 as the couple, sofa, room and light reference, create a candid phone photo, medium shot from mid-chest up: the same young woman with wavy auburn hair and freckles, dusty-pink cardigan over a white top, sits on the grey sofa facing the same man in his charcoal sweater, seen over his left shoulder. Her eyes are wet. Staging: she holds the figure upright on her open right palm near her chest, turned so it faces him, fingertips of her left hand at her lips; she looks up from it into his eyes. The figurine from Image 1 is unchanged, a small painted resin statue, never real people. Size: the couple figure about 12 cm tall and 5.5 cm wide at its base, very small: only about one fifth as wide as her head, about as tall as her fingers are long. It is no wider than her palm, its top below her chin. fingers around its base, same light on hand and figurine. Light: L6 tender close: soft warm lamp light at three-quarter from frame-right, small bright catchlights in the eyes, subtle shadow under the cheekbone, cool blue window soft behind. Ten fingers, natural skin texture. No letters anywhere.",
+  "image_input": [
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/inputs/couple-figure-front.png",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/frames/FF-CP-2-v3.png"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "4K",
+  "output_format": "png"
+ }
+}

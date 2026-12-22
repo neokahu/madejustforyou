@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "shot": "CP-7",
+ "pass": "scene",
+ "prompt": "Using Image 1 as the room and evening light reference, create a real vertical photo. Later that evening, a high three-quarter view down onto the wooden coffee table: two lit candles in small clear tea-light glasses (each about 6 cm wide) low at frame-left, a loose deep-red ribbon, the sofa and lamp soft in the background. Lower third of the frame is plain table. Staging: the box lies flat on the coffee table where she set it down, front cover open to the left, the figure lying inside facing up as she left it; the small photo frame lies propped beside it; no people, candles burning. Size: the box about 20 cm long and 13.5 cm wide, a little over twice as wide as the tea-light glass beside it, with the 12 cm couple figure lying inside. In this pass the middle of the table is EMPTY: the open box with the figurine is added in the next pass. Light: L5 practical: two lit candles low at frame-left and a warm lamp off-screen at frame-right give soft amber light, the room behind in warm soft bokeh. No faces in the top sixth; the room continues there, no flat band. No text.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/refs/FF-CP-2-v2-1280.jpg"
+ ]
+}

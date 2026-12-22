@@ -1,0 +1,12 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "shot": "S3",
+ "prompt": "Shot 1: slow lateral tracking to the right, steady. His shoulders shake quietly, his hand stays over his mouth; his daughter pulls him closer and rests her cheek on his shoulder. Staging: the same small open box flat on the counter beside the mug, the figure lying on its back facing up at him; he and his daughter stand behind it looking down into it, his hand over his mouth, her arm around him. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. The white script lettering on the box side stays sharp and unchanged. Five fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/clipstart/S3.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg"
+ ]
+}

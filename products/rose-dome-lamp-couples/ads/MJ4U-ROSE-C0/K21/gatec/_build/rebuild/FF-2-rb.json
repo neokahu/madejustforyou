@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and Images 2 and 3 as the man's character reference, edit Image 1. Keep the kitchen, the woman in the robe with her mug, the bin, his pose, his expression and the wilted roses held upside down in his raised right hand above the open bin, his left hand resting on his hip, exactly as in Image 1. Change only two things on the man: give him the full, thick warm-brown beard joined to a full moustache of Image 2, his face and swept-back hair matching Images 2 and 3; and change his dark tee to the plain mid-grey crew-neck tee of Image 2. His black trousers stay. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/frames/FF-2-r5.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V3.png"
+ ]
+}

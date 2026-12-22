@@ -1,0 +1,12 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "shot": "S4",
+ "prompt": "Shot 1: slow arc of the camera about 15 degrees to the right around the held figure, the figure keeps the same size against the hand, the photo behind stays still. The hand holds steady with a faint natural tremble. Staging: his hand lifts the figure up in front of the printed photo the way a person compares the two, the figure facing his own eyes, not held out for the lens. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. Five fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/clipstart/S4.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg"
+ ]
+}

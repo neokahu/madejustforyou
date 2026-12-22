@@ -1,7 +1,7 @@
 {
  "build": "products/photofigure-figurine/ads/PFN-DL-C0",
  "created": "2026-12-22 15:15",
- "stage": "plan",
+ "stage": "done",
  "ref": "products/suncatcher-dog-memorial/ads/reference/Download.mp4",
  "original": null,
  "history": [
@@ -19,8 +19,218 @@
    "stage": "plan",
    "at": "2026-12-22 15:17",
    "by": "advance"
+  },
+  {
+   "stage": "frames",
+   "at": "2026-12-22 15:24",
+   "by": "advance"
+  },
+  {
+   "stage": "frames-go",
+   "at": "2026-12-22 15:42",
+   "by": "advance"
+  },
+  {
+   "stage": "frames",
+   "at": "2026-12-22 15:45",
+   "by": "back: owner: box opening not natural, looks fake, no figure inside; generate a box with the figure inside first, then the people around it"
+  },
+  {
+   "stage": "frames-go",
+   "at": "2026-12-22 15:48",
+   "by": "advance"
+  },
+  {
+   "stage": "frames",
+   "at": "2026-12-22 15:50",
+   "by": "back: owner: box too big; figure must lie down facing the owner, not the viewer"
+  },
+  {
+   "stage": "frames-go",
+   "at": "2026-12-22 16:22",
+   "by": "advance"
+  },
+  {
+   "stage": "clips",
+   "at": "2026-12-22 16:24",
+   "by": "owner-go"
+  },
+  {
+   "stage": "edit",
+   "at": "2026-12-22 16:31",
+   "by": "advance"
+  },
+  {
+   "stage": "review",
+   "at": "2026-12-22 16:32",
+   "by": "advance"
+  },
+  {
+   "stage": "clips",
+   "at": "2026-12-22 16:35",
+   "by": "back: owner on v02: 'the peeling looking too fake, not natural, not continuously'"
+  },
+  {
+   "stage": "edit",
+   "at": "2026-12-22 16:43",
+   "by": "advance"
+  },
+  {
+   "stage": "review",
+   "at": "2026-12-22 16:43",
+   "by": "advance"
+  },
+  {
+   "stage": "clips",
+   "at": "2026-12-22 16:46",
+   "by": "back: owner: 'start with half peel, instead of full cover. like start from 2nd scene'"
+  },
+  {
+   "stage": "edit",
+   "at": "2026-12-22 16:57",
+   "by": "advance"
+  },
+  {
+   "stage": "review",
+   "at": "2026-12-22 16:57",
+   "by": "advance"
+  },
+  {
+   "stage": "clips",
+   "at": "2026-12-22 17:43",
+   "by": "back: owner: test Seedance 2.6 video-reference edit of the original jelly peel (prompt template given by owner)"
+  },
+  {
+   "stage": "edit",
+   "at": "2026-12-22 17:51",
+   "by": "advance"
+  },
+  {
+   "stage": "review",
+   "at": "2026-12-22 17:51",
+   "by": "advance"
+  },
+  {
+   "stage": "clips",
+   "at": "2026-12-22 18:01",
+   "by": "back: owner: test kie.ai Muse video edit"
+  },
+  {
+   "stage": "edit",
+   "at": "2026-12-22 18:04",
+   "by": "advance"
+  },
+  {
+   "stage": "review",
+   "at": "2026-12-22 18:04",
+   "by": "advance"
+  },
+  {
+   "stage": "done",
+   "at": "2026-12-22 18:15",
+   "by": "owner-go"
   }
  ],
- "owner_go": {},
- "issues": []
+ "owner_go": {
+  "frames-go": {
+   "words": "ok go",
+   "at": "2026-12-22 16:24"
+  },
+  "review": {
+   "words": "jelly peeling and water lifting both ok",
+   "at": "2026-12-22 18:15"
+  }
+ },
+ "issues": [
+  {
+   "at": "2026-12-22 15:29",
+   "what": "BOTSD gpt-image-2.5-flare ignored image 2 and 3 when refs were 4-6 MB PNGs: drew a different figure (S2, S5 t1)",
+   "rule": "pass BOTSD image refs as <=1280 px JPEG copies (under ~1 MB), listed in shotlist refs"
+  },
+  {
+   "at": "2026-12-22 15:33",
+   "what": "S2/S3 gift box stood upright facing the camera like a display while he cried at it: unnatural staging (owner: 'make the box lying down and man looking at it. Every thing must look natural')",
+   "rule": "stage every product the way a real person handles it: a gift box lies flat on the table, lid open, the person looks down into it; nothing posed toward the camera"
+  },
+  {
+   "at": "2026-12-22 15:33",
+   "what": "S5 figure drifted to a different man: the figure was passed only as a secondary reference, which BOTSD flare ignores",
+   "rule": "the product must be in the BASE image of an edit (Image 1), never only a side reference; for a box + figure shot start from an approved frame that already holds the exact figure"
+  },
+  {
+   "at": "2026-12-22 15:44",
+   "what": "S5: an edit pass over the approved FS box frame (to add a picture frame) redrew the figure; owner: 'S5 drifted'",
+   "rule": "never run a generation pass over a frame that already holds the approved product; reuse it unchanged, or regenerate only areas without the product"
+  },
+  {
+   "at": "2026-12-22 15:45",
+   "what": "went back to frames: owner: box opening not natural, looks fake, no figure inside; generate a box with the figure inside first, then the people around it",
+   "rule": "(back)"
+  },
+  {
+   "at": "2026-12-22 15:45",
+   "what": "S2/S3 rebuilt as an edit of the old scene: box opening looked fake and the figure was missing (owner: 'generate a box with figure inside it, and use it and reference to create human around it, then animate')",
+   "rule": "product scene order: 1) generate a plate of the product in its scene with no people (product = Image 1), check it on the compare sheet; 2) add the people as an edit of that plate; 3) animate"
+  },
+  {
+   "at": "2026-12-22 15:50",
+   "what": "went back to frames: owner: box too big; figure must lie down facing the owner, not the viewer",
+   "rule": "(back)"
+  },
+  {
+   "at": "2026-12-22 15:50",
+   "what": "plate box drawn ~40 cm (size in cm with no anchor in frame) and the figure stood upright facing the viewer; owner: 'box looking too big. Make the figure lie down and facing the owner, not viewer'",
+   "rule": "plan: every product shot has size (cm + an anchor in the same frame) and staging says which way the product faces (the person, never the viewer); checked by pipeline.py"
+  },
+  {
+   "at": "2026-12-22 15:55",
+   "what": "size was only words in the prompt; nothing measured the frame (owner: 'did u update to enforce the rule to control size of objects')",
+   "rule": "frames gate measures product_box width / anchor_box width against the shot's size_ratio and refuses outside it"
+  },
+  {
+   "at": "2026-12-22 15:55",
+   "what": "no-people plate came back with a man wearing the figure's clothes, and the box 2.7x the mug",
+   "rule": "when the figure is Image 1, add the line: the navy cardigan and checked shirt belong only to the figurine; the man wears <his own clothes>"
+  },
+  {
+   "at": "2026-12-22 16:01",
+   "what": "BOTSD gpt-image-2.5-flare ignores size words: asked for a smaller box (14 cm, 1.5 mug widths), drew it 3.7x the mug",
+   "rule": "size in words does not hold on flare; use the documented red-box scale plate method (adapters README) on Nano Banana Pro"
+  },
+  {
+   "at": "2026-12-22 16:35",
+   "what": "went back to clips: owner on v02: 'the peeling looking too fake, not natural, not continuously'",
+   "rule": "(back)"
+  },
+  {
+   "at": "2026-12-22 16:35",
+   "what": "gel peel split into two clips from separate stills: hands hovered 2 s, then the gel jumped, and clip B started from a different state (owner: 'too fake, not natural, not continuously')",
+   "rule": "one continuous action across clips: clip B starts from clip A's real last frame (extracted), never from a separate still; describe material physics (stretch, wobble, tear) and start the action on frame 1"
+  },
+  {
+   "at": "2026-12-22 16:46",
+   "what": "went back to clips: owner: 'start with half peel, instead of full cover. like start from 2nd scene'",
+   "rule": "(back)"
+  },
+  {
+   "at": "2026-12-22 16:47",
+   "what": "figure looked like it grew upward during the peel: edit push 1.00-1.08 plus an end-state still passed as @image2",
+   "rule": "on a held/peeled product shot: no edit push and no end-frame image; pin 'same size and position, never grows'"
+  },
+  {
+   "at": "2026-12-22 17:43",
+   "what": "went back to clips: owner: test Seedance 2.6 video-reference edit of the original jelly peel (prompt template given by owner)",
+   "rule": "(back)"
+  },
+  {
+   "at": "2026-12-22 17:52",
+   "what": "BOTSD API sd26hd with a video as @image1 returned the source clip almost unchanged (38 P: 19 output + 19 for the reference video); the API (guide 2026-12-06, /api/web/session) has no edit-mode field",
+   "rule": "video-to-video edits need the provider's edit mode; do not send edit prompts to BOTSD API create until the edit field is confirmed"
+  },
+  {
+   "at": "2026-12-22 18:01",
+   "what": "went back to clips: owner: test kie.ai Muse video edit",
+   "rule": "(back)"
+  }
+ ]
 }

@@ -1,0 +1,15 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background and composition reference, Image 2 as the exact product reference for the lamp, its print and its printed lettering, Image 3 as the lamp's size reference, and Images 4 and 5 as the man's character reference, edit Image 1. Place the exact lamp from Image 2 inside the red rectangle, filling it edge to edge and no larger, printed front square to camera; remove the red rectangle. Add the man from Images 4 and 5 kneeling beside the nightstand at frame-left, his head, shoulders and mid-grey tee in frame, his full thick beard as in Image 4, face in three-quarter profile toward the lamp, his head just above the lamp's height: both hands cupped under the black base, palms up, setting it down, the base a finger's width above the oak. The rose dome lamp: a small clear dome on a round black base, 21 cm tall, just under head height, its base narrower than a face. Its lights are off; the rose shows in the room light. The printed couple and every printed word on the dome's front stay exactly as in Image 2: crisp white letters, same lines, same order, sharp and in focus. The lamp is lit by the room: soft warm light from off-screen camera-left on its left side, a soft shadow of the base and his hands on the oak. Keep the woman, vase, box, lid and nightstand unchanged. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/_build/texttest/PLATE-3b-lid-marked-036.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/designs/K21.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/SC-STAND-K21.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V3.png"
+ ]
+}

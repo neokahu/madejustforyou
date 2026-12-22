@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background, Image 2 as the woman's character reference and Image 3 as the lamp's structure reference, create a photograph. Close-up of the woman on a sage-green sofa on Valentine's evening, eye level, 85mm, vertical frame, her face in the upper middle with space above her curls. She keeps the face, freckles, copper-red curls, cream sweater and purple scarf of Image 2, her round tortoiseshell glasses pushed up and resting in her curls. Her right hand is raised to her temple, fingertips touching the frame of the glasses in her curls; she looks down at the lamp with a polite, curious smile. Only the rounded top of the lamp rises into the bottom edge of the frame, held low at her chest. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Held upright and level, its base resting on two cupped palms at the chest, its top below the chin, a little shorter than the forearm. Its lights are off; the rose shows in the room light. Warm golden light from camera-right, soft fill, catchlights in her eyes. Natural skin texture, true-to-life colour. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/LOC-LIV.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C2-Clara-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-UNLIT-tight.png"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "gpt-image-2.5-flare",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "quality": "high",
+ "prompt": "Edit Image 1. Use Image 1 as the base image: keep the man and the woman, their faces, tears, hair, clothes and the embrace, the kitchen, the pendant lamps, the granite counter, the blue mug, the cream tumbler, the camera angle and the warm evening light exactly the same. Use Image 2 as the exact gift box design reference and Image 3 as the exact figurine reference. Change only this: the cardboard box and the tissue paper are gone, and his hand no longer holds tissue; his right hand now rests on the counter. In the box's place stands the open red window gift box from Image 2, about 20 cm tall, a little shorter than his forearm, turned three-quarters toward him, front flap open to the left; through the clear window the small hand-painted resin figurine from Image 3 stands inside on the plinth, exactly as in Image 3 and unchanged (the seated man on the small wooden bench with the German Shepherd beside him, on the white round base), about 12 cm tall. The ivory band is blank, no letters. Real phone photo, five fingers on each hand.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/FF-S3-t1-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/BOX-C2-empty-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg"
+ ]
+}

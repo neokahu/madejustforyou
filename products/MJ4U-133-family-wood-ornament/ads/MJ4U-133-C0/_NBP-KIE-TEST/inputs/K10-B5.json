@@ -1,0 +1,12 @@
+{
+ "prompt": "Using Image 1 as the character reference for Grace's left hand, Images 2 and 3 as the product design reference for the ornament, and Image 4 as the scale and composition reference, create a new photorealistic top-down close-up photo, 9:16. Grace's left hand (slim woman's hand, plain gold band on the ring finger, red Fair Isle knit cuff at the wrist, as in Image 1) enters from the bottom edge, palm up and open, fingers together pointing up. The wooden ornament from Images 2 and 3 lies flat on her palm and the base of her fingers. Real size 5 inches (12.7 cm) wide: about 1.5 times the width of her palm, slightly smaller relative to the hand than in Image 4, overhanging the palm by about a quarter of its width on each side; her fingertips show above its top tab. Her thumb lies along the ornament's left edge, touching only the wooden edge. The ornament is one flat 3 mm wooden cut-out with a man in a green sweater, a woman in a red sweater and a corgi, all three in Santa hats, seated on a white snow ledge with three small names, above large wooden 2026 digits with small trees and snowmen, exactly as in Images 2 and 3. It sits on the hand with real contact shadow, part of the same photo. Background: crumpled red tissue paper in an open cardboard box, soft focus. Soft daylight from the left. One hand only, five fingers.",
+ "image_input": [
+  "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/a20e1a45-e64f-4a1a-81a0-82b725ed6d28.jpeg",
+  "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/a1b730fb-dee9-47be-bf19-ac04b3bcf3cf.jpg",
+  "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/0af45587-4ef9-4a37-892b-0c1914776936.jpg",
+  "https://atlas-img.oss-accelerate-overseas.aliyuncs.com/images/cb220655-5885-4b75-a697-3b8c05a1b17a.jpg"
+ ],
+ "aspect_ratio": "9:16",
+ "resolution": "2K",
+ "output_format": "jpg"
+}

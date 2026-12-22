@@ -1,0 +1,11 @@
+{
+ "model": "sd25hd",
+ "seconds": 6,
+ "ratio": "9:16",
+ "resolution": "original",
+ "prompt": "Shot 1: slow pull-back, easing out, revealing the whole nightstand top with the lamp standing alone on it and the bed around them. The man nuzzles her hair; she smiles softly, eyes half-closed, her hand resting on his arm at her waist. Natural motion blur, shallow depth of field. The rose dome lamp is the clear dome on a black base from @image2 and keeps its exact size, just under head height, its base narrower than a face. Standing upright on the nightstand. Its tiny LED lights glow warm inside the dome; the glow stays a small soft pool on nearby skin and surfaces. The printed lettering and the printed couple on the dome stay sharp and unchanged, exactly as in @image1, every line of white lettering in the same place. Their faces and his full beard remain exactly as in @image1; five fingers per hand; both ring fingers stay bare, with no rings.",
+ "images": [
+  "@file:frames/rebuild/FF-5c-rb-t1.png",
+  "@file:../../designs/K21.png"
+ ]
+}

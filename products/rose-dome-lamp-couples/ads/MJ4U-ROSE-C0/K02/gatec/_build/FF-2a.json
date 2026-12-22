@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background, Images 2 and 3 as the man's and the woman's character references and Image 4 as the lamp's structure reference, create a photograph. Over-the-shoulder shot from behind the man at the kitchen counter on a bright morning, eye level, 35mm, vertical frame. he keeps the face and hair of Image 2, clean-shaven, in an oatmeal knit sweater; she keeps the face, red curls, cream sweater and purple scarf of Image 3, her round glasses pushed up in her curls. The back of his head and his right shoulder fill the left edge of the frame, his whole head in frame. On the counter in the lower left lies a blank yellow sticky note, large and flat, his right hand holding a pen just above it. She stands by the big window in the middle right of the frame, her whole head and shoulders in frame, looking out of the window, sunlight rimming her curls. An open plain white gift box with the lamp in it stands on the counter at the right edge, printed front toward camera. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. Bright daylight from the window behind her. Natural skin texture, true-to-life colour. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/LOC-KIT.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C1-Ben-V3.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C2-Clara-V3.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-UNLIT-tight.png"
+ ]
+}

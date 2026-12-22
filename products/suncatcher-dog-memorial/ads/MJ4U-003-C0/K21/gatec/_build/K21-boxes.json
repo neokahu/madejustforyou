@@ -1,0 +1,249 @@
+{
+ "A1": {
+  "source": "gatec/ff/A1-empty.png",
+  "box": [
+   333,
+   1675,
+   788,
+   1905
+  ],
+  "box_wh": [
+   455,
+   230
+  ],
+  "crop": [
+   104,
+   1183,
+   1016,
+   2399
+  ],
+  "crop_wh": [
+   912,
+   1216
+  ],
+  "scale": 1.8947,
+  "marked_size": [
+   1728,
+   2304
+  ],
+  "box_in_marked": [
+   434,
+   932,
+   1296,
+   1368
+  ],
+  "box_frac_of_crop": 0.5,
+  "paste_band_ymin": 1540
+ },
+ "B1": {
+  "source": "gatec/ff/B1-empty.png",
+  "box": [
+   550,
+   1470,
+   990,
+   1840
+  ],
+  "box_wh": [
+   440,
+   370
+  ],
+  "crop": [
+   329,
+   1067,
+   1211,
+   2243
+  ],
+  "crop_wh": [
+   882,
+   1176
+  ],
+  "scale": 1.9592,
+  "marked_size": [
+   1728,
+   2304
+  ],
+  "box_in_marked": [
+   433,
+   790,
+   1295,
+   1514
+  ],
+  "box_frac_of_crop": 0.5
+ },
+ "S2": {
+  "source": "gatec/ff/S2-empty.png",
+  "box": [
+   665,
+   1340,
+   965,
+   1520
+  ],
+  "box_wh": [
+   300,
+   180
+  ],
+  "crop": [
+   515,
+   1030,
+   1115,
+   1830
+  ],
+  "crop_wh": [
+   600,
+   800
+  ],
+  "scale": 2.88,
+  "marked_size": [
+   1728,
+   2304
+  ],
+  "box_in_marked": [
+   432,
+   893,
+   1296,
+   1411
+  ],
+  "box_frac_of_crop": 0.5
+ },
+ "S3": {
+  "source": "gatec/_build/S3-empty-mirror.png",
+  "box": [
+   669,
+   1385,
+   893,
+   1700
+  ],
+  "box_wh": [
+   224,
+   315
+  ],
+  "crop": [
+   557,
+   1263,
+   1005,
+   1860
+  ],
+  "crop_wh": [
+   448,
+   597
+  ],
+  "scale": 3.8571,
+  "marked_size": [
+   1728,
+   2303
+  ],
+  "box_in_marked": [
+   432,
+   471,
+   1296,
+   1686
+  ],
+  "box_frac_of_crop": 0.5
+ },
+ "S5b": {
+  "source": "gatec/ff/S5b-empty.png",
+  "box": [
+   610,
+   1600,
+   860,
+   1810
+  ],
+  "box_wh": [
+   250,
+   210
+  ],
+  "crop": [
+   485,
+   1371,
+   986,
+   2039
+  ],
+  "crop_wh": [
+   501,
+   668
+  ],
+  "scale": 3.4491,
+  "marked_size": [
+   1728,
+   2304
+  ],
+  "box_in_marked": [
+   431,
+   790,
+   1293,
+   1514
+  ],
+  "box_frac_of_crop": 0.5
+ },
+ "S6": {
+  "source": "gatec/_build/S6-empty-nocup.png",
+  "box": [
+   378,
+   1420,
+   523,
+   1580
+  ],
+  "box_wh": [
+   145,
+   160
+  ],
+  "crop": [
+   269,
+   1258,
+   632,
+   1742
+  ],
+  "crop_wh": [
+   363,
+   484
+  ],
+  "scale": 4.7603,
+  "marked_size": [
+   1728,
+   2304
+  ],
+  "box_in_marked": [
+   519,
+   771,
+   1209,
+   1533
+  ],
+  "box_frac_of_crop": 0.4
+ },
+ "A2": {
+  "source": "ff/A2-empty.png",
+  "box": [
+   162,
+   1725,
+   639,
+   1965
+  ],
+  "box_wh": [
+   477,
+   240
+  ],
+  "crop": [
+   0,
+   1209,
+   954,
+   2481
+  ],
+  "crop_wh": [
+   954,
+   1272
+  ],
+  "scale": 1.8113,
+  "marked_size": [
+   1728,
+   2304
+  ],
+  "box_in_marked": [
+   293,
+   935,
+   1157,
+   1369
+  ],
+  "box_frac_of_crop": 0.5,
+  "paste_band_ymin": 1620
+ }
+}

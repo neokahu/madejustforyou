@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "shot": "S2",
+ "method": "red-box",
+ "prompt": "Edit Image 1. Place the open gift box with the figurine from Image 2 exactly inside the red rectangle, filling it, then remove all red. Keep the figurine exactly as in Image 2: same faces, colours, bench, dog, white base, lying on its back face up. Keep the man, his face, sweatshirt, hands, the kitchen, the mug and tumbler exactly as in Image 1; match the box's light and contact shadow to the counter. Size: box about 16 cm long and 8 cm deep, about twice the width of his hand resting beside it; figure about 12 cm tall lying in it. Staging: a small red gift box sits flat on the counter beside the blue mug, lid open toward the back; the figure lies on its back in white tissue, its base toward him, so its face looks up at him as he leans over and lifts the lid; the camera sees it from the side. Light: L5: the warm pendant lamps above the counter are the key from above and slightly behind him, a soft warm bounce from the white tissue on his face, darker cabinets behind, about 3:1. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models.",
+ "reference_images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/RB-S2.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/NBP-PLATE-S2.jpg"
+ ]
+}

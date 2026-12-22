@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and composition reference, Image 2 as the exact product reference for the lamp, its print and its printed lettering, and Images 3 and 4 as the man's character reference, edit Image 1. Keep the framing, the empty headroom above their heads, both of them, their faces, hair, clothes, poses and joined hands, the roses, the bed, the nightstand and the moonlit room exactly as in Image 1. Re-render the lamp as the exact lamp from Image 2, at exactly the size and position of the lamp in Image 1, printed front square to camera, every line of lettering crisp and sharp. The man keeps the full, thick warm-brown beard of Image 3 and his grey tee. The rose dome lamp: a small clear dome on a round black base, 21 cm tall, just under head height, its base narrower than a face. Its tiny LED lights glow warm inside the dome as in Image 2; the glow stays a small soft pool on nearby skin and the oak. The printed couple and every printed word on the dome's front stay exactly as in Image 2: crisp white letters, same lines, same order, sharp and in focus. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/gatec/_build/rebuild/PLATE-5b-headroom.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/designs/K21.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V3.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K21/refs/C1-William-V1.png"
+ ]
+}

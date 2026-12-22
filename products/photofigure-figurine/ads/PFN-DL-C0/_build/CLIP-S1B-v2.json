@@ -1,0 +1,13 @@
+{
+ "model": "sd25hd",
+ "seconds": 4,
+ "ratio": "9:16",
+ "resolution": "original",
+ "shot": "S1B",
+ "prompt": "Shot 1: locked camera, no zoom, keep the whole figure in view. The gloved hands peel the last amber gel off the lower half and the white base, pieces fall to the table, until the figure is free as in @image2. Staging: same hands and table: the hands peel the last gel off while the figure stays on the table facing the maker; the maker looks down at it. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. Ten fingers.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/clipstart/S1B.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/clipstart/S1C.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/figure-front-1280.jpg"
+ ]
+}

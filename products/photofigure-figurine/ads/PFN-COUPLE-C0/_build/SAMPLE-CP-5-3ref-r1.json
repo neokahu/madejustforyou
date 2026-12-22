@@ -1,0 +1,17 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "shot": "CP-5",
+ "recipe": "held-figure-in-scene",
+ "input": {
+  "prompt": "Using Image 1 as the exact figurine reference, Image 2 as the woman and Image 3 as the man, create a candid phone photo, medium shot: the woman from Image 2 and the man from Image 3 sit close together on a sofa in a warm living room, his arm around her. She holds the figurine from Image 1 on her lap in both hands, the figure facing her, and looks down at it with wet eyes and a small smile; he looks at it too. Size: a 12 cm figure: as tall as her hand from wrist to fingertip, about two thirds the height of her face, standing upright on her lap in both hands. Staging: she sits on the sofa holding the figure on her lap in both hands, the figure facing her, she looks down at it, he sits close beside her with his arm around her. Light: L4: soft window daylight from the left as in the approved widow frame. fingers around its base, same light on hand and figurine. natural skin texture. No letters anywhere.",
+  "image_input": [
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/inputs/couple-figure-front.png",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/cast/CAST-HER-front.png",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/cast/CAST-HIM-front.png"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "4K",
+  "output_format": "png"
+ }
+}

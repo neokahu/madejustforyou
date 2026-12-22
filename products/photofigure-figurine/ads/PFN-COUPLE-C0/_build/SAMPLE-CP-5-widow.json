@@ -1,0 +1,17 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "shot": "CP-5",
+ "recipe": "fix-edit-of-approved-frame",
+ "input": {
+  "prompt": "Edit Image 1. Keep the sofa, the room, the camera, the framing, the light and the way the figurine sits on her lap exactly as in Image 1. Replace the woman with the couple from Image 2: the same woman from Image 2 now sits there and the man from Image 2 sits close beside her, his arm around her. Replace the figurine on her lap with the couple figurine from Image 3, exactly as in Image 3, same size and position as the figurine in Image 1. Size: figure about 12 cm tall, about as wide as her two hands side by side, held on her lap. Staging: she sits on the sofa holding the figure on her lap in both hands, the figure facing her, she looks down at it, he sits close beside her with his arm around her. Light: L4: soft window daylight from the left as in the approved widow frame. fingers around its base, same light on hand and figurine. natural skin texture. Candid phone photo.",
+  "image_input": [
+   "@file:products/photofigure-figurine/ads/PFN-FS-C0/frames/FF-W-r5.png",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/frames/FF-CP-2-v3.png",
+   "@file:products/photofigure-figurine/ads/PFN-COUPLE-C0/inputs/couple-figure-front.png"
+  ],
+  "aspect_ratio": "9:16",
+  "resolution": "4K",
+  "output_format": "png"
+ }
+}

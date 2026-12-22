@@ -1,0 +1,17 @@
+{
+ "kind": "image",
+ "model": "seedream-5-5",
+ "server": "nova",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Use Image 1 as the composition reference for the room, armchair, window, hung suncatcher and dog lead; Images 2 and 3 as the grandfather's character reference; Image 4 as the girl's; Image 5 as the boy's; Image 6 as the suncatcher's structure reference; Image 7 as the style reference for light and skin. Keep the suncatcher exactly as Image 6, hanging as in Image 1: flat on the inside of the lower pane just below the middle bar, black chain in a V from its two top corner holes to one clear suction cup. New camera: medium wide three-shot at seated eye level, closer than Image 1, from just above their heads to their knees; the window behind them at frame left, the suncatcher in the upper left above the girl's head, clear of every head. He sits in the armchair smiling, arms beginning to reach around both children: the boy on his left knee, back against his side; the girl on the chair's right arm, her left arm around his shoulders. Grandfather: East Asian, white side-parted hair, rust-brown sweater vest, face three-quarters to camera, clearly visible. The tan lead lies coiled on the chair arm. Light: warm late sun behind them through the window and the glowing suncatcher, a thin golden rim on all three heads; warm bounce fill from camera-left on their faces, 2:1. Catchlights, visible pores, fine lines around his eyes. Photorealistic, 35mm lens, f/2.8.",
+ "reference_images": [
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S8.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/GR-2.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/LI-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/MX-1.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/refs/P-SCENE.png",
+  "@file:products/suncatcher-dog-memorial/ads/MJ4U-003-C0/K09/gatec/plenx-build/FINAL/FF-S6-cine.png"
+ ]
+}

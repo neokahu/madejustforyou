@@ -1,0 +1,14 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the background, Images 2 and 3 as the man's and the woman's character references and Image 4 as the lamp's structure reference, create a photograph. Medium two-shot on a sage-green sofa in the early evening, camera low at chest height between them, 35mm, vertical frame, headroom above both heads. he keeps the face, hair and dark-green shirt of Image 2, clean-shaven; she keeps the face, red curls, cream sweater and purple scarf of Image 3, her round glasses pushed up in her curls. He sits at frame-left in three-quarter profile, his whole head and shoulders in frame, holding an open plain white gift box out toward her with both hands on the box's sides. She sits at frame-right facing him and the camera, leaning forward, both hands resting in her lap, smiling, curious. The box with the lamp is in the centre of the frame between them, at the same depth as their faces, the lamp's printed front toward camera. The lamp is small: its height is about two thirds of her head height. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright in the open plain white gift box, its upper half above the rim. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Warm golden light from off-screen camera-right, deep blue dusk in the window behind. Natural skin texture, true-to-life colour. Ten fingers each, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/LOC-LIV.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C1-Ben-V2.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/C2-Clara-V1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-UNLIT-tight.png"
+ ]
+}

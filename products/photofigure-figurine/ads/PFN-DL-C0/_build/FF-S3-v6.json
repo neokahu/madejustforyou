@@ -1,0 +1,13 @@
+{
+ "kind": "image",
+ "model": "gpt-image-2.5-flare",
+ "ratio": "9:16",
+ "resolution": "2k",
+ "quality": "high",
+ "shot": "S3",
+ "prompt": "Edit Image 1. Use Image 1 as the base image: keep the man, his grey sweatshirt, the red box, the figurine in it, the counter, the mug, the tumbler and the camera exactly as they are; the figurine stays unchanged. Use Image 2 as the character reference for his daughter: shoulder-length light brown hair, black top, about 45. Size: box about 16 cm long, lower than the blue mug, about two mug widths long. Staging: the same small open box flat on the counter beside the mug, the figure lying on its back facing up at him; he and his daughter stand behind it looking down into it, his hand over his mouth, her arm around him. Change only: his face crumples, tears on his cheeks, one hand pressed over his mouth; his daughter steps in at his left side, arm around his shoulders, eyes wet, looking down at the box with him. Light: L5: the warm pendant lamps above the counter are the key from above and slightly behind him, a soft warm bounce from the white tissue on his face, darker cabinets behind, about 3:1. natural skin texture with visible pores, fine lines around the eyes, small catchlights in both eyes, real everyday people, not models. Five fingers on each hand.",
+ "images": [
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/FF-S2-v6-1280.jpg",
+  "@file:products/photofigure-figurine/ads/PFN-DL-C0/refs/FF-S3-t1-1280.jpg"
+ ]
+}

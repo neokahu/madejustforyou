@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the base image and Image 2 as the lamp's structure reference, edit Image 1. Her right index fingertip now rests on the rear rim of the lamp's black base, reaching around the left side of the dome to its back edge. The bright warm glow on the wall at the left edge of the frame becomes the same even, dim amber wall as the rest of the room. Keep both people, their faces, glasses, clothes and poses, the nightstand, the blank yellow note, the lamp's size and the framing exactly as in Image 1. The rose dome lamp from the reference: a small clear dome on a round black base, an amethyst purple rose inside, 21 cm tall, just under head height, its base narrower than a face. Standing upright on the nightstand, the same size as in the size reference. Its lights are off; the rose shows in the room light. The printed couple stays small on the front; no lettering appears on the dome. Ten fingers, ring fingers bare.",
+ "reference_images": [
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/gatec/_build/FF-5b-t1.png",
+  "@file:products/rose-dome-lamp-couples/ads/MJ4U-ROSE-C0/K02/refs/_build/P-CLEAN-K02-UNLIT-tight.png"
+ ]
+}
