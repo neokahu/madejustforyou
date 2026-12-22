@@ -46,3 +46,8 @@ Assets needed: real hands-at-work process footage or generated clips passing the
 ## Open
 - Real vs AI for the process and final shots is unsettled (it doesn't change the idea; if AI, a full generated "maker process" ad is viable).
 - Whether the story is true can't be checked; our version must not claim a real customer (no fabricated testimonials).
+
+## Producer visual check (2026-12-22, storyboard.jpg + frames)
+- **Shots 1, 2 and 5 are most likely AI**, agreeing with the tool (82%) over the analyst's "lean real". The "figurine" is a photoreal man with a dog, and its scale is inconsistent: in shot 1 the head is about finger-size next to the gloved hand; in shot 2 it is near life-size next to the brush hand; in shot 5 it is as large as the framed photo and reads as the real man. The "is that a tiny real person?" illusion is the scroll-stopper, and it is AI-made.
+- **Shots 3-4 (the reaction) look filmed**, but the gift in her lap is a flat box, not a figurine: likely a generic reaction clip not tied to the product.
+- Implication for us: the whole format can be generated; the emotional structure (maker confession → one-line loss → process proof → "When she saw it..." → product beside the source photo) is what transfers. For the suncatcher, the scale illusion doesn't carry over (it's a flat panel); the window-light reveal is our equivalent payoff. Our version must keep the reaction tied to our real product (no unrelated reaction clip) and claim no real customer.
