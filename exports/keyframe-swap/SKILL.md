@@ -29,6 +29,18 @@ Tested and not used: `sd26hd` (returns the source video unchanged, still charges
 when the hands move), Seedream with references (changes the person's look in every frame), GPT Image flare (ignores
 side references and size words).
 
+## Preflight guard (blocks rule-breaking jobs before they are paid for)
+`scripts/preflight.py` runs before every `plenx.py run` / `botsd.py run` (hook, see INSTALL.md) and refuses a job that
+breaks a checkable rule: wrong model, AI-perfect or cinematic words, a held figure not facing its holder, the product
+not Image 1, a clip prompt without "Shot 1:", the stillness line or a "no sobbing" boundary, over-acting words,
+BOTSD references over 1.5 MB, a beat without a 0.5 s motion read, unsoftened frames, or figure sizes that differ.
+Every job file therefore carries these fields:
+- all jobs: `"rules_checked": "<one line: which look and staging rules you checked for this job>"`
+- image jobs showing the product: `"product_ref": "<the file that is Image 1>"` (or `"no_product": true`)
+- key-frame beats: `"beat": [start, end]`, `"motion": "motion.json"`, `"fig_head": [start, end]` (or `"no_product": true`)
+Check a job by hand: `python3 $S/preflight.py job.json`. One job file per call; never build a job inline.
+The guard cannot see the picture: the owner's gates still judge whether the figure really faces her and looks real.
+
 ## The owner approves 4 times; never skip a gate
 | Gate | Show | Wait for |
 |---|---|---|
@@ -118,7 +130,8 @@ For a new room add: `"Replace the room behind <him/her> with an ordinary family 
 Prompt, built from the motion read, about 110-130 words:
 `"Shot 1: handheld phone, slight natural drift. She sits in the armchair with the figure, looking down at it. <the beat's motion, in order, from motion.json: 'She looks down at the figure, turning it slightly in her hands, lips pressed together, eyes getting wet; then she leans a little to the left and sets it down on the padded arm of the armchair, one hand staying around it.'> No sobbing, no open mouth beyond speaking. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. Her face, the room and the soft phone-video look remain exactly as in @image1."`
 Small emotion words only ("eyes wet", "lips pressed", "slight smile"); never "sobbing", "tears streaming",
-"shoulders shaking", breaths or sighs. BOTSD accepts jobs at once but renders them one after another.
+"shoulders shaking", breaths or sighs. Submit all beats at the same time (one call each, started together): BOTSD
+renders them in parallel (5 beats in ~6 min). Waiting for each before starting the next took 17 min for 4 beats.
 
 **6. Assemble (~1-2 min, free).**
 `python3 $S/assemble_beats.py source.mp4 cuts/<name>_v01.mp4 <clip start> clips/B1.mp4:<slot s> clips/B2.mp4:<slot s> ... --side-by-side cuts/<name>_SIDE-BY-SIDE_v01.mp4`
@@ -145,7 +158,7 @@ the last frame of this clip so they join.
 | Read motion | ~3 min | free |
 | Key frames | ~3-4 min (parallel) | 4 credits each |
 | Frame checks / fixes | ~1 min, +3 min per fix | 4 credits per fix |
-| Animate | ~3-4 min per beat, queued one at a time | ~$0.0175 per P |
+| Animate | ~3-4 min per beat; all beats in parallel ~6 min | ~$0.0175 per P |
 | Assemble | ~1-2 min | free |
 51 s grandma video, keepers only: clip 1 (24 s video edit) 80 P + clip 2 (27 s, 5 beats) 66 P + 10 images 40 credits
 = **~$2.67**, ~5 cents per second. A 4 s single-beat test: ~12 min, ~$0.24.

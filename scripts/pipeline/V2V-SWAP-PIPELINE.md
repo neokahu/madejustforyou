@@ -116,7 +116,7 @@ clothes, different background then animate it ourselves". Then: "Build this into
 | 4. Key frames | one frame per beat edge: the source frame with our person, figure and room; run in parallel | ~3-4 min | 4 credits each |
 | 4b. Frame checks | figure size against the head, ordinary home look, `match_quality.py` to the source | ~1 min (+3 min per fix) | free |
 | 5. Frame gate | all frames as one sheet, owner approves (`frames-go`) | owner | |
-| 6. Animate | BOTSD `sd25hd`, start frame `@image1`, end frame `@image2`, one job per beat | ~3-4 min per beat; BOTSD renders one at a time | ~10 P per 4 s, 20 P per 8 s |
+| 6. Animate | BOTSD `sd25hd`, start frame `@image1`, end frame `@image2`, one job per beat | ~3-4 min per beat; submit all beats together, BOTSD renders them in parallel (5 beats ~6 min) | ~10 P per 4 s, 20 P per 8 s |
 | 7. Assemble | retime each beat to its slot, join, original audio, side-by-side | ~1-2 min | free |
 | 8. Review | open the cuts folder, owner checks | owner | |
 
