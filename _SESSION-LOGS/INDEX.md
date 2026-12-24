@@ -10,7 +10,16 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ RESUME HERE  (as of 2026-12-23, photofigure)
+## ⏸ RESUME HERE  (as of 2026-12-24 late: key-frame swap method, Desktop wipe + restore)
+
+**Read first:** `sessions/2026-12-24b-keyframe-method-wipe-restore.md` (self-contained), then `scripts/pipeline/V2V-SWAP-PIPELINE.md` ("Key-frame method").
+
+**Important:** a Desktop-wide wipe at 14:42 on 2026-12-24 lost all uncommitted work; the repo was restored from git to `~/Desktop/projects-restored/` and the new work was rewritten and pushed there (`video-ads` up to 25a54ad). Move it back to `~/Desktop/projects` (+ `git worktree repair`) or work in `projects-restored`.
+**NEXT:** (1) decide whether to rebuild PFN-C01-V2V (grandma) and PFN-TT-V2V (laughing man) with the key-frame method (builds and media were lost); (2) send `exports/keyframe-swap.zip` to teammates (INSTALL.md inside); (3) still open from 2026-12-23: FS v09, couple cuts, rose lamp K04/K02.
+
+_Previous:_
+
+## ⏸ (older) RESUME  (as of 2026-12-23, photofigure)
 
 **Read first:** `sessions/2026-12-23-photofigure-v2v-rules-couple-sample.md` (self-contained), then `scripts/pipeline/CARD.md` (RULE ZERO sample first, RULE ONE approved recipes).
 

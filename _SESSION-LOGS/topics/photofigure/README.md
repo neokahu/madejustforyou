@@ -2,6 +2,9 @@
 
 Figure ads for photofigure.net, built in `products/photofigure-figurine/ads/`. Build log (time + cost per stage): `products/photofigure-figurine/ads/BUILD-LOG.md`. Inputs from the other session: `products/photofigure-figurine/ads/inputs/`.
 
+## State (2026-12-24)
+- New **key-frame swap method** (owner-approved, built into the pipeline): `scripts/pipeline/V2V-SWAP-PIPELINE.md`; exportable skill `exports/keyframe-swap/`. Proven on PFN-C01-V2V (grandma, 51 s, ~$2.67) and a PFN-TT-V2V laughing-man test. Both build folders were lost in the 2026-12-24 Desktop wipe. Detail: `sessions/2026-12-24b-keyframe-method-wipe-restore.md`.
+
 ## State (2026-12-23)
 DL v06 and FS v08 APPROVED; COUPLE sample approved, frames next. Detail: `sessions/2026-12-23-photofigure-v2v-rules-couple-sample.md`.
 
