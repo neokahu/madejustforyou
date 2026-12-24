@@ -29,6 +29,42 @@ model animate between them, with a prompt written from the real person's movemen
 Generate, show, wait. Don't do extra self-check rounds or self-started retakes: the owner says what to fix. Max 2 retakes
 per image or clip, then change the approach.
 
+## Look and staging rules (check every frame and clip against these)
+Each rule comes from an owner correction. Put the matching words into every prompt; check them at the frames gate.
+
+**The product**
+1. **It faces the person holding it, never the viewer.** Turned at a side angle, about three-quarters away from the
+   camera, its front toward their face, as they look down at it. Nothing is held up or turned to show the camera.
+   Prompt: `"turned at a side angle with its front toward her face"`. Why: "figure facing the viewer" read as a staged ad.
+2. **Held the way a real person holds it.** A figure cupped in both hands on the lap, fingers around its base; a gift
+   box lies flat with the lid open and the person looks down into it. Prompt: `"fingers around its base, same light on hand and figurine"`.
+3. **Real size, tied to the body, the same in every frame.** Give cm plus a body anchor (`"about 12 cm tall, a little
+   shorter than her hand"`), never cm alone. A held 12 cm figure is about 0.65-0.75x the head height. Why: unanchored
+   sizes came out 2-3x too big, and frames at different sizes made the figure grow on screen.
+4. **Only where the story gives it a reason** (being unwrapped, held, looked at). No one holds it as a prop.
+5. **The exact product, from a real photo.** The real product photo is Image 1 of every edit. Never paste the real
+   photo over a generated product, and never invent a product if no real photo exists.
+6. **It never changes by itself in a clip.** Every clip prompt carries: `"The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it."`
+
+**The people**
+7. **Real skin, not AI-perfect.** Always `"natural skin texture"` plus real detail: visible pores, fine wrinkles, uneven
+   tone, faint redness, age spots for older people. Never write "flawless", "perfect skin", "airbrushed", "beautiful
+   model", "8k", "ultra sharp", "hyperdetailed", "unreal engine". Why: "the face looking too perfect, AI flags".
+8. **Casting:** clearly different from the person in the original; age, gender and role match the story and captions;
+   gift ads show family connection (the giver's hand or the family is in the scene), never the receiver alone.
+9. **Small, real emotion that builds.** Start near neutral and build; small words only ("eyes wet", "lips pressed",
+   "a slight smile"); always a negative boundary (`"No sobbing, no open mouth beyond speaking."`). Never "sobbing",
+   "tears streaming", "shoulders shaking", breaths or sighs: the model over-acts them. Why: "too fake and over reacted".
+
+**The picture**
+10. **No crisper than the original video.** The whole frame looks like a cheap handheld phone: slightly soft, motion
+    blur on moving hands, noise in the shadows, flat colours, worn furniture, creased clothes. Then `match_quality.py`
+    on every frame. Why: "Every thing looking to crispy clear, like furniture, wrinkles, face, hand, clothes".
+11. **An ordinary home, normal colours.** Plain walls, everyday clutter, flat ceiling or window light, neutral white
+    balance. Never "cosy", "warm lamp light", "moody", "golden hour", "cinematic", and no colour grade at the end.
+    Why: "too cinematic, no normal home looking like that".
+12. **No text in frames or clips.** `"Remove all on-screen text."` / `"No text."`; captions are added in the edit.
+
 ## The 8 steps
 `S=~/.claude/skills/keyframe-swap/scripts`
 
