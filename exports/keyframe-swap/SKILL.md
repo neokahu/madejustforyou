@@ -1,0 +1,112 @@
+---
+name: keyframe-swap
+description: Remake a real viral gift-reaction video with our own person, our product (any size) and a new room, keeping the real acting and timing. Draw key frames on PlenxAI Nano Banana Pro, animate between them on BOTSD Seedance 2.5. Use when asked to "swap", "replicate" or "remake" a reference video with our person/figure/room, or when the product is a different size from the prop in the video.
+---
+
+# Key-frame swap: remake a real video with our person, product and room
+
+Proven 2026-12-24 (MadeJustForYou): a 51 s TikTok of a grandma receiving a 35 cm doll was remade with our own grandma
+and our 12 cm personalised figure for about $2.67, about 25-30 min of generation and 8-12 min of the owner's time.
+
+**Why this method:** video-edit models (Seedance `sd26` edit, Wan VACE) keep the old prop's size and outline, and a small
+detailed product melts when the hands move. So we draw the key frames ourselves (the source frame, edited) and let the
+model animate between them, with a prompt written from the real person's movement.
+
+## Before you start
+- The `plenxai` and `botsd` skills, with their keys (`PLENXAI_API_KEY`, `BOTSDPRO_TOKEN`).
+- `ffmpeg`, `yt-dlp`, Python 3 with Pillow. The helper scripts are in this skill's `scripts/` folder.
+- **A real, sharp photo of the exact product** (≥1500 px). No real product reference: stop and ask; never invent one.
+- One work folder per video, e.g. `work/<name>/` with `refs/`, `frames/`, `clips/`, `cuts/`, `qa/`.
+
+## The owner approves 4 times; never skip a gate
+| Gate | Show | Wait for |
+|---|---|---|
+| A. Cut | `qa/CUTS-SHEET.jpg` + the clip list | "cut ok" |
+| B. Cast | person portrait (+ figure) as one sheet | "approve" |
+| C. Frames | all key frames on one sheet, the original above each | "approve" |
+| D. Cut | the finished video + side-by-side with the original, by opening the folder | "approve" or fixes |
+
+Generate, show, wait. Don't do extra self-check rounds or self-started retakes: the owner says what to fix. Max 2 retakes
+per image or clip, then change the approach.
+
+## The 8 steps
+`S=~/.claude/skills/keyframe-swap/scripts`
+
+**1. Cut (~1 min, free).** Download the exact video (`yt-dlp -o work/<name>/source.mp4 <url>`), then find its real cuts:
+`python3 $S/v2v_cuts.py work/<name>/source.mp4 work/<name>`. It marks hard cuts, dissolves and stills on
+`qa/CUTS-SHEET.jpg`. Never cut on a round number. The owner may set the clips: `... --owner-cuts "0-24,24-end" "<words>"`.
+→ **Gate A.** Parts where the product is not seen or keeps its size can use a plain video edit (see "Same-size parts").
+
+**2. Cast (~2 min each, ~4 credits).** A portrait of our person, clearly different from the original (a look-alike
+swap keeps the original face). If the product is made from the person (a figure), make it from the approved portrait.
+PlenxAI job, `nano-banana-pro`, server `business`, `4k`, aspect `3:4`:
+`"A clear casting photo of <age, skin, face, hair, clothes>. Staging: tight head and shoulders, front view, face large and fully visible, looking at the camera, a gentle smile. Light: soft even daylight from a window at the front-left, plain light grey backdrop. natural skin texture with visible pores, fine wrinkles and age spots, a real everyday <woman/man>. No text."`
+→ **Gate B.**
+
+**3. Read the motion (~3 min, free).** `python3 $S/motion_sheet.py source.mp4 <start> <end> qa/motion.jpg`, then look at
+every 0.5 s frame and write down what the person does: where they look, each hand, the emotion, the camera. Save it as
+`work/<name>/motion.json`: `[{"t": 24.0, "does": "both hands reaching into the box, smiling"}, ...]`.
+Split the clip into **beats of 4-8 s at natural pauses**, never inside a dissolve. Beat edges are shared frames: beat N
+ends on the exact frame beat N+1 starts from. Pick edge frames on clean moments (no motion blur, nothing half done).
+
+**4. Key frames (~3-4 min in parallel, ~4 credits each).** For each beat edge, grab the source frame
+(`ffmpeg -ss <t> -i source.mp4 -frames:v 1 frames/KF-<t>-base.png`) and edit it. PlenxAI, `nano-banana-pro`, `business`,
+`4k`, `9:16`, `reference_images`: [product photo, base frame, person reference, an approved held-product frame for size]:
+`"Use Image 1 as the figurine reference, Image 2 as the base photo to edit, Image 3 as the woman to show, and Image 4 as the reference for the figurine's size in her hands. Edit Image 2: the large doll is gone, and she holds the small figurine from Image 1 instead, at the same small size as in Image 4, turned at a side angle with its front toward her face. Image 3 is the woman to show: <her face, hair, clothes> exactly as in Image 3. Size: figure about 12 cm tall, a little shorter than her hand: much of her cardigan and lap shows around it. Staging: <what she does in this frame>. Light: flat light of an ordinary home, as in Image 2. fingers around its base, same light on hand and figurine. Keep her pose, hands, the armchair, the room, the family member's arm and the camera framing exactly as in Image 2, the same soft, grainy phone-video look, never sharper. Remove all on-screen text. natural skin texture. No text."`
+For a new room add: `"Replace the room behind <him/her> with an ordinary family home filmed on a cheap phone: plain off-white walls, a beige sofa, a TV cabinet, everyday clutter on the table, flat ceiling light, neutral colours."`
+
+**4b. Frame checks before Gate C (~1 min, free; ~3 min per fix).**
+- **Same product size in every frame.** Put all frames side by side and measure product height ÷ head height in each.
+  All within 15 %. A held 12 cm figure is about 0.65-0.75x the head. Fix an off frame as an edit: Image 1 = the frame,
+  Image 2 = a correct frame, `"The figurine is too big: make it smaller, exactly the size it is in Image 2 compared with her head ... Keep everything else exactly as it is."`
+  (Skipping this made the figure visibly grow in the video.)
+- **An ordinary home, not a film set.** Never "cosy", "warm lamp light", "moody", "golden hour", "cinematic".
+- **Nothing crisper than the source.** If faces, hands, clothes or furniture look too clean, edit the whole frame:
+  `"Change only the look so it is a real frame from a cheap handheld phone video: the whole picture slightly soft, moving hands motion-blurred, sensor noise in the shadows, flat colours. Skin uneven with pores and faint redness, wrinkles soft rather than etched; clothes fuzzy and creased; furniture worn, nothing showroom-clean."`
+  Then always: `python3 $S/match_quality.py source.mp4 frames/KF-x.png frames/KF-x-lowq.jpg --at <t>` and animate the `-lowq.jpg`.
+→ **Gate C** (one sheet: original on top, ours below, labelled by time).
+
+**5. Animate (~3-4 min per beat; ~10 P per 4 s, ~12 P per 5 s, ~20 P per 8 s).** One BOTSD job per beat:
+`{"model": "sd25hd", "seconds": <whole seconds nearest the slot>, "ratio": "9:16", "resolution": "original", "prompt": "...", "images": ["@file:<start-lowq.jpg>", "@file:<end-lowq.jpg>"]}`
+Prompt, built from the motion read, about 110-130 words:
+`"Shot 1: handheld phone, slight natural drift. She sits in the armchair with the figure, looking down at it. <the beat's motion, in order, from motion.json: 'She looks down at the figure, turning it slightly in her hands, lips pressed together, eyes getting wet; then she leans a little to the left and sets it down on the padded arm of the armchair, one hand staying around it.'> No sobbing, no open mouth beyond speaking. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. Her face, the room and the soft phone-video look remain exactly as in @image1."`
+Small emotion words only ("eyes wet", "lips pressed", "slight smile"); never "sobbing", "tears streaming",
+"shoulders shaking", breaths or sighs. BOTSD accepts jobs at once but renders them one after another.
+
+**6. Assemble (~1-2 min, free).**
+`python3 $S/assemble_beats.py source.mp4 cuts/<name>_v01.mp4 <clip start> clips/B1.mp4:<slot s> clips/B2.mp4:<slot s> ... --side-by-side cuts/<name>_SIDE-BY-SIDE_v01.mp4`
+It stretches each beat to its slot (never pads with frozen frames), drops the shared first frame, adds the original
+audio. Add `--before clips/C1.mp4:<slot>` to put an earlier clip in front. No colour grade: a warm "cinematic" grade
+makes a phone video look fake.
+
+**7. Show.** Open the `cuts/` folder (not each video). → **Gate D.** Captions: ask the owner for the text.
+
+**8. Log.** Every paid job in your cost ledger (job id, model, cost, keeper or rejected + why), and the time per step.
+
+## Same-size parts (video edit, cheaper per second)
+Where the product isn't seen or keeps its size, swap only the person with a BOTSD video edit (`sd26`, never `sd26hd`,
+which returns the source unchanged), one job per clip, the clip under 1.5 MB (576-720 px wide):
+`{"model": "sd26", "seconds": <clip length>, "ratio": "9:16", "resolution": "original", "images": ["@file:refs/video/C1.mp4", "@file:refs/person-576.jpg"], "prompt": "【Editing Goal】\nEdit the video @image1. Replace only the old woman in the armchair with the woman from @image2: <her look> exactly as in @image2, moving and reacting exactly as the woman in @image1 does. Remove all on-screen text and captions; restore what is behind them. Add nothing.\n\n【Role of the Source Video】\n@image1 is the sole editing master: her pose, hands, expressions, the box, the room, the light, the handheld camera with its shake and the timing.\n\n【Role of the Target Material】\n@image2 is used for the whole woman: face, hair, skin, earrings and clothes.\n\n【Edit Objects and Scope】\n<staging>. Her pose, hands and movement do not change. Everything else in @image1 remains unchanged, with the same soft phone-video look.\n\n【Timeline Inheritance】\nSame timing and camera as @image1. No subtitles."}`
+~80 P per 24 s. At most 2 stacked edit passes on a visible face (skin burns after more). Start the key-frame part from
+the last frame of this clip so they join.
+
+## Real numbers (2026-12-24)
+| Step | Time | Cost |
+|---|---|---|
+| Cut | ~1 min | free |
+| Cast (portrait, + figure) | ~2 min each | 4 credits each (~$0.01) |
+| Read motion | ~3 min | free |
+| Key frames | ~3-4 min (parallel) | 4 credits each |
+| Frame checks / fixes | ~1 min, +3 min per fix | 4 credits per fix |
+| Animate | ~3-4 min per beat, queued one at a time | ~$0.0175 per P |
+| Assemble | ~1-2 min | free |
+51 s grandma video, keepers only: clip 1 (24 s video edit) 80 P + clip 2 (27 s, 5 beats) 66 P + 10 images 40 credits
+= **~$2.67**, ~5 cents per second. A 4 s single-beat test: ~12 min, ~$0.24.
+
+## Mistakes already made (don't repeat)
+- Generic motion prompt → mediocre acting. Prompt from the 0.5 s read → "good. Much better".
+- Product drawn at different sizes in different key frames → it grows on screen. Measure against the head first.
+- "Warm cosy living room, lamp light" + a warm grade → "too cinematic, no normal home looks like that".
+- Clean 4K frames in a soft phone video → "everything too crispy". Edit the whole frame, then `match_quality.py`.
+- A cast too similar to the original → the swap kept the original face. Make the person clearly different.
+- Re-running time an approved clip already covers → paid twice. Reuse it.

@@ -14,6 +14,7 @@ shotlist.json "refs".
   python3 scripts/pipeline/pipeline.py status [<build>]
   python3 scripts/pipeline/pipeline.py advance <build>
   python3 scripts/pipeline/pipeline.py owner-go <build> "<owner's words>"
+  python3 scripts/pipeline/pipeline.py owner-go <build> "<owner's words>" --key sample|v2v-cut|v2v-refs|v2v-pass<N>:<shot>
   python3 scripts/pipeline/pipeline.py back <build> <stage> "<why>"
   python3 scripts/pipeline/pipeline.py issue <build> "<what went wrong>" --rule "<rule that prevents it>"
   python3 scripts/pipeline/pipeline.py rules <stage> # the 5-10 rules that apply at that stage, with sources
@@ -399,6 +400,11 @@ def check_clips(build, st):
         f = s.get("clip")
         if not f or not os.path.isfile(resolve(build, f)):
             errs.append(f"shot {s.get('id', i)}: clip file missing ({f or 'no \"clip\" path in shotlist.json'})")
+    if sl.get("v2v"):
+        go = st.get("owner_go") or {}
+        for cid in sl.get("v2v_assemble") or []:
+            if not any(k.startswith("v2v-pass") and k.endswith(":" + str(cid)) for k in go):
+                errs.append(f"v2v: the owner has not approved clip {cid} ({V2V_KEYS_HELP})")
     return errs
 
 
@@ -454,6 +460,7 @@ _CI = "research/reference/cinematography-for-ai-ads-2026-12.md"
 _RC = "research/reference/approved-recipes.json"
 _IV = "research/reference/image-to-video-prompt-method.md"
 _CD = "research/reference/short-form-caption-design.md"
+_V2 = "scripts/pipeline/V2V-SWAP-PIPELINE.md"
 
 STAGE_RULES = {
     "brief": [
@@ -499,6 +506,12 @@ STAGE_RULES = {
          "Give each shot the one emotion its story beat needs"),
     ],
     "frames": [
+        ("Swap key frames: same figure size against the head in every frame (record fig_head)", _V2,
+         "**The figure is the same size in every key frame.*** Measure figure height against head height in each frame side"),
+        ("Swap rooms are ordinary homes as a phone films them, never cinematic", _V2,
+         "**The room is an ordinary home as a phone films it.*** Plain walls, everyday clutter, flat ceiling light, neutral white"),
+        ("Swap key frames: nothing sharper than the source; match_quality.py before animating", _V2,
+         "then run every frame through `match_quality.py` and animate its output"),
         ("Sample first: only the sample shot until the owner approves it", _CARD,
          "doing some sample first. stop generate all waste of money"),
         ("Every image job copies an owner-approved recipe (model, resolution, method)", _RC,
@@ -526,6 +539,8 @@ STAGE_RULES = {
          "product size vs heads, on-model, stray objects/limbs, hands, the caption's content visible"),
     ],
     "clips": [
+        ("Key-frame beats: read the motion every 0.5 s (motion_read) and write the prompt from it", _V2,
+         "**Read the motion every 0.5 s and write the prompt from it.***"),
         ("Clips only from approved frames", _C, "then clips only from approved frames"),
         ("Video always on BOTSD", _C, "\"always botsd for video\""),
         ("Product clips carry the exact stillness line", _CARD,
@@ -696,6 +711,154 @@ def guard_job(job_path, job):
     return inside, why
 
 
+# ---------------------------------------------------------------- video-to-video swaps
+# scripts/pipeline/V2V-SWAP-PIPELINE.md. A build with shotlist "v2v": true replaces the person, figure or room of a real
+# video. Owner 2026-12-23: "each step must have owner approve. cut, references, pass before putting all together".
+V2V_KEYS_HELP = ("pipeline.py owner-go <build> \"<owner's words>\" --key v2v-cut | v2v-refs | v2v-pass1:<shot> | "
+                 "v2v-pass2:<shot> | v2v-pass3:<shot>")
+# Any negated phrase ("no film look", "never sharper") is not a request.
+NEGATE_RE = re.compile(r"\b(no|never|without|not)\s+[^,.;:]*", re.I)
+# Owner 2026-12-24 on PFN-TT-V2V: "the scene, color looking too cinematic, no normal home looking like that".
+# A swap replaces a real phone video: the room is an ordinary home as a phone films it, never a styled set.
+CINEMATIC_RE = re.compile(r"\b(cinematic|cosy|cozy|moody|golden[- ]hour|film look|amber|dramatic (light|lighting)|"
+                          r"warm lamp light|candle ?lit|lamp-lit|atmospheric)\b", re.I)
+
+
+def _media_width(f):
+    """Pixel width of an image or video (ffprobe), or 0."""
+    if not f or not os.path.isfile(f):
+        return 0
+    try:
+        import subprocess
+        out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
+                              "-of", "csv=p=0", f], capture_output=True, text=True, timeout=20).stdout
+        return int(out.strip().split()[0])
+    except Exception:
+        return 0
+
+
+def v2v_gate(sl, st, job, is_video, sid, build=None):
+    """Video-to-video swap builds (shotlist "v2v": true, scripts/pipeline/V2V-SWAP-PIPELINE.md): the owner approves
+    the cut, the references, and every pass before the next step. Returns a refusal or None."""
+    if not (sl or {}).get("v2v"):
+        return None
+    go = st.get("owner_go") or {}
+    # Owner 2026-12-23: "the cut not a fix number ... must base on the actual video". Clips come from v2v_cuts.py,
+    # and every swap job's "time" sits inside one of them (never across a cut or a dissolve).
+    if build is not None:
+        cf = os.path.join(build, "_build", "CUTS.json")
+        if not os.path.isfile(cf):
+            return ("[PIPELINE-V2V] no _build/CUTS.json: run /usr/local/bin/python3 scripts/pipeline/v2v_cuts.py <build> "
+                    "and show qa/CUTS-SHEET.jpg to the owner")
+        if is_video:
+            clips = json.load(open(cf)).get("clips") or []
+            shot = next((x for x in list(sl.get("shots") or []) + list(sl.get("tests") or [])
+                         if isinstance(x, dict) and str(x.get("id")) == sid), {})
+            t = shot.get("time") or []
+            if len(t) != 2 or not any(c["time"][0] - 0.1 <= t[0] and t[1] <= c["time"][1] + 0.1 for c in clips):
+                return (f"[PIPELINE-V2V] shot {sid} time {t} is not inside one clip of _build/CUTS.json "
+                        f"({', '.join(c['id'] + ' ' + str(c['time']) for c in clips)}): cut only where the video cuts")
+    if "v2v-cut" not in go:
+        return ("[PIPELINE-V2V] the owner has not approved the cut (clip list and cut points). Show it, then: "
+                + V2V_KEYS_HELP)
+    if not is_video:
+        return None
+    if "v2v-refs" not in go:
+        return ("[PIPELINE-V2V] the owner has not approved the references (portrait and figure). Show them as one sheet, "
+                "then: " + V2V_KEYS_HELP)
+    # A reference added after the owner's refs go (2026-12-23 background swap) needs a new go.
+    if build is not None:
+        try:
+            at = time.mktime(time.strptime(str(go["v2v-refs"].get("at", "")), "%Y-%m-%d %H:%M")) + 60
+        except Exception:
+            at = 0
+        for r in list(job.get("images") or [])[1:]:
+            f = resolve(build, str(r).replace("@file:", ""))
+            if at and os.path.isfile(f) and os.path.getmtime(f) > at and not f.endswith(".mp4"):
+                return (f"[PIPELINE-V2V] {os.path.basename(f)} is newer than the owner's references go: show it, then a new "
+                        "go: " + V2V_KEYS_HELP)
+    # Owner 2026-12-23 ("what need to run? The clip from 0-12s done already?"): never pay again for time an
+    # owner-approved clip (v2v-pass2) already covers; small leftovers are covered at assembly.
+    allx = [x for x in list(sl.get("shots") or []) + list(sl.get("tests") or []) if isinstance(x, dict)]
+    me = next((x for x in allx if str(x.get("id")) == sid), {})
+    mt = me.get("time") or []
+    # A deliberate redo of covered time needs the owner's words: shot/test "redo": "owner-request: <words>".
+    redo = re.match(r"^owner-request:\s*\S", str(me.get("redo", "")).strip())
+    if len(mt) == 2 and mt[1] > mt[0] and not redo:
+        for x in allx:
+            xt = x.get("time") or []
+            if str(x.get("id")) != sid and f"v2v-pass2:{x.get('id')}" in go and len(xt) == 2:
+                ov = max(0.0, min(mt[1], xt[1]) - max(mt[0], xt[0]))
+                if ov >= 0.8 * (mt[1] - mt[0]):
+                    return (f"[PIPELINE-V2V] {sid} {mt} is already {ov:.1f} s covered by the owner-approved clip "
+                            f"{x.get('id')} {xt}: reuse it; cover the rest at assembly, no new pass")
+    # Owner 2026-12-23: "the original quality low so image and background must have same quality". An image
+    # reference wider than the source clip is sharper than the video: bring it down with match_quality.py first.
+    if build is not None:
+        src = resolve(build, str((list(job.get("images") or []) or [""])[0]).replace("@file:", ""))
+        sw = _media_width(src)
+        for r in list(job.get("images") or [])[1:]:
+            f = resolve(build, str(r).replace("@file:", ""))
+            iw = _media_width(f)
+            if sw and iw and not f.endswith(".mp4") and iw > 1.1 * sw:
+                return (f"[PIPELINE-V2V] {os.path.basename(f)} is {iw} px wide, the source clip {sw} px: a sharp reference "
+                        "reads as pasted. Run /usr/local/bin/python3 scripts/pipeline/match_quality.py <source clip> <image> "
+                        "<out.jpg> and use its output")
+    p = str(job.get("pass", "")).strip()
+    if not p.isdigit() or int(p) < 1:
+        return ("[PIPELINE-V2V] a swap job names \"pass\": 1 (the person), 2 (the figure, on the approved pass 1), "
+                "3+ (one more thing, e.g. the background, on the approved pass before it)")
+    if int(p) > 1 and f"v2v-pass{int(p) - 1}:{sid}" not in go:
+        return (f"[PIPELINE-V2V] pass {p} of {sid} runs only on an owner-approved pass {int(p) - 1}. Show it next to the "
+                "reference, then: " + V2V_KEYS_HELP)
+    return None
+
+
+def keyframe_gate(sl, st, job, sid, build=None):
+    """Key-frame method (V2V-SWAP-PIPELINE.md "Key-frame method"): a v2v video job animated from a start frame and an
+    end frame (@image1 is an image, not the source clip). Refuses it unless the beat's motion was read from the source
+    every 0.5 s, both frames are at the source video's quality, and the figure is the same size in both. None = ok."""
+    if not (sl or {}).get("v2v"):
+        return None
+    imgs = [str(x).replace("@file:", "") for x in list(job.get("images") or [])]
+    if not imgs or imgs[0].lower().endswith((".mp4", ".mov")):
+        return None
+    allx = [x for x in list(sl.get("shots") or []) + list(sl.get("tests") or []) if isinstance(x, dict)]
+    me = next((x for x in allx if str(x.get("id")) == sid), {})
+    t = me.get("time") or []
+    # Owner 2026-12-24: a generic motion line was "mediocre"; the prompt written from the real 0.5 s motion read
+    # was "good. Much better". The read is stored on the shot/test as "motion_read": [{"t": s, "does": "..."}].
+    mr = [m for m in me.get("motion_read") or [] if isinstance(m, dict) and str(m.get("does", "")).strip()]
+    ts = [float(m.get("t", -1)) for m in mr]
+    if (len(t) != 2 or len(ts) < 2 or ts != sorted(ts) or ts[0] > t[0] + 0.55 or ts[-1] < t[1] - 0.55
+            or max(b - a for a, b in zip(ts, ts[1:])) > 0.55):
+        return (f"[PIPELINE-KEYFRAME] {sid}: write \"motion_read\" on the shot/test first: what the person does every "
+                f"0.5 s across {t} from source frames, [{{\"t\": 24.0, \"does\": \"...\"}}, ...]; the prompt follows it beat by beat")
+    if build is not None:
+        sw = _media_width(resolve(build, str(st.get("ref") or "")))
+        for f in imgs:
+            iw = _media_width(resolve(build, f))
+            if sw and iw and iw > 1.1 * sw:
+                return (f"[PIPELINE-KEYFRAME] {os.path.basename(f)} is {iw} px wide, the source video {sw} px: run "
+                        "/usr/local/bin/python3 scripts/pipeline/match_quality.py <source> <frame> <out.jpg> and animate its output")
+    # Owner 2026-12-24 on C01 clip 2: "sometimes the figure grow in size": key frames drawn at different figure sizes
+    # make the video grow it between them. Each product frame records its measured figure height / head height.
+    refs = {os.path.basename(str(r.get("file", ""))): r for r in sl.get("refs") or [] if isinstance(r, dict)}
+    ratios = []
+    for f in imgs:
+        r = refs.get(os.path.basename(f), {})
+        if r.get("product"):
+            try:
+                ratios.append(float(r["fig_head"]))
+            except (KeyError, TypeError, ValueError):
+                return (f"[PIPELINE-KEYFRAME] {os.path.basename(f)} shows the figure: measure its height against the head "
+                        "in the frame and record it on its refs entry as \"fig_head\" (e.g. 0.65)")
+    if len(ratios) == 2 and max(ratios) > 1.15 * min(ratios):
+        return (f"[PIPELINE-KEYFRAME] the figure is {ratios[0]:.2f} x the head in the start frame and {ratios[1]:.2f} x in the "
+                "end frame: the video will grow or shrink it. Fix the off frame with the other as the size reference")
+    return None
+
+
 def _guard_job(job_path, job):
     """Called by the generation guard for a PlenxAI/BOTSD job file.
     Returns (True, deny reason or None) when the job is under a pipeline build, (False, None) otherwise."""
@@ -713,8 +876,15 @@ def _guard_job(job_path, job):
     sl0, _ = shotlist(build)
     arm_b = (sl0 or {}).get("arm_b") or {}
     extra = arm_b.get("shots", []) if isinstance(arm_b, dict) else arm_b if isinstance(arm_b, list) else []
+    # Plates (references made for later frames: cast portraits, figure plates, key frames) and owner-requested
+    # tests ("tests": one-off jobs, never assembled) are checked like shots, their locked lines pasted word for word.
+    extra = list(extra) + [x for x in list((sl0 or {}).get("plates") or []) + list((sl0 or {}).get("tests") or [])
+                           if isinstance(x, dict)]
     shots0 = {str(x.get("id")): x for x in list((sl0 or {}).get("shots") or []) + list(extra) if isinstance(x, dict)}
     sid = str(job.get("shot", "")).strip()
+    why = v2v_gate(sl0, st, job, is_video, sid, build) or (is_video and keyframe_gate(sl0, st, job, sid, build))
+    if why:
+        return True, why
     # Owner 2026-12-22: "doing some sample first. stop generate all waste of money". Until the owner approves the
     # sample (owner-go key "sample"), only the one shot named in shotlist.json "sample_shot" can be generated.
     if not (st.get("owner_go") or {}).get("sample"):
@@ -779,6 +949,10 @@ def _guard_job(job_path, job):
     # CLAUDE.md "Emotion varies with the beat; no stock sighs" and real-face-reactions rule 1: small emotion words only.
     # Negative boundaries ("no sobbing", "no sighs") are allowed.
     pos = NEG_RE.sub(" ", prompt_n)
+    if (sl0 or {}).get("v2v") and not is_video and CINEMATIC_RE.search(NEGATE_RE.sub(" ", prompt_n)):
+        return True, (f"[PIPELINE-HOME] \"{CINEMATIC_RE.search(NEGATE_RE.sub(' ', prompt_n)).group(0)}\": a swap room is an "
+                      "ordinary home as a phone films it (flat ceiling light, neutral white balance, everyday clutter), never "
+                      "a styled set. Owner 2026-12-24: \"no normal home looking like that\"")
     if is_video and SIGH_RE.search(pos):
         return True, (f"[PIPELINE-SIGH] \"{SIGH_RE.search(pos).group(0)}\" in a clip prompt: the model over-acts it into a visible "
                       "sigh every shot. Give the beat its one emotion instead")
@@ -1143,7 +1317,36 @@ def cmd_selftest():
     if fails:
         print("SELFTEST FAILED:\n  " + "\n  ".join(fails))
         sys.exit(1)
-    print(f"ok: pipeline checks, guard stage/refs gating, {len(rows)} bypass routes checked")
+    # v2v owner gates
+    vsl = {"v2v": True, "tests": [{"id": "L", "time": [0, 4]}]}
+    vst = {"owner_go": {}}
+    vjob = {"pass": 2}
+    assert "cut" in (v2v_gate(vsl, vst, vjob, True, "L") or ""), "v2v: job ran before the cut was approved"
+    vst["owner_go"]["v2v-cut"] = {"at": "2026-12-24 10:00"}
+    assert v2v_gate(vsl, vst, {}, False, "L") is None, "v2v: image job refused after the cut go"
+    assert "references" in (v2v_gate(vsl, vst, vjob, True, "L") or ""), "v2v: video ran before the refs go"
+    vst["owner_go"]["v2v-refs"] = {"at": "2026-12-24 10:00"}
+    assert "pass" in (v2v_gate(vsl, vst, {}, True, "L") or ""), "v2v: video job without a pass number"
+    assert "pass 2" in (v2v_gate(vsl, vst, vjob, True, "L") or ""), "v2v: pass 2 ran before pass 1 was approved"
+    vst["owner_go"]["v2v-pass1:L"] = {"at": "2026-12-24 10:00"}
+    assert v2v_gate(vsl, vst, vjob, True, "L") is None, "v2v: approved pass 2 refused"
+    # Key-frame method: motion read, figure size match between start and end frame.
+    ksl = {"v2v": True, "tests": [{"id": "K", "time": [0, 2]}],
+           "refs": [{"file": "a.jpg", "product": True, "fig_head": 0.65}, {"file": "b.jpg", "product": True}]}
+    kjob = {"images": ["@file:a.jpg", "@file:b.jpg"]}
+    assert keyframe_gate(ksl, {}, {"images": ["@file:src.mp4", "@file:a.jpg"]}, "K") is None, "keyframe: a video edit was gated"
+    assert "motion_read" in (keyframe_gate(ksl, {}, kjob, "K") or ""), "keyframe: animated without a motion read"
+    ksl["tests"][0]["motion_read"] = [{"t": 0, "does": "x"}, {"t": 1.5, "does": "y"}]
+    assert "motion_read" in (keyframe_gate(ksl, {}, kjob, "K") or ""), "keyframe: a 1.5 s gap passed as a 0.5 s read"
+    ksl["tests"][0]["motion_read"] = [{"t": x / 2, "does": "x"} for x in range(5)]
+    assert "fig_head" in (keyframe_gate(ksl, {}, kjob, "K") or ""), "keyframe: figure size not measured"
+    ksl["refs"][1]["fig_head"] = 1.0
+    assert "grow" in (keyframe_gate(ksl, {}, kjob, "K") or ""), "keyframe: 0.65 vs 1.0 figure size passed"
+    ksl["refs"][1]["fig_head"] = 0.7
+    assert keyframe_gate(ksl, {}, kjob, "K") is None, "keyframe: matched frames refused"
+    assert CINEMATIC_RE.search("a warm cosy living room") and not CINEMATIC_RE.search(NEGATE_RE.sub(" ", "plain walls, no film look")), \
+        "home: cinematic room words not caught, or a negated one refused"
+    print(f"ok: pipeline checks, guard stage/refs gating, v2v + key-frame gates, {len(rows)} bypass routes checked")
 
 
 def main():
@@ -1183,7 +1386,14 @@ def main():
         st.setdefault("owner_go", {})["sample"] = {"at": now(), "words": a[2]}
         save(build, st)
         print(f"Owner approved the sample for {rel(build)}: \"{a[2]}\". The other shots can now be generated.")
-    elif c == "owner-go" and len(a) >= 3:
+    elif c == "owner-go" and len(a) >= 5 and a[3] == "--key" and re.match(r"^v2v-(cut|refs|pass\d+:\S+)$", a[4]):
+        if len(a[2].split()) < 2:
+            sys.exit("REFUSED: quote the owner's own words.")
+        st = load(build)
+        st.setdefault("owner_go", {})[a[4]] = {"at": now(), "words": a[2]}
+        save(build, st)
+        print(f"Owner approved {a[4]} for {rel(build)}: \"{a[2]}\".")
+    elif c == "owner-go" and len(a) >= 3 and "--key" not in a:
         cmd_owner_go(build, a[2])
     elif c == "back" and len(a) >= 4:
         cmd_back(build, a[2], a[3])

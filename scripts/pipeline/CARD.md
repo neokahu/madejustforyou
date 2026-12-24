@@ -12,6 +12,9 @@ brief -> read -> plan -> frames -> frames-go -> clips -> edit -> review -> done
 - kie.ai jobs: `python3 scripts/kie_run.py run <job.json> <out>` (prompt and refs inside "input", refs as "@file:<path>").
 - Something went wrong? `pipeline.py issue <build> "<what>" --rule "<rule>"`, and add the check to pipeline.py.
 - Need to redo frames during clips? `pipeline.py back <build> frames "<why>"` (the owner go is cleared).
+- Swapping a real video (new person, figure size or room): scripts/pipeline/V2V-SWAP-PIPELINE.md. Key-frame method:
+  motion read every 0.5 s (motion_sheet.py), fig_head on every figure frame, ordinary home, match_quality.py, then
+  sd25hd start-to-end frame per beat, assemble_beats.py. The guard checks the motion read, sizes, sharpness and room.
 
 ## Step 3 (read): the short rule card
 Check the short rule card (about 5 min); the full read only for a new kind of product or shot; the rules for each step show up at that step. READ.md quotes 2 exact lines each from CLAUDE.md,
