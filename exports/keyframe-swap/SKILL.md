@@ -139,6 +139,59 @@ the last frame of this clip so they join.
 51 s grandma video, keepers only: clip 1 (24 s video edit) 80 P + clip 2 (27 s, 5 beats) 66 P + 10 images 40 credits
 = **~$2.67**, ~5 cents per second. A 4 s single-beat test: ~12 min, ~$0.24.
 
+## Rules learnt in testing (2026-12-22 to 12-24)
+
+**Models**
+- Images: PlenxAI `nano-banana-pro`, server `business`, `4k`. Never Seedream with references (it changed her hair and
+  clothes in every frame). BOTSD `gpt-image-2.5-flare` ignores side references and size words (drew a box 3.7x a mug).
+- Video edit: BOTSD `sd26` only. `sd26hd` returns the source video unchanged (and still charges).
+- `sd26` keeps the old prop's size and outline; Wan VACE melts a small figure when hands move. A size change = key frames.
+- One video-edit pass changes one thing (person, or figure); asked for both, the model drops one.
+- At most 2 stacked edit passes on a clip with a visible face; after ~4 the skin burns and blurs.
+- PlenxAI NBP sometimes returns 1K instead of 2K/4K, and the business server sometimes answers "too many requests"
+  for one reference file: retry, or re-save that reference smaller.
+
+**References**
+- The product is Image 1 of every image edit, at full resolution. As a side reference (Image 2+) models ignore it and
+  draw a different product.
+- When the product image goes first, the person may take its clothes ("she wore the figurine's sweater"): name the
+  person's own clothes in the prompt.
+- Every reference shows only what that frame needs. A reference that still contains an old product or scene leaks it
+  into the new frame. A room reference keeps every person who is in that scene (an empty-sofa plate deleted a man).
+- BOTSD references under 1.5 MB: ≤1280 px JPEG for images, 576-720 px video. Bigger ones are silently ignored.
+- Match every reference and frame to the source's quality (`match_quality.py`) before it goes in.
+
+**Key frames**
+- Generate the held product in ONE pass with the person (product as Image 1 + the scene). Never paste or "place" it
+  into a red box afterwards: it looks pasted and NBP re-renders the frame 1.4-1.9x bigger.
+- Size words alone don't hold. Tie size to the body, pass an approved frame as the size reference, and measure.
+- Never run another generation pass over an approved frame to add something: it redraws the product. Edit with the
+  approved frame as Image 1 and change one named thing.
+- Never take a key frame from inside a dissolve (it shows two images at once).
+- No layout instructions like "top sixth plain wall": NBP draws them as a flat band.
+
+**Clips**
+- Image-to-video with a start AND end frame: both frames must be one continuous moment. Two separately made stills
+  for one action (hands hovering, then the object jumped) look fake.
+- No zoom-in or edit push on a held product: it reads as the product growing.
+- Clips under 4 s: slow the source to 4 s for the edit and speed back at assembly; never pad with frozen frames (smear).
+- One long pass beats many short clips: fewer seams, cheaper per second, no dissolve ghosts ("long video even worked better").
+- Remove on-screen captions with the prompt line `"Remove all on-screen text and captions; restore what is behind them."`,
+  never by blurring them first (blur leaves ghost bars).
+- A printed photo in the scene needs its own reference, named first in the prompt.
+- Start a clip near neutral and let the emotion build; never start on the peak.
+
+**Process**
+- Replicate means the reference's own shot list 1:1: same shots, order, lengths, cut points. Add nothing.
+- Cuts come from the cut finder, never round numbers. Join at the reference's own cuts and dissolves.
+- Prove a new method on ONE short sample (4-6 s) and get the owner's OK before the full run.
+- Never pay twice for time an approved clip already covers; reuse it.
+- Run each paid job so you see its result, and check the output file exists before moving on: jobs run "in the
+  background" died silently once, yet PlenxAI still charged for them.
+- Log every paid job (id, model, cost, keeper/rejected + reason) and the time per step.
+- `insufficient credits` or "server busy, not charged": tell the owner / retry later; don't switch provider silently.
+- Save and commit your notes and code at the end of each working block: a disk wipe lost two sessions of uncommitted work.
+
 ## Mistakes already made (don't repeat)
 - Generic motion prompt → mediocre acting. Prompt from the 0.5 s read → "good. Much better".
 - Product drawn at different sizes in different key frames → it grows on screen. Measure against the head first.
