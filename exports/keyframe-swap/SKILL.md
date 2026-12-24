@@ -18,6 +18,17 @@ model animate between them, with a prompt written from the real person's movemen
 - **A real, sharp photo of the exact product** (≥1500 px). No real product reference: stop and ask; never invent one.
 - One work folder per video, e.g. `work/<name>/` with `refs/`, `frames/`, `clips/`, `cuts/`, `qa/`.
 
+## Models
+| Step | Model | Code | Platform |
+|---|---|---|---|
+| Cast portrait, figure, key frames, frame fixes | **Nano Banana Pro** (Google image model), 4K | `nano-banana-pro`, server `business` | PlenxAI |
+| Animate each beat (start frame to end frame) | **Seedance 2.5**, 1080p | `sd25hd` | BOTSD |
+| Person swap where the product keeps its size | **Seedance 2.6** video edit | `sd26` | BOTSD |
+
+Tested and not used: `sd26hd` (returns the source video unchanged, still charges), Wan VACE (a small figure melts
+when the hands move), Seedream with references (changes the person's look in every frame), GPT Image flare (ignores
+side references and size words).
+
 ## The owner approves 4 times; never skip a gate
 | Gate | Show | Wait for |
 |---|---|---|
