@@ -40,3 +40,11 @@ Missing before upload: ad account, page, Instagram account, pixel (on photofigur
 | | Ad | the 9:16 video, ad text from `ad-content.json` "tiktok", display name PhotoFigure, Shop now |
 
 Missing: TikTok ad account, TikTok pixel installed on the Shopify store (TikTok sales channel app), countries, age.
+
+## Meta check 2026-12-26 (token in ~/.global-keys.env works)
+Ad account act_725748819027455 "BM TKQC CN5-1 - 01", active, USD, America/Los_Angeles. It has only the MadeJustForYou
+pixel (1565119432072485, madejustforyou.net) and only the Madejustforyou page (1238844842646884). **PhotoFigure has no
+pixel or page on this account yet**: owner to create a PhotoFigure page + pixel (install on photofigure.net, Shopify
+Meta app), or connect existing ones, then fill META_PIXEL_ID_PHOTOFIGURE / META_PAGE_ID_PHOTOFIGURE. Engine scripts still
+read marketing/facebook-ads/.env (lost in the wipe): point them at ~/.global-keys.env first. Page assets ready:
+brand/photofigure-fb-cover.png, brand/photofigure-avatar-1080.png, bio in the session chat (91 chars).
