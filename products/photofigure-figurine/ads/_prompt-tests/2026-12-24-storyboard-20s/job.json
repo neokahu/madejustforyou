@@ -1,0 +1,10 @@
+{
+ "model": "sd25hd",
+ "seconds": 20,
+ "ratio": "16:9",
+ "resolution": "original",
+ "prompt": "Create a 20-second cinematic commercial for PhotoFigure, using the attached storyboard as the visual reference.\n\nShow the complete journey of transforming a real family photograph into a beautiful, handcrafted 3D collectible figurine.\n\nFollow the storyboard sequence: original photograph \u2192 AI-assisted 3D reconstruction \u2192 human artist sculpting and refining \u2192 print preparation \u2192 resin 3D printing \u2192 washing and curing \u2192 support removal and surface finishing \u2192 hand painting \u2192 quality inspection \u2192 premium packaging \u2192 final product reveal.\n\nVisual style: Authentic documentary-style commercial, realistic small artisan workshop, real people performing genuine production tasks, natural lighting, cinematic close-ups, realistic materials and subtle camera movements.\n\nFigurine style: Stylized realistic collectible, artistic proportions, recognizable facial features, sculpted hair and clothing, hand-painted finish. Never photorealistic or wax-like.\n\nConsistency: Maintain exactly the same Western family of three, clothing, poses and figurine design throughout every scene.\n\nAudio: Elegant instrumental background music and subtle workshop sounds only. Absolutely no dialogue, narration or voice-over.\n\nAvoid: Futuristic laboratories, excessive CGI, artificial AI effects, plastic-looking figures, unrealistic manufacturing, overly perfect environments, inconsistent characters, subtitles and random logos.\n\nEnd with a beautiful product shot of the finished figurine beside its original photograph.\n\nFinal tagline: \"Your Memories, Made Real.\"\n",
+ "images": [
+  "@file:storyboard.png"
+ ]
+}

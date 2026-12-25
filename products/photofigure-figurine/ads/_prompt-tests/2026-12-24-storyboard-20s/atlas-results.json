@@ -1,0 +1,23 @@
+{
+ "kling40flash": {
+  "status": "completed",
+  "id": "71b85717b0674790ba07deb6a9ebebe2",
+  "seconds": 96,
+  "charge": "1.71444",
+  "out": "/Users/neovh34/Desktop/projects-restored/worktree/madejustforyou/video-ads/products/photofigure-figurine/ads/_prompt-tests/2026-12-24-storyboard-20s/out-kling40flash.mp4"
+ },
+ "wan30prime": {
+  "status": "completed",
+  "id": "b7122603e09e4bee99e1b9d725b791db",
+  "seconds": 201,
+  "charge": "pending",
+  "out": "/Users/neovh34/Desktop/projects-restored/worktree/madejustforyou/video-ads/products/photofigure-figurine/ads/_prompt-tests/2026-12-24-storyboard-20s/out-wan30prime.mp4"
+ },
+ "kling40": {
+  "status": "completed",
+  "id": "3a9f7cc88da84e4381af01a6f7717791",
+  "seconds": 294,
+  "charge": "3.5438",
+  "out": "/Users/neovh34/Desktop/projects-restored/worktree/madejustforyou/video-ads/products/photofigure-figurine/ads/_prompt-tests/2026-12-24-storyboard-20s/out-kling40.mp4"
+ }
+}

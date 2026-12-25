@@ -1,0 +1,1 @@
+! cd /Users/neovh34/Desktop/projects-restored/worktree/madejustforyou/video-ads/products/photofigure-figurine/ads/_prompt-tests/2026-12-24-storyboard-20s && python3 ~/.claude/skills/botsd/scripts/botsd.py run job-musevideo2.json out-musevideo2.mp4 && open out-musevideo2.mp4

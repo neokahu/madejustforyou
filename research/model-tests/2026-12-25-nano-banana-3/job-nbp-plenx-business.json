@@ -1,0 +1,12 @@
+{
+ "kind": "image",
+ "model": "nano-banana-pro",
+ "server": "business",
+ "resolution": "2k",
+ "aspect_ratio": "9:16",
+ "prompt": "Using Image 1 as the exact suncatcher panel and Image 2 as the man, create a candid phone photo, medium shot: the man from Image 2 sits on the sofa of an ordinary family home, holding the stained-glass suncatcher panel from Image 1 upright on his cupped palms at chest height, turned at a side angle with its front toward his face, and looks down at it with a small, sad smile. Size: the panel is about as wide as his head, the same panel, design, black frame, spiral corners and the name exactly as in Image 1. No chain. fingers around its lower edge, same light on hands and panel. Room: plain off-white walls, a beige sofa, everyday clutter, flat window daylight, neutral colours. natural skin texture, visible pores and fine wrinkles. The same soft, slightly grainy phone-photo look. No other text.",
+ "reference_images": [
+  "@file:product-alex-german-shepherd.png",
+  "@file:owner-front.jpg"
+ ]
+}
