@@ -14,3 +14,8 @@ Read from the live store on 2026-12-25 (Firecrawl branding read of https://photo
 - Fonts: headings Lora, body Inter.
 - Site wording to stay consistent with: hero "Your photo, turned into them"; "THREE STEPS, one photo";
   "UPLOAD one photo / SEE IT before you pay / HAND-PAINTED, then on its way"; "IT LOOKS just like us".
+
+## Facebook page (2026-12-26)
+- Bio (91 chars): "Hand-painted figurines made from one photo. Hold the people (and pets) you love, every day."
+- Short bio (62): "Your photo, turned into them. Hand-painted figurines you can hold."
+- Cover `photofigure-fb-cover.png` (1640x624, `make_cover.py`), avatar `photofigure-avatar-1080.png`, TikTok `photofigure-avatar-tiktok-98.png`.

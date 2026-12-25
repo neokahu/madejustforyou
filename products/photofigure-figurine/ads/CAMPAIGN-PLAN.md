@@ -47,4 +47,4 @@ pixel (1565119432072485, madejustforyou.net) and only the Madejustforyou page (1
 pixel or page on this account yet**: owner to create a PhotoFigure page + pixel (install on photofigure.net, Shopify
 Meta app), or connect existing ones, then fill META_PIXEL_ID_PHOTOFIGURE / META_PAGE_ID_PHOTOFIGURE. Engine scripts still
 read marketing/facebook-ads/.env (lost in the wipe): point them at ~/.global-keys.env first. Page assets ready:
-brand/photofigure-fb-cover.png, brand/photofigure-avatar-1080.png, bio in the session chat (91 chars).
+brand/photofigure-fb-cover.png, brand/photofigure-avatar-1080.png, bio in brand/README.md.
