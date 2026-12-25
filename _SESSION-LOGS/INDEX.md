@@ -14,7 +14,7 @@ _SESSION-LOGS/
 
 **Read first:** `sessions/2026-12-25-photofigure-ads-dashboard-model-tests.md`, then `products/photofigure-figurine/ads/ADS.md` and `CAMPAIGN-PLAN.md`.
 
-**NEXT:** (1) owner sends PhotoFigure FB ad account, page, IG, pixel, countries, age, budget type → show full plan → upload PAUSED (1 CBO $50, 2 ad sets x 1 ad, Purchase); (2) TikTok account + pixel, same two ads; (3) optional 15 s grandma cut for TikTok; (4) media only on this Mac (backup only when owner asks).
+**NEXT:** Meta + TikTok accounts, page and pixels are VERIFIED ready (see `CAMPAIGN-PLAN.md` end). Ask owner: countries, age, $50 daily vs total (FB and TikTok) → show full plan → upload PAUSED (FB: 1 CBO $50, 2 ad sets x 1 ad, Purchase; TikTok: advertiser 7721984006866354197, pixel 7721988328874704903, Complete Payment); engine reads lost `.env`: point it at `~/.global-keys.env`; remind owner to rotate TikTok secret + token; (3) optional 15 s grandma cut for TikTok; (4) media only on this Mac (backup only when owner asks).
 
 _Previous:_ (2026-12-24 late: key-frame swap method, Desktop wipe + restore)
 
