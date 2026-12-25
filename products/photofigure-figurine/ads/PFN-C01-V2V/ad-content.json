@@ -1,5 +1,5 @@
 {
- "_comment": "PhotoFigure grandma remake. Same schema as engine/upload_draft.py (primary_text = array of lines). Product facts from the live page 2026-12-25: from $34.99, ~8-10 cm resin, made from one photo, ~7 business days to make + ~14 days shipping. page_id, pixel_id, budget, audience: OWNER TO CONFIRM (PhotoFigure is not MJ4U; nothing copied from MJ4U campaigns).",
+ "_comment": "PhotoFigure grandma remake. Same schema as engine/upload_draft.py (primary_text = array of lines). Product facts from the live page 2026-12-25: from $34.99, ~8-10 cm resin, made from one photo, ~7 business days to make + ~14 days shipping. page_id, pixel_id, budget, audience: OWNER TO CONFIRM (PhotoFigure is not MJ4U; nothing copied from MJ4U campaigns). Copy rewritten 2026-12-25 per research/reference/meta-ad-copy-method-2026-12.md and owner: 'The copy should never [be] about the product itself, it should be about what emotions product can bring.' One text per ad (concept test).",
  "product_id": "PFN-REALISTIC-FAMILY",
  "product_name": "Realistic Family Figurine (PhotoFigure)",
  "campaign_suffix": "PFN grandma remake C01",
@@ -10,11 +10,15 @@
  "video": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-9x16-music.mp4",
  "video_4x5": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-4x5-music.mp4",
  "cta": "SHOP_NOW",
- "description": "From $34.99 · made from one photo · a keepsake figurine they can hold",
- "campaign": {"objective": "OUTCOME_SALES"},
+ "description": "Made from one photo",
+ "campaign": {
+  "objective": "OUTCOME_SALES"
+ },
  "adset": {
   "daily_budget_usd": "OWNER-TO-CONFIRM",
-  "countries": ["OWNER-TO-CONFIRM"],
+  "countries": [
+   "OWNER-TO-CONFIRM"
+  ],
   "optimization_goal": "OFFSITE_CONVERSIONS",
   "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
   "pixel_id": "OWNER-TO-CONFIRM",
@@ -22,35 +26,14 @@
  },
  "ads": [
   {
-   "label": "grandma-story",
-   "headline": "Someone to Hold Again – Realistic Family Figurine",
+   "label": "grandma-feeling",
+   "headline": "Hold them close again",
    "primary_text": [
-    "Grandma opened one small box this Christmas. 🎄",
+    "Christmas went quiet for a moment.",
     "",
-    "Inside were Grandpa and Max, made from one old photo.",
+    "Then Grandma held Grandpa and Max again, a figurine made from one old photo.",
     "",
-    "She hadn't seen them together in years. She couldn't say a word.",
-    "",
-    "📸 Upload one photo",
-    "👀 See it before you pay",
-    "🎁 A keepsake figurine of the people (and pets) they miss",
-    "",
-    "Make yours 👇"
-   ]
-  },
-  {
-   "label": "one-photo",
-   "headline": "From One Photo to a Figurine They Can Hold",
-   "primary_text": [
-    "One old photo. That's all it took. 📸",
-    "",
-    "We turn it into a realistic figurine of the people they love, down to the cardigan and the dog at his side.",
-    "",
-    "Watch Grandma's face when she opens it. 🥹",
-    "",
-    "From $34.99 · made just from your photo",
-    "",
-    "Make yours 👇"
+    "Some gifts give back a feeling, not just a thing."
    ]
   }
  ]

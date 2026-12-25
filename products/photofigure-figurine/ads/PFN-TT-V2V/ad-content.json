@@ -1,5 +1,5 @@
 {
- "_comment": "PhotoFigure laughing-man remake. Same schema as engine/upload_draft.py (primary_text = array of lines). Product facts from the live page 2026-12-25: from $34.99, ~8-10 cm resin, made from one clear front-facing photo, gift message at checkout, ~7 business days to make + ~14 days shipping. page_id, pixel_id, budget, audience: OWNER TO CONFIRM (PhotoFigure is not MJ4U). Video captions not yet added (owner check pending: does the figure read as him?).",
+ "_comment": "PhotoFigure laughing-man remake. Same schema as engine/upload_draft.py (primary_text = array of lines). Product facts from the live page 2026-12-25: from $34.99, ~8-10 cm resin, made from one clear front-facing photo, gift message at checkout, ~7 business days to make + ~14 days shipping. page_id, pixel_id, budget, audience: OWNER TO CONFIRM (PhotoFigure is not MJ4U). Video captions not yet added (owner check pending: does the figure read as him?). Copy rewritten 2026-12-25 per research/reference/meta-ad-copy-method-2026-12.md and owner: 'The copy should never [be] about the product itself, it should be about what emotions product can bring.' One text per ad (concept test).",
  "product_id": "PFN-CARICATURE-PERSONAL",
  "product_name": "Caricature Personal Figurine (PhotoFigure)",
  "campaign_suffix": "PFN laughing man remake TT",
@@ -10,11 +10,15 @@
  "video": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-9x16.mp4",
  "video_4x5": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-4x5.mp4",
  "cta": "SHOP_NOW",
- "description": "From $34.99 · made from one photo · the gift they won't stop showing off",
- "campaign": {"objective": "OUTCOME_SALES"},
+ "description": "Made from one photo",
+ "campaign": {
+  "objective": "OUTCOME_SALES"
+ },
  "adset": {
   "daily_budget_usd": "OWNER-TO-CONFIRM",
-  "countries": ["OWNER-TO-CONFIRM"],
+  "countries": [
+   "OWNER-TO-CONFIRM"
+  ],
   "optimization_goal": "OFFSITE_CONVERSIONS",
   "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
   "pixel_id": "OWNER-TO-CONFIRM",
@@ -22,35 +26,14 @@
  },
  "ads": [
   {
-   "label": "joke-gift",
-   "headline": "Your Photo, Turned Into Them – Caricature Figurine",
+   "label": "laugh-feeling",
+   "headline": "Give a laugh they'll keep",
    "primary_text": [
-    "His friends called it a joke gift. 😂",
+    "The gift that broke the room.",
     "",
-    "Then he unwrapped a tiny version of himself.",
+    "He laughed until he doubled over: a tiny figurine of himself, made from one photo.",
     "",
-    "Same grin. Same jacket. He couldn't stop laughing.",
-    "",
-    "📸 Send one clear photo",
-    "🎨 We turn it into a caricature figurine",
-    "🎁 Add a gift message at checkout",
-    "",
-    "Make yours 👇"
-   ]
-  },
-  {
-   "label": "best-gift-reaction",
-   "headline": "The Gift That Gets the Biggest Laugh",
-   "primary_text": [
-    "Hard to shop for? Make them a mini-me. 😄",
-    "",
-    "One photo becomes a big-head caricature figurine, about 8-10 cm of pure joy.",
-    "",
-    "Birthdays, retirements, best friends, the boss.",
-    "",
-    "From $34.99",
-    "",
-    "Make yours 👇"
+    "A laugh they'll retell for years."
    ]
   }
  ]
