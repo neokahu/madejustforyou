@@ -18,7 +18,7 @@ Every adapter must keep the principles in §4.2 of the role-05 research: positiv
 
 ## Model routing by task (owner rule, 2026-11-29): use this table, don't re-test
 
-**Platform override (owner 2026-12-05, video 2026-12-18, images 2026-12-22):** images: kie.ai Nano Banana Pro (2K) through `scripts/kie_run.py` (owner 2026-12-22: "do the kie ai"); before that PlenxAI Nano Banana Pro, fallback BOTSD Seedream 5.5. Video: **always BOTSD Seedance 2.5 1080p (`sd25hd`)** (owner 2026-12-18). BOTSD treats the input image as a strong reference, not a pixel-exact first frame. Run BOTSD jobs with the global `botsd` skill (`~/.claude/skills/botsd/`); API notes in `research/reference/botsd-api.md`.
+**Platform override (owner 2026-12-05, video 2026-12-18, images 2026-12-25):** images: Nano Banana Pro on PlenxAI (server `business`, then `vip-01`; `plenx.py run`), fallback BOTSD `nano-banana-pro` (fixed 2K, 6 P), then kie.ai (owner 2026-12-25: "use plenx for images, botsd as fallback"; before that kie.ai, 2026-12-22). Never Seedream, Nano Banana 3 or GPT Image for frames with a person and a product (2026-12-25 tests below). Video: **always BOTSD Seedance 2.5 1080p (`sd25hd`)** (owner 2026-12-18). BOTSD treats the input image as a strong reference, not a pixel-exact first frame. Run BOTSD jobs with the global `botsd` skill (`~/.claude/skills/botsd/`); API notes in `research/reference/botsd-api.md`.
 
 Each job type goes to the model that has already passed it. Pick the row, run it, and spend nothing on a fresh comparison. Retest only when a row's model fails on a new product type, then update the row with the evidence. Platform order stays kie.ai → Unifically → AtlasCloud, with AtlasCloud as the last backup only.
 
