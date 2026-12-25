@@ -64,3 +64,18 @@ $50 daily vs lifetime, then show the full plan for the owner yes.
   enabled, USD), pixel **7721988328874704903** ("photofigure.net"). (Other advertiser TOFUAI_ADV_001 is not ours here.)
   Keys in ~/.global-keys.env: TIKTOK_APP_ID / _SECRET / _ACCESS_TOKEN (rotate secret + token: printed in a chat 2026-12-26).
 - Still needed from owner: countries, age, $50 daily vs lifetime; then show the full plan for a yes, upload PAUSED.
+
+## UPLOADED to Meta 2026-12-26 (all PAUSED), owner-confirmed: US, 25-65+, CBO $50/day, both ads
+- Campaign **120254239940780556** "PFN - C0 - Grandma vs Laughing man" (Sales, CBO $50/day, lowest cost).
+- Ad set 120254239940870556 "PFN-001 Grandma - realistic family figurine" -> ad 120254239942950556 `PFN-001_C0_K01X1-H01_E0_v01`.
+- Ad set 120254239943690556 "PFN-002 Laughing man - caricature personal figurine" -> ad 120254239947300556 `PFN-002_C0_K01X1-H01_E0_v01`.
+- Both: Purchase on pixel 1165428922637824, page 1515508598309905, Instagram = page-backed account 17841470528986080
+  (created 2026-12-26; PhotoFigure has no own IG), placements FB+IG feed/stories/reels (9:16 -> stories/reels, 4:5 -> feed),
+  all 83 Advantage+ creative features opted out. Laughing-man video has no captions (owner: upload as is).
+- Built with `marketing/facebook-ads/engine/upload_round.py products/photofigure-figurine/ads/meta-c0-campaign.json --execute`
+  (now supports CBO via campaign.daily_budget_usd and per-ad product_url); ids in `marketing/facebook-ads/reports/PFN-C0-draft-ids.json`.
+- Ads Manager: https://adsmanager.facebook.com/adsmanager/manage/ads?act=725748819027455&selected_campaign_ids=120254239940780556
+
+## TikTok: NOT uploaded (blocked 2026-12-26)
+Smart+ on TikTok placement needs a Spark identity (TikTok account); CUSTOMIZED_USER "PhotoFigure" is refused there. The only
+identity on advertiser 7721984006866354197 is TT_USER @ethanvu739. Owner to decide: link a PhotoFigure TikTok account, or run as @ethanvu739.

@@ -1,0 +1,94 @@
+{
+ "_comment": "PhotoFigure first Meta campaign, owner-confirmed 2026-12-26: US, 25-65+, CBO $50/day, 2 ad sets x 1 ad, Purchase, all PAUSED. Copy from PFN-C01-V2V and PFN-TT-V2V ad-content.json. Upload: marketing/facebook-ads/engine/upload_round.py <this file> --execute. Instagram identity = page-backed account of the PhotoFigure page (no own IG account).",
+ "test_id": "PFN-C0",
+ "product_id": "PFN",
+ "product_name": "PhotoFigure",
+ "campaign_suffix": "C0",
+ "page_id": "1515508598309905",
+ "instagram_user_id": "17841470528986080",
+ "product_url": "https://photofigure.net",
+ "cta": "SHOP_NOW",
+ "description": "Made from one photo",
+ "stage": "validate",
+ "test_variable": "concept (grandma vs laughing man)",
+ "campaign": {
+  "objective": "OUTCOME_SALES",
+  "name": "PFN - C0 - Grandma vs Laughing man",
+  "daily_budget_usd": 50
+ },
+ "adset": {
+  "countries": [
+   "US"
+  ],
+  "age_min": 25,
+  "age_max": 65,
+  "optimization_goal": "OFFSITE_CONVERSIONS",
+  "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+  "pixel_id": "1165428922637824",
+  "custom_event_type": "PURCHASE",
+  "placements": {
+   "facebook_positions": [
+    "feed",
+    "story",
+    "facebook_reels"
+   ],
+   "instagram_positions": [
+    "stream",
+    "story",
+    "reels"
+   ]
+  }
+ },
+ "placement_map": {
+  "916": {
+   "facebook_positions": [
+    "story",
+    "facebook_reels"
+   ],
+   "instagram_positions": [
+    "story",
+    "reels"
+   ]
+  },
+  "45": {
+   "facebook_positions": [
+    "feed"
+   ],
+   "instagram_positions": [
+    "stream"
+   ]
+  }
+ },
+ "ads": [
+  {
+   "label": "PFN-001_C0_K01X1-H01_E0_v01",
+   "adset_name": "PFN-001 Grandma - realistic family figurine",
+   "headline": "Hold them close again",
+   "primary_text": [
+    "The room went quiet for a moment.",
+    "",
+    "Then Grandma held Grandpa and Max again, a figurine made from one old photo.",
+    "",
+    "Some gifts give back a feeling, not just a thing."
+   ],
+   "product_url": "https://photofigure.net/products/realistic-family-figurine",
+   "video_916": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-9x16-music.mp4",
+   "video_45": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-4x5-music.mp4"
+  },
+  {
+   "label": "PFN-002_C0_K01X1-H01_E0_v01",
+   "adset_name": "PFN-002 Laughing man - caricature personal figurine",
+   "headline": "Give a laugh they'll keep",
+   "primary_text": [
+    "The gift that broke the room.",
+    "",
+    "He laughed until he doubled over: a tiny figurine of himself, made from one photo.",
+    "",
+    "A laugh they'll retell for years."
+   ],
+   "product_url": "https://photofigure.net/products/caricature-personal-figurine",
+   "video_916": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-9x16.mp4",
+   "video_45": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-4x5.mp4"
+  }
+ ]
+}

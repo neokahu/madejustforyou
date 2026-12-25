@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Upload a deep-plan test round (C0/H1/C1/C2/H2) as a PAUSED draft, the way the plan deck sets it up:
-one campaign (ABO, no campaign budget) -> ONE ad set per ad (equal daily budgets, same audience and placements)
--> one ad named with its ad key. Each ad carries both ratios through placement asset customization
+one campaign -> ONE ad set per ad (same audience and placements) -> one ad named with its ad key. Budget is ABO
+(adset.daily_budget_usd, equal per ad set) by default, or CBO when campaign.daily_budget_usd is set (the campaign
+holds the budget and the bid strategy; ad sets get none). Each ad carries both ratios through placement asset customization
 (9:16 -> Stories/Reels, 4:5 -> Feed; CRITERIA E11) and opts out of every Advantage+ creative enhancement
 (config/creative_features_optout.json = the keys Meta accepted on our live creatives), audio included.
 
 Reads the same ad-content.json as upload_draft.py (copy format enforced by its validate_and_render), plus per ad:
-  label = ad key, video_916, video_45   and top-level: test_id, instagram_user_id, placement_map, adset.placements.
+  label = ad key, video_916, video_45, optional product_url (else the top-level one)
+  and top-level: test_id, instagram_user_id, placement_map, adset.placements.
 
   python3 upload_round.py <ad-content.json>                  # dry run: lint, check files and keys, print the plan
   python3 upload_round.py <ad-content.json> --execute --limit 1   # build the first ad only (check it in Ads Manager)
@@ -55,7 +57,7 @@ def creative_spec(content, ad, vids, thumbs):
     afs = {"videos": [{"video_id": vids[r], "thumbnail_url": thumbs[r], "adlabels": [{"name": f"r{r}"}]} for r in ("916", "45")],
            "bodies": [{"text": ad["message"]}], "titles": [{"text": ad["headline"]}],
            "descriptions": [{"text": ad.get("description", content["description"])}],
-           "link_urls": [{"website_url": content["product_url"]}], "call_to_action_types": [content["cta"]],
+           "link_urls": [{"website_url": ad.get("product_url", content["product_url"])}], "call_to_action_types": [content["cta"]],
            "ad_formats": ["SINGLE_VIDEO"], "optimization_type": "PLACEMENT", "asset_customization_rules": rules,
            "audios": []}
     oss = {"page_id": content["page_id"], "instagram_user_id": content["instagram_user_id"]}
@@ -76,11 +78,13 @@ def main():
     ads, warns = U.validate_and_render(content)
     check(content, ads)
     aset, tid, pid = content["adset"], content["test_id"], content["product_id"]
-    print(f"{tid}: 1 campaign (ABO, PAUSED) · {len(ads)} ad sets x ${aset['daily_budget_usd']}/day "
-          f"(= ${aset['daily_budget_usd'] * len(ads)}/day when all run) · {'/'.join(aset['countries'])} {aset['age_min']}-{aset['age_max']} · "
+    cbo = content["campaign"].get("daily_budget_usd")
+    budget = (f"CBO ${cbo}/day shared by {len(ads)} ad sets" if cbo else
+              f"ABO {len(ads)} ad sets x ${aset['daily_budget_usd']}/day (= ${aset['daily_budget_usd'] * len(ads)}/day when all run)")
+    print(f"{tid}: 1 campaign (PAUSED) · {budget} · {'/'.join(aset['countries'])} {aset['age_min']}-{aset['age_max']} · "
           f"{aset['optimization_goal']} {aset.get('custom_event_type', '')} · placements {aset['placements']}")
     for ad in ads:
-        print(f"  {ad['label']} | {ad['headline']} | 9:16 {Path(ad['video_916']).name} · 4:5 {Path(ad['video_45']).name}")
+        print(f"  {ad['label']} | {ad['headline']} | {ad.get('product_url', content['product_url'])} | 9:16 {Path(ad['video_916']).name} · 4:5 {Path(ad['video_45']).name}")
     for w in warns:
         print("  warn:", w)
     if not a.execute:
@@ -94,10 +98,11 @@ def main():
     st = json.loads(state_p.read_text()) if state_p.exists() else {"test_id": tid, "ads": {}}
     save = lambda: state_p.write_text(json.dumps(st, indent=2))
     if not st.get("campaign_id"):
-        st["campaign_id"] = up._req(f"{up.a}/campaigns", {
-            "name": f"{pid} | {content['product_name']} | {content['campaign_suffix']}",
-            "objective": content["campaign"]["objective"], "status": "PAUSED",
-            "special_ad_categories": "[]", "is_adset_budget_sharing_enabled": "false"})["id"]
+        camp = {"name": content["campaign"].get("name") or f"{pid} | {content['product_name']} | {content['campaign_suffix']}",
+                "objective": content["campaign"]["objective"], "status": "PAUSED", "special_ad_categories": "[]"}
+        camp.update({"daily_budget": int(cbo * 100), "bid_strategy": aset["bid_strategy"]} if cbo else
+                    {"is_adset_budget_sharing_enabled": "false"})
+        st["campaign_id"] = up._req(f"{up.a}/campaigns", camp)["id"]
         save()
         print("campaign", st["campaign_id"])
     targeting = {"geo_locations": {"countries": aset["countries"]}, "age_min": aset["age_min"], "age_max": aset["age_max"],
@@ -138,12 +143,13 @@ def main():
         if a.limit is not None and made >= a.limit:
             break
         if not rec.get("adset_id"):
-            rec["adset_id"] = up._req(f"{up.a}/adsets", {
-                "name": key, "campaign_id": st["campaign_id"], "status": "PAUSED",
-                "daily_budget": int(aset["daily_budget_usd"] * 100), "billing_event": "IMPRESSIONS",
-                "optimization_goal": aset["optimization_goal"], "bid_strategy": aset["bid_strategy"],
-                "promoted_object": json.dumps({"pixel_id": aset["pixel_id"], "custom_event_type": aset["custom_event_type"]}),
-                "targeting": json.dumps(targeting)})["id"]
+            adset = {"name": ad.get("adset_name") or key, "campaign_id": st["campaign_id"], "status": "PAUSED",
+                     "billing_event": "IMPRESSIONS", "optimization_goal": aset["optimization_goal"],
+                     "promoted_object": json.dumps({"pixel_id": aset["pixel_id"], "custom_event_type": aset["custom_event_type"]}),
+                     "targeting": json.dumps(targeting)}
+            if not cbo:
+                adset.update({"daily_budget": int(aset["daily_budget_usd"] * 100), "bid_strategy": aset["bid_strategy"]})
+            rec["adset_id"] = up._req(f"{up.a}/adsets", adset)["id"]
             save()
         vids, thumbs = rec.setdefault("video_ids", {}), {}
         for r in ("916", "45"):

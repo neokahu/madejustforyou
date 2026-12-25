@@ -24,7 +24,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]                 # engine -> facebook-ads -> marketing -> repo
-ENV_PATH = HERE.parent / ".env"
+# keys: the repo .env if present, else the global keys file (the repo .env was lost in the 2026-12-24 wipe)
+ENV_PATH = HERE.parent / ".env" if (HERE.parent / ".env").exists() else Path.home() / ".global-keys.env"
 REPORTS = HERE.parent / "reports"
 
 MAX_LINE = 160  # a single primary-text line longer than this should be split
