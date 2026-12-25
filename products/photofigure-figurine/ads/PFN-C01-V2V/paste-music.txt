@@ -1,0 +1,1 @@
+! cd /Users/neovh34/Desktop/projects-restored/worktree/madejustforyou/video-ads/products/photofigure-figurine/ads/PFN-C01-V2V && python3 music_run.py && open music

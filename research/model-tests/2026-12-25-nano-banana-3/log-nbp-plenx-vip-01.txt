@@ -1,0 +1,2 @@
+queued 8a26f590-3646-462f-ad25-2cce02119d7d (~3 credits)
+{"task_id": "8a26f590-3646-462f-ad25-2cce02119d7d", "out": "out-nbp-plenx-vip-01.png", "credits": 3.0, "vnd": 224, "seconds": 69, "model": "nano-banana-pro", "server": "vip-01"}

@@ -10,7 +10,13 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
-## ⏸ RESUME HERE  (as of 2026-12-24 late: key-frame swap method, Desktop wipe + restore)
+## ⏸ RESUME HERE  (as of 2026-12-26: PhotoFigure ads built, not uploaded)
+
+**Read first:** `sessions/2026-12-25-photofigure-ads-dashboard-model-tests.md`, then `products/photofigure-figurine/ads/ADS.md` and `CAMPAIGN-PLAN.md`.
+
+**NEXT:** (1) owner sends PhotoFigure FB ad account, page, IG, pixel, countries, age, budget type → show full plan → upload PAUSED (1 CBO $50, 2 ad sets x 1 ad, Purchase); (2) TikTok account + pixel, same two ads; (3) optional 15 s grandma cut for TikTok; (4) media only on this Mac (backup only when owner asks).
+
+_Previous:_ (2026-12-24 late: key-frame swap method, Desktop wipe + restore)
 
 **Read first:** `sessions/2026-12-24b-keyframe-method-wipe-restore.md` (self-contained), then `scripts/pipeline/V2V-SWAP-PIPELINE.md` ("Key-frame method").
 

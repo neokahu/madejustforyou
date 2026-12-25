@@ -1,0 +1,3 @@
+[1s] completed % Ảnh đã hoàn thành.
+saved out-nb3-person1.png (4347 KB)
+{"job_id": "web_image_1798178176351_758661681227527", "out": "out-nb3-person1.png", "points": 3, "model": "nano-banana-3", "seconds": null, "status": "completed", "resolution": "2k", "elapsed_s": 1, "vnd": 1364, "usd": 0.0525}

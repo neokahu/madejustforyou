@@ -1,0 +1,7 @@
+image nano-banana-3  price None P, balance 2001 P (ref video seconds may add a surcharge)
+accepted web_image_1798177597261_758661681227527, cost 3 P, balance 1986 P
+[3s] processing % Đang tạo ảnh...
+[19s] generating % Đang tạo ảnh...
+[80s] completed % Ảnh đã hoàn thành.
+saved out-2k-a.png (3946 KB)
+{"job_id": "web_image_1798177597261_758661681227527", "out": "out-2k-a.png", "points": 3, "model": "nano-banana-3", "seconds": null, "status": "completed", "resolution": "2k", "elapsed_s": 80, "vnd": 1364, "usd": 0.0525}

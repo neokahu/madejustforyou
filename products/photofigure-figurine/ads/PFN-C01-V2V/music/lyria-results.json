@@ -1,0 +1,16 @@
+{
+ "2512": {
+  "status": "completed",
+  "id": "da89cd7f226643adb1885f29f7be8051",
+  "seconds": 29,
+  "out": "/Users/neovh34/Desktop/projects-restored/worktree/madejustforyou/video-ads/products/photofigure-figurine/ads/PFN-C01-V2V/music/lyria-2512.mp3",
+  "charge": 0.11
+ },
+ "1225": {
+  "status": "completed",
+  "id": "df18f10c2bba45328a95080442794d18",
+  "seconds": 54,
+  "out": "/Users/neovh34/Desktop/projects-restored/worktree/madejustforyou/video-ads/products/photofigure-figurine/ads/PFN-C01-V2V/music/lyria-1225.mp3",
+  "charge": 0.11
+ }
+}

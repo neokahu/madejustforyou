@@ -1,0 +1,7 @@
+image seedream-5.5  price 2 P, balance 1986 P (ref video seconds may add a surcharge)
+accepted web_image_1798177855506_758661681227527, cost 2 P, balance 1980 P
+[2s] processing % Đang tạo ảnh...
+[17s] generating % Đang tạo ảnh...
+[65s] completed % Ảnh đã hoàn thành.
+saved out-sd-c.png (5194 KB)
+{"job_id": "web_image_1798177855506_758661681227527", "out": "out-sd-c.png", "points": 2, "model": "seedream-5.5", "seconds": null, "status": "completed", "resolution": "2k", "elapsed_s": 65, "vnd": 909, "usd": 0.035}

@@ -1,0 +1,1 @@
+! cd /Users/neovh34/Desktop/projects-restored/worktree/madejustforyou/video-ads/products/photofigure-figurine/turnaround/man-dog-bench && python3 ~/.claude/skills/botsd/scripts/botsd.py run job-turntable.json turntable.mp4 && open turntable.mp4

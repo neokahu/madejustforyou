@@ -1,0 +1,2 @@
+queued 151d894a-f76f-46bc-94a3-ca27fb257515 (~3 credits)
+{"task_id": "151d894a-f76f-46bc-94a3-ca27fb257515", "out": "out-nbp-plenx-business.png", "credits": 3.0, "vnd": 224, "seconds": 70, "model": "nano-banana-pro", "server": "business"}
