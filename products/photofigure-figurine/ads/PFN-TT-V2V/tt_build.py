@@ -54,7 +54,7 @@ def build(w, h, crop, card, out):
     if os.path.exists(MUSIC):   # mute the clip, music only
         cmd += ["-stream_loop", "-1", "-i", MUSIC]
         fc += ("[2:a]atrim=0:%.2f,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.3,afade=t=out:st=%.2f:d=1.5,"
-               "loudnorm=I=-16:TP=-1.5:LRA=11[au]") % (total, total - 1.5)
+               "loudnorm=I=-16:TP=-1.5:LRA=11,volume=-0.9dB[au]") % (total, total - 1.5)
     else:
         fc += "[0:a]afade=t=out:st=%.2f:d=0.8,apad=whole_dur=%.2f[au]" % (off - 0.3, total)
     cmd += ["-filter_complex", fc, "-map", "[v]", "-map", "[au]", "-t", "%.2f" % total, "-c:v", "libx264",
