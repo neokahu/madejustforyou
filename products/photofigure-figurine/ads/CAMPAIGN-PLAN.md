@@ -52,3 +52,7 @@ brand/photofigure-fb-cover.png, brand/photofigure-avatar-1080.png, bio in brand/
 **Update 2026-12-26 later:** owner added META_PAGE_ID_PHOTOFIGURE=1515508598309905 (page "PhotoFigure", token can use it) and
 META_PIXEL_ID_PHOTOFIGURE=1165428922637824 (token gets "#100 Missing perms"; not connected to act_725748819027455).
 Fix in Business Settings (business 507093377789606): assign the pixel to the system user + connect it to the ad account.
+
+**Fixed 2026-12-26:** pixel 1165428922637824 ("photofigure") is now readable by the token and connected to
+act_725748819027455; last fired 2026-12-24T08:35Z. Page + pixel ready. Remaining before upload: countries, age,
+$50 daily vs lifetime, then show the full plan for the owner yes.
