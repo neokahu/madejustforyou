@@ -48,3 +48,7 @@ pixel or page on this account yet**: owner to create a PhotoFigure page + pixel 
 Meta app), or connect existing ones, then fill META_PIXEL_ID_PHOTOFIGURE / META_PAGE_ID_PHOTOFIGURE. Engine scripts still
 read marketing/facebook-ads/.env (lost in the wipe): point them at ~/.global-keys.env first. Page assets ready:
 brand/photofigure-fb-cover.png, brand/photofigure-avatar-1080.png, bio in brand/README.md.
+
+**Update 2026-12-26 later:** owner added META_PAGE_ID_PHOTOFIGURE=1515508598309905 (page "PhotoFigure", token can use it) and
+META_PIXEL_ID_PHOTOFIGURE=1165428922637824 (token gets "#100 Missing perms"; not connected to act_725748819027455).
+Fix in Business Settings (business 507093377789606): assign the pixel to the system user + connect it to the ad account.
