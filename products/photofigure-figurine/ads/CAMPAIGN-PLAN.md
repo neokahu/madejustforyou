@@ -56,3 +56,11 @@ Fix in Business Settings (business 507093377789606): assign the pixel to the sys
 **Fixed 2026-12-26:** pixel 1165428922637824 ("photofigure") is now readable by the token and connected to
 act_725748819027455; last fired 2026-12-24T08:35Z. Page + pixel ready. Remaining before upload: countries, age,
 $50 daily vs lifetime, then show the full plan for the owner yes.
+
+## Ready-to-create check 2026-12-26 (read-only)
+- **Meta**: token perms include ads_management, ads_read, business_management, pages_manage_ads, pages_read_engagement:
+  can create campaigns/ad sets/ads on act_725748819027455 with page 1515508598309905 and pixel 1165428922637824.
+- **TikTok**: token valid (code 0). PhotoFigure advertiser **7721984006866354197** ("1046318_photofigure_001_...",
+  enabled, USD), pixel **7721988328874704903** ("photofigure.net"). (Other advertiser TOFUAI_ADV_001 is not ours here.)
+  Keys in ~/.global-keys.env: TIKTOK_APP_ID / _SECRET / _ACCESS_TOKEN (rotate secret + token: printed in a chat 2026-12-26).
+- Still needed from owner: countries, age, $50 daily vs lifetime; then show the full plan for a yes, upload PAUSED.
