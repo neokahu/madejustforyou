@@ -1,5 +1,5 @@
 {
- "_comment": "PhotoFigure first Meta campaign, owner-confirmed 2026-12-26: US, 25-65+, CBO $50/day, 2 ad sets x 1 ad, Purchase, all PAUSED. Copy from PFN-C01-V2V and PFN-TT-V2V ad-content.json. Upload: marketing/facebook-ads/engine/upload_round.py <this file> --execute. Instagram identity = page-backed account of the PhotoFigure page (no own IG account).",
+ "_comment": "PhotoFigure first Meta campaign, owner-confirmed 2026-12-26: US, 25-65+, CBO $50/day, 2 ad sets x 1 ad, Purchase, all PAUSED. Copy from PFN-C01-V2V and PFN-TT-V2V ad-content.json. Upload: marketing/facebook-ads/engine/upload_round.py <this file> --execute. Instagram identity = page-backed account of the PhotoFigure page (no own IG account). TikTok block: owner-confirmed 2026-12-26 (US, 25+, CBO $50/day, Complete Payment), identity = the owner's renamed TikTok account; upload with engine/tiktok_upload.py.",
  "test_id": "PFN-C0",
  "product_id": "PFN",
  "product_name": "PhotoFigure",
@@ -73,7 +73,10 @@
    ],
    "product_url": "https://photofigure.net/products/realistic-family-figurine",
    "video_916": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-9x16-music.mp4",
-   "video_45": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-4x5-music.mp4"
+   "video_45": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-4x5-music.mp4",
+   "tiktok": {
+    "ad_text": "The room went quiet. Then Grandma held Grandpa and Max again, from one old photo."
+   }
   },
   {
    "label": "PFN-002_C0_K01X1-H01_E0_v01",
@@ -88,7 +91,23 @@
    ],
    "product_url": "https://photofigure.net/products/caricature-personal-figurine",
    "video_916": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-9x16.mp4",
-   "video_45": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-4x5.mp4"
+   "video_45": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-4x5.mp4",
+   "tiktok": {
+    "ad_text": "The gift that broke the room. A tiny figurine of himself, made from one photo."
+   }
   }
- ]
+ ],
+ "tiktok": {
+  "advertiser_id": "7721984006866354197",
+  "pixel_id": "7721988328874704903",
+  "identity_type": "TT_USER",
+  "identity_id": "4e4ae47b-aab9-5181-9984-949556434846",
+  "daily_budget_usd": 50,
+  "location_ids": [
+   "6252001"
+  ],
+  "age": "OVER_TWENTY_FIVE",
+  "optimization_event": "SHOPPING",
+  "cta": "Shop now"
+ }
 }

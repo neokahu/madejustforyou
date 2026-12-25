@@ -76,6 +76,9 @@ $50 daily vs lifetime, then show the full plan for the owner yes.
   (now supports CBO via campaign.daily_budget_usd and per-ad product_url); ids in `marketing/facebook-ads/reports/PFN-C0-draft-ids.json`.
 - Ads Manager: https://adsmanager.facebook.com/adsmanager/manage/ads?act=725748819027455&selected_campaign_ids=120254239940780556
 
-## TikTok: NOT uploaded (blocked 2026-12-26)
-Smart+ on TikTok placement needs a Spark identity (TikTok account); CUSTOMIZED_USER "PhotoFigure" is refused there. The only
-identity on advertiser 7721984006866354197 is TT_USER @ethanvu739. Owner to decide: link a PhotoFigure TikTok account, or run as @ethanvu739.
+## TikTok: partly built 2026-12-26 (all DISABLED)
+Owner renamed the TikTok profile (identity TT_USER 4e4ae47b-..., API still shows "ethanvu739") and said create. Campaign
+**1885565070770257** (Smart+ Sales, CBO $50/day) + "Shop now" CTA portfolio exist; ad groups refused: pixel 7721988328874704903
+has no Complete Payment (SHOPPING) event (only Page View, View Content, Add to Cart, custom "personalize"; set up via GTM).
+Owner to add Complete Payment, then rerun `engine/tiktok_upload.py products/photofigure-figurine/ads/meta-c0-campaign.json --execute`
+(resumes from reports/PFN-C0-tiktok-ids.json). Never fall back to Add to Cart.
