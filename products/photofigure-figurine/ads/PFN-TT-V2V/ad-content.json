@@ -36,5 +36,14 @@
     "A laugh they'll retell for years."
    ]
   }
- ]
+ ],
+ "tiktok": {
+  "ad_text": "The gift that broke the room. A tiny figurine of himself, made from one photo. 😂",
+  "display_name": "PhotoFigure",
+  "cta": "Shop now",
+  "video": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-9x16.mp4",
+  "optimization_event": "Complete Payment",
+  "advertiser_id": "OWNER-TO-CONFIRM",
+  "pixel_id": "OWNER-TO-CONFIRM"
+ }
 }

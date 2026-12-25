@@ -1,0 +1,42 @@
+# PhotoFigure: first campaign plan (DRAFT, not uploaded)
+
+Owner 2026-12-26: "1 campaign: CBO, budget $50, 2 ad sets, each ad set has 1 ad". CLAUDE.md: confirm every
+upload detail with the owner before any Meta write; optimise for Purchase, never Add to Cart.
+
+## Meta (Facebook + Instagram)
+
+| Level | Setting | Value |
+|---|---|---|
+| Campaign | Name | PFN - C0 - Grandma vs Laughing man |
+| | Objective | Sales (OUTCOME_SALES) |
+| | Budget | **CBO, $50 / day** (owner to confirm daily, not lifetime) |
+| | Bid strategy | Highest volume (lowest cost, no cap) |
+| | Status on upload | PAUSED |
+| Ad set 1 | Name | Grandma - realistic family figurine |
+| | Optimisation | Conversions, event **Purchase**, pixel OWNER-TO-CONFIRM |
+| | Audience | OWNER-TO-CONFIRM: countries, age (proposal 25-65+), all genders, broad (no interests) |
+| | Placements | Advantage+ placements; 9:16 to Reels and Stories, 4:5 to Feed (asset customisation) |
+| | Ad | video `PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-9x16-music.mp4` + `-4x5-music.mp4`, copy from `PFN-C01-V2V/ad-content.json`, link realistic-family-figurine |
+| Ad set 2 | Name | Laughing man - caricature personal figurine |
+| | Optimisation / audience / placements | same as ad set 1 |
+| | Ad | video `PFN-TT-V2V/cuts/PFN-TT-laughing-man-9x16.mp4` + `-4x5.mp4`, copy from `PFN-TT-V2V/ad-content.json`, link caricature-personal-figurine |
+| Both ads | Advantage+ creative enhancements | all off (text, music, enhancements), so the video and copy run as built |
+| | Identity | PhotoFigure Facebook page OWNER-TO-CONFIRM, Instagram account OWNER-TO-CONFIRM |
+
+Note on CBO with 2 ad sets: Meta moves the $50 to whichever ad set gets cheaper purchases early, so one ad may get
+most of the spend. That is fine for finding a winner; if both must get a fair test, ABO at $25 each is the alternative.
+
+Missing before upload: ad account, page, Instagram account, pixel (on photofigure.net), countries, age, daily vs lifetime.
+
+## TikTok (same two ads, 9:16 only)
+
+| Level | Setting | Value |
+|---|---|---|
+| Campaign | Objective | Sales (Web conversions) |
+| | Budget | Campaign Budget Optimisation on, $50 / day (TikTok minimum is $50/day at campaign level) |
+| Ad group 1 / 2 | Optimisation event | **Complete Payment** (TikTok's Purchase), TikTok pixel on photofigure.net |
+| | Targeting | location + age; otherwise broad (TikTok's algorithm finds buyers from the video) |
+| | Placement | TikTok only |
+| | Ad | the 9:16 video, ad text from `ad-content.json` "tiktok", display name PhotoFigure, Shop now |
+
+Missing: TikTok ad account, TikTok pixel installed on the Shopify store (TikTok sales channel app), countries, age.

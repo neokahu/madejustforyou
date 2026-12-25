@@ -36,5 +36,14 @@
     "Some gifts give back a feeling, not just a thing."
    ]
   }
- ]
+ ],
+ "tiktok": {
+  "ad_text": "The room went quiet. Then Grandma held Grandpa and Max again, from one old photo.",
+  "display_name": "PhotoFigure",
+  "cta": "Shop now",
+  "video": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-9x16-music.mp4",
+  "optimization_event": "Complete Payment",
+  "advertiser_id": "OWNER-TO-CONFIRM",
+  "pixel_id": "OWNER-TO-CONFIRM"
+ }
 }
