@@ -13,7 +13,7 @@ OUT = os.path.join(HERE, "cuts", "C2-B1-B2-B3r1-B5r1-captions.mp4")
 # (mapped frame by frame): below the box; across the cardigan between face and figure; between her raised arm and
 # the figure; below the held figure. All inside the 4:5 Feed crop (y 285-1635) as far as the shot allows.
 CARDS = [
-    (0.3, 4.6, "Grandma opened one small box this Christmas.", 1565),   # unboxing (B1)
+    (0.3, 4.6, "Grandma opened one small gift from the family.", 1565),   # unboxing (B1)
     (4.9, 8.7, "Inside, from one old photo: Grandpa and Max.", 845),    # therefore: she looks at the figure (B2)
     (9.0, 13.1, "But she hadn't seen them together in years.", 1035),  # but: hand to her mouth (B3-r1)
     (13.5, 19.4, "So she held them close and couldn't speak.", 1565),  # therefore: holds it, hand over mouth (B5-r1)

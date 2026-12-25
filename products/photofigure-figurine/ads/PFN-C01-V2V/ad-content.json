@@ -1,5 +1,5 @@
 {
- "_comment": "PhotoFigure grandma remake. Same schema as engine/upload_draft.py (primary_text = array of lines). Product facts from the live page 2026-12-25: from $34.99, ~8-10 cm resin, made from one photo, ~7 business days to make + ~14 days shipping. page_id, pixel_id, budget, audience: OWNER TO CONFIRM (PhotoFigure is not MJ4U; nothing copied from MJ4U campaigns). Copy rewritten 2026-12-25 per research/reference/meta-ad-copy-method-2026-12.md and owner: 'The copy should never [be] about the product itself, it should be about what emotions product can bring.' One text per ad (concept test).",
+ "_comment": "PhotoFigure grandma remake. Same schema as engine/upload_draft.py (primary_text = array of lines). Product facts from the live page 2026-12-25: from $34.99, ~8-10 cm resin, made from one photo, ~7 business days to make + ~14 days shipping. page_id, pixel_id, budget, audience: OWNER TO CONFIRM (PhotoFigure is not MJ4U; nothing copied from MJ4U campaigns). Copy rewritten 2026-12-25 per research/reference/meta-ad-copy-method-2026-12.md and owner: 'The copy should never [be] about the product itself, it should be about what emotions product can bring.' One text per ad (concept test). 'Christmas' removed from copy and caption 1 on 2026-12-26 (owner: Christmas already gone).",
  "product_id": "PFN-REALISTIC-FAMILY",
  "product_name": "Realistic Family Figurine (PhotoFigure)",
  "campaign_suffix": "PFN grandma remake C01",
@@ -29,7 +29,7 @@
    "label": "grandma-feeling",
    "headline": "Hold them close again",
    "primary_text": [
-    "Christmas went quiet for a moment.",
+    "The room went quiet for a moment.",
     "",
     "Then Grandma held Grandpa and Max again, a figurine made from one old photo.",
     "",
