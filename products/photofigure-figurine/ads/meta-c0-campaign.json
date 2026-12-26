@@ -1,5 +1,5 @@
 {
- "_comment": "PhotoFigure first Meta campaign, owner-confirmed 2026-12-26: US, 25-65+, CBO $50/day, 2 ad sets x 1 ad, Purchase, all PAUSED. Copy from PFN-C01-V2V and PFN-TT-V2V ad-content.json. Upload: marketing/facebook-ads/engine/upload_round.py <this file> --execute. Instagram identity = page-backed account of the PhotoFigure page (no own IG account). TikTok block: owner-confirmed 2026-12-26 (US, 25+, CBO $50/day, Complete Payment), identity = the owner's renamed TikTok account; upload with engine/tiktok_upload.py. 2026-12-26 owner: TikTok on the photofigure advertiser (USD), items 1-5 of the playbook gaps: $25/day per ad group (CBO off), TikTok-safe cuts + grandma 15 s, ad texts <= 60 chars (3 per ad), UTM.",
+ "_comment": "PhotoFigure first Meta campaign, owner-confirmed 2026-12-26: US, 25-65+, CBO $50/day, 2 ad sets x 1 ad, Purchase, all PAUSED. Copy from PFN-C01-V2V and PFN-TT-V2V ad-content.json. Upload: marketing/facebook-ads/engine/upload_round.py <this file> --execute. Instagram identity = page-backed account of the PhotoFigure page (no own IG account). TikTok block: owner-confirmed 2026-12-26 (US, 25+, CBO $50/day, Complete Payment), identity = the owner's renamed TikTok account; upload with engine/tiktok_upload.py. 2026-12-26 owner: TikTok on the photofigure advertiser (USD), items 1-5 of the playbook gaps: $25/day per ad group (CBO off), TikTok-safe cuts + grandma 15 s, ad texts <= 60 chars (3 per ad), UTM. 2026-12-26 owner: UTM ?utm_campaign=c-12572-1 (grandma), c-12572-2 (laughing man) on both platforms; start Sat 2026-12-26 00:00 GMT-8.",
  "test_id": "PFN-C0",
  "product_id": "PFN",
  "product_name": "PhotoFigure",
@@ -71,7 +71,7 @@
     "",
     "Some gifts give back a feeling, not just a thing."
    ],
-   "product_url": "https://photofigure.net/products/realistic-family-figurine",
+   "product_url": "https://photofigure.net/products/realistic-family-figurine?utm_campaign=c-12572-1",
    "video_916": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-9x16-music.mp4",
    "video_45": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-4x5-music.mp4",
    "tiktok": {
@@ -97,7 +97,7 @@
     "",
     "A laugh they'll retell for years."
    ],
-   "product_url": "https://photofigure.net/products/caricature-personal-figurine",
+   "product_url": "https://photofigure.net/products/caricature-personal-figurine?utm_campaign=c-12572-2",
    "video_916": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-9x16.mp4",
    "video_45": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-4x5.mp4",
    "tiktok": {
@@ -124,11 +124,6 @@
   "optimization_event": "SHOPPING",
   "cta": "Shop now",
   "identity_bc_id": "7663414913194131464",
-  "adgroup_budget_usd": 25,
-  "utm": {
-   "utm_source": "tiktok",
-   "utm_medium": "paid",
-   "utm_campaign": "PFN-C0"
-  }
+  "adgroup_budget_usd": 25
  }
 }

@@ -440,3 +440,8 @@ both lengths inside one of TikTok's recommended ranges.
 Kept on purpose (owner rules or our chosen side of a disagreement): age 25+ hard floor (TikTok would start at 18;
 25+ fits gift buyers and is a TikTok-offered control); TikTok-only placement; enhancements and auto-add off;
 Complete Payment only.
+
+## Lesson 2026-12-26: set the start time when you create the ad group
+TikTok refuses to change an ad group's start time once it has passed ("The start time can't be changed once delivery has
+started"), even if the ad group was always disabled. To schedule a launch, create the ad groups with the start time
+(`tiktok_upload.py --start "<UTC>" --enable`); do not create with "now" and plan to move it later.

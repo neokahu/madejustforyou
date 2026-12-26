@@ -72,7 +72,7 @@ def main():
     ap.add_argument("--execute", action="store_true", help="write to Meta (PAUSED); default is a dry run")
     ap.add_argument("--limit", type=int, default=None, help="build at most N new ads this run")
     ap.add_argument("--update-copy", action="store_true",
-                    help="give built ads a new creative (same videos, current copy) and switch each ad to it; ad ids stay")
+                    help="give built ads a new creative (same videos, current copy and link) and switch each ad to it; ad ids stay")
     a = ap.parse_args()
     content = json.loads(Path(a.content).read_text())
     ads, warns = U.validate_and_render(content)
@@ -115,9 +115,11 @@ def main():
             rec = st["ads"].get(key, {})
             if not rec.get("ad_id"):
                 sys.exit(f"{key}: not built yet; run without --update-copy first")
-            cur = up.get(rec["creative_id"], {"fields": "asset_feed_spec{bodies,titles,descriptions}"}).get("asset_feed_spec", {})
-            if [b["text"] for b in cur.get("bodies", [])] == [ad["message"]] and [t["text"] for t in cur.get("titles", [])] == [ad["headline"]]:
-                continue                     # already on this copy
+            cur = up.get(rec["creative_id"], {"fields": "asset_feed_spec{bodies,titles,descriptions,link_urls}"}).get("asset_feed_spec", {})
+            link = ad.get("product_url", content["product_url"])
+            if ([b["text"] for b in cur.get("bodies", [])] == [ad["message"]] and [t["text"] for t in cur.get("titles", [])] == [ad["headline"]]
+                    and [u.get("website_url") for u in cur.get("link_urls", [])] == [link]):
+                continue                     # already on this copy and link
             if a.limit is not None and made >= a.limit:
                 break
             thumbs = {r: up.preferred_thumb(rec["video_ids"][r]) for r in ("916", "45")}

@@ -16,6 +16,9 @@ Optimization is a purchase event only (owner rule: never add to cart).
 
   python3 tiktok_upload.py <campaign.json>              # dry run: checks files and settings, prints the plan
   python3 tiktok_upload.py <campaign.json> --execute    # build (resumes from reports/<test_id>-tiktok-ids.json)
+  ... --execute --start "2026-12-26 08:00:00" --enable   # ad groups start at that UTC time; everything created ON
+A start time can only be set when an ad group is created (TikTok refuses to move it once it has passed), so set it here.
+--enable is the launch: only when the owner has said to go live.
 """
 from __future__ import annotations
 
@@ -87,6 +90,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("content")
     ap.add_argument("--execute", action="store_true", help="write to TikTok (all DISABLED); default is a dry run")
+    ap.add_argument("--start", help="ad group start, UTC 'YYYY-MM-DD HH:MM:SS' (default: now)")
+    ap.add_argument("--enable", action="store_true", help="create campaign, ad groups and ads ON (owner's go-live only)")
     a = ap.parse_args()
     c = json.loads(Path(a.content).read_text())
     tt, tid, ads = c["tiktok"], c["test_id"], c["ads"]
@@ -132,6 +137,7 @@ def main():
     st = json.loads(state_p.read_text()) if state_p.exists() else {"test_id": tid, "ads": {}}
     save = lambda: state_p.write_text(json.dumps(st, indent=2))
     rid = lambda: str(time.time_ns() // 1000)
+    status = "ENABLE" if a.enable else "DISABLE"
 
     if not st.get("cta_portfolio_id"):
         recs = api.get("creative/cta/recommend/", {"new_version": True, "objective_type": "WEB_CONVERSIONS", "promotion_type": "WEBSITE",
@@ -150,7 +156,7 @@ def main():
                {"budget_optimize_on": True, "budget_mode": "BUDGET_MODE_DYNAMIC_DAILY_BUDGET", "budget": tt["daily_budget_usd"]})})["campaign_id"]
         save()
         print("campaign", st["campaign_id"])
-    start = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    start = a.start or datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
     for ad in ads:
         key = ad["label"]
         rec = st["ads"].setdefault(key, {})
@@ -164,7 +170,7 @@ def main():
                 "placement_type": "PLACEMENT_TYPE_NORMAL", "placements": ["PLACEMENT_TIKTOK"],
                 "targeting_optimization_mode": "AUTOMATIC",
                 "targeting_spec": {"location_ids": tt["location_ids"], "spc_audience_age": tt["age"]},
-                "schedule_type": "SCHEDULE_FROM_NOW", "schedule_start_time": start, "operation_status": "DISABLE",
+                "schedule_type": "SCHEDULE_FROM_NOW", "schedule_start_time": start, "operation_status": status,
                 **({"budget_mode": "BUDGET_MODE_DYNAMIC_DAILY_BUDGET", "budget": tt["adgroup_budget_usd"]}
                    if tt.get("adgroup_budget_usd") else {})})["adgroup_id"]
             save()
@@ -182,17 +188,21 @@ def main():
                **({"identity_authorized_bc_id": tt["identity_bc_id"]} if tt.get("identity_bc_id") else {})}
         cfg = {"call_to_action_id": st["cta_portfolio_id"], "creative_auto_add_toggle": False,
                "creative_auto_enhancement_strategy_list": []}
-        if tt.get("utm"):
-            cfg["utm_params"] = [{"key": k, "value": v} for k, v in {**tt["utm"], "utm_content": key}.items()]
+        q = urllib.parse.parse_qsl(urllib.parse.urlparse(ad["tt_url"]).query)   # utm_params must match the URL's
+        if q:
+            cfg["utm_params"] = [{"key": k, "value": v} for k, v in q]
         rec["ad_id"] = api.post("smart_plus/ad/create/", {
-            "adgroup_id": rec["adgroup_id"], "ad_name": key, "operation_status": "DISABLE",
+            "adgroup_id": rec["adgroup_id"], "ad_name": key, "operation_status": status,
             "creative_list": [{"creative_info": {"ad_format": "SINGLE_VIDEO", **idn, "video_info": {"video_id": m["video_id"]},
                                                  "image_info": [{"web_uri": m["image_id"]}]}} for m in vids.values()],
             "ad_text_list": [{"ad_text": t} for t in ad["tiktok"]["ad_texts"]],
             "landing_page_url_list": [{"landing_page_url": ad["tt_url"]}],
             "ad_configuration": cfg})["smart_plus_ad_id"]
         save()
-        print(f"  ✓ {key} adgroup={rec['adgroup_id']} ad={rec['ad_id']}")
+        print(f"  ✓ {key} adgroup={rec['adgroup_id']} ad={rec['ad_id']} {status} start {start} UTC")
+    if a.enable:
+        api.post("smart_plus/campaign/status/update/", {"campaign_ids": [st["campaign_id"]], "operation_status": "ENABLE"})
+        print("campaign", st["campaign_id"], "ENABLED")
     print(f"state -> {state_p}\nReview: https://ads.tiktok.com/i18n/perf/campaign?aadvid={tt['advertiser_id']}")
     return 0
 

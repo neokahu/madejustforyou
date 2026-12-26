@@ -115,3 +115,14 @@ not tofuai". Campaign **1885603426958466** "PFN - C0 - Grandma vs Laughing man",
 TikTok photofigure advertiser funded ($200 USD, ~4 days at $50/day; playbook says judge at 7 days, so top up ~day 3).
 Meta campaign 120254239940780556 PAUSED, TikTok campaign 1885603426958466 DISABLED. Owner: "leave it, waiting for task
 owner approval". Do not enable either until the owner says so.
+
+## 2026-12-26: UTMs + go-live schedule (owner: "add utm ... ?utm_campaign=c-12572-1, c-12572-2. then schedule to active ads on next day, since they all gmt -8")
+- Links: grandma `realistic-family-figurine?utm_campaign=c-12572-1`, laughing man `caricature-personal-figurine?utm_campaign=c-12572-2`.
+- **TikTok: LIVE-SCHEDULED.** Start Sat 2026-12-26 00:00 GMT-8 (08:00 UTC). The first ad groups had start "now" and TikTok
+  refuses to move a start time that has passed, so they were deleted (never ran) and recreated with the start time,
+  created ON: ad group 1885611787141234 Grandma -> ad 1885611790478338; ad group 1885611791861794 Laughing man -> ad
+  1885611793040529; campaign 1885603426958466 ENABLED. Ads in TikTok review at creation. $25/day each, $200 balance.
+- **Meta: NOT changed.** The system-user token lost access to act_725748819027455 (me/adaccounts empty; "#200 Ad account
+  owner has NOT grant ads_management or ads_read"). Owner to re-assign the ad account to the system user (Business
+  Settings, business 507093377789606, Full control), then: link swap via `upload_round.py <file> --execute --update-copy`,
+  ad set start_time 2026-12-26T00:00:00-0800, set campaign + ad sets + ads ACTIVE.
