@@ -4,8 +4,13 @@
 Reads the same campaign file as upload_round.py (ads[]: label = ad key, adset_name, video_916, product_url, and a
 "tiktok" block per ad with ad_text) plus a top-level "tiktok" block:
   {"advertiser_id", "pixel_id", "identity_id", "identity_type": "TT_USER" | "BC_AUTH_TT", "identity_bc_id" (for BC_AUTH_TT), "daily_budget_usd", "location_ids",
-   "age": "OVER_TWENTY_FIVE", "optimization_event": "SHOPPING", "cta": "Shop now"}
-Structure: 1 campaign (CBO, daily budget) -> one ad group per ad -> one Spark (Push) single-video ad named with its ad key.
+   "age": "OVER_TWENTY_FIVE", "optimization_event": "SHOPPING", "cta": "Shop now",
+   "adgroup_budget_usd" (set: one daily budget per ad group, CBO off; unset: CBO on daily_budget_usd),
+   "utm": {"utm_source": ..., ...} (appended to every landing URL, utm_content = the ad key)}
+Per ad, "tiktok": {"ad_texts": [1-5 texts, <= 100 chars, <= 60 recommended], "videos": [9:16 files]} (videos default
+to [video_916]).
+Structure: 1 campaign -> one ad group per ad -> one Spark (Push) ad named with its ad key, holding every video of
+that concept as a creative (TikTok wants several per ad group; see TIKTOK-ADS-PLAYBOOK.md).
 Placement TikTok only; automatic creative add-ons and enhancements off so the video and text run as built.
 Optimization is a purchase event only (owner rule: never add to cart).
 
@@ -24,6 +29,7 @@ import urllib.parse
 import urllib.request
 import uuid
 from datetime import datetime, timezone
+from urllib.parse import urlencode
 from pathlib import Path
 
 import upload_draft as U
@@ -89,17 +95,32 @@ def main():
     if tt.get("optimization_event") not in PURCHASE_EVENTS:
         errs.append(f"tiktok.optimization_event is {tt.get('optimization_event')!r}: every campaign optimizes for purchase")
     for ad in ads:
-        if not (U.REPO / ad["video_916"]).exists():
-            errs.append(f"{ad['label']}: missing {ad['video_916']}")
-        txt = ad.get("tiktok", {}).get("ad_text", "")
-        if not 1 <= len(txt) <= 100:
-            errs.append(f"{ad['label']}: tiktok.ad_text must be 1-100 chars (is {len(txt)})")
+        t = ad.setdefault("tiktok", {})
+        t.setdefault("videos", [ad["video_916"]])
+        t.setdefault("ad_texts", [t["ad_text"]] if t.get("ad_text") else [])
+        for v in t["videos"]:
+            if not (U.REPO / v).exists():
+                errs.append(f"{ad['label']}: missing {v}")
+        if not 1 <= len(t["ad_texts"]) <= 5:
+            errs.append(f"{ad['label']}: 1-5 ad texts needed")
+        for txt in t["ad_texts"]:
+            if not 1 <= len(txt) <= 100:
+                errs.append(f"{ad['label']}: ad text must be 1-100 chars (is {len(txt)}): {txt}")
+            elif len(txt) > 60:
+                print(f"  warn {ad['label']}: ad text over 60 chars ({len(txt)}): {txt}")
+        ad["tt_url"] = ad["product_url"] + ("?" + urlencode({**tt["utm"], "utm_content": ad["label"]}) if tt.get("utm") else "")
     if errs:
         sys.exit("CHECK FAILED:\n  " + "\n  ".join(errs))
-    print(f"{tid} TikTok: 1 Smart+ Sales campaign (DISABLED) · CBO ${tt['daily_budget_usd']}/day · {len(ads)} ad groups · "
+    budget = (f"${tt['adgroup_budget_usd']}/day per ad group (CBO off)" if tt.get("adgroup_budget_usd")
+              else f"CBO ${tt['daily_budget_usd']}/day")
+    print(f"{tid} TikTok: 1 Smart+ Sales campaign (DISABLED) on {tt['advertiser_id']} · {budget} · {len(ads)} ad groups · "
           f"locations {tt['location_ids']} age {tt['age']} · {tt['optimization_event']} on pixel {tt['pixel_id']} · TikTok placement only")
     for ad in ads:
-        print(f"  {ad['label']} | {ad['tiktok']['ad_text']} | {ad['product_url']} | {Path(ad['video_916']).name}")
+        print(f"  {ad['label']} | {ad['tt_url']}")
+        for v in ad["tiktok"]["videos"]:
+            print(f"      video {Path(v).name}")
+        for txt in ad["tiktok"]["ad_texts"]:
+            print(f"      text  ({len(txt)}) {txt}")
     if not a.execute:
         print("dry run: nothing written. Add --execute.")
         return 0
@@ -124,8 +145,9 @@ def main():
     if not st.get("campaign_id"):
         st["campaign_id"] = api.post("smart_plus/campaign/create/", {
             "request_id": rid(), "campaign_name": c["campaign"].get("name", tid), "objective_type": "WEB_CONVERSIONS",
-            "sales_destination": "WEBSITE", "budget_optimize_on": True, "budget_mode": "BUDGET_MODE_DYNAMIC_DAILY_BUDGET",
-            "budget": tt["daily_budget_usd"], "operation_status": "DISABLE"})["campaign_id"]
+            "sales_destination": "WEBSITE", "operation_status": "DISABLE",
+            **({"budget_optimize_on": False, "budget_mode": "BUDGET_MODE_INFINITE"} if tt.get("adgroup_budget_usd") else
+               {"budget_optimize_on": True, "budget_mode": "BUDGET_MODE_DYNAMIC_DAILY_BUDGET", "budget": tt["daily_budget_usd"]})})["campaign_id"]
         save()
         print("campaign", st["campaign_id"])
     start = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
@@ -142,24 +164,33 @@ def main():
                 "placement_type": "PLACEMENT_TYPE_NORMAL", "placements": ["PLACEMENT_TIKTOK"],
                 "targeting_optimization_mode": "AUTOMATIC",
                 "targeting_spec": {"location_ids": tt["location_ids"], "spc_audience_age": tt["age"]},
-                "schedule_type": "SCHEDULE_FROM_NOW", "schedule_start_time": start, "operation_status": "DISABLE"})["adgroup_id"]
+                "schedule_type": "SCHEDULE_FROM_NOW", "schedule_start_time": start, "operation_status": "DISABLE",
+                **({"budget_mode": "BUDGET_MODE_DYNAMIC_DAILY_BUDGET", "budget": tt["adgroup_budget_usd"]}
+                   if tt.get("adgroup_budget_usd") else {})})["adgroup_id"]
             save()
-        if not rec.get("video_id"):
-            rec["video_id"] = api.upload_video(U.REPO / ad["video_916"], f"{key}_916")
-            save()
-        if not rec.get("image_id"):
-            rec["image_id"] = api.cover_image(rec["video_id"], f"{key}_cover")
-            save()
+        vids = rec.setdefault("videos", {})
+        for v in ad["tiktok"]["videos"]:
+            name = Path(v).stem
+            m = vids.setdefault(name, {})
+            if not m.get("video_id"):
+                m["video_id"] = api.upload_video(U.REPO / v, f"{key}_{name}"[:100])
+                save()
+            if not m.get("image_id"):
+                m["image_id"] = api.cover_image(m["video_id"], f"{key}_{name}_cover"[:100])
+                save()
+        idn = {"identity_type": tt["identity_type"], "identity_id": tt["identity_id"],
+               **({"identity_authorized_bc_id": tt["identity_bc_id"]} if tt.get("identity_bc_id") else {})}
+        cfg = {"call_to_action_id": st["cta_portfolio_id"], "creative_auto_add_toggle": False,
+               "creative_auto_enhancement_strategy_list": []}
+        if tt.get("utm"):
+            cfg["utm_params"] = [{"key": k, "value": v} for k, v in {**tt["utm"], "utm_content": key}.items()]
         rec["ad_id"] = api.post("smart_plus/ad/create/", {
             "adgroup_id": rec["adgroup_id"], "ad_name": key, "operation_status": "DISABLE",
-            "creative_list": [{"creative_info": {"ad_format": "SINGLE_VIDEO", "identity_type": tt["identity_type"],
-                                                 "identity_id": tt["identity_id"], "video_info": {"video_id": rec["video_id"]},
-                                                 **({"identity_authorized_bc_id": tt["identity_bc_id"]} if tt.get("identity_bc_id") else {}),
-                                                 "image_info": [{"web_uri": rec["image_id"]}]}}],
-            "ad_text_list": [{"ad_text": ad["tiktok"]["ad_text"]}],
-            "landing_page_url_list": [{"landing_page_url": ad["product_url"]}],
-            "ad_configuration": {"call_to_action_id": st["cta_portfolio_id"], "creative_auto_add_toggle": False,
-                                 "creative_auto_enhancement_strategy_list": []}})["smart_plus_ad_id"]
+            "creative_list": [{"creative_info": {"ad_format": "SINGLE_VIDEO", **idn, "video_info": {"video_id": m["video_id"]},
+                                                 "image_info": [{"web_uri": m["image_id"]}]}} for m in vids.values()],
+            "ad_text_list": [{"ad_text": t} for t in ad["tiktok"]["ad_texts"]],
+            "landing_page_url_list": [{"landing_page_url": ad["tt_url"]}],
+            "ad_configuration": cfg})["smart_plus_ad_id"]
         save()
         print(f"  ✓ {key} adgroup={rec['adgroup_id']} ad={rec['ad_id']}")
     print(f"state -> {state_p}\nReview: https://ads.tiktok.com/i18n/perf/campaign?aadvid={tt['advertiser_id']}")

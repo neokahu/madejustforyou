@@ -1,5 +1,5 @@
 {
- "_comment": "PhotoFigure first Meta campaign, owner-confirmed 2026-12-26: US, 25-65+, CBO $50/day, 2 ad sets x 1 ad, Purchase, all PAUSED. Copy from PFN-C01-V2V and PFN-TT-V2V ad-content.json. Upload: marketing/facebook-ads/engine/upload_round.py <this file> --execute. Instagram identity = page-backed account of the PhotoFigure page (no own IG account). TikTok block: owner-confirmed 2026-12-26 (US, 25+, CBO $50/day, Complete Payment), identity = the owner's renamed TikTok account; upload with engine/tiktok_upload.py.",
+ "_comment": "PhotoFigure first Meta campaign, owner-confirmed 2026-12-26: US, 25-65+, CBO $50/day, 2 ad sets x 1 ad, Purchase, all PAUSED. Copy from PFN-C01-V2V and PFN-TT-V2V ad-content.json. Upload: marketing/facebook-ads/engine/upload_round.py <this file> --execute. Instagram identity = page-backed account of the PhotoFigure page (no own IG account). TikTok block: owner-confirmed 2026-12-26 (US, 25+, CBO $50/day, Complete Payment), identity = the owner's renamed TikTok account; upload with engine/tiktok_upload.py. 2026-12-26 owner: TikTok on the photofigure advertiser (USD), items 1-5 of the playbook gaps: $25/day per ad group (CBO off), TikTok-safe cuts + grandma 15 s, ad texts <= 60 chars (3 per ad), UTM.",
  "test_id": "PFN-C0",
  "product_id": "PFN",
  "product_name": "PhotoFigure",
@@ -75,7 +75,15 @@
    "video_916": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-9x16-music.mp4",
    "video_45": "products/photofigure-figurine/ads/PFN-C01-V2V/cuts/PFN-C01-grandma-FINAL-4x5-music.mp4",
    "tiktok": {
-    "ad_text": "The room went quiet. Then Grandma held Grandpa and Max again, from one old photo."
+    "videos": [
+     "products/photofigure-figurine/ads/PFN-C0-TIKTOK/cuts/PFN-C01-grandma-TT-9x16.mp4",
+     "products/photofigure-figurine/ads/PFN-C0-TIKTOK/cuts/PFN-C01-grandma-TT15-9x16.mp4"
+    ],
+    "ad_texts": [
+     "Grandma held Grandpa and Max again, from one old photo.",
+     "A gift that gave Grandma her family back.",
+     "One old photo. One small figure. One quiet moment."
+    ]
    }
   },
   {
@@ -93,22 +101,34 @@
    "video_916": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-9x16.mp4",
    "video_45": "products/photofigure-figurine/ads/PFN-TT-V2V/cuts/PFN-TT-laughing-man-4x5.mp4",
    "tiktok": {
-    "ad_text": "The gift that broke the room. A tiny figurine of himself, made from one photo."
+    "videos": [
+     "products/photofigure-figurine/ads/PFN-C0-TIKTOK/cuts/PFN-TT-laughing-man-TT-9x16.mp4"
+    ],
+    "ad_texts": [
+     "The joke gift that turned out to be him.",
+     "He laughed until he doubled over.",
+     "A tiny figurine of himself, from one photo."
+    ]
    }
   }
  ],
  "tiktok": {
-  "advertiser_id": "7663414697082339346",
+  "advertiser_id": "7721984006866354197",
   "pixel_id": "7721988328874704903",
   "identity_type": "BC_AUTH_TT",
   "identity_id": "ccfdc17f-b9d7-5ddb-aac4-b8a8fd5fac75",
-  "daily_budget_usd": 50,
   "location_ids": [
    "6252001"
   ],
   "age": "OVER_TWENTY_FIVE",
   "optimization_event": "SHOPPING",
   "cta": "Shop now",
-  "identity_bc_id": "7663414913194131464"
+  "identity_bc_id": "7663414913194131464",
+  "adgroup_budget_usd": 25,
+  "utm": {
+   "utm_source": "tiktok",
+   "utm_medium": "paid",
+   "utm_campaign": "PFN-C0"
+  }
  }
 }

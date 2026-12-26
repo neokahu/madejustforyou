@@ -95,3 +95,18 @@ SGD, Asia/Singapore, funded from Payment Portfolio 7664150973127983879 (100 SGD 
 BC_AUTH_TT ccfdc17f-b9d7-5ddb-aac4-b8a8fd5fac75, PhotoFigure (@photofigure.net), logo avatar, can push video, on both
 advertisers. Mock preview (no ad made) passed. Campaign file now points at TOFUAI 7663414697082339346 with this identity.
 Still open before the rebuild: SGD budget and the playbook changes (TIKTOK-ADS-PLAYBOOK.md gaps).
+
+## TikTok: REBUILT 2026-12-26 on photofigure advertiser 7721984006866354197 (all DISABLED)
+Owner: "do items 1-5" of the playbook gaps (break-even CPA skipped: "just testing"), then "setup on account photofigure one,
+not tofuai". Campaign **1885603426958466** "PFN - C0 - Grandma vs Laughing man", Smart+ Sales, CBO off.
+- Ad group 1885603428089010 Grandma, $25/day -> ad 1885603450595362 `PFN-001_C0_K01X1-H01_E0_v01`: 2 videos
+  (grandma TT 27.8 s, grandma TT15 15.5 s), 3 texts.
+- Ad group 1885603454476466 Laughing man, $25/day -> ad 1885603465440321 `PFN-002_C0_K01X1-H01_E0_v01`: 1 video
+  (laughing man TT 15.1 s), 3 texts.
+- Both: US, 25+, TikTok only, Complete Payment on pixel 7721988328874704903, identity PhotoFigure (@photofigure.net,
+  BC_AUTH_TT), CTA Shop now, auto-add and enhancements off, UTM utm_source=tiktok&utm_medium=paid&utm_campaign=PFN-C0
+  &utm_content=<ad key>.
+- TikTok cuts: `PFN-C0-TIKTOK/cuts/` from `PFN-C0-TIKTOK/tiktok_cuts.py` (edit only): captions and end card kept above
+  y 1260 and left of the right-side buttons; grandma 15 s = one 3.6 s window per caption beat + end card (no S4 shot).
+- The laughing-man Meta cut already had captions (ADS.md note was stale).
+- Photofigure advertiser has no balance (owner, 2026-12-26): fund it before enabling.

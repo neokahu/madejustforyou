@@ -20,7 +20,7 @@ from one photo (caricature: one clear front-facing photo); gift message at check
 
 ## Laughing man
 - Story: owner's 12 s remake; dissolve into the end card with this ad's caricature figure, tagline
-  "Your photo, turned into them.". Captions: NOT YET (owner check pending: does the figure read as him?).
+  "Your photo, turned into them.". Captions: 4 cards (in the cut; see tt_build.py CARDS).
 - Music: Lyria 3.5 take 1225 (playful ukulele), music only, -16 LUFS. $0.11 (+ $0.11 unused take).
 - 4:5: one crop window (y 110), native 4:5 end card.
 
