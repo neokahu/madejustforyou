@@ -110,3 +110,8 @@ not tofuai". Campaign **1885603426958466** "PFN - C0 - Grandma vs Laughing man",
   y 1260 and left of the right-side buttons; grandma 15 s = one 3.6 s window per caption beat + end card (no S4 shot).
 - The laughing-man Meta cut already had captions (ADS.md note was stale).
 - Photofigure advertiser has no balance (owner, 2026-12-26): fund it before enabling.
+
+## Status 2026-12-26: READY, NOT LIVE, waiting for the task owner's approval
+TikTok photofigure advertiser funded ($200 USD, ~4 days at $50/day; playbook says judge at 7 days, so top up ~day 3).
+Meta campaign 120254239940780556 PAUSED, TikTok campaign 1885603426958466 DISABLED. Owner: "leave it, waiting for task
+owner approval". Do not enable either until the owner says so.
