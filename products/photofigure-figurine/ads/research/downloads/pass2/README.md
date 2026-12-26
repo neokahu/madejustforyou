@@ -6,6 +6,8 @@ crying gift, custom statue, 3D printed family figure. 138 new videos (not in pas
 `../../apify-gift-videos-2026-12-26-pass2.json`. Kept: real family reaction + a gift we can swap for a figure; dropped
 ads, puppies, blind boxes, sports bobbleheads. Reference only, never reposted; media git-ignored.
 
+**Owner 2026-12-26: skip 3, 4, 5, 10, 11, 13, 14** (moved to `skipped/`). Kept: 1, 2, 6, 7, 8, 9, 12, 15, 16, 17.
+
 | # | File | Views | Len | What |
 |---|---|---|---|---|
 | 1 | 01_TikTok_belladavidson21_7664182681806179605.mp4 | 13.9M | 14s | Grandpa overjoyed by a small gift, "best present" |
