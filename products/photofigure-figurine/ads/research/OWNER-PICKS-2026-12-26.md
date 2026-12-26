@@ -21,5 +21,5 @@ The owner watched the downloads and put the picks in Google Drive folder **"Task
 | 14 | Build-a-Bear with grandpa's voice (63K) | research/downloads/TikTok_viralmytv_7445903055767260449.mp4 |
 
 Not picked: the 3 Instagram downloads, my_woolever_friend, the 90-year-old grandma doll (YouTube).
-Each pick is built through the swap pipeline (scripts/pipeline/V2V-SWAP-PIPELINE.md): motion read, one sample frame
-for the owner's OK, then the rest.
+These are for **other staff** to remake (owner 2026-12-26: "I already picked an uploaded to drive, for other staff remake
+videos"). Not a build queue for this repo's agents; do not start swap builds on them unless the owner asks.
