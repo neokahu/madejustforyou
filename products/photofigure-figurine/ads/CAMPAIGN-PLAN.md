@@ -83,3 +83,10 @@ Complete Payment appeared on pixel 7721988328874704903 after the owner's test or
 1885602095519826 `PFN-002_C0_K01X1-H01_E0_v01`. Spark (push) under the owner's renamed TikTok account, CTA "Shop now",
 auto-add creatives and auto enhancements off. Ids in reports/PFN-C0-tiktok-ids.json. Not yet checked against a TikTok
 best-practice doc (none exists in the repo; the FB side follows FB-ADS-PLAYBOOK.md).
+
+## TikTok: DELETED 2026-12-26 (owner: "delete all ads you create on tiktok, since its wrong profile name")
+Campaign 1885565070770257 deleted on advertiser 7721984006866354197 (its 2 ad groups and 2 ads went with it). Uploaded videos,
+covers and the CTA portfolio stay in that account's library. Owner wants the rebuild on **TOFUAI_ADV_001 (7663414697082339346)**:
+SGD, Asia/Singapore, funded from Payment Portfolio 7664150973127983879 (100 SGD cash, budget manager Unlimited); same pixel
+7721988328874704903 (Complete Payment present) is shared there. Waiting on: TikTok profile showing the new @username in ads
+(API still returns ethanvu739 and the old avatar), and the daily budget in SGD (67 SGD = ~$50, or 50 SGD).
