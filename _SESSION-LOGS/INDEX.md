@@ -10,6 +10,10 @@ _SESSION-LOGS/
   sessions/<YYYY-MM-DD-slug>.md ← full detailed per-session logs
 ```
 
+> **2026-12-26: all PhotoFigure work moved to its own hub** `~/Desktop/projects-restored/photofigure/` (ads, builds,
+> campaigns, research, brand kit, session logs in `ads/history/`). Paths below that start `products/photofigure-figurine/`
+> now live there (see `ads/README.md` in the hub). PhotoFigure ads are LIVE from 2026-12-26 00:00 GMT-8 on Meta and TikTok.
+
 ## ⏸ RESUME HERE  (as of 2026-12-26: PhotoFigure ads built, not uploaded)
 
 **Read first:** `sessions/2026-12-25-photofigure-ads-dashboard-model-tests.md`, then `products/photofigure-figurine/ads/ADS.md` and `CAMPAIGN-PLAN.md`.

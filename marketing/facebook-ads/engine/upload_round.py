@@ -66,6 +66,18 @@ def creative_spec(content, ad, vids, thumbs):
             "degrees_of_freedom_spec": json.dumps(dof)}
 
 
+
+def state_dir(content_path, content):
+    """Where this campaign's saved ids live: <campaign file dir>/<"state_dir"> if the file names one (campaigns kept
+    in another repo, e.g. the PhotoFigure hub), else marketing/facebook-ads/reports/. A wrong place means a rerun
+    creates a second campaign, so the folder must already exist."""
+    if content.get("state_dir"):
+        d = (Path(content_path).resolve().parent / content["state_dir"])
+        if not d.is_dir():
+            sys.exit(f"state_dir {d} does not exist")
+        return d
+    return U.REPORTS
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("content")
@@ -94,7 +106,7 @@ def main():
     env = U.load_env(U.ENV_PATH)
     up = U.Uploader(env["META_SYSTEM_USER_TOKEN"], env["META_AD_ACCOUNT_ID"], env.get("META_API_VERSION", "v26.0"))
     U.REPORTS.mkdir(exist_ok=True)
-    state_p = U.REPORTS / f"{tid}-draft-ids.json"
+    state_p = state_dir(a.content, content) / f"{tid}-draft-ids.json"
     st = json.loads(state_p.read_text()) if state_p.exists() else {"test_id": tid, "ads": {}}
     save = lambda: state_p.write_text(json.dumps(st, indent=2))
     if not st.get("campaign_id"):

@@ -71,3 +71,4 @@ Each rule comes from a real incident; the detail is in the linked doc or session
 | Teeinblue mechanics, asset library | `research/reference/teeinblue-assets-guide.md`, `library/personalizer/ASSET-SYSTEM.md` |
 | SOPs (Vietnamese) | separate repo `../sop-docs` |
 | Verification | `scripts/verify.sh`, rules in `harness-rules.json` |
+| **PhotoFigure (photofigure.net)**: its ads, builds, campaigns, research, brand kit | Own hub `~/Desktop/projects-restored/photofigure/` (`ads/README.md`). Moved out of this repo 2026-12-26 (owner: "this correct project folder"). Ad tooling (FB/TikTok uploaders, video pipeline) stays here and is pointed at the hub by absolute path. |

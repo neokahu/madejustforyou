@@ -10,7 +10,7 @@ Reads the same campaign file as upload_round.py (ads[]: label = ad key, adset_na
 Per ad, "tiktok": {"ad_texts": [1-5 texts, <= 100 chars, <= 60 recommended], "videos": [9:16 files]} (videos default
 to [video_916]).
 Structure: 1 campaign -> one ad group per ad -> one Spark (Push) ad named with its ad key, holding every video of
-that concept as a creative (TikTok wants several per ad group; see TIKTOK-ADS-PLAYBOOK.md).
+that concept as a creative (TikTok wants several per ad group; see ~/Desktop/projects-restored/photofigure/ads/playbooks/TIKTOK-ADS-PLAYBOOK.md).
 Placement TikTok only; automatic creative add-ons and enhancements off so the video and text run as built.
 Optimization is a purchase event only (owner rule: never add to cart).
 
@@ -86,6 +86,18 @@ class TikTok:
         sys.exit(f"video {video_id}: no cover after polling")
 
 
+
+def state_dir(content_path, content):
+    """Where this campaign's saved ids live: <campaign file dir>/<"state_dir"> if the file names one (campaigns kept
+    in another repo, e.g. the PhotoFigure hub), else marketing/facebook-ads/reports/. A wrong place means a rerun
+    creates a second campaign, so the folder must already exist."""
+    if content.get("state_dir"):
+        d = (Path(content_path).resolve().parent / content["state_dir"])
+        if not d.is_dir():
+            sys.exit(f"state_dir {d} does not exist")
+        return d
+    return U.REPORTS
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("content")
@@ -133,7 +145,7 @@ def main():
     env = U.load_env(U.ENV_PATH)
     api = TikTok(env["TIKTOK_ACCESS_TOKEN"], tt["advertiser_id"])
     U.REPORTS.mkdir(exist_ok=True)
-    state_p = U.REPORTS / f"{tid}-tiktok-ids.json"
+    state_p = state_dir(a.content, c) / f"{tid}-tiktok-ids.json"
     st = json.loads(state_p.read_text()) if state_p.exists() else {"test_id": tid, "ads": {}}
     save = lambda: state_p.write_text(json.dumps(st, indent=2))
     rid = lambda: str(time.time_ns() // 1000)
