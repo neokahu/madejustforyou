@@ -90,3 +90,8 @@ covers and the CTA portfolio stay in that account's library. Owner wants the reb
 SGD, Asia/Singapore, funded from Payment Portfolio 7664150973127983879 (100 SGD cash, budget manager Unlimited); same pixel
 7721988328874704903 (Complete Payment present) is shared there. Waiting on: TikTok profile showing the new @username in ads
 (API still returns ethanvu739 and the old avatar), and the daily budget in SGD (67 SGD = ~$50, or 50 SGD).
+
+**Identity fixed 2026-12-26:** owner linked the PhotoFigure TikTok account through Business Center 7663414913194131464:
+BC_AUTH_TT ccfdc17f-b9d7-5ddb-aac4-b8a8fd5fac75, PhotoFigure (@photofigure.net), logo avatar, can push video, on both
+advertisers. Mock preview (no ad made) passed. Campaign file now points at TOFUAI 7663414697082339346 with this identity.
+Still open before the rebuild: SGD budget and the playbook changes (TIKTOK-ADS-PLAYBOOK.md gaps).

@@ -3,7 +3,7 @@
 
 Reads the same campaign file as upload_round.py (ads[]: label = ad key, adset_name, video_916, product_url, and a
 "tiktok" block per ad with ad_text) plus a top-level "tiktok" block:
-  {"advertiser_id", "pixel_id", "identity_id", "identity_type": "TT_USER", "daily_budget_usd", "location_ids",
+  {"advertiser_id", "pixel_id", "identity_id", "identity_type": "TT_USER" | "BC_AUTH_TT", "identity_bc_id" (for BC_AUTH_TT), "daily_budget_usd", "location_ids",
    "age": "OVER_TWENTY_FIVE", "optimization_event": "SHOPPING", "cta": "Shop now"}
 Structure: 1 campaign (CBO, daily budget) -> one ad group per ad -> one Spark (Push) single-video ad named with its ad key.
 Placement TikTok only; automatic creative add-ons and enhancements off so the video and text run as built.
@@ -154,6 +154,7 @@ def main():
             "adgroup_id": rec["adgroup_id"], "ad_name": key, "operation_status": "DISABLE",
             "creative_list": [{"creative_info": {"ad_format": "SINGLE_VIDEO", "identity_type": tt["identity_type"],
                                                  "identity_id": tt["identity_id"], "video_info": {"video_id": rec["video_id"]},
+                                                 **({"identity_authorized_bc_id": tt["identity_bc_id"]} if tt.get("identity_bc_id") else {}),
                                                  "image_info": [{"web_uri": rec["image_id"]}]}}],
             "ad_text_list": [{"ad_text": ad["tiktok"]["ad_text"]}],
             "landing_page_url_list": [{"landing_page_url": ad["product_url"]}],

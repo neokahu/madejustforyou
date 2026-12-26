@@ -98,16 +98,17 @@
   }
  ],
  "tiktok": {
-  "advertiser_id": "7721984006866354197",
+  "advertiser_id": "7663414697082339346",
   "pixel_id": "7721988328874704903",
-  "identity_type": "TT_USER",
-  "identity_id": "4e4ae47b-aab9-5181-9984-949556434846",
+  "identity_type": "BC_AUTH_TT",
+  "identity_id": "ccfdc17f-b9d7-5ddb-aac4-b8a8fd5fac75",
   "daily_budget_usd": 50,
   "location_ids": [
    "6252001"
   ],
   "age": "OVER_TWENTY_FIVE",
   "optimization_event": "SHOPPING",
-  "cta": "Shop now"
+  "cta": "Shop now",
+  "identity_bc_id": "7663414913194131464"
  }
 }
