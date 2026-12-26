@@ -126,3 +126,6 @@ owner approval". Do not enable either until the owner says so.
   owner has NOT grant ads_management or ads_read"). Owner to re-assign the ad account to the system user (Business
   Settings, business 507093377789606, Full control), then: link swap via `upload_round.py <file> --execute --update-copy`,
   ad set start_time 2026-12-26T00:00:00-0800, set campaign + ad sets + ads ACTIVE.
+
+**Meta ON HOLD (owner 2026-12-26: "sth wrong with account. keep meta on hold").** Do not touch the Meta campaign until the
+owner says the account is fixed.
