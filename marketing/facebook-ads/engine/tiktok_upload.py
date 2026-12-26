@@ -158,7 +158,7 @@ def main():
             "ad_text_list": [{"ad_text": ad["tiktok"]["ad_text"]}],
             "landing_page_url_list": [{"landing_page_url": ad["product_url"]}],
             "ad_configuration": {"call_to_action_id": st["cta_portfolio_id"], "creative_auto_add_toggle": False,
-                                 "creative_auto_enhancement_strategy_list": []}})["ad_id"]
+                                 "creative_auto_enhancement_strategy_list": []}})["smart_plus_ad_id"]
         save()
         print(f"  ✓ {key} adgroup={rec['adgroup_id']} ad={rec['ad_id']}")
     print(f"state -> {state_p}\nReview: https://ads.tiktok.com/i18n/perf/campaign?aadvid={tt['advertiser_id']}")

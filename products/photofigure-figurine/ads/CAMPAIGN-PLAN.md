@@ -76,9 +76,10 @@ $50 daily vs lifetime, then show the full plan for the owner yes.
   (now supports CBO via campaign.daily_budget_usd and per-ad product_url); ids in `marketing/facebook-ads/reports/PFN-C0-draft-ids.json`.
 - Ads Manager: https://adsmanager.facebook.com/adsmanager/manage/ads?act=725748819027455&selected_campaign_ids=120254239940780556
 
-## TikTok: partly built 2026-12-26 (all DISABLED)
-Owner renamed the TikTok profile (identity TT_USER 4e4ae47b-..., API still shows "ethanvu739") and said create. Campaign
-**1885565070770257** (Smart+ Sales, CBO $50/day) + "Shop now" CTA portfolio exist; ad groups refused: pixel 7721988328874704903
-has no Complete Payment (SHOPPING) event (only Page View, View Content, Add to Cart, custom "personalize"; set up via GTM).
-Owner to add Complete Payment, then rerun `engine/tiktok_upload.py products/photofigure-figurine/ads/meta-c0-campaign.json --execute`
-(resumes from reports/PFN-C0-tiktok-ids.json). Never fall back to Add to Cart.
+## TikTok: UPLOADED 2026-12-26 (all DISABLED)
+Complete Payment appeared on pixel 7721988328874704903 after the owner's test order. Campaign **1885565070770257**
+"PFN - C0 - Grandma vs Laughing man" (Smart+ Sales, CBO $50/day). Ad groups (US, 25+, TikTok placement, Complete Payment):
+1885602052018306 Grandma -> ad 1885602063223890 `PFN-001_C0_K01X1-H01_E0_v01`; 1885602088808498 Laughing man -> ad
+1885602095519826 `PFN-002_C0_K01X1-H01_E0_v01`. Spark (push) under the owner's renamed TikTok account, CTA "Shop now",
+auto-add creatives and auto enhancements off. Ids in reports/PFN-C0-tiktok-ids.json. Not yet checked against a TikTok
+best-practice doc (none exists in the repo; the FB side follows FB-ADS-PLAYBOOK.md).
