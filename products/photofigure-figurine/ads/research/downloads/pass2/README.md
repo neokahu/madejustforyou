@@ -6,7 +6,7 @@ crying gift, custom statue, 3D printed family figure. 138 new videos (not in pas
 `../../apify-gift-videos-2026-12-26-pass2.json`. Kept: real family reaction + a gift we can swap for a figure; dropped
 ads, puppies, blind boxes, sports bobbleheads. Reference only, never reposted; media git-ignored.
 
-**Owner 2026-12-26: skip 3, 4, 5, 10, 11, 13, 14** (moved to `skipped/`). Kept: 1, 2, 6, 7, 8, 9, 12, 15, 16, 17.
+**Owner 2026-12-26: skip 3, 4, 5, 10, 11, 13, 14** (moved to `skipped/`). Kept: 1, 2, 6, 7, 8, 9, 12, 15, 16, 17, then 18-20 added from the research shortlist (owner: "too few to be separate batch"; the gold-bangles video was removed, in `skipped/`).
 
 | # | File | Views | Len | What |
 |---|---|---|---|---|
@@ -27,3 +27,6 @@ ads, puppies, blind boxes, sports bobbleheads. Reference only, never reposted; m
 | 15 | 15_TikTok_ennaeiluj.uut_7588210676200377620.mp4 | 266K | 46s | Christmas photo gift of a late loved one |
 | 16 | 16_TikTok_lemonsandlucy_7580419559253937430.mp4 | 145K | 25s | Painted portrait of their dog, crying |
 | 17 | 17_TikTok_artinaperez_7640239707099548949.mp4 | 316K | 62s | Pet gift, "Martina made us all cry" |
+| 18 | 18_TikTok_sharingitwithstacey_7181658396041694510.mp4 | 4M+ | - | Widow opens a blanket made from her late husband's shirts |
+| 19 | 19_TikTok_cuddleclones_7258026669255200046.mp4 | 788K | - | Cuddle Clones montage: family members given custom plush of their pets |
+| 20 | 20_TikTok_heyyalldolls_7723259575268429086.mp4 | 1.7M | 62s | Woman gets a Lalaloopsy doll on Christmas morning |
