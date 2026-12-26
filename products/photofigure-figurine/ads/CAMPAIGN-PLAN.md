@@ -129,3 +129,13 @@ owner approval". Do not enable either until the owner says so.
 
 **Meta ON HOLD (owner 2026-12-26: "sth wrong with account. keep meta on hold").** Do not touch the Meta campaign until the
 owner says the account is fixed.
+
+## Meta LIVE-SCHEDULED 2026-12-25 21:15 PST (owner: "check fb account, its ready ... if yes then schedule the ads")
+Access restored (token sees act_725748819027455; pixel 1165428922637824 connected, last fired 2026-12-25 23:56 UTC; page
+1515508598309905 published). Links swapped to UTM creatives (`upload_round.py --update-copy`). Ad set start times had
+passed, so each ad set was deep-copied (`POST /{adset}/copies`, NO_RENAME) with start 2026-12-26T00:00:00-0800 and the
+originals deleted (never ran). Campaign 120254239940780556 ACTIVE (CBO $50/day):
+- Grandma: ad set 120254244072610556 -> ad 120254244072660556 `PFN-001_C0_K01X1-H01_E0_v01`, ?utm_campaign=c-12572-1
+- Laughing man: ad set 120254244075120556 -> ad 120254244075190556 `PFN-002_C0_K01X1-H01_E0_v01`, ?utm_campaign=c-12572-2
+Ads IN_PROCESS (Meta review) at activation. Old ad sets 120254239940870556, 120254239943690556 DELETED.
+Lesson: on Meta too, set the ad set start_time at creation; it cannot be edited once passed.
