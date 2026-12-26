@@ -14,7 +14,13 @@ _SESSION-LOGS/
 > campaigns, research, brand kit, session logs in `ads/history/`). Paths below that start `products/photofigure-figurine/`
 > now live there (see `ads/README.md` in the hub). PhotoFigure ads are LIVE from 2026-12-26 00:00 GMT-8 on Meta and TikTok.
 
-## ⏸ RESUME HERE  (as of 2026-12-26: PhotoFigure ads built, not uploaded)
+## ⏸ RESUME HERE (as of 2026-12-27: PhotoFigure live; T1 test built paused)
+
+**PhotoFigure work is in its own hub:** read `~/Desktop/projects-restored/photofigure/ads/history/2026-12-26-go-live-research-t1-test.md`.
+**NEXT (PhotoFigure):** owner's go on test T1 (2 Meta campaigns, 8 ad sets, paused) → activate; check spend daily.
+**MJ4U:** nothing in flight from this session. Valentine product leads (IDEA-0097 video sphere, video-product match) are in the product-research worktree.
+
+## ⏸ (older) RESUME  (as of 2026-12-26: PhotoFigure ads built, not uploaded)
 
 **Read first:** `sessions/2026-12-25-photofigure-ads-dashboard-model-tests.md`, then `products/photofigure-figurine/ads/ADS.md` and `CAMPAIGN-PLAN.md`.
 
