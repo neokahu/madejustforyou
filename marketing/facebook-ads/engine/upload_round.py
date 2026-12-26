@@ -55,13 +55,15 @@ def creative_spec(content, ad, vids, thumbs):
         spec.update({k: v for k, v in pm[r].items() if v})
         rules.append({"customization_spec": spec, "video_label": {"name": f"r{r}"}, "priority": i + 1})
     afs = {"videos": [{"video_id": vids[r], "thumbnail_url": thumbs[r], "adlabels": [{"name": f"r{r}"}]} for r in ("916", "45")],
-           "bodies": [{"text": ad["message"]}], "titles": [{"text": ad["headline"]}],
-           "descriptions": [{"text": ad.get("description", content["description"])}],
+           "bodies": [{"text": ad["message"]}], "titles": [{"text": t} for t in ad.get("headlines") or [ad["headline"]]],
+           "descriptions": [{"text": d} for d in ad.get("descriptions") or [ad.get("description", content["description"])]],
            "link_urls": [{"website_url": ad.get("product_url", content["product_url"])}], "call_to_action_types": [content["cta"]],
            "ad_formats": ["SINGLE_VIDEO"], "optimization_type": "PLACEMENT", "asset_customization_rules": rules,
            "audios": []}
     oss = {"page_id": content["page_id"], "instagram_user_id": content["instagram_user_id"]}
-    dof = {"creative_features_spec": {k: {"enroll_status": "OPT_OUT"} for k in OPTOUT}}
+    # all enhancements off by default (house rule); "auto_enhancements": true turns them all on (owner-approved tests only)
+    enroll = "OPT_IN" if content.get("auto_enhancements") else "OPT_OUT"
+    dof = {"creative_features_spec": {k: {"enroll_status": enroll} for k in OPTOUT if k not in content.get("enhancements_unsupported", [])}}
     return {"name": ad["label"], "object_story_spec": json.dumps(oss), "asset_feed_spec": json.dumps(afs),
             "degrees_of_freedom_spec": json.dumps(dof)}
 
@@ -94,7 +96,7 @@ def main():
     budget = (f"CBO ${cbo}/day shared by {len(ads)} ad sets" if cbo else
               f"ABO {len(ads)} ad sets x ${aset['daily_budget_usd']}/day (= ${aset['daily_budget_usd'] * len(ads)}/day when all run)")
     print(f"{tid}: 1 campaign (PAUSED) · {budget} · {'/'.join(aset['countries'])} {aset['age_min']}-{aset['age_max']} · "
-          f"{aset['optimization_goal']} {aset.get('custom_event_type', '')} · placements {aset['placements']}")
+          f"{aset['optimization_goal']} {aset.get('custom_event_type', '')} · placements {aset.get('placements') or 'Advantage+ (automatic)'}")
     for ad in ads:
         print(f"  {ad['label']} | {ad['headline']} | {ad.get('product_url', content['product_url'])} | 9:16 {Path(ad['video_916']).name} · 4:5 {Path(ad['video_45']).name}")
     for w in warns:
@@ -117,9 +119,11 @@ def main():
         st["campaign_id"] = up._req(f"{up.a}/campaigns", camp)["id"]
         save()
         print("campaign", st["campaign_id"])
+    # no adset.placements = Advantage+ (automatic) placements; adset.advantage_audience = Advantage+ audience on
+    pl = aset.get("placements") or {}
     targeting = {"geo_locations": {"countries": aset["countries"]}, "age_min": aset["age_min"], "age_max": aset["age_max"],
-                 "publisher_platforms": [p for p in ("facebook", "instagram") if aset["placements"].get(f"{p}_positions")],
-                 **aset["placements"], "targeting_automation": {"advantage_audience": 0}}
+                 **({"publisher_platforms": [p for p in ("facebook", "instagram") if pl.get(f"{p}_positions")], **pl} if pl else {}),
+                 "targeting_automation": {"advantage_audience": 1 if aset.get("advantage_audience") else 0}}
     made = 0
     if a.update_copy:
         for ad in ads:
@@ -161,6 +165,8 @@ def main():
                      "billing_event": "IMPRESSIONS", "optimization_goal": aset["optimization_goal"],
                      "promoted_object": json.dumps({"pixel_id": aset["pixel_id"], "custom_event_type": aset["custom_event_type"]}),
                      "targeting": json.dumps(targeting)}
+            if aset.get("start_time"):       # set at creation: Meta refuses to move a start time once it has passed
+                adset["start_time"] = aset["start_time"]
             if not cbo:
                 adset.update({"daily_budget": int(aset["daily_budget_usd"] * 100), "bid_strategy": aset["bid_strategy"]})
             rec["adset_id"] = up._req(f"{up.a}/adsets", adset)["id"]
