@@ -847,6 +847,12 @@ def keyframe_gate(sl, st, job, sid, build=None):
                 f"0.5 s across {t} from source frames, [{{\"t\": 24.0, \"does\": \"...\"}}, ...]; the prompt follows it beat by beat")
     if build is not None:
         sw = _media_width(resolve(build, str(st.get("ref") or "")))
+        # Owner 2026-12-27 (PFN-C02 B5): frames brought down to a 576 px source made the figure "oddly blur and
+        # distorted, quality too low for normal phone camera"; a build may name a wider clip-frame width with the
+        # owner's words: "clip_frame_width": {"px": 1080, "owner": "<words>"}.
+        cfw = (sl or {}).get("clip_frame_width") or {}
+        if isinstance(cfw, dict) and str(cfw.get("owner", "")).strip() and int(cfw.get("px", 0) or 0) > sw:
+            sw = int(cfw["px"])
         for f in imgs:
             iw = _media_width(resolve(build, f))
             if sw and iw and iw > 1.1 * sw:
