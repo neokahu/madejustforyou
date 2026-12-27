@@ -888,7 +888,13 @@ def _guard_job(job_path, job):
     if turntable and str(job.get("model", "")) != TURNTABLE_MODEL:
         return True, (f"[PIPELINE-TURNTABLE] a product turntable runs on {TURNTABLE_MODEL} (routing table: product angle "
                       f"views = Seedance 2.0 Mini orbit), not {job.get('model')}")
-    need = IMAGE_STAGE if turntable else VIDEO_STAGE if is_video else IMAGE_STAGE
+    # A swap reference clip (v1 grandma 2026-12-24: the 0-24 s person swap whose last frame was Image 3 of every key
+    # frame) makes a reference for the frames, so it runs at "frames" too: a test marked "ref_clip": true. It still
+    # passes every v2v gate (refs go, pass number, inside one CUTS clip). Owner 2026-12-27: "generate video and use frames".
+    refclip = bool(is_video and (sl_t or {}).get("v2v") and any(
+        isinstance(x, dict) and str(x.get("id")) == str(job.get("shot", "")).strip() and x.get("ref_clip")
+        for x in (sl_t or {}).get("tests") or []))
+    need = IMAGE_STAGE if (turntable or refclip) else VIDEO_STAGE if is_video else IMAGE_STAGE
     if stage != need:
         return True, (f"[PIPELINE] {rel(build)} is at stage \"{stage}\"; {'video' if is_video else 'image'} jobs run only in "
                       f"\"{need}\". Run: python3 scripts/pipeline/pipeline.py status {rel(build)}")
@@ -1268,6 +1274,14 @@ def cmd_selftest():
         fails.append("guard let a turntable run on a model other than the routed orbit model")
     if "[PIPELINE] " in run_turn(TURNTABLE_MODEL):
         fails.append("guard refused a product turntable plate at stage frames")
+    sl["v2v"] = True
+    sl["tests"] = [{"id": "RC", "ref_clip": True, "time": [0, 3]}]
+    json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
+    if "[PIPELINE] " in run_turn("sd26", shot="RC"):
+        fails.append("guard refused a v2v reference clip at stage frames")
+    if "[PIPELINE-V2V]" not in run_turn("sd26", shot="RC"):
+        fails.append("guard let a v2v reference clip skip the swap gates")
+    sl.pop("v2v"); sl.pop("tests")
     del sl["plates"]
     json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
     # Swap key frames: Image 1 must be a frame of the take at the shot's time (owner 2026-12-27, grandma rebuild).
