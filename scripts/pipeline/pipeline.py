@@ -754,7 +754,7 @@ def v2v_gate(sl, st, job, is_video, sid, build=None):
             clips = json.load(open(cf)).get("clips") or []
             shot = next((x for x in list(sl.get("shots") or []) + list(sl.get("tests") or [])
                          if isinstance(x, dict) and str(x.get("id")) == sid), {})
-            t = shot.get("time") or []
+            t = shot.get("source_time") or shot.get("time") or []
             if len(t) != 2 or not any(c["time"][0] - 0.1 <= t[0] and t[1] <= c["time"][1] + 0.1 for c in clips):
                 return (f"[PIPELINE-V2V] shot {sid} time {t} is not inside one clip of _build/CUTS.json "
                         f"({', '.join(c['id'] + ' ' + str(c['time']) for c in clips)}): cut only where the video cuts")
@@ -781,12 +781,12 @@ def v2v_gate(sl, st, job, is_video, sid, build=None):
     # owner-approved clip (v2v-pass2) already covers; small leftovers are covered at assembly.
     allx = [x for x in list(sl.get("shots") or []) + list(sl.get("tests") or []) if isinstance(x, dict)]
     me = next((x for x in allx if str(x.get("id")) == sid), {})
-    mt = me.get("time") or []
+    mt = me.get("source_time") or me.get("time") or []
     # A deliberate redo of covered time needs the owner's words: shot/test "redo": "owner-request: <words>".
     redo = re.match(r"^owner-request:\s*\S", str(me.get("redo", "")).strip())
     if len(mt) == 2 and mt[1] > mt[0] and not redo:
         for x in allx:
-            xt = x.get("time") or []
+            xt = x.get("source_time") or x.get("time") or []
             if str(x.get("id")) != sid and f"v2v-pass2:{x.get('id')}" in go and len(xt) == 2:
                 ov = max(0.0, min(mt[1], xt[1]) - max(mt[0], xt[0]))
                 if ov >= 0.8 * (mt[1] - mt[0]):
@@ -825,7 +825,8 @@ def keyframe_gate(sl, st, job, sid, build=None):
         return None
     allx = [x for x in list(sl.get("shots") or []) + list(sl.get("tests") or []) if isinstance(x, dict)]
     me = next((x for x in allx if str(x.get("id")) == sid), {})
-    t = me.get("time") or []
+    # "source_time": where the beat sits in the source video when the edit timeline ("time") differs (a beat dropped).
+    t = me.get("source_time") or me.get("time") or []
     # Owner 2026-12-24: a generic motion line was "mediocre"; the prompt written from the real 0.5 s motion read
     # was "good. Much better". The read is stored on the shot/test as "motion_read": [{"t": s, "does": "..."}].
     mr = [m for m in me.get("motion_read") or [] if isinstance(m, dict) and str(m.get("does", "")).strip()]
@@ -911,7 +912,9 @@ def _guard_job(job_path, job):
         try:
             rj = json.load(open(os.path.join(REPO, rec["job"])))
         except Exception:
-            rj = {}
+            # 2026-12-27: after the PhotoFigure move the recipe jobs were missing and every model check was skipped.
+            return True, (f"[PIPELINE-RECIPE] recipe {name}: its job file {rec.get('job')} is missing or unreadable; "
+                          "fix the path in research/reference/approved-recipes.json")
         order = ["1k", "2k", "4k"]
         jres = str(job.get("resolution") or (job.get("input") or {}).get("resolution", "")).lower()
         rres = str(rj.get("resolution", "")).lower()
