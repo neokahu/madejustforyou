@@ -14,7 +14,13 @@ _SESSION-LOGS/
 > campaigns, research, brand kit, session logs in `ads/history/`). Paths below that start `products/photofigure-figurine/`
 > now live there (see `ads/README.md` in the hub). PhotoFigure ads are LIVE from 2026-12-26 00:00 GMT-8 on Meta and TikTok.
 
-## ⏸ RESUME HERE (as of 2026-12-27: PhotoFigure live; T1 test built paused)
+## ⏸ RESUME HERE (as of 2026-12-27 late: grandma rebuild PFN-C02 finals at owner review; T2 campaign PAUSED draft)
+1. Owner review of PFN-C02 finals; 2. research: energetic unboxing / product-reveal videos with effect transitions and upbeat music (owner request); 3. Content Lab reply on the keyframe-swap skill check; 4. T2 stays paused until the owner says; 5. owner: delete stray 'chair C' line in PIPELINE-LESSONS.md.
+Detail: `sessions/2026-12-27-grandma-rebuild-keyframe-lock-t2.md`. Lessons (incl. failed methods): `research/reference/keyframe-swap-lessons-2026-12-27.md`.
+**Suggested skills:** `keyframe-swap` before any swap/remake video work (load first); `session-handoff` at the end.
+
+### Earlier resume block
+#### (2026-12-27 earlier) PhotoFigure live; T1 test built paused
 
 **PhotoFigure work is in its own hub:** read `~/Desktop/projects-restored/photofigure/ads/history/2026-12-26-go-live-research-t1-test.md`.
 **NEXT (PhotoFigure):** owner's go on test T1 (2 Meta campaigns, 8 ad sets, paused) → activate; check spend daily.

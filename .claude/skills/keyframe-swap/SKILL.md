@@ -62,6 +62,8 @@ laughing-man room swap did. Never a separate room pass.
 - Clips: v1's clip text with the stillness line and "No sobbing, no open mouth beyond speaking."; start and end frames
   must be one continuous moment.
 
+Every failed method tested on PFN-C02, with the owner's words: `research/reference/keyframe-swap-lessons-2026-12-27.md`.
+
 ## What went wrong on PFN-C02 (2026-12-27), each now blocked
 | Invented | Blocked by |
 |---|---|
