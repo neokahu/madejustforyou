@@ -237,7 +237,7 @@
    "kind": "video",
    "model": "sd25hd",
    "source": "v1 CLIP-C2-B<n>.json (2026-12-24 05:58)",
-   "text": "Shot 1: handheld phone, slight natural drift. {setup} {motion} No sobbing, no open mouth beyond speaking. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. {Pos} face, the room and the soft phone-video look remain exactly as in @image1.",
+   "text": "Shot 1: handheld phone, slight natural drift. {setup} {motion} No sobbing, no open mouth beyond speaking. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. The figurine and its white base are one solid piece and never come apart. {Pos} face, the room and the soft phone-video look remain exactly as in @image1.",
    "slots": {
     "setup": {
      "locked": "staging",
@@ -257,6 +257,13 @@
    "images": [
     "start_frame",
     "end_frame"
+   ],
+   "changes": [
+    {
+     "at": "2026-12-27",
+     "what": "added 'The figurine and its white base are one solid piece and never come apart.'",
+     "why": "PFN-C02 B5: v1's 'lifts the figure a little' made her lift the people off the base; owner: 'now she just fucking lift the fucking figure off the fucking base?', then 'test it'"
+    }
    ]
   }
  },
