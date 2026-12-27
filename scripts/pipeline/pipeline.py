@@ -760,7 +760,9 @@ def v2v_gate(sl, st, job, is_video, sid, build=None):
         if not os.path.isfile(cf):
             return ("[PIPELINE-V2V] no _build/CUTS.json: run /usr/local/bin/python3 scripts/pipeline/v2v_cuts.py <build> "
                     "and show qa/CUTS-SHEET.jpg to the owner")
-        if is_video:
+        newscene = next((x for x in list(sl.get("shots") or []) + list(sl.get("tests") or [])
+                         if isinstance(x, dict) and str(x.get("id")) == sid and x.get("new_scene")), None)
+        if is_video and not newscene:  # a new scene (proof shot) is not cut from the source video
             clips = json.load(open(cf)).get("clips") or []
             shot = next((x for x in list(sl.get("shots") or []) + list(sl.get("tests") or [])
                          if isinstance(x, dict) and str(x.get("id")) == sid), {})
@@ -835,6 +837,8 @@ def keyframe_gate(sl, st, job, sid, build=None):
         return None
     allx = [x for x in list(sl.get("shots") or []) + list(sl.get("tests") or []) if isinstance(x, dict)]
     me = next((x for x in allx if str(x.get("id")) == sid), {})
+    if me.get("new_scene"):  # proof shot / new scene: no source motion to read
+        return None
     # "source_time": where the beat sits in the source video when the edit timeline ("time") differs (a beat dropped).
     t = me.get("source_time") or me.get("time") or []
     # Owner 2026-12-24: a generic motion line was "mediocre"; the prompt written from the real 0.5 s motion read

@@ -19,6 +19,7 @@ ROLE_OK = {  # template image role -> refs roles that may fill it
     "product": {"product"}, "source_frame": {"source_frame"}, "person": {"person"},
     "size_ref": {"keyframe", "keyframe_fixed"}, "keyframe": {"keyframe"}, "any_keyframe": {"keyframe", "keyframe_fixed"},
     "source_clip": {"source_clip"}, "cast": {"cast"}, "start_frame": {"keyframe_lowq"}, "end_frame": {"keyframe_lowq"},
+    "photo": {"photo"}, "proof_start": {"keyframe", "keyframe_lowq"},
 }
 # Free blanks may not carry instructions about images or extra edits (the way invented steps got in).
 SMUGGLE_RE = re.compile(r"(@?\bimage\s*\d|\bimage\b|\bkeep\b|\bchange\b|\breplace\b|\bmake it\b|\bturn it\b|\bignore\b)", re.I)
@@ -101,7 +102,7 @@ def main():
     job = {"kind": t["kind"], "model": t["model"], "shot": shot, "template": tid, "slots": slots, "prompt": prompt}
     if t["kind"] == "image":
         job.update(server="business", resolution="4k", aspect_ratio=t.get("aspect_ratio", "9:16"),
-                   recipe="held-figure-in-scene" if tid in ("keyframe", "keyframe_noproduct", "cast") else "fix-edit-of-approved-frame",
+                   recipe="held-figure-in-scene" if tid in ("keyframe", "keyframe_noproduct", "cast", "proof_frame") else "fix-edit-of-approved-frame",
                    reference_images=["@file:" + os.path.abspath(p) for p in images])
     else:
         job.update(seconds=seconds or 4, ratio="9:16", resolution="original", images=["@file:" + os.path.abspath(p) for p in images])

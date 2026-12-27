@@ -265,6 +265,46 @@
      "why": "PFN-C02 B5: v1's 'lifts the figure a little' made her lift the people off the base; owner: 'now she just fucking lift the fucking figure off the fucking base?', then 'test it'"
     }
    ]
+  },
+  "proof_frame": {
+   "kind": "image",
+   "model": "nano-banana-pro",
+   "aspect_ratio": "9:16",
+   "source": "v1 ending: PFN-DL-C0/_build/FF-S4-r2.json (+ the shot's locked lines, required by the pipeline)",
+   "text": "Using Image 1 as the exact figurine reference and Image 2 as the photo print, create a close-up phone photo on a dark wooden table. A large printed copy of the photo in Image 2 stands propped upright against the wall behind, slightly soft. In front of it a right hand, wrist and forearm entering from frame right, holds the figurine from Image 1 up off the table, fingers under its white round base, front view, unchanged. The figurine is small, about 12 cm tall, shorter than the hand's palm plus fingers. The figurine keeps everything from Image 1: {figure}, both on the white round base. Green plant leaves at the top right, warm window light. Real phone photo, five fingers. Size: {size}. Staging: {staging}. Light: {light}. fingers around its base, same light on hand and figurine. natural skin texture. No text.",
+   "slots": {
+    "figure": {
+     "max_words": 30
+    },
+    "size": {
+     "locked": "size"
+    },
+    "staging": {
+     "locked": "staging"
+    },
+    "light": {
+     "locked": "light"
+    }
+   },
+   "images": [
+    "product",
+    "photo"
+   ]
+  },
+  "proof_clip": {
+   "kind": "video",
+   "model": "sd25hd",
+   "source": "v1 ending: PFN-DL-C0/_build/CLIP-S4-v2.json (+ the pipeline's stillness line)",
+   "text": "Shot 1: slow arc of the camera about 15 degrees to the right around the held figure, the figure keeps the same size against the hand, the photo behind stays still. The hand holds steady with a faint natural tremble. Staging: {staging}. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. Five fingers.",
+   "slots": {
+    "staging": {
+     "locked": "staging"
+    }
+   },
+   "images": [
+    "proof_start",
+    "product"
+   ]
   }
  },
  "derived_text": {
@@ -283,6 +323,8 @@
   "cast": "the owner-approved cast portrait at the clip's width (refs role cast)",
   "start_frame": "an owner-approved key frame at source quality (refs role keyframe_lowq)",
   "end_frame": "an owner-approved key frame at source quality (refs role keyframe_lowq); same figure_angle as the start frame",
-  "any_keyframe": "any key frame (refs role keyframe or keyframe_fixed)"
+  "any_keyframe": "any key frame (refs role keyframe or keyframe_fixed)",
+  "photo": "the old family photo the figure was made from (refs role photo)",
+  "proof_start": "the owner-approved proof-shot frame (refs role keyframe or keyframe_lowq)"
  }
 }
