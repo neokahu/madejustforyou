@@ -33,6 +33,7 @@ CARD = os.path.join(HERE, "CARD.md")
 STAGES = ["brief", "read", "plan", "frames", "frames-go", "clips", "edit", "review", "done"]
 OWNER_STAGES = ("frames-go", "review")
 IMAGE_STAGE, VIDEO_STAGE = "frames", "clips"
+TURNTABLE_MODEL = "sd20minihd"
 
 # Docs every build must prove it read (READ.md quotes them verbatim). Paths from the repo root.
 READ_DOCS = [
@@ -868,7 +869,17 @@ def _guard_job(job_path, job):
         return False, None
     stage = st.get("stage")
     is_video = job.get("kind") != "image"
-    need = VIDEO_STAGE if is_video else IMAGE_STAGE
+    # Product turntable (content-lab ADR 0006, the man-dog-bench sheet): one sd20minihd orbit of the front view, stills
+    # picked as the other views. It makes references for frames, so it runs at "frames" on a plate marked
+    # "turntable": true. Owner 2026-12-27: "just pick front then create a turnaround video then screnshot it".
+    sl_t, _ = shotlist(build)
+    tplate = next((x for x in (sl_t or {}).get("plates") or [] if isinstance(x, dict)
+                   and str(x.get("id")) == str(job.get("shot", "")).strip() and x.get("turntable")), None)
+    turntable = bool(is_video and tplate)
+    if turntable and str(job.get("model", "")) != TURNTABLE_MODEL:
+        return True, (f"[PIPELINE-TURNTABLE] a product turntable runs on {TURNTABLE_MODEL} (routing table: product angle "
+                      f"views = Seedance 2.0 Mini orbit), not {job.get('model')}")
+    need = IMAGE_STAGE if turntable else VIDEO_STAGE if is_video else IMAGE_STAGE
     if stage != need:
         return True, (f"[PIPELINE] {rel(build)} is at stage \"{stage}\"; {'video' if is_video else 'image'} jobs run only in "
                       f"\"{need}\". Run: python3 scripts/pipeline/pipeline.py status {rel(build)}")
@@ -883,7 +894,8 @@ def _guard_job(job_path, job):
                            if isinstance(x, dict)]
     shots0 = {str(x.get("id")): x for x in list((sl0 or {}).get("shots") or []) + list(extra) if isinstance(x, dict)}
     sid = str(job.get("shot", "")).strip()
-    why = v2v_gate(sl0, st, job, is_video, sid, build) or (is_video and keyframe_gate(sl0, st, job, sid, build))
+    # A turntable is a product reference, not a swap of the source video: the swap gates do not apply to it.
+    why = None if turntable else (v2v_gate(sl0, st, job, is_video, sid, build) or (is_video and keyframe_gate(sl0, st, job, sid, build)))
     if why:
         return True, why
     # Owner 2026-12-22: "doing some sample first. stop generate all waste of money". Until the owner approves the
@@ -1209,6 +1221,23 @@ def cmd_selftest():
         fails.append("guard let an unlisted reference through")
     if "[PIPELINE-LOCK]" not in run_guard("image", ["ok.png"], prompt="Using Image 1 as the product, a big box."):
         fails.append("guard let a prompt through without the shot's locked size line")
+
+    def run_turn(model, shot="TURN"):  # product turntable plate (content-lab ADR 0006) runs at frames
+        job = os.path.join(b, "_build", "turn.json")
+        json.dump({"model": model, "shot": shot, "seconds": 10, "ratio": "1:1", "prompt": "turntable", "images": ["@file:ok.png"]},
+                  open(job, "w"))
+        inp = json.dumps({"tool_name": "Bash", "cwd": tmp, "tool_input": {"command": f"python3 botsd.py run {job} o.mp4"}})
+        return subprocess.run([sys.executable, guard], input=inp, capture_output=True, text=True).stdout
+    sl["plates"] = [{"id": "TURN", "turntable": True, "staging": "on a turntable"}]
+    json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
+    if "[PIPELINE] " not in run_turn(TURNTABLE_MODEL, shot="S1"):
+        fails.append("guard let an ordinary video job run at stage frames")
+    if "[PIPELINE-TURNTABLE]" not in run_turn("sd25hd"):
+        fails.append("guard let a turntable run on a model other than the routed orbit model")
+    if "[PIPELINE] " in run_turn(TURNTABLE_MODEL):
+        fails.append("guard refused a product turntable plate at stage frames")
+    del sl["plates"]
+    json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
     def run_kie(prompt=None):  # kie_run.py job: prompt and refs sit inside "input" (owner chose kie.ai 2026-12-22)
         job = os.path.join(b, "_build", "kie-job.json")
         json.dump({"kind": "image", "model": "nano-banana-pro", "shot": "S1", "recipe": "fix-edit-of-approved-frame", "input": {
