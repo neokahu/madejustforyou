@@ -132,6 +132,12 @@ Rules for each step (the guard checks the ones marked *):
 - **Beat edges are shared frames.** Beat N ends on the frame beat N+1 starts from, so the cut is invisible. Pick edge
   frames on clean moments: no motion blur, nothing half done, never inside a dissolve. Each key frame is the source frame
   edited (NBP 4K, recipe `held-figure-in-scene`), so pose and framing follow the real video.
+- **Each key frame is built on the take's own frame at that time.*** Image 1 is the source frame (or an approved earlier
+  swap of it, such as the last approved version's key frame) at the beat edge, marked `"source_t"` on its refs entry; the
+  look frame (new person, chair, room) goes as Image 2 and the figure views after it. The guard refuses a swap key frame
+  whose Image 1 is not at the shot's `source_time`. Size wording "two thirds of her head/face" is refused at plan. Why:
+  owner 2026-12-27 (PFN-C02-GM-EVERYDAY), frames built on the approved look frame copied its composition, lost the real
+  poses and drew the figure about twice v1's size: "the figure size drifting across frames", "the size was correct already".
 - **The figure is the same size in every key frame.*** Measure figure height against head height in each frame side
   by side and record it on the frame's refs entry as `"fig_head"`; the guard refuses a beat whose start and end differ
   by more than 15 %. Fix an off frame as an edit, with a correct frame as the size reference. A held 12 cm figure sits at

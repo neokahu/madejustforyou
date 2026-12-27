@@ -72,6 +72,9 @@ HELD_RE = re.compile(r"\b(hold|holds|holding|held|palm|in (his|her|their|both) h
 HELD_LINE = "fingers around its base, same light on hand and figurine"
 STILL_LINE = ("The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; "
               "it never moves by itself, only where the hands move it.")
+# 2026-12-23 couple log: "wrist to fingertip and 2/3 face = too big"; 2026-12-27 grandma rebuild: "two thirds of her head
+# height" drew the figure about twice the approved v1 size.
+BIG_SIZE_RE = re.compile(r"\b(two[- ]thirds?|2/3)\s+(of\s+)?(the\s+)?(her|his|their)?\s*(head|face)\b|\bwrist to fingertip", re.I)
 LIGHT_ID_RE = re.compile(r"(\bL[1-7]\b|#\d{3}\b)")
 SKIN_LINE = "natural skin texture"
 IDEAL_RE = re.compile(r"\b(flawless|perfect skin|airbrushed|8k|unreal engine|hyperdetailed|ultra sharp|beautiful model|"
@@ -284,6 +287,10 @@ def check_plan(build, st):
                 errs.append(f"shot {sid}: \"size\" must give the product's real size in cm AND anchor it to a body part or "
                             "an object in the same frame (\"box about 18 cm long, shorter than his hand, lower than the mug\"). "
                             "Owner 2026-12-22: 'the box looking too big'")
+            if BIG_SIZE_RE.search(sz):
+                errs.append(f"shot {sid}: \"size\" says \"{BIG_SIZE_RE.search(sz).group(0)}\": that wording drew the figure too "
+                            "big (2026-12-23 couple, 2026-12-27 grandma). Use the approved line: \"about as tall as the flat of her palm, "
+                            "about half the height of her face\", or tie it to the size in an approved frame")
             if not FACING_RE.search(stg_ := str(s.get("staging", ""))):
                 errs.append(f"shot {sid}: staging must say which way the product faces (toward the person handling it, "
                             "never the viewer). Owner: 'facing the owner, not viewer'")
@@ -957,6 +964,24 @@ def _guard_job(job_path, job):
     if sid not in shots0:
         return True, (f"[PIPELINE-SHOT] the job needs \"shot\": one of {sorted(shots0)} (the shotlist.json shot it makes); "
                       "its locked size and staging lines must be in the prompt word for word")
+    # Owner 2026-12-27 on PFN-C02-GM-EVERYDAY ("the figure size drifting across frames", "the size was correct already"):
+    # key frames built on the approved look frame copied its composition and guessed pose and size; v1's frames, each an
+    # edit of the real take's frame, held both. A swap key frame's Image 1 is a frame of the take (or an approved edit of
+    # it) at this shot's time: its refs entry carries "source_t" (seconds in the source) inside the shot's source_time.
+    me0 = shots0[sid]
+    stime = me0.get("source_time")
+    if (sl0 or {}).get("v2v") and not is_video and isinstance(stime, list) and len(stime) == 2:
+        first = os.path.basename(str((list(job.get("images") or []) + list(job.get("reference_images") or [])
+                                      + list((job.get("input") or {}).get("image_input") or []) or [""])[0]).replace("@file:", ""))
+        r1 = next((r for r in (sl0 or {}).get("refs") or [] if isinstance(r, dict) and os.path.basename(str(r.get("file", ""))) == first), {})
+        try:
+            t1 = float(r1.get("source_t"))
+        except (TypeError, ValueError):
+            t1 = None
+        if t1 is None or not (stime[0] - 0.1 <= t1 <= stime[1] + 0.1):
+            return True, (f"[PIPELINE-KEYBASE] shot {sid}: Image 1 ({first or 'none'}) must be a frame of the source take at "
+                          f"{stime[0]}-{stime[1]} s (or an approved edit of one), its refs entry marked \"source_t\": <seconds>. "
+                          "Pose, framing and figure size come from it; the look frame (cast, room) goes as Image 2+")
     prompt_n = _norm(str(job.get("prompt", ""))).lower()
     # Owner 2026-12-22: "rules about lighting ... making the human look natural and most human, not AI idealistic human".
     bad = IDEAL_RE.search(prompt_n)
@@ -1242,6 +1267,26 @@ def cmd_selftest():
         fails.append("guard refused a product turntable plate at stage frames")
     del sl["plates"]
     json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
+    # Swap key frames: Image 1 must be a frame of the take at the shot's time (owner 2026-12-27, grandma rebuild).
+    json.dump({"clips": [{"id": "C1", "time": [0, 6]}]}, open(os.path.join(b, "_build", "CUTS.json"), "w"))
+    st["owner_go"] = {"v2v-cut": {"at": "2026-12-27 10:00", "words": "x"}, "sample": {"at": "2026-12-27 10:00", "words": "x"}}
+    json.dump(st, open(os.path.join(b, "PIPELINE.json"), "w"))
+    sl["v2v"] = True
+    sl["shots"][0]["source_time"] = [0, 3]
+    json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
+    if "[PIPELINE-KEYBASE]" not in run_guard("image", ["ok.png"]):
+        fails.append("guard let a swap key frame through whose Image 1 is not a frame of the take")
+    sl["refs"][0]["source_t"] = 1.0
+    json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
+    if "[PIPELINE-KEYBASE]" in run_guard("image", ["ok.png"]):
+        fails.append("guard refused a swap key frame built on the take's frame at the shot's time")
+    for k in ("v2v",):
+        sl.pop(k, None)
+    sl["shots"][0].pop("source_time", None)
+    sl["refs"][0].pop("source_t", None)
+    st["owner_go"] = {}
+    json.dump(st, open(os.path.join(b, "PIPELINE.json"), "w"))
+    json.dump(sl, open(os.path.join(b, "shotlist.json"), "w"))
     def run_kie(prompt=None):  # kie_run.py job: prompt and refs sit inside "input" (owner chose kie.ai 2026-12-22)
         job = os.path.join(b, "_build", "kie-job.json")
         json.dump({"kind": "image", "model": "nano-banana-pro", "shot": "S1", "recipe": "fix-edit-of-approved-frame", "input": {
@@ -1380,6 +1425,8 @@ def cmd_selftest():
     assert "grow" in (keyframe_gate(ksl, {}, kjob, "K") or ""), "keyframe: 0.65 vs 1.0 figure size passed"
     ksl["refs"][1]["fig_head"] = 0.7
     assert keyframe_gate(ksl, {}, kjob, "K") is None, "keyframe: matched frames refused"
+    assert BIG_SIZE_RE.search("about two thirds of her head height") and not BIG_SIZE_RE.search("about half the height of her face"), \
+        "size: the too-big 'two thirds of her head' wording passed, or the approved line was refused"
     assert CINEMATIC_RE.search("a warm cosy living room") and not CINEMATIC_RE.search(NEGATE_RE.sub(" ", "plain walls, no film look")), \
         "home: cinematic room words not caught, or a negated one refused"
     print(f"ok: pipeline checks, guard stage/refs gating, v2v + key-frame gates, {len(rows)} bypass routes checked")
