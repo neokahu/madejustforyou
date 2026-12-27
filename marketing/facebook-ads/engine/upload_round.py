@@ -9,6 +9,9 @@ holds the budget and the bid strategy; ad sets get none). Each ad carries both r
 Reads the same ad-content.json as upload_draft.py (copy format enforced by its validate_and_render), plus per ad:
   label = ad key, video_916, video_45, optional product_url (else the top-level one)
   and top-level: test_id, instagram_user_id, placement_map, adset.placements.
+Optional per-ad overrides (one campaign mixing a control with auto-on cells): ad.auto_enhancements (true/false, else the
+top-level value) and ad.advantage_audience (true/false, else adset.advantage_audience). No adset.placements = Advantage+
+(automatic) placements; the 9:16 / 4:5 asset customization rules still apply to whatever placements Meta picks.
 
   python3 upload_round.py <ad-content.json>                  # dry run: lint, check files and keys, print the plan
   python3 upload_round.py <ad-content.json> --execute --limit 1   # build the first ad only (check it in Ads Manager)
@@ -47,6 +50,21 @@ def check(content, ads):
         sys.exit("CHECK FAILED:\n  " + "\n  ".join(errs))
 
 
+def auto_on(content, ad):
+    """Advantage+ creative enhancements for this ad: the ad's own "auto_enhancements" if set, else the campaign-wide one
+    (default off, house rule)."""
+    return bool(ad.get("auto_enhancements", content.get("auto_enhancements", False)))
+
+
+def targeting_for(aset, ad):
+    """Ad set targeting for one ad: no adset.placements = Advantage+ (automatic) placements; Advantage+ audience from
+    the ad's own "advantage_audience" if set, else adset.advantage_audience."""
+    pl = aset.get("placements") or {}
+    return {"geo_locations": {"countries": aset["countries"]}, "age_min": aset["age_min"], "age_max": aset["age_max"],
+            **({"publisher_platforms": [p for p in ("facebook", "instagram") if pl.get(f"{p}_positions")], **pl} if pl else {}),
+            "targeting_automation": {"advantage_audience": 1 if ad.get("advantage_audience", aset.get("advantage_audience")) else 0}}
+
+
 def creative_spec(content, ad, vids, thumbs):
     pm = content["placement_map"]
     rules = []
@@ -62,7 +80,7 @@ def creative_spec(content, ad, vids, thumbs):
            "audios": []}
     oss = {"page_id": content["page_id"], "instagram_user_id": content["instagram_user_id"]}
     # all enhancements off by default (house rule); "auto_enhancements": true turns them all on (owner-approved tests only)
-    enroll = "OPT_IN" if content.get("auto_enhancements") else "OPT_OUT"
+    enroll = "OPT_IN" if auto_on(content, ad) else "OPT_OUT"
     dof = {"creative_features_spec": {k: {"enroll_status": enroll} for k in OPTOUT if k not in content.get("enhancements_unsupported", [])}}
     return {"name": ad["label"], "object_story_spec": json.dumps(oss), "asset_feed_spec": json.dumps(afs),
             "degrees_of_freedom_spec": json.dumps(dof)}
@@ -98,7 +116,9 @@ def main():
     print(f"{tid}: 1 campaign (PAUSED) · {budget} · {'/'.join(aset['countries'])} {aset['age_min']}-{aset['age_max']} · "
           f"{aset['optimization_goal']} {aset.get('custom_event_type', '')} · placements {aset.get('placements') or 'Advantage+ (automatic)'}")
     for ad in ads:
-        print(f"  {ad['label']} | {ad['headline']} | {ad.get('product_url', content['product_url'])} | 9:16 {Path(ad['video_916']).name} · 4:5 {Path(ad['video_45']).name}")
+        print(f"  {ad['label']} | {ad.get('adset_name') or ad['label']} | {ad['headline']} | {ad.get('product_url', content['product_url'])} | "
+              f"9:16 {Path(ad['video_916']).name} · 4:5 {Path(ad['video_45']).name} | Advantage+ creative {'ON' if auto_on(content, ad) else 'OFF'} · "
+              f"Advantage+ audience {'ON' if targeting_for(aset, ad)['targeting_automation']['advantage_audience'] else 'OFF'}")
     for w in warns:
         print("  warn:", w)
     if not a.execute:
@@ -119,11 +139,6 @@ def main():
         st["campaign_id"] = up._req(f"{up.a}/campaigns", camp)["id"]
         save()
         print("campaign", st["campaign_id"])
-    # no adset.placements = Advantage+ (automatic) placements; adset.advantage_audience = Advantage+ audience on
-    pl = aset.get("placements") or {}
-    targeting = {"geo_locations": {"countries": aset["countries"]}, "age_min": aset["age_min"], "age_max": aset["age_max"],
-                 **({"publisher_platforms": [p for p in ("facebook", "instagram") if pl.get(f"{p}_positions")], **pl} if pl else {}),
-                 "targeting_automation": {"advantage_audience": 1 if aset.get("advantage_audience") else 0}}
     made = 0
     if a.update_copy:
         for ad in ads:
@@ -164,7 +179,7 @@ def main():
             adset = {"name": ad.get("adset_name") or key, "campaign_id": st["campaign_id"], "status": "PAUSED",
                      "billing_event": "IMPRESSIONS", "optimization_goal": aset["optimization_goal"],
                      "promoted_object": json.dumps({"pixel_id": aset["pixel_id"], "custom_event_type": aset["custom_event_type"]}),
-                     "targeting": json.dumps(targeting)}
+                     "targeting": json.dumps(targeting_for(aset, ad))}
             if aset.get("start_time"):       # set at creation: Meta refuses to move a start time once it has passed
                 adset["start_time"] = aset["start_time"]
             if not cbo:
