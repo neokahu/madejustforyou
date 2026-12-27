@@ -34,6 +34,8 @@ STAGES = ["brief", "read", "plan", "frames", "frames-go", "clips", "edit", "revi
 OWNER_STAGES = ("frames-go", "review")
 IMAGE_STAGE, VIDEO_STAGE = "frames", "clips"
 TURNTABLE_MODEL = "sd20minihd"
+# content-lab remake_settings.turntable_prompt (ADR 0006): on a turntable nothing but the turntable moves the product.
+TURNTABLE_STILL_LINE = "no growing, no morphing; only the turntable moves it"
 
 # Docs every build must prove it read (READ.md quotes them verbatim). Paths from the repo root.
 READ_DOCS = [
@@ -980,7 +982,9 @@ def _guard_job(job_path, job):
     # Image jobs carry all three lines. Video prompts stay 20-50 words and describe only what moves
     # (image-to-video-prompt-method), so they carry the staging line only: the frame already holds size and light.
     # Owner 2026-12-22: "must add command the figure stay exactly still, no moving, no expanding".
-    if is_video and not str(shots0[sid].get("no_product", "")).strip() and _norm(STILL_LINE).lower() not in prompt_n:
+    if turntable and _norm(TURNTABLE_STILL_LINE).lower() not in prompt_n:
+        return True, f"[PIPELINE-STILL] a product turntable prompt must contain word for word: \"{TURNTABLE_STILL_LINE}\""
+    if is_video and not turntable and not str(shots0[sid].get("no_product", "")).strip() and _norm(STILL_LINE).lower() not in prompt_n:
         return True, (f"[PIPELINE-STILL] shot {sid} shows the product: the video prompt must contain word for word: \"{STILL_LINE}\"")
     for key in (("staging",) if is_video else ("size", "staging", "light")):
         line = _norm(str(shots0[sid].get(key, ""))).lower()
