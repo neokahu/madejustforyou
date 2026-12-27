@@ -971,17 +971,20 @@ def _guard_job(job_path, job):
     me0 = shots0[sid]
     stime = me0.get("source_time")
     if (sl0 or {}).get("v2v") and not is_video and isinstance(stime, list) and len(stime) == 2:
-        first = os.path.basename(str((list(job.get("images") or []) + list(job.get("reference_images") or [])
-                                      + list((job.get("input") or {}).get("image_input") or []) or [""])[0]).replace("@file:", ""))
-        r1 = next((r for r in (sl0 or {}).get("refs") or [] if isinstance(r, dict) and os.path.basename(str(r.get("file", ""))) == first), {})
-        try:
-            t1 = float(r1.get("source_t"))
-        except (TypeError, ValueError):
-            t1 = None
-        if t1 is None or not (stime[0] - 0.1 <= t1 <= stime[1] + 0.1):
-            return True, (f"[PIPELINE-KEYBASE] shot {sid}: Image 1 ({first or 'none'}) must be a frame of the source take at "
-                          f"{stime[0]}-{stime[1]} s (or an approved edit of one), its refs entry marked \"source_t\": <seconds>. "
-                          "Pose, framing and figure size come from it; the look frame (cast, room) goes as Image 2+")
+        # The product photo stays Image 1 (CLAUDE.md "the exact product must already be in Image 1"); the take's frame
+        # must be in the job too, so pose, framing and held size come from the footage, never from a look frame.
+        names = [os.path.basename(str(x).replace("@file:", "")) for x in list(job.get("images") or [])
+                 + list(job.get("reference_images") or []) + list((job.get("input") or {}).get("image_input") or [])]
+        rmap = {os.path.basename(str(r.get("file", ""))): r for r in (sl0 or {}).get("refs") or [] if isinstance(r, dict)}
+        def _t(n):
+            try:
+                return float(rmap.get(n, {}).get("source_t"))
+            except (TypeError, ValueError):
+                return None
+        if not any(_t(n) is not None and stime[0] - 0.1 <= _t(n) <= stime[1] + 0.1 for n in names):
+            return True, (f"[PIPELINE-KEYBASE] shot {sid}: the job needs a frame of the source take at {stime[0]}-{stime[1]} s "
+                          "(or an approved edit of one), its refs entry marked \"source_t\": <seconds>. Pose, framing and held "
+                          "size come from it; the product photo stays Image 1")
     prompt_n = _norm(str(job.get("prompt", ""))).lower()
     # Owner 2026-12-22: "rules about lighting ... making the human look natural and most human, not AI idealistic human".
     bad = IDEAL_RE.search(prompt_n)
