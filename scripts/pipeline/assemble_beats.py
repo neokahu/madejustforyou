@@ -2,7 +2,7 @@
 """Key-frame method step 7: fit each animated beat to its slot in the reference, join, add the reference audio.
 
   /usr/local/bin/python3 scripts/pipeline/assemble_beats.py <reference video> <out.mp4> <start s> \
-      <beat1.mp4>:<slot s> <beat2.mp4>:<slot s> ... [--before <clip.mp4>:<slot s>] [--side-by-side <out_sbs.mp4>]
+      <beat1.mp4>:<slot s> <beat2.mp4>:<slot s> ... [--before <clip.mp4>:<slot s>] [--side-by-side <out_sbs.mp4>] [--size 1080:1920]
 
 BOTSD renders whole seconds, so each beat is stretched or squeezed (setpts) to its slot, never padded. Beat N+1
 starts on beat N's end frame, so its first frame is dropped. --before puts an already-made clip (e.g. clip 1) in front.
@@ -16,10 +16,13 @@ def dur(f):
                                 capture_output=True, text=True, check=True).stdout)
 
 
+SIZE = "720:1280"
+
+
 def fit(src, slot, out, skip):
     d = dur(src)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(skip), "-i", src, "-vf",
-                    f"setpts=PTS*{slot}/({d}-{skip}),fps=30,scale=720:1280,setsar=1", "-t", str(slot), "-an",
+                    f"setpts=PTS*{slot}/({d}-{skip}),fps=30,scale={SIZE},setsar=1", "-t", str(slot), "-an",
                     "-c:v", "libx264", "-crf", "16", out], check=True)
 
 
@@ -28,9 +31,13 @@ def main():
     if len(a) < 4:
         sys.exit(__doc__)
     ref, out, start = a[0], a[1], float(a[2])
+    global SIZE
     sbs = a[a.index("--side-by-side") + 1] if "--side-by-side" in a else None
+    # --size 1080:1920 keeps full-HD beats (owner 2026-12-27: the 1080 px B5 test was "correct already").
+    if "--size" in a:
+        SIZE = a[a.index("--size") + 1]
     before = a[a.index("--before") + 1] if "--before" in a else None
-    skipargs = {i for k in ("--side-by-side", "--before") if k in a for i in (a.index(k), a.index(k) + 1)}
+    skipargs = {i for k in ("--side-by-side", "--before", "--size") if k in a for i in (a.index(k), a.index(k) + 1)}
     beats = [x for i, x in enumerate(a[3:], 3) if i not in skipargs]
     tmp = tempfile.mkdtemp()
     parts = []

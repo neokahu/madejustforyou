@@ -39,9 +39,9 @@ words, and a clip whose start and end frames show the figure at different angles
 | 7 | Measure figure height ÷ head height on every frame, side by side; record `fig_head` and `figure_angle` | | | |
 | 8 | Fix only frames the owner calls off: Image 1 = the frame as first made, Image 2 = the frame the owner named right | `size_fix` (keeps "its look, its angle and where it sits") | keyframe, size_ref | frames sheet |
 | 9 | Too crisp? whole-frame phone look | `look_pass` | any_keyframe | |
-| 10 | `match_quality.py <source> <frame> <out-lowq.jpg> --at <t>` on every frame (role `keyframe_lowq`) | | | owner go (`frames-go`) |
+| 10 | Clip frames at 1080 px with light noise only: `ffmpeg -i <4K frame> -vf "scale=1080:1920:flags=lanczos,noise=alls=5:allf=t" -q:v 3 <frame>-1080.jpg` (role `keyframe_lowq`); set shotlist `clip_frame_width` {px: 1080, owner: <words>}. Never `match_quality.py` down to a low-res source: owner 2026-12-27, 576 px frames gave "oddly blur and distorted, quality too low for normal phone camera"; the 1080 px test was "correct already" | | | owner go (`frames-go`) |
 | 11 | Animate each beat, start to end frame, all at once (sd25hd, ~10 P / 4 s) | `clip` (motion blank from the motion read) | start_frame, end_frame (same figure_angle) | |
-| 12 | Assemble: `assemble_beats.py` per continuous run; v1's 0.6 s crossfade where a beat is dropped | | | cut in the cuts folder |
+| 12 | Assemble: `assemble_beats.py ... --size 1080:1920` per continuous run; v1's 0.6 s crossfade where a beat is dropped | | | cut in the cuts folder |
 
 Room change (when asked): the `room` blank of `keyframe` adds the skill's one sentence ("Replace the room behind her with
 an ordinary family home filmed on a cheap phone: ...") and drops "the armchair, the room" from the keep line, as v1's
@@ -58,6 +58,7 @@ laughing-man room swap did. Never a separate room pass.
 - A fix always edits the frame as first made, never a fix of a fix (each pass shrinks and redraws it).
 - No number in the size fix unless the owner's target matches it: "about two thirds of her head height" pulled every
   PFN-C02 frame smaller than the frames the owner approved.
+- Clips longer than about 5 s with hands moving on a small figure lose detail; the figure and base are one piece (clip template line).
 - Clips: v1's clip text with the stillness line and "No sobbing, no open mouth beyond speaking."; start and end frames
   must be one continuous moment.
 
