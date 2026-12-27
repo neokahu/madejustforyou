@@ -428,8 +428,19 @@ def main():
     is_motion_control = ("motion_control" in task or "motion-control" in umodel
                          or tool.endswith(("__edit_video", "__extend_video")))
 
+    # v1 key-frame swap templates (scripts/pipeline/kf_templates.json): the pipeline guard checks the prompt is the
+    # template word for word; rules the template is exempt from (the sd26 edit template's length and shot form) pass.
+    tmpl_exempt = set()
+    if ti.get("template"):
+        try:
+            _b = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                                             "scripts", "pipeline", "kf_templates.json")))
+            tmpl_exempt = set(_b["templates"].get(str(ti["template"]), {}).get("prompt_rules_exempt", []))
+        except Exception:
+            tmpl_exempt = set()
+
     def acked(rule):
-        return f"ACK-{rule}" in ack_text.upper()
+        return rule in tmpl_exempt or f"ACK-{rule}" in ack_text.upper()
 
     problems, warnings = [], []
     words = len(prompt.split())

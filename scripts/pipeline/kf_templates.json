@@ -1,0 +1,281 @@
+{
+ "_why": "Owner 2026-12-27 (PFN-C02-GM-EVERYDAY): 'do exactly what was done in v1, do not fucking invent any fucking thing', 'build it to official skills with check gate ... so your ass cannot invent no shit over and over again'. These are v1's prompts (PFN-C01-V2V, 2026-12-24, session 2396c971), word for word, with only the named blanks free. A build with shotlist \"keyframe_swap\": true runs only jobs written by scripts/pipeline/kf_job.py from these; the guard re-renders every prompt and refuses any difference.",
+ "templates": {
+  "cast": {
+   "kind": "image",
+   "model": "nano-banana-pro",
+   "aspect_ratio": "3:4",
+   "source": "v1 CAST-GMA2.json",
+   "text": "A clear casting photo of {who}. Staging: tight head and shoulders, front view, face large and fully visible, looking at the camera, a gentle smile. Light: L1: soft even daylight from a window at the front-left, plain light grey backdrop. natural skin texture with visible pores, fine wrinkles and age spots, a real everyday {person}. No text.",
+   "slots": {
+    "who": {
+     "max_words": 45
+    },
+    "person": {
+     "enum": [
+      "woman",
+      "man"
+     ]
+    }
+   },
+   "images": []
+  },
+  "person_edit": {
+   "kind": "video",
+   "model": "sd26",
+   "source": "v1 CLIP-C1-grandma2.json",
+   "prompt_rules_exempt": [
+    "LENGTH",
+    "SHOTS"
+   ],
+   "text": "【Editing Goal】\nEdit the video @image1. Replace only the {old} with the {noun} from @image2: a completely different {noun}: {look} exactly as in @image2, moving and reacting exactly as the {noun} in @image1 does. Remove all on-screen text and captions; restore what is behind them. Add nothing.\n\n【Role of the Source Video】\n@image1 is the sole editing master: {pos} pose, hands, expressions, the box, the room, the light, the handheld camera with its shake and the timing.\n\n【Role of the Target Material】\n@image2 is used for the whole {noun}: face, hair, skin, glasses and clothes.\n\n【Edit Objects and Scope】\nStaging: {staging} {Pos} pose, hands and movement do not change. Everything else in @image1 remains unchanged, with the same soft phone-video look.\n\n【Timeline Inheritance】\nSame timing and camera as @image1. No subtitles.",
+   "slots": {
+    "old": {
+     "max_words": 10
+    },
+    "noun": {
+     "enum": [
+      "woman",
+      "man"
+     ]
+    },
+    "look": {
+     "max_words": 35
+    },
+    "pos": {
+     "enum": [
+      "her",
+      "his"
+     ]
+    },
+    "Pos": {
+     "enum": [
+      "Her",
+      "His"
+     ]
+    },
+    "staging": {
+     "max_words": 40
+    }
+   },
+   "images": [
+    "source_clip",
+    "cast"
+   ]
+  },
+  "keyframe": {
+   "kind": "image",
+   "model": "nano-banana-pro",
+   "aspect_ratio": "9:16",
+   "source": "v1 KF-<t>.json (2026-12-24 05:30), room sentence from keyframe-swap SKILL.md step 4",
+   "text": "Use Image 1 as the figurine reference, Image 2 as the base photo to edit, Image 3 as the {noun} to show, and Image 4 as the reference for the figurine's size in {pos} hands. Edit Image 2: the large doll is gone, and {pro} holds the small figurine from Image 1 instead, at the same small size as in Image 4, turned at a side angle with its front toward {pos} face. Image 3 is the {noun} to show: {look} exactly as in Image 3.{room_sentence} Size: {size}: much of {pos} cardigan and lap shows around it. Staging: {staging}. Light: {light}. fingers around its base, same light on hand and figurine. Keep {pos} pose, hands, {keep_scene}the family member's arm and the camera framing exactly as in Image 2, the same soft, grainy phone-video look, never sharper. Remove all on-screen text. natural skin texture. No text.",
+   "slots": {
+    "noun": {
+     "enum": [
+      "woman",
+      "man"
+     ]
+    },
+    "pos": {
+     "enum": [
+      "her",
+      "his"
+     ]
+    },
+    "pro": {
+     "enum": [
+      "she",
+      "he"
+     ]
+    },
+    "look": {
+     "max_words": 30
+    },
+    "size": {
+     "locked": "size"
+    },
+    "staging": {
+     "locked": "staging"
+    },
+    "light": {
+     "locked": "light"
+    },
+    "room": {
+     "max_words": 40,
+     "optional": true
+    }
+   },
+   "derived": {
+    "room_sentence": "room",
+    "keep_scene": "room"
+   },
+   "images": [
+    "product",
+    "source_frame",
+    "person",
+    "size_ref"
+   ]
+  },
+  "keyframe_noproduct": {
+   "kind": "image",
+   "model": "nano-banana-pro",
+   "aspect_ratio": "9:16",
+   "source": "v1 KF-24_25.json",
+   "text": "Use Image 1 as the base photo to edit and Image 2 as the {noun} to show. Edit Image 1: replace the {old} with the {target} from Image 2: {look} exactly as in Image 2.{room_sentence} Staging: {staging}. Light: {light}. Keep {pos} pose, hands, the box, {keep_scene}the family member's arm and the camera framing exactly as in Image 1, the same soft, grainy phone-video look, never sharper. Remove all on-screen text. natural skin texture. No text.",
+   "slots": {
+    "noun": {
+     "enum": [
+      "woman",
+      "man"
+     ]
+    },
+    "old": {
+     "max_words": 6
+    },
+    "target": {
+     "max_words": 4
+    },
+    "pos": {
+     "enum": [
+      "her",
+      "his"
+     ]
+    },
+    "look": {
+     "max_words": 30
+    },
+    "staging": {
+     "locked": "staging"
+    },
+    "light": {
+     "locked": "light"
+    },
+    "room": {
+     "max_words": 40,
+     "optional": true
+    }
+   },
+   "derived": {
+    "room_sentence": "room",
+    "keep_scene": "room"
+   },
+   "images": [
+    "source_frame",
+    "person"
+   ]
+  },
+  "size_fix": {
+   "kind": "image",
+   "model": "nano-banana-pro",
+   "aspect_ratio": "9:16",
+   "source": "v1 KF-<t>-size.json (2026-12-24 06:08); the number clause is optional: on PFN-C02 'two thirds' pulled figures smaller than the approved frames",
+   "text": "Using Image 1 as the base image to edit and Image 2 as the size reference, edit Image 1. The figurine is {direction}, exactly the size it is in Image 2 compared with {pos} head{fraction_clause}. Keep its look, its angle and where it sits exactly as in Image 1, and keep {obj}, {pos} hands, the armchair, the room and the framing exactly as they are. Size: {size}. Staging: {staging}. Light: {light}. fingers around its base, same light on hand and figurine. natural skin texture. No text.",
+   "slots": {
+    "direction": {
+     "enum": [
+      "too big: make it smaller",
+      "too small: make it bigger"
+     ]
+    },
+    "pos": {
+     "enum": [
+      "her",
+      "his"
+     ]
+    },
+    "obj": {
+     "enum": [
+      "her",
+      "him"
+     ]
+    },
+    "fraction": {
+     "enum": [
+      "two thirds",
+      "three quarters",
+      "four fifths"
+     ],
+     "optional": true
+    },
+    "size": {
+     "locked": "size"
+    },
+    "staging": {
+     "locked": "staging"
+    },
+    "light": {
+     "locked": "light"
+    }
+   },
+   "derived": {
+    "fraction_clause": "fraction"
+   },
+   "images": [
+    "keyframe",
+    "size_ref"
+   ]
+  },
+  "look_pass": {
+   "kind": "image",
+   "model": "nano-banana-pro",
+   "aspect_ratio": "9:16",
+   "source": "keyframe-swap SKILL.md step 4b",
+   "text": "Using Image 1 as the base image, edit Image 1. Keep everything exactly as it is: the pose, hands, the figurine and its size, its angle, the clothes, the room and the framing. Change only the look so it is a real frame from a cheap handheld phone video: the whole picture slightly soft, moving hands motion-blurred, sensor noise in the shadows, flat colours. Skin uneven with pores and faint redness, wrinkles soft rather than etched; clothes fuzzy and creased; furniture worn, nothing showroom-clean. Staging: {staging}. Light: {light}. fingers around its base, same light on hand and figurine. natural skin texture. No text.",
+   "slots": {
+    "staging": {
+     "locked": "staging"
+    },
+    "light": {
+     "locked": "light"
+    }
+   },
+   "images": [
+    "any_keyframe"
+   ]
+  },
+  "clip": {
+   "kind": "video",
+   "model": "sd25hd",
+   "source": "v1 CLIP-C2-B<n>.json (2026-12-24 05:58)",
+   "text": "Shot 1: handheld phone, slight natural drift. {setup} {motion} No sobbing, no open mouth beyond speaking. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. {Pos} face, the room and the soft phone-video look remain exactly as in @image1.",
+   "slots": {
+    "setup": {
+     "locked": "staging",
+     "sentence": true
+    },
+    "motion": {
+     "max_words": 90,
+     "sentence": true
+    },
+    "Pos": {
+     "enum": [
+      "Her",
+      "His"
+     ]
+    }
+   },
+   "images": [
+    "start_frame",
+    "end_frame"
+   ]
+  }
+ },
+ "derived_text": {
+  "room_sentence": " Replace the room behind {pos} with an ordinary family home filmed on a cheap phone: {room}.",
+  "keep_scene": "",
+  "keep_scene_default": "the armchair, the room, ",
+  "fraction_clause": ", its full height with the base about {fraction} of {pos} head height"
+ },
+ "roles": {
+  "product": "the real product photo (refs product: true, role product)",
+  "source_frame": "a frame of the source take at the key-frame time (refs role source_frame, source_t)",
+  "person": "a frame of the person already swapped into this video (refs role person): v1 used the last frame of the person_edit clip",
+  "size_ref": "an owner-approved key frame with the product at the right size (refs role keyframe or keyframe_fixed, with owner_ok)",
+  "keyframe": "a key frame as first made by the keyframe template, never an already-fixed copy (refs role keyframe, no fixed_from)",
+  "source_clip": "the source clip under 1.5 MB (refs role source_clip)",
+  "cast": "the owner-approved cast portrait at the clip's width (refs role cast)",
+  "start_frame": "an owner-approved key frame at source quality (refs role keyframe_lowq)",
+  "end_frame": "an owner-approved key frame at source quality (refs role keyframe_lowq); same figure_angle as the start frame",
+  "any_keyframe": "any key frame (refs role keyframe or keyframe_fixed)"
+ }
+}

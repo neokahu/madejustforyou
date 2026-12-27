@@ -991,6 +991,9 @@ def _guard_job(job_path, job):
             return True, (f"[PIPELINE-KEYBASE] shot {sid}: the job needs a frame of the source take at {stime[0]}-{stime[1]} s "
                           "(or an approved edit of one), its refs entry marked \"source_t\": <seconds>. Pose, framing and held "
                           "size come from it; the product photo stays Image 1")
+    why = template_gate(sl0, job, sid, shots0[sid], is_video)
+    if why:
+        return True, why
     prompt_n = _norm(str(job.get("prompt", ""))).lower()
     # Owner 2026-12-22: "rules about lighting ... making the human look natural and most human, not AI idealistic human".
     bad = IDEAL_RE.search(prompt_n)
@@ -1076,6 +1079,57 @@ def _guard_job(job_path, job):
                               "references. Pass a <=1280 px JPEG copy (under 1.5 MB), listed in refs.")
     return True, None
 
+
+
+# ---------------------------------------------------------------- v1 templates (key-frame swaps)
+# Owner 2026-12-27 (PFN-C02-GM-EVERYDAY), after 23 invented steps against the approved v1 grandma build: "build it to
+# official skills with check gate ... so your ass cannot invent no shit over and over again". A build with shotlist
+# "keyframe_swap": true runs only jobs written by scripts/pipeline/kf_job.py from scripts/pipeline/kf_templates.json.
+def template_gate(sl, job, sid, me, is_video):
+    """None, or the refusal for a keyframe_swap job that is not v1's template word for word with the right images."""
+    if not (sl or {}).get("keyframe_swap"):
+        return None
+    try:
+        import kf_job
+    except ImportError:
+        sys.path.insert(0, HERE)
+        import kf_job
+    tid = str(job.get("template", "")).strip()
+    slots = job.get("slots") or {}
+    try:
+        want = kf_job.render(tid, slots)
+    except (ValueError, KeyError) as e:
+        return f"[PIPELINE-TEMPLATE] {e}. Write the job with scripts/pipeline/kf_job.py (never by hand)"
+    t = kf_job.book()["templates"][tid]
+    if str(job.get("prompt", "")) != want:
+        return (f"[PIPELINE-TEMPLATE] the prompt is not template {tid!r} rendered from its blanks: v1's text is fixed, only the "
+                "blanks change. Write the job with scripts/pipeline/kf_job.py")
+    if str(job.get("model", "")) != t["model"] or (job.get("kind") == "image") != (t["kind"] == "image"):
+        return f"[PIPELINE-TEMPLATE] template {tid!r} runs on {t['model']} ({t['kind']}), not {job.get('model')}"
+    for k, rule in t["slots"].items():
+        if "locked" in rule and _norm(str(slots.get(k, ""))).rstrip(".") != _norm(str(me.get(rule["locked"], ""))).rstrip("."):
+            return (f"[PIPELINE-TEMPLATE] blank {k!r} must be shot {sid}'s own {rule['locked']!r} line word for word "
+                    f"(\"{me.get(rule['locked'], '')}\"); change it in shotlist.json, not in the job")
+    imgs = [os.path.basename(str(x).replace("@file:", "")) for x in list(job.get("images") or [])
+            + list(job.get("reference_images") or [])]
+    roles = t["images"]
+    if len(imgs) != len(roles):
+        return f"[PIPELINE-TEMPLATE] template {tid!r} takes {len(roles)} images in this order: {roles}; the job has {len(imgs)}"
+    refs = {os.path.basename(str(r.get("file", ""))): r for r in (sl or {}).get("refs") or [] if isinstance(r, dict)}
+    for n, (f, role) in enumerate(zip(imgs, roles), 1):
+        r = refs.get(f, {})
+        if str(r.get("role", "")) not in kf_job.ROLE_OK[role]:
+            return (f"[PIPELINE-TEMPLATE] Image {n} of {tid!r} must be a {role} ({kf_job.book()['roles'][role]}); "
+                    f"{f} has role {r.get('role')!r} in refs")
+        if role == "size_ref" and not str(r.get("owner_ok", "")).strip():
+            return f"[PIPELINE-TEMPLATE] the size reference {f} needs \"owner_ok\": \"<the owner's words>\" on its refs entry"
+    if tid == "clip":
+        a, b = refs.get(imgs[0], {}), refs.get(imgs[1], {})
+        if a.get("product") and b.get("product") and (not a.get("figure_angle") or a.get("figure_angle") != b.get("figure_angle")):
+            return (f"[PIPELINE-TEMPLATE] start and end frames must show the figure at the same angle (refs \"figure_angle\": "
+                    f"{a.get('figure_angle')!r} vs {b.get('figure_angle')!r}): a turned end frame makes it rotate by itself and "
+                    "melt (owner 2026-12-27: 'the figure rotate itself and the dog image distorted (has 2 heads)')")
+    return None
 
 # ---------------------------------------------------------------- commands
 def cmd_init(build, args):
@@ -1442,6 +1496,29 @@ def cmd_selftest():
     assert "grow" in (keyframe_gate(ksl, {}, kjob, "K") or ""), "keyframe: 0.65 vs 1.0 figure size passed"
     ksl["refs"][1]["fig_head"] = 0.7
     assert keyframe_gate(ksl, {}, kjob, "K") is None, "keyframe: matched frames refused"
+    # v1 templates (keyframe_swap builds): exact text, image roles, same figure angle at both ends of a clip.
+    import kf_job
+    tsl = {"keyframe_swap": True, "refs": [
+        {"file": "s.jpg", "role": "keyframe_lowq", "product": True, "figure_angle": "man-right"},
+        {"file": "e.jpg", "role": "keyframe_lowq", "product": True, "figure_angle": "man-right"},
+        {"file": "f.jpg", "role": "keyframe_lowq", "product": True, "figure_angle": "man-left"},
+        {"file": "k.png", "role": "keyframe_fixed", "product": True}]}
+    tme = {"staging": "she sits in the armchair with the figure, looking down at it"}
+    tsl_slots = {"setup": tme["staging"], "motion": "She looks at it.", "Pos": "Her"}
+    tjob = {"model": "sd25hd", "template": "clip", "slots": tsl_slots, "prompt": kf_job.render("clip", tsl_slots),
+            "images": ["@file:s.jpg", "@file:e.jpg"]}
+    assert template_gate(tsl, tjob, "C", tme, True) is None, "template: a v1 clip job was refused"
+    assert "rendered" in (template_gate(tsl, dict(tjob, prompt=tjob["prompt"] + " Also turn it."), "C", tme, True) or ""), \
+        "template: an edited prompt passed"
+    assert "same angle" in (template_gate(tsl, dict(tjob, images=["@file:s.jpg", "@file:f.jpg"]), "C", tme, True) or ""), \
+        "template: a clip between two figure angles passed"
+    assert "must be a" in (template_gate(tsl, dict(tjob, images=["@file:k.png", "@file:e.jpg"]), "C", tme, True) or ""), \
+        "template: a wrong image role passed"
+    try:
+        kf_job.render("clip", dict(tsl_slots, motion="Keep Image 2 and turn it."))
+        raise AssertionError("template: an instruction smuggled into a blank passed")
+    except ValueError:
+        pass
     assert BIG_SIZE_RE.search("about two thirds of her head height") and not BIG_SIZE_RE.search("about half the height of her face"), \
         "size: the too-big 'two thirds of her head' wording passed, or the approved line was refused"
     assert CINEMATIC_RE.search("a warm cosy living room") and not CINEMATIC_RE.search(NEGATE_RE.sub(" ", "plain walls, no film look")), \
