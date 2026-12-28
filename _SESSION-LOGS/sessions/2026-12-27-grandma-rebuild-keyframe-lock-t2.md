@@ -6,7 +6,8 @@
 3. Content Lab (content-automation-f9) got the keyframe-swap skill to check its remake workflow; reply pending.
 4. T2 campaign stays PAUSED until the owner says.
 5. Dog memorial suncatcher candidate (batch 1): hub `ads/research/downloads/pass1/TikTok_bellezabandcom_7225725551275805994.mp4` (dog-loss group gift, glass photo panel; easy swap to panel in a sunny window). Check the suncatcher product brief and a real >=1500 px photo first; load `keyframe-swap`.
-6. Owner decision: delete the stray "chair C" line in `research/reference/PIPELINE-LESSONS.md` (logged by mistake).
+6. Next remakes (owner 2026-12-28), PhotoFigure store, one session each (see keyframe-swap skill 'Running several remakes at once'); files in hub `ads/research/downloads/pass2/`: 02 itsmarleyx 7605335256308190477 (family grief 6 months after a loss, 7M views); 06 djchadmansfield 7625012189987998990 (son surprises mom on late dad's anniversary, 3M); 07 yasmindaoudd 7587881327035239702 (daughter gives her father a memory gift, 2.5M); 15 ennaeiluj.uut 7588210676200377620 (Christmas photo gift of a late loved one, 266K); 17 artinaperez 7640239707099548949 (pet gift, 316K). Per video: confirm the product and a real sharp product photo, cast and room before any spend.
+7. Owner decision: delete the stray "chair C" line in `research/reference/PIPELINE-LESSONS.md` (logged by mistake).
 
 ## Achieved
 - Finals 20.1 s (9:16 and 4:5): B1-B3, proof shot (v1 S4), end card A with the new figure; captions Set A "the laugh"; music Lyria take 1225 (Atlas job 35fb265ce4f64b1cab598066c058bd99). Scripts in the build: ending_build.py, captions.py, endcard.py, final_build.py, music_run.py.

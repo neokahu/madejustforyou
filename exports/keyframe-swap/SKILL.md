@@ -47,6 +47,19 @@ Room change (when asked): the `room` blank of `keyframe` adds the skill's one se
 an ordinary family home filmed on a cheap phone: ...") and drops "the armchair, the room" from the keep line, as v1's
 laughing-man room swap did. Never a separate room pass.
 
+## Running several remakes at once (owner 2026-12-28)
+- One Claude terminal session per video, all in the `video-ads` worktree (not `main`: it lags and lacks the lock; not a
+  worktree per session: every session must run the same templates and guard). Each session loads this skill first and
+  owns one build folder in the hub (`ads/builds/<build>/`); builds never touch each other's folders.
+- Remake sessions never edit shared code (`kf_templates.json`, `pipeline.py`, `kf_job.py`, this skill). A template fix is
+  done by one session, committed, and the others pick it up on their next job. A session that must change pipeline code
+  gets its own branch/worktree and merges back.
+- Shared logs (`marketing/facebook-ads/media-cost-ledger.csv`, `research/reference/PIPELINE-LESSONS.md`) are appended by
+  every session; commit them once at the end (handoff), not per session. Each session commits only its own paths; no
+  `git stash`, no `git add -A`.
+- Every session stops at each owner gate (cut, cast, person clip, key frames, clips, cut) and waits for the owner's words
+  in its own window. PlenxAI allows about 10 image uploads a minute across all sessions; BOTSD renders in parallel.
+
 ## v1 facts the templates encode
 - The product photo is Image 1, full resolution (1280 px JPEG). As a side reference the model draws a different product.
 - The base of every key frame is the source frame at that time. The person reference is a frame of the person already
