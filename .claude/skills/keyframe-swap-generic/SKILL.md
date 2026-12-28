@@ -50,7 +50,9 @@ unique", "all pass1 and pass2 video should be save to database and matching with
   figure or story); a rebuild of the same remake adds `v<k>` (`PF-RM-TT71509035-1v2`). Next free code:
   `ref_videos.py next <source code>`. Stores: PF (photofigure.net), PFIO (photofigure.io), MJ (MJ4U).
 - **Build folder** = `<remake code>_<short-title>` (`ads/builds/PF-RM-TT87998990-1_son-anniversary/`); cut files
-  start with the remake code. Meta ad names stay exactly the ad key (`upload_round.py` refuses anything else), so the
+  start with the remake code. The final cut has no version: `cuts/<remake code>_9x16.mp4` and `_4x5.mp4`; every
+  draft or versioned cut lives only in `cuts/_drafts/` (owner 2026-12-28: "the final video should not have version,
+  like v1 v2 v10"). Meta ad names stay exactly the ad key (`upload_round.py` refuses anything else), so the
   remake code goes at the start of the ad set name and in the database column `ads.remake_code` (video-ads-9b, T3 draft).
 - **Register before the first paid job:** add the row to `marketing/facebook-ads/_ledgers/remakes.csv` (source row in
   `ref_videos.csv`; new downloads: `ref_videos.py build`), then `ref_videos.py load` (Supabase `mj4u-ads`, tables `ref_videos` and
