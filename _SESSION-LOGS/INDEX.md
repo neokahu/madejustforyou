@@ -14,8 +14,8 @@ _SESSION-LOGS/
 > campaigns, research, brand kit, session logs in `ads/history/`). Paths below that start `products/photofigure-figurine/`
 > now live there (see `ads/README.md` in the hub). PhotoFigure ads are LIVE from 2026-12-26 00:00 GMT-8 on Meta and TikTok.
 
-## ⏸ RESUME HERE (as of 2026-12-27 late: grandma rebuild PFN-C02 finals at owner review; T2 campaign PAUSED draft)
-1. Owner review of PFN-C02 finals; 2. research: energetic unboxing / product-reveal videos with effect transitions and upbeat music (owner request); 3. Content Lab reply on the keyframe-swap skill check; 4. T2 stays paused until the owner says; 5. owner: delete stray 'chair C' line in PIPELINE-LESSONS.md; 7. next remakes, 5 PhotoFigure videos (pass2 #02, #06, #07, #15, #17), one session each, video-ads worktree, `keyframe-swap` first: list in the session log. 6. dog memorial suncatcher candidate: hub `ads/research/downloads/pass1/TikTok_bellezabandcom_7225725551275805994.mp4`.
+## ⏸ RESUME HERE (as of 2026-12-28: PFN-C02 finals APPROVED, pipeline done; T2 goes live 15:00 GMT+7 2026-12-28)
+1. T2 campaign 120254257759560556: owner turns it on at 15:00 GMT+7 today; judge on settled days only. 2. research: energetic unboxing / product-reveal videos with effect transitions and upbeat music (owner request); 3. Content Lab reply on the keyframe-swap skill check; 4. next remakes, 5 PhotoFigure videos (pass2 #02, #06, #07, #15, #17), one session each, video-ads worktree, `keyframe-swap` first: list in the session log. 5. dog memorial suncatcher candidate: hub `ads/research/downloads/pass1/TikTok_bellezabandcom_7225725551275805994.mp4`. (Done 2026-12-28: finals approved; stray 'chair C' lesson line deleted.)
 Detail: `sessions/2026-12-27-grandma-rebuild-keyframe-lock-t2.md`. Lessons (incl. failed methods): `research/reference/keyframe-swap-lessons-2026-12-27.md`.
 **Suggested skills:** `keyframe-swap` before any swap/remake video work (load first); `session-handoff` at the end.
 
