@@ -49,11 +49,12 @@ unique", "all pass1 and pass2 video should be save to database and matching with
 - **Remake code** = `<STORE>-RM-<source code>-<n>`: `PF-RM-TT87998990-1`. `n` = the nth remake of that source (another
   figure or story); a rebuild of the same remake adds `v<k>` (`PF-RM-TT71509035-1v2`). Next free code:
   `ref_videos.py next <source code>`. Stores: PF (photofigure.net), PFIO (photofigure.io), MJ (MJ4U).
-- **Build folder** = `<remake code>_<short-title>` (`ads/builds/PF-RM-TT87998990-1_son-anniversary/`); cuts and ad
-  names start with the remake code.
+- **Build folder** = `<remake code>_<short-title>` (`ads/builds/PF-RM-TT87998990-1_son-anniversary/`); cut files
+  start with the remake code. Meta ad names stay exactly the ad key (`upload_round.py` refuses anything else), so the
+  remake code goes at the start of the ad set name and in the database column `ads.remake_code` (video-ads-9b, T3 draft).
 - **Register before the first paid job:** add the row to `marketing/facebook-ads/_ledgers/remakes.csv` (source row in
-  `ref_videos.csv`; new downloads: `ref_videos.py build`), then load the database (Supabase `mj4u-ads`, tables
-  `ref_videos` and `remakes`). Old builds are mapped by `legacy_name` there.
+  `ref_videos.csv`; new downloads: `ref_videos.py build`), then `ref_videos.py load` (Supabase `mj4u-ads`, tables `ref_videos` and
+  `remakes`; status must be building, approved, live, paused, killed or parked). Old builds are mapped by `legacy_name` there.
 
 ## Builds using this clone
 - PF-RM-TT08190477-1 and -2 (were PFN-R02-DOG / -GRANDPA, video-ads-9b), 2026-12-28: pass2 #02.

@@ -4,6 +4,7 @@
   python3 ref_videos.py code <url | file name>      # ref code of a video, e.g. TT87998990
   python3 ref_videos.py next <ref_code> [--store PF] # next free remake code for that source, e.g. PF-RM-TT87998990-2
   python3 ref_videos.py build                       # rebuild _ledgers/ref_videos.csv from the Apify pulls + downloads
+  python3 ref_videos.py load                        # upsert both CSVs into Supabase mj4u-ads (SUPABASE_ACCESS_TOKEN)
 
 Owner 2026-12-28: "we should have a way to code these video remakes", "source video should be unique", "all pass1 and
 pass2 video should be save to database and matching with what videos based on it".
@@ -126,6 +127,48 @@ def build():
     print(f"wrote {out} ({len(rows)} videos: {n})")
 
 
+def load():
+    """Upsert ref_videos.csv and remakes.csv through the Supabase Management API (the access token in
+    ~/.global-keys.env; the engine's service key was lost with .env on 2026-12-24), then mark remade sources."""
+    import ssl, urllib.error, urllib.request
+    tok = next(l.split("=", 1)[1].strip().strip('"') for l in open(Path.home() / ".global-keys.env")
+               if l.startswith("SUPABASE_ACCESS_TOKEN="))
+    ctx = ssl.create_default_context(cafile="/etc/ssl/cert.pem")
+
+    def run(sql):
+        req = urllib.request.Request("https://api.supabase.com/v1/projects/bjplojqovxetmbchzzms/database/query",
+                                     method="POST", data=json.dumps({"query": sql}).encode(),
+                                     headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json",
+                                              "User-Agent": "mj4u-ref-videos"})
+        try:
+            return json.loads(urllib.request.urlopen(req, context=ctx).read() or b"[]")
+        except urllib.error.HTTPError as e:      # the database's own reason (e.g. a status outside the check list)
+            sys.exit(f"Supabase refused: {e.read().decode()[:400]}")
+
+    def lit(v, kind=None):
+        v = "" if v is None else str(v).strip()
+        if not v:
+            return "null"
+        if kind:
+            try:
+                return str(kind(float(v)))
+            except ValueError:
+                return "null"
+        return "'" + v.replace("'", "''") + "'"
+
+    nums = {"views": int, "likes": int, "shares": int, "comments": int, "batch_no": int, "length_s": float}
+    for table, key, cols in (("ref_videos", "ref_code", COLS), ("remakes", "remake_code", None)):
+        data = read(LED / f"{table}.csv")
+        cols = cols or list(data[0])
+        vals = ["(" + ",".join(lit(r.get(c), nums.get(c)) for c in cols) + ")" for r in data]
+        upd = ",".join(f"{c}=excluded.{c}" for c in cols if c != key)
+        for i in range(0, len(vals), 200):
+            run(f"insert into {table} ({','.join(cols)}) values {','.join(vals[i:i + 200])} "
+                f"on conflict ({key}) do update set {upd};")
+        print(f"  {table}: {len(vals)} upserted")
+    run("update ref_videos set status='remade' where ref_code in (select ref_code from remakes) and status<>'remade';")
+
+
 def canonical_url(platform: str, vid: str, author: str) -> str:
     return {"tiktok": f"https://www.tiktok.com/@{author}/video/{vid}" if author else f"https://m.tiktok.com/v/{vid}.html", "instagram": f"https://www.instagram.com/p/{vid}/",
             "youtube": f"https://www.youtube.com/watch?v={vid}", "facebook": f"https://www.facebook.com/watch/?v={vid}"}[platform]
@@ -140,6 +183,8 @@ def main():
         print(next_remake(a[1], a[a.index("--store") + 1] if "--store" in a else "PF"))
     elif a[:1] == ["build"]:
         build()
+    elif a[:1] == ["load"]:
+        load()
     else:
         sys.exit(__doc__)
 
