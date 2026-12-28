@@ -31,7 +31,7 @@ All other templates keep v1's text, except:
 - `keyframe_offered`: the generic `keyframe` with one change, a family member's hand (`others`) holds the figure out toward
   her and she only looks (PFN-R02, owner 2026-12-28 "keep real action").
 
-## Several people (open: test before use)
+## Several people (one-pass method passed its proof test: PFN-C06 T-SWAP, owner 'approve', 2026-12-28)
 Research: `research/reference/multi-person-swap-research-2026-12-28.md`. Until one proof test is approved by the owner,
 treat any multi-person method as untested: one test on a short source part, show the owner, then use.
 - Cast: one `cast` portrait per person (`person` may be woman, man, boy, girl; give a child's age in `who`).
@@ -41,6 +41,20 @@ treat any multi-person method as untested: one test on a short source part, show
 - Key frames: the last frame of that swapped clip is the one `person` image (it holds all faces in their real places).
   Extra `person2`/`person3` images only if a face drifts. 6 images or fewer per Nano Banana Pro job.
 
+## Naming: one code per remake (owner 2026-12-28)
+Owner: "we should have a way to code these video remakes, the current naming too confusing", "source video should be
+unique", "all pass1 and pass2 video should be save to database and matching with what videos based on it".
+- **Source code** = platform + last 8 characters of its video id: `TT87998990` (TikTok 7625012189987998990), `IGszRiqTpN`.
+  Get it with `python3 marketing/facebook-ads/engine/ref_videos.py code <url or file>`. Never invent one.
+- **Remake code** = `<STORE>-RM-<source code>-<n>`: `PF-RM-TT87998990-1`. `n` = the nth remake of that source (another
+  figure or story); a rebuild of the same remake adds `v<k>` (`PF-RM-TT71509035-1v2`). Next free code:
+  `ref_videos.py next <source code>`. Stores: PF (photofigure.net), PFIO (photofigure.io), MJ (MJ4U).
+- **Build folder** = `<remake code>_<short-title>` (`ads/builds/PF-RM-TT87998990-1_son-anniversary/`); cuts and ad
+  names start with the remake code.
+- **Register before the first paid job:** add the row to `marketing/facebook-ads/_ledgers/remakes.csv` (source row in
+  `ref_videos.csv`; new downloads: `ref_videos.py build`), then load the database (Supabase `mj4u-ads`, tables
+  `ref_videos` and `remakes`). Old builds are mapped by `legacy_name` there.
+
 ## Builds using this clone
-- PFN-R02 (video-ads-9b), 2026-12-28: pass2 #02.
-- PFN-C06-SON-ANNIV (hub `ads/builds/PFN-C06-SON-ANNIV/`), 2026-12-28: 3 people (Mom, son in cap, grandson), new restaurant, husband figure.
+- PF-RM-TT08190477-1 and -2 (were PFN-R02-DOG / -GRANDPA, video-ads-9b), 2026-12-28: pass2 #02.
+- PF-RM-TT87998990-1 (was PFN-C06-SON-ANNIV; hub `ads/builds/PF-RM-TT87998990-1_son-anniversary/`), 2026-12-28: 3 people (Mom, son in cap, grandson), new restaurant, husband figure.

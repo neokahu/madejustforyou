@@ -130,6 +130,11 @@ def seed(db: DB):
 
     db.upsert("codebook", [{k: clean(v) for k, v in r.items()} for r in rows(LED / "codebook.csv")], "dimension,code")
     db.upsert("tests", [{k: clean(v) for k, v in r.items()} for r in rows(LED / "tests.csv")], "test_id")
+    # Reference videos and the remakes built from them (migration 016; codes from ref_videos.py)
+    nums = {"views": int, "likes": int, "shares": int, "comments": int, "batch_no": int, "length_s": float}
+    db.upsert("ref_videos", [{k: clean(v, nums[k]) if k in nums else clean(v) for k, v in r.items()}
+                             for r in rows(LED / "ref_videos.csv")], "ref_code")
+    db.upsert("remakes", [{k: clean(v) for k, v in r.items()} for r in rows(LED / "remakes.csv")], "remake_code")
     db.upsert("concepts", [{**{k: clean(v) for k, v in r.items()}, "critic_score": clean(r["critic_score"], float),
                             "critic_spread": clean(r["critic_spread"], float)} for r in rows(LED / "concepts.csv")], "concept_id")
     db.upsert("executions", [{**{k: clean(v) for k, v in r.items()}, "is_bundle": clean(r["is_bundle"], bool) or False,

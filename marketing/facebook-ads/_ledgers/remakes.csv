@@ -1,0 +1,8 @@
+remake_code,ref_code,store,title,figure,cast_desc,room,build_path,legacy_name,status,notes
+PF-RM-TT71509035-1,TT71509035,PF,grandma-christmas,Grandpa and German Shepherd on a bench,grandma,Christmas living room,ads/builds/PFN-C01-V2V,PFN-C01-V2V,live,v1 key-frame swap (2026-12-24); T1 test live from 2026-12-26
+PF-RM-TT71509035-1v2,TT71509035,PF,grandma-everyday,Grandpa scratching Golden Retriever Buddy,new grandma,ordinary living room,ads/builds/PFN-C02-GM-EVERYDAY,PFN-C02-GM-EVERYDAY,approved,rebuild of -1 in an everyday room; T2 campaign 120254257759560556
+PF-RM-TT73902350-1,TT73902350,PF,widow-figurine-studio,,widow,,ads/builds/PFN-FS-C0,PFN-FS-C0,approved,replication of @thefigurinestudio (owner approved v08 2026-12-23)
+PF-RM-TT73902350-2,TT73902350,PF,figurine-studio-swap,,,,ads/builds/PFN-FS-V2V,PFN-FS-V2V,parked,video-to-video swap of the same source; check status
+PF-RM-TT08190477-1,TT08190477,PF,family-grief-dog,dog,,,ads/builds/PFN-R02-DOG,PFN-R02-DOG,building,pass2 #02 (video-ads-9b session)
+PF-RM-TT08190477-2,TT08190477,PF,family-grief-grandpa,grandpa,,,ads/builds/PFN-R02-GRANDPA,PFN-R02-GRANDPA,building,pass2 #02 (video-ads-9b session)
+PF-RM-TT87998990-1,TT87998990,PF,son-anniversary,late husband holding a bass,new Mom + son + grandson,another family restaurant,ads/builds/PF-RM-TT87998990-1_son-anniversary,PFN-C06-SON-ANNIV,building,pass2 #06; multi-person swap proof; rough v09 + captions v10

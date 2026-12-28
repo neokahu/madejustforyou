@@ -3,7 +3,7 @@
 Supabase project **mj4u-ads** (ref `bjplojqovxetmbchzzms`, ap-southeast-1, **PostgreSQL 17.12**).
 Purpose: link every Meta ad's results to how it was built (hook format/trigger/mechanism, concept, script, length) to find the winning formula.
 Canonical build data = git CSVs (`products/_registry/*.csv`, `marketing/facebook-ads/_ledgers/*.csv`); the DB adds daily Meta metrics.
-Sync: `engine/db_sync.py seed|media|pull|all` (`media` = Meta preview link, post, reel, thumbnail per ad; thumbnails are signed URLs that expire, so the daily job refreshes them; it also links newly launched ads to their Meta id via the ad_key in the ad name). Migrations: `migrations/` (001–015).
+Sync: `engine/db_sync.py seed|media|pull|all` (`media` = Meta preview link, post, reel, thumbnail per ad; thumbnails are signed URLs that expire, so the daily job refreshes them; it also links newly launched ads to their Meta id via the ad_key in the ad name). Migrations: `migrations/` (001–016).
 **Dashboard (Hook Lab):** https://mj4u-hook-lab.vercel.app (Vercel project `mj4u-hook-lab`, account neokahu). Source `hook-lab-web/`: `login.html` (/login, email code) → `index.html` (/, dashboard; redirects to /login when signed out) and `codes.html` (/codes, what every code means: ad-key parts, rounds, the codebook read live, our ads decoded), shared `styles.css` + `sb.js`, `vercel.json`; deploy with `cd hook-lab-web && vercel deploy --prod`.
 It reads Supabase **live** with the publishable key. Login = Supabase email one-time code (`signInWithOtp` with `shouldCreateUser:false`, then `verifyOtp`).
 **Access:** RLS on every table allows `select` only to signed-in users whose email is in `dashboard_viewers` (checked by `private.is_dashboard_viewer()`). Anonymous reads return nothing.
@@ -39,6 +39,8 @@ Results from more than one platform sit in the same tables (migration 014). `ad_
 | creatives | one delivered file | `creative_id` | FK ad_key; ratio check 916/45 |
 | ad_metrics_daily | platform ad × day | (`platform`, `platform_ad_id`, `date`) | FK ad_key (null = unmapped); non-negative check; `meta_ad_id` renamed in 014 |
 | platform_ads | non-Meta platform ad | (`platform`, `platform_ad_id`) | FK ad_key; status, cover, preview, raw |
+| ref_videos | reference video (pulled or downloaded) | `ref_code` (TT + last 8 of the id) | from `_ledgers/ref_videos.csv` (`engine/ref_videos.py build`); migration 016 |
+| remakes | one remake of a reference video | `remake_code` (`PF-RM-<ref_code>-<n>[v<k>]`) | FK ref_code; `_ledgers/remakes.csv`; `ads.remake_code` links ads |
 | view `ad_performance` | ad | — | ads + hook tags + summed metrics + hook/hold rate, CTR, cost/ATC, ROAS |
 
 ### Decisions vs the skills (database-architecture, database-design)

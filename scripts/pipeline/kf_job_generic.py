@@ -21,12 +21,12 @@ import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOOK = os.path.join(HERE, "kf_templates_generic.json")
-ROLE_OK = {  # template image role -> refs roles that may fill it
+ROLE_OK = {  # template image role -> refs roles that may fill it (any approved portrait fills any cast slot: order is per clip)
     "product": {"product"}, "source_frame": {"source_frame"}, "person": {"person"},
     "size_ref": {"keyframe", "keyframe_fixed"}, "keyframe": {"keyframe"}, "any_keyframe": {"keyframe", "keyframe_fixed"},
-    "source_clip": {"source_clip"}, "cast": {"cast"}, "start_frame": {"keyframe_lowq"}, "end_frame": {"keyframe_lowq"},
+    "source_clip": {"source_clip"}, "cast": {"cast", "cast2", "cast3"}, "start_frame": {"keyframe_lowq"}, "end_frame": {"keyframe_lowq"},
     "photo": {"photo"}, "proof_start": {"keyframe", "keyframe_lowq"},
-    "person2": {"person2"}, "person3": {"person3"}, "cast2": {"cast2"}, "cast3": {"cast3"},
+    "person2": {"person2"}, "person3": {"person3"}, "cast2": {"cast", "cast2", "cast3"}, "cast3": {"cast", "cast2", "cast3"},
 }
 # Free blanks may not carry instructions about images or extra edits (the way invented steps got in).
 SMUGGLE_RE = re.compile(r"(@?\bimage\s*\d|\bimage\b|\bkeep\b|\bchange\b|\breplace\b|\bmake it\b|\bturn it\b|\bignore\b)", re.I)
@@ -62,7 +62,7 @@ def render(tid, slots):
             raise ValueError(f"template {tid}: blank {k!r} carries an instruction ({SMUGGLE_RE.search(v).group(0)!r}); "
                              "blanks describe, they never add edits or mention images")
         vals[k] = v.rstrip(".") if not rule.get("sentence") else (v[0].upper() + v[1:]).rstrip(".") + "."
-    extra_roles, extra_sent, n = "", "", (4 if tid == "keyframe" else 3)
+    extra_roles, extra_sent, n = "", "", (4 if t["images"][:1] == ["product"] else 3)  # first extra person follows the first person image
     for i in (("2", "3") if "noun2" in spec else ()):  # optional extra people, in image order after the first person
         if vals.get("noun" + i) and vals.get("look" + i):
             extra_roles += f", Image {n} as the {vals['noun' + i]} to show"
@@ -71,13 +71,19 @@ def render(tid, slots):
         elif vals.get("noun" + i) or vals.get("look" + i):
             raise ValueError(f"template {tid}: noun{i} and look{i} go together")
     vals["more_people_roles"], vals["people_sentences"] = extra_roles, extra_sent
+    vals["room_copy_sentence"] = ""
+    if vals.get("room_copy"):  # the room comes from the person image (a frame of an approved swapped clip)
+        if vals.get("room"):
+            raise ValueError(f"template {tid}: room and room_copy are alternatives, pass one")
+        pimg = 2 if t["images"][:1] == ["source_frame"] else 3
+        vals["room_copy_sentence"] = b["derived_text"]["room_copy_sentence"].format(pos=vals.get("pos", "her"), pimg=pimg)
     d = b["derived_text"]
     for name, src in (t.get("derived") or {}).items():
         if vals.get(src):
             v = d[name]
             vals[name] = (v[vals[src]] if isinstance(v, dict) else v).format(**vals)  # dict: text per blank value
         else:
-            vals[name] = d.get(name + "_default", "").format(**vals)
+            vals[name] = "" if (name == "keep_scene" and vals.get("room_copy")) else d.get(name + "_default", "").format(**vals)
     return t["text"].format(**vals)
 
 
@@ -130,7 +136,7 @@ def main():
     job = {"kind": t["kind"], "model": t["model"], "shot": shot, "template": tid, "template_book": "generic", "slots": slots, "prompt": prompt}
     if t["kind"] == "image":
         job.update(server="business", resolution="4k", aspect_ratio=t.get("aspect_ratio", "9:16"),
-                   recipe="held-figure-in-scene" if tid in ("keyframe", "keyframe_noproduct", "cast", "proof_frame", "showcase_frame") else "fix-edit-of-approved-frame",
+                   recipe="held-figure-in-scene" if tid in ("keyframe", "keyframe_first", "keyframe_offered", "keyframe_placed", "keyframe_noproduct", "cast", "proof_frame", "showcase_frame") else "fix-edit-of-approved-frame",
                    reference_images=["@file:" + os.path.abspath(p) for p in images])
     else:
         job.update(seconds=seconds or 4, ratio="9:16", resolution="original", images=["@file:" + os.path.abspath(p) for p in images])
