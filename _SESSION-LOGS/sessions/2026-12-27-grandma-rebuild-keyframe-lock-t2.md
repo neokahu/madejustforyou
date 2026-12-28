@@ -5,7 +5,8 @@
 2. Research (owner): "mở rộng tìm thêm dạng unboxing và khoe món đồ kiểu ấn tượng, chuyển cảnh có hiệu ứng, nhạc vui vui... đại khái 1 kiểu có năng lượng và gợi cảm hứng" = widen viral-reference research to impressive unboxing / product-reveal videos, effect transitions, upbeat music, energetic and inspiring. Put it in hub `ads/research/` next to `VIRAL-GIFT-VIDEOS-2026-12.md` (Tavily first).
 3. Content Lab (content-automation-f9) got the keyframe-swap skill to check its remake workflow; reply pending.
 4. T2 campaign stays PAUSED until the owner says.
-5. Owner decision: delete the stray "chair C" line in `research/reference/PIPELINE-LESSONS.md` (logged by mistake).
+5. Dog memorial suncatcher candidate (batch 1): hub `ads/research/downloads/pass1/TikTok_bellezabandcom_7225725551275805994.mp4` (dog-loss group gift, glass photo panel; easy swap to panel in a sunny window). Check the suncatcher product brief and a real >=1500 px photo first; load `keyframe-swap`.
+6. Owner decision: delete the stray "chair C" line in `research/reference/PIPELINE-LESSONS.md` (logged by mistake).
 
 ## Achieved
 - Finals 20.1 s (9:16 and 4:5): B1-B3, proof shot (v1 S4), end card A with the new figure; captions Set A "the laugh"; music Lyria take 1225 (Atlas job 35fb265ce4f64b1cab598066c058bd99). Scripts in the build: ending_build.py, captions.py, endcard.py, final_build.py, music_run.py.
