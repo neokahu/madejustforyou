@@ -23,7 +23,7 @@ shotlist.json "refs".
 
 Python stdlib only. Details per stage: scripts/pipeline/README.md.
 """
-import glob, importlib.util, json, os, re, sys, time
+import glob, importlib.util, json, os, re, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -1211,6 +1211,12 @@ def _move(build, st, stage, by):
     print(f"{st['build']} is now at stage \"{stage}\".")
     print()
     print(stage_rules_text(stage))
+    if stage == "done":
+        # A finished build's real motion reads and the prompts in its cut join the reaction library
+        # (owner 2026-12-29). Best effort: a library error never blocks the pipeline.
+        lib = os.path.join(os.path.dirname(HERE), "reactions", "reactions.py")
+        r = subprocess.run([sys.executable, lib, "build"], capture_output=True, text=True)
+        print("Reaction library: " + (r.stdout.strip().splitlines() or [r.stderr.strip()])[0])
 
 
 def cmd_owner_go(build, words):

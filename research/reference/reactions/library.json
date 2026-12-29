@@ -1,0 +1,1650 @@
+[
+ {
+  "id": "PF-RM-TT08190477-1_family-grief-dog/R1",
+  "build": "PF-RM-TT08190477-1_family-grief-dog",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PF-RM-TT08190477-1_family-grief-dog",
+  "shot": "R1",
+  "what": "The family hands her the figure; she looks at it, moved, and speaks to it.",
+  "source_video": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/research/downloads/pass2/02_TikTok_itsmarleyx_7605335256308190477.mp4",
+  "source_time": [
+   11.2,
+   15.0
+  ],
+  "cast": [
+   "a grandmother about 75 years old with grey hair pulled back in a low bun, thin gold-rimmed glasses, a slim face, wearing an oatmeal knit cardigan over a dark green top"
+  ],
+  "beats": [
+   {
+    "t": 11.0,
+    "does": "a family hand in a red sleeve comes in from the left holding the gift out to her",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 11.5,
+    "does": "she looks at it and starts to speak",
+    "emotions": [],
+    "actions": [
+     "speak"
+    ]
+   },
+   {
+    "t": 12.0,
+    "does": "leans in a little, soft smile",
+    "emotions": [
+     "warm-smile"
+    ],
+    "actions": []
+   },
+   {
+    "t": 12.5,
+    "does": "looking at it, lips parted",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 13.0,
+    "does": "eyes on it, quiet",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 13.5,
+    "does": "small smile, speaking",
+    "emotions": [
+     "warm-smile"
+    ],
+    "actions": [
+     "speak"
+    ]
+   },
+   {
+    "t": 14.0,
+    "does": "the family hand holds it a little closer",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 14.5,
+    "does": "she looks down at it, eyes softening",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 15.0,
+    "does": "still looking at it, about to speak",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "speak"
+    ]
+   }
+  ],
+  "emotions": [
+   "quiet-attention",
+   "warm-smile"
+  ],
+  "actions": [
+   "receive-from-giver",
+   "speak"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-R1",
+    "model": "sd25hd",
+    "motion": "The family hand holds the figure out toward her. She looks at it and speaks softly, leaning in a little with a soft smile, lips parted; the hand brings it a little closer and her eyes soften as she looks down at it.",
+    "full_prompt": false,
+    "setup": "she sits on the worn brown corduroy sofa, a family member's hand from the left holds the figure out toward her at her chest height, the figure facing her, she looks at it, her hands in her lap",
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "BBuild it. fb only, no need tiktok.",
+  "issues": []
+ },
+ {
+  "id": "PF-RM-TT08190477-1_family-grief-dog/R2",
+  "build": "PF-RM-TT08190477-1_family-grief-dog",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PF-RM-TT08190477-1_family-grief-dog",
+  "shot": "R2",
+  "what": "Still offered the figure, she covers her mouth with her hand, eyes wet.",
+  "source_video": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/research/downloads/pass2/02_TikTok_itsmarleyx_7605335256308190477.mp4",
+  "source_time": [
+   15.0,
+   20.3
+  ],
+  "cast": [
+   "a grandmother about 75 years old with grey hair pulled back in a low bun, thin gold-rimmed glasses, a slim face, wearing an oatmeal knit cardigan over a dark green top"
+  ],
+  "beats": [
+   {
+    "t": 15.0,
+    "does": "looking at the gift held out to her",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 15.5,
+    "does": "the family hand still holds it out; she looks at it",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 16.0,
+    "does": "looks up, eyes wet, speaking",
+    "emotions": [
+     "moved-tears"
+    ],
+    "actions": [
+     "look-to-giver",
+     "speak"
+    ]
+   },
+   {
+    "t": 16.5,
+    "does": "right hand rises to her mouth",
+    "emotions": [],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 17.0,
+    "does": "hand over her mouth, looking at it",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 17.5,
+    "does": "hand over her mouth, still",
+    "emotions": [],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 18.0,
+    "does": "hand at her mouth, eyes wet",
+    "emotions": [
+     "moved-tears"
+    ],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 18.5,
+    "does": "small nod, hand at her mouth",
+    "emotions": [],
+    "actions": [
+     "hand-to-mouth",
+     "nod"
+    ]
+   },
+   {
+    "t": 19.0,
+    "does": "head tilts a little, hand at her mouth",
+    "emotions": [],
+    "actions": [
+     "turn-inspect",
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 19.5,
+    "does": "hand at her mouth, eyes on the gift",
+    "emotions": [],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 20.0,
+    "does": "hand at her mouth, quiet",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   }
+  ],
+  "emotions": [
+   "moved-tears",
+   "quiet-attention"
+  ],
+  "actions": [
+   "hand-to-mouth",
+   "look-to-giver",
+   "nod",
+   "receive-from-giver",
+   "speak",
+   "turn-inspect"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-R2",
+    "model": "sd25hd",
+    "motion": "She looks at the figure held out to her, then looks up with wet eyes and speaks; her right hand rises to her mouth and stays there, she gives a small nod and tilts her head, eyes on the figure.",
+    "full_prompt": false,
+    "setup": "she sits on the worn brown corduroy sofa, a family member's hand from the left holds the figure out toward her, the figure facing her, her right hand over her mouth, eyes on the figure",
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "BBuild it. fb only, no need tiktok.",
+  "issues": []
+ },
+ {
+  "id": "PF-RM-TT08190477-1_family-grief-dog/SHOW",
+  "build": "PF-RM-TT08190477-1_family-grief-dog",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PF-RM-TT08190477-1_family-grief-dog",
+  "shot": "SHOW",
+  "what": "Showcase: the figure (an adult yellow Labrador Retriever sitting upright, mouth slightly open, no collar, on one white round base) stands on a wooden side table beside a framed print of the lawn snapshot of the Labrador the figure was made from; the camera pans slowly from the photo to the figure.",
+  "source_video": null,
+  "source_time": null,
+  "cast": [
+   "a grandmother about 75 years old with grey hair pulled back in a low bun, thin gold-rimmed glasses, a slim face, wearing an oatmeal knit cardigan over a dark green top"
+  ],
+  "beats": [],
+  "emotions": [],
+  "actions": [],
+  "takes": [
+   {
+    "job": "CLIP-SHOW",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow camera pan from left to right, starting on the photo print and ending on the figure, the figure keeps the same size against the photo print, nothing in the scene moves. Staging: the figure stands on the table beside the framed photo print, both facing into the room the way they would be set on a shelf, with no one in the shot. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people, no deformation. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "BBuild it. fb only, no need tiktok.",
+  "issues": []
+ },
+ {
+  "id": "PF-RM-TT08190477-2_family-grief-grandpa/R12",
+  "build": "PF-RM-TT08190477-2_family-grief-grandpa",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PF-RM-TT08190477-2_family-grief-grandpa",
+  "shot": "R12",
+  "what": "The family hands her the figure; she looks at it and speaks, then covers her mouth with her hand, eyes wet.",
+  "source_video": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/research/downloads/pass2/02_TikTok_itsmarleyx_7605335256308190477.mp4",
+  "source_time": [
+   11.2,
+   20.3
+  ],
+  "cast": [
+   "a grandmother about 80 years old with soft white hair in a short bob, no glasses, a round kind face, wearing a navy knit sweater over a pale blue collared blouse"
+  ],
+  "beats": [
+   {
+    "t": 11.0,
+    "does": "a family hand in a red sleeve comes in from the left holding the gift out to her",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 11.5,
+    "does": "she looks at it and starts to speak",
+    "emotions": [],
+    "actions": [
+     "speak"
+    ]
+   },
+   {
+    "t": 12.0,
+    "does": "leans in a little, soft smile",
+    "emotions": [
+     "warm-smile"
+    ],
+    "actions": []
+   },
+   {
+    "t": 12.5,
+    "does": "looking at it, lips parted",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 13.0,
+    "does": "eyes on it, quiet",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 13.5,
+    "does": "small smile, speaking",
+    "emotions": [
+     "warm-smile"
+    ],
+    "actions": [
+     "speak"
+    ]
+   },
+   {
+    "t": 14.0,
+    "does": "the family hand holds it a little closer",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 14.5,
+    "does": "she looks down at it, eyes softening",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 15.0,
+    "does": "still looking at it, about to speak",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "speak"
+    ]
+   },
+   {
+    "t": 15.5,
+    "does": "the family hand still holds it out; she looks at it",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 16.0,
+    "does": "looks up, eyes wet, speaking",
+    "emotions": [
+     "moved-tears"
+    ],
+    "actions": [
+     "look-to-giver",
+     "speak"
+    ]
+   },
+   {
+    "t": 16.5,
+    "does": "right hand rises to her mouth",
+    "emotions": [],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 17.0,
+    "does": "hand over her mouth, looking at it",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 17.5,
+    "does": "hand over her mouth, still",
+    "emotions": [],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 18.0,
+    "does": "hand at her mouth, eyes wet",
+    "emotions": [
+     "moved-tears"
+    ],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 18.5,
+    "does": "small nod, hand at her mouth",
+    "emotions": [],
+    "actions": [
+     "hand-to-mouth",
+     "nod"
+    ]
+   },
+   {
+    "t": 19.0,
+    "does": "head tilts a little, hand at her mouth",
+    "emotions": [],
+    "actions": [
+     "turn-inspect",
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 19.5,
+    "does": "hand at her mouth, eyes on the gift",
+    "emotions": [],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 20.0,
+    "does": "hand at her mouth, quiet",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   }
+  ],
+  "emotions": [
+   "moved-tears",
+   "quiet-attention",
+   "warm-smile"
+  ],
+  "actions": [
+   "hand-to-mouth",
+   "look-to-giver",
+   "nod",
+   "receive-from-giver",
+   "speak",
+   "turn-inspect"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-R12",
+    "model": "sd25hd",
+    "motion": "The family hand holds the figure out toward her. She looks at it and speaks softly with a soft smile; the hand brings it a little closer. Then she looks up with wet eyes and speaks, her right hand rises to her mouth and stays there, she gives a small nod and tilts her head, eyes on the figure.",
+    "full_prompt": false,
+    "setup": "she sits on the light grey fabric sofa, a family member's hand from the left holds the figure out toward her, the figure facing her, she looks at it and then covers her mouth with her right hand",
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "BBuild it. fb only, no need tiktok.",
+  "issues": []
+ },
+ {
+  "id": "PF-RM-TT08190477-2_family-grief-grandpa/R3",
+  "build": "PF-RM-TT08190477-2_family-grief-grandpa",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PF-RM-TT08190477-2_family-grief-grandpa",
+  "shot": "R3",
+  "what": "She takes the figure into both hands and brings it to her chest.",
+  "source_video": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/research/downloads/pass2/02_TikTok_itsmarleyx_7605335256308190477.mp4",
+  "source_time": [
+   20.6,
+   23.0
+  ],
+  "cast": [
+   "a grandmother about 80 years old with soft white hair in a short bob, no glasses, a round kind face, wearing a navy knit sweater over a pale blue collared blouse"
+  ],
+  "beats": [
+   {
+    "t": 20.6,
+    "does": "hand at her mouth, the family hand still offering the gift",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver",
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 21.0,
+    "does": "lowers her hand from her mouth",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 21.5,
+    "does": "reaches out with both hands",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 22.0,
+    "does": "takes it in both hands",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 22.5,
+    "does": "brings it in toward her chest",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 23.0,
+    "does": "holds it against her chest, looking down at it",
+    "emotions": [],
+    "actions": [
+     "hug-to-chest"
+    ]
+   }
+  ],
+  "emotions": [],
+  "actions": [
+   "hand-to-mouth",
+   "hug-to-chest",
+   "receive-from-giver"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-R3",
+    "model": "sd25hd",
+    "motion": "She lowers her hand from her mouth, reaches out with both hands, takes the figure from the family hand and brings it in to her chest, turning it to face her, looking down at it.",
+    "full_prompt": false,
+    "setup": "she sits on the light grey fabric sofa and takes the figure from the family member's hand into both her hands, bringing it toward her chest, the figure facing her, looking down at it",
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "BBuild it. fb only, no need tiktok.",
+  "issues": []
+ },
+ {
+  "id": "PF-RM-TT08190477-2_family-grief-grandpa/R4",
+  "build": "PF-RM-TT08190477-2_family-grief-grandpa",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PF-RM-TT08190477-2_family-grief-grandpa",
+  "shot": "R4",
+  "what": "She hugs the figure to her chest, head bent, eyes closed.",
+  "source_video": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/research/downloads/pass2/02_TikTok_itsmarleyx_7605335256308190477.mp4",
+  "source_time": [
+   23.0,
+   26.2
+  ],
+  "cast": [
+   "a grandmother about 80 years old with soft white hair in a short bob, no glasses, a round kind face, wearing a navy knit sweater over a pale blue collared blouse"
+  ],
+  "beats": [
+   {
+    "t": 23.0,
+    "does": "holds it against her chest, looking down",
+    "emotions": [],
+    "actions": [
+     "hug-to-chest"
+    ]
+   },
+   {
+    "t": 23.5,
+    "does": "wraps both arms around it at her chest",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 24.0,
+    "does": "head bends down toward it",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 24.5,
+    "does": "eyes closing, holding it close",
+    "emotions": [
+     "moved-tears"
+    ],
+    "actions": []
+   },
+   {
+    "t": 25.0,
+    "does": "cheek near it, hugging",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 25.5,
+    "does": "head down, hugging it",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 26.0,
+    "does": "hugging it, eyes closed",
+    "emotions": [],
+    "actions": []
+   }
+  ],
+  "emotions": [
+   "moved-tears"
+  ],
+  "actions": [
+   "hug-to-chest"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-R4-r2",
+    "model": "sd25hd",
+    "motion": "She wraps both arms around the figure at her chest, bends her head down toward it and closes her eyes, holding it close, her cheek near it.",
+    "full_prompt": false,
+    "setup": "she sits on the light grey fabric sofa hugging the figure to her chest with both arms, the figure turned to face her so only its back shows, head bent down toward it, eyes closed",
+    "used": true
+   },
+   {
+    "job": "CLIP-R4",
+    "model": "sd25hd",
+    "motion": "She wraps both arms around the figure at her chest, bends her head down toward it and closes her eyes, holding it close, her cheek near it.",
+    "full_prompt": false,
+    "setup": "she sits on the light grey fabric sofa hugging the figure to her chest with both arms, the figure turned to face her so only its back shows, head bent down toward it, eyes closed",
+    "used": false
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "BBuild it. fb only, no need tiktok.",
+  "issues": []
+ },
+ {
+  "id": "PF-RM-TT08190477-2_family-grief-grandpa/SHOW",
+  "build": "PF-RM-TT08190477-2_family-grief-grandpa",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PF-RM-TT08190477-2_family-grief-grandpa",
+  "shot": "SHOW",
+  "what": "Showcase: the figure (a grandpa of about 78, clean-shaven, short white hair, light blue button-up shirt, grey trousers, brown shoes, standing on one white round base) stands on a wooden side table beside a framed print of the porch snapshot of Grandpa the figure was made from; the camera pans slowly from the photo to the figure.",
+  "source_video": null,
+  "source_time": null,
+  "cast": [
+   "a grandmother about 80 years old with soft white hair in a short bob, no glasses, a round kind face, wearing a navy knit sweater over a pale blue collared blouse"
+  ],
+  "beats": [],
+  "emotions": [],
+  "actions": [],
+  "takes": [
+   {
+    "job": "CLIP-SHOW-plenx",
+    "model": "seedance-2.5",
+    "motion": "Shot 1: slow camera pan from right to left, starting on the figure and ending on the photo print, the figure keeps the same size against the photo print, nothing in the scene moves. Staging: the figure stands on the table beside the framed photo print, both facing into the room the way they would be set on a shelf, with no one in the shot. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people, no deformation. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   },
+   {
+    "job": "CLIP-SHOW",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow camera pan from right to left, starting on the figure and ending on the photo print, the figure keeps the same size against the photo print, nothing in the scene moves. Staging: the figure stands on the table beside the framed photo print, both facing into the room the way they would be set on a shelf, with no one in the shot. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people, no deformation. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "BBuild it. fb only, no need tiktok.",
+  "issues": []
+ },
+ {
+  "id": "PF-RM-TT87998990-1_son-anniversary/SHOWCASE",
+  "build": "PF-RM-TT87998990-1_son-anniversary",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PF-RM-TT87998990-1_son-anniversary",
+  "shot": "SHOWCASE",
+  "what": "The figure stands beside the framed old photo of him on the lake dock; slow camera pan from the photo across to the figure.",
+  "source_video": null,
+  "source_time": null,
+  "cast": [
+   "a boy about 8 years old, white American, short light brown hair, freckles, a young child's face and size, wearing a navy blue t-shirt",
+   "a mother about 68 years old, white American, chin-length wavy auburn-grey hair, soft round face, small gold earrings, wearing a cream cable-knit sweater",
+   "a man about 42 years old, white American, short dark brown beard, wearing a faded red baseball cap and a dark green zip hoodie"
+  ],
+  "beats": [],
+  "emotions": [],
+  "actions": [
+   "touch-gently"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-SHOWCASE",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow camera pan from left to right, starting on the photo print and ending on the figure, the figure keeps the same size against the photo print, nothing in the scene moves. Staging: the figurine stands on the restaurant table beside the framed photo print, the figure facing the print, nobody touches it. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people, no deformation. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   }
+  ],
+  "verdict": "prompt only",
+  "owner_review": null,
+  "issues": []
+ },
+ {
+  "id": "PFN-C02-GM-EVERYDAY/B1",
+  "build": "PFN-C02-GM-EVERYDAY",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-C02-GM-EVERYDAY",
+  "shot": "B1",
+  "what": "Grandma, seated in her armchair, has the small open gift box on her lap; she lifts the figure out of the box, smiling in surprise, while a family member's hand reaches in from the left to take the empty box.",
+  "source_video": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-C02-GM-EVERYDAY/refs/video/ORIGINAL-C01.mp4",
+  "source_time": [
+   24.25,
+   29.5
+  ],
+  "cast": [],
+  "beats": [
+   {
+    "t": 24.0,
+    "does": "looks down into the open box on her lap, hands inside it",
+    "emotions": [],
+    "actions": [
+     "open-box",
+     "rest-on-lap"
+    ]
+   },
+   {
+    "t": 24.5,
+    "does": "hands in the box, a family hand appears at left",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 25.0,
+    "does": "starts lifting something out, small smile",
+    "emotions": [
+     "warm-smile"
+    ],
+    "actions": [
+     "lift-out"
+    ]
+   },
+   {
+    "t": 25.5,
+    "does": "lifts the figure up out of the box with both hands",
+    "emotions": [],
+    "actions": [
+     "lift-out"
+    ]
+   },
+   {
+    "t": 26.0,
+    "does": "figure at chest height, mouth open in surprise",
+    "emotions": [
+     "surprise"
+    ],
+    "actions": [
+     "hold-up-look"
+    ]
+   },
+   {
+    "t": 26.5,
+    "does": "raises the figure higher, looking at it, delighted",
+    "emotions": [
+     "warm-smile",
+     "quiet-attention"
+    ],
+    "actions": [
+     "hold-up-look"
+    ]
+   },
+   {
+    "t": 27.0,
+    "does": "figure near her face, the family hand holds the box",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver",
+     "hold-up-look"
+    ]
+   },
+   {
+    "t": 27.5,
+    "does": "turns the figure in both hands, smiling",
+    "emotions": [
+     "warm-smile"
+    ],
+    "actions": [
+     "turn-inspect"
+    ]
+   },
+   {
+    "t": 28.0,
+    "does": "the family hand lifts the box off her lap",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver",
+     "lift-out"
+    ]
+   },
+   {
+    "t": 28.5,
+    "does": "figure raised at her left shoulder, box goes away",
+    "emotions": [],
+    "actions": [
+     "hold-up-look"
+    ]
+   },
+   {
+    "t": 29.0,
+    "does": "lowers the figure toward her lap, looking at it",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 29.5,
+    "does": "figure in both hands at her lap, looking down",
+    "emotions": [],
+    "actions": []
+   }
+  ],
+  "emotions": [
+   "quiet-attention",
+   "surprise",
+   "warm-smile"
+  ],
+  "actions": [
+   "hold-up-look",
+   "lift-out",
+   "open-box",
+   "receive-from-giver",
+   "rest-on-lap",
+   "speak",
+   "turn-inspect"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-CB1-1080",
+    "model": "sd25hd",
+    "motion": "She smiles down into the box, reaches in with both hands and lifts the small figure out, then looks at it closely, brows lifting in surprise, a soft open smile, and rests it on her lap in both hands while the family member's hand slides the box away to the left.",
+    "full_prompt": false,
+    "setup": "she sits in the armchair with the figure, looking down at it",
+    "used": false
+   },
+   {
+    "job": "CLIP-CB1",
+    "model": "sd25hd",
+    "motion": "Shot 1: handheld phone, slight natural drift. She sits in the armchair with the figure, looking down at it. She smiles down into the box, reaches in with both hands and lifts the small figure out, then looks at it closely, brows lifting in surprise, a soft open smile, and rests it on her lap in both hands while the family member's hand slides the box away to the left. No sobbing, no open mouth beyond speaking. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. Her face, the room and the soft phone-video look remain exactly as in @image1.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "approve (owner 2026-12-28, on the PFN-C02 grandma finals 9x16 and 4x5)",
+  "issues": [
+   {
+    "at": "2026-12-27 22:45",
+    "what": "went back to frames: owner: 'use B1-B3 only. Also build last 2 scene: product next to picture and camera pan, then shop signature'",
+    "rule": "(back)"
+   }
+  ]
+ },
+ {
+  "id": "PFN-C02-GM-EVERYDAY/B2",
+  "build": "PFN-C02-GM-EVERYDAY",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-C02-GM-EVERYDAY",
+  "shot": "B2",
+  "what": "She holds the figure in both hands on her lap and looks at it closely, turning it slightly; a family hand reaches in briefly from the left.",
+  "source_video": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-C02-GM-EVERYDAY/refs/video/ORIGINAL-C01.mp4",
+  "source_time": [
+   29.5,
+   33.5
+  ],
+  "cast": [],
+  "beats": [
+   {
+    "t": 29.5,
+    "does": "figure in both hands at her lap, looking down at it",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 30.0,
+    "does": "a family hand reaches in from the left toward her lap",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 30.5,
+    "does": "the hand takes the wrapping, she keeps looking at the figure",
+    "emotions": [],
+    "actions": [
+     "open-box"
+    ]
+   },
+   {
+    "t": 31.0,
+    "does": "brings the figure up a little, studying it",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "hold-up-look"
+    ]
+   },
+   {
+    "t": 31.5,
+    "does": "the family hand withdraws; she looks closely, lips parted",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 32.0,
+    "does": "tilts the figure toward her, quiet",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "turn-inspect"
+    ]
+   },
+   {
+    "t": 32.5,
+    "does": "holds it on her left knee, eyes on it",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 33.0,
+    "does": "face softens, lips pressed",
+    "emotions": [
+     "holding-back"
+    ],
+    "actions": []
+   },
+   {
+    "t": 33.5,
+    "does": "still looking at it, emotion rising",
+    "emotions": [
+     "moved-tears",
+     "quiet-attention"
+    ],
+    "actions": []
+   }
+  ],
+  "emotions": [
+   "holding-back",
+   "moved-tears",
+   "quiet-attention"
+  ],
+  "actions": [
+   "hold-up-look",
+   "open-box",
+   "receive-from-giver",
+   "speak",
+   "turn-inspect"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-CB2-1080",
+    "model": "sd25hd",
+    "motion": "She looks down at the figure, turning it slightly in her hands, lips pressed together, eyes getting wet; then she leans a little to the left and sets it down on the padded arm of the armchair, one hand staying around it.",
+    "full_prompt": false,
+    "setup": "she sits in the armchair with the figure, looking down at it",
+    "used": false
+   },
+   {
+    "job": "CLIP-CB2",
+    "model": "sd25hd",
+    "motion": "Shot 1: handheld phone, slight natural drift. She sits in the armchair with the figure, looking down at it. She looks down at the figure, turning it slightly in her hands, lips pressed together, eyes getting wet; then she leans a little to the left and sets it down on the padded arm of the armchair, one hand staying around it. No sobbing, no open mouth beyond speaking. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. Her face, the room and the soft phone-video look remain exactly as in @image1.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "approve (owner 2026-12-28, on the PFN-C02 grandma finals 9x16 and 4x5)",
+  "issues": []
+ },
+ {
+  "id": "PFN-C02-GM-EVERYDAY/B3",
+  "build": "PFN-C02-GM-EVERYDAY",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-C02-GM-EVERYDAY",
+  "shot": "B3",
+  "what": "She rests the figure on her left knee, then lifts her right hand to her mouth, eyes wet, and slowly lowers it again.",
+  "source_video": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-C02-GM-EVERYDAY/refs/video/ORIGINAL-C01.mp4",
+  "source_time": [
+   33.5,
+   38.0
+  ],
+  "cast": [],
+  "beats": [
+   {
+    "t": 33.5,
+    "does": "figure on her left knee, looking at it",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 34.0,
+    "does": "right hand starts to rise",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 34.5,
+    "does": "right hand at her mouth, eyes closing",
+    "emotions": [
+     "moved-tears"
+    ],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 35.0,
+    "does": "hand over mouth, eyes wet, head slightly down",
+    "emotions": [
+     "moved-tears"
+    ],
+    "actions": []
+   },
+   {
+    "t": 35.5,
+    "does": "hand still at her mouth, small nod",
+    "emotions": [],
+    "actions": [
+     "nod"
+    ]
+   },
+   {
+    "t": 36.0,
+    "does": "hand at mouth, eyes wet, looking at the figure",
+    "emotions": [
+     "moved-tears"
+    ],
+    "actions": []
+   },
+   {
+    "t": 36.5,
+    "does": "lowers her hand to her lap",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 37.0,
+    "does": "looks at the figure again, lips pressed",
+    "emotions": [
+     "holding-back",
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 37.5,
+    "does": "turns toward the figure on her knee",
+    "emotions": [],
+    "actions": [
+     "look-to-giver",
+     "rest-on-lap"
+    ]
+   },
+   {
+    "t": 38.0,
+    "does": "hands go to the figure, eyes still wet",
+    "emotions": [],
+    "actions": []
+   }
+  ],
+  "emotions": [
+   "holding-back",
+   "moved-tears",
+   "quiet-attention"
+  ],
+  "actions": [
+   "hand-to-mouth",
+   "hold-up-look",
+   "look-to-giver",
+   "nod",
+   "rest-on-lap",
+   "speak"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-CB3-1080",
+    "model": "sd25hd",
+    "motion": "She lets go of the figure and raises her hand to her mouth, fingertips pressed to her lips, head slightly bowed, eyes wet, for about a second; then she lowers the hand with a small wave as if to say she is fine, and picks the figure up into both hands on her lap.",
+    "full_prompt": false,
+    "setup": "she sits in the armchair with the figure, looking down at it",
+    "used": false
+   },
+   {
+    "job": "CLIP-CB3",
+    "model": "sd25hd",
+    "motion": "Shot 1: handheld phone, slight natural drift. She sits in the armchair with the figure, looking down at it. She lets go of the figure and raises her hand to her mouth, fingertips pressed to her lips, head slightly bowed, eyes wet, for about a second; then she lowers the hand with a small wave as if to say she is fine, and picks the figure up into both hands on her lap. No sobbing, no open mouth beyond speaking. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. Her face, the room and the soft phone-video look remain exactly as in @image1.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "approve (owner 2026-12-28, on the PFN-C02 grandma finals 9x16 and 4x5)",
+  "issues": [
+   {
+    "at": "2026-12-27 22:45",
+    "what": "went back to frames: owner: 'use B1-B3 only. Also build last 2 scene: product next to picture and camera pan, then shop signature'",
+    "rule": "(back)"
+   }
+  ]
+ },
+ {
+  "id": "PFN-C02-GM-EVERYDAY/B5",
+  "build": "PFN-C02-GM-EVERYDAY",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-C02-GM-EVERYDAY",
+  "shot": "B5",
+  "what": "She holds the figure on her lap and looks at it, touches it gently, then lifts it close against her chest, presses her hand to her mouth and cannot speak.",
+  "source_video": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-C02-GM-EVERYDAY/refs/video/ORIGINAL-C01.mp4",
+  "source_time": [
+   43.0,
+   51.2
+  ],
+  "cast": [],
+  "beats": [
+   {
+    "t": 43.0,
+    "does": "figure upright on her left knee, looking at it",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 43.5,
+    "does": "right hand moves toward it",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 44.0,
+    "does": "both hands adjust the figure on her knee",
+    "emotions": [],
+    "actions": [
+     "touch-gently",
+     "rest-on-lap"
+    ]
+   },
+   {
+    "t": 44.5,
+    "does": "touches it gently with her right fingers",
+    "emotions": [],
+    "actions": [
+     "touch-gently"
+    ]
+   },
+   {
+    "t": 45.0,
+    "does": "looks down at it, fingers on it",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "touch-gently"
+    ]
+   },
+   {
+    "t": 45.5,
+    "does": "a family hand appears at left edge",
+    "emotions": [],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 46.0,
+    "does": "still touching the figure, quiet",
+    "emotions": [
+     "holding-back",
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 46.5,
+    "does": "the family hand withdraws; she looks at the figure",
+    "emotions": [
+     "quiet-attention"
+    ],
+    "actions": [
+     "receive-from-giver"
+    ]
+   },
+   {
+    "t": 47.0,
+    "does": "sets it upright, small smile",
+    "emotions": [
+     "warm-smile"
+    ],
+    "actions": [
+     "touch-gently"
+    ]
+   },
+   {
+    "t": 47.5,
+    "does": "looks at it, smile fading to emotion",
+    "emotions": [
+     "moved-tears",
+     "warm-smile"
+    ],
+    "actions": []
+   },
+   {
+    "t": 48.0,
+    "does": "rests it against her chest, hands in her lap",
+    "emotions": [],
+    "actions": [
+     "hug-to-chest",
+     "rest-on-lap"
+    ]
+   },
+   {
+    "t": 48.5,
+    "does": "looks down at it, lips pressed",
+    "emotions": [
+     "holding-back",
+     "quiet-attention"
+    ],
+    "actions": []
+   },
+   {
+    "t": 49.0,
+    "does": "holds it against her chest",
+    "emotions": [],
+    "actions": [
+     "hug-to-chest"
+    ]
+   },
+   {
+    "t": 49.5,
+    "does": "right hand rises toward her face",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 50.0,
+    "does": "right hand over her mouth, eyes wet",
+    "emotions": [
+     "moved-tears"
+    ],
+    "actions": [
+     "hand-to-mouth"
+    ]
+   },
+   {
+    "t": 50.5,
+    "does": "hand at mouth, head down slightly",
+    "emotions": [],
+    "actions": []
+   },
+   {
+    "t": 51.0,
+    "does": "hand over mouth, eyes closed, holding the figure close",
+    "emotions": [],
+    "actions": []
+   }
+  ],
+  "emotions": [
+   "holding-back",
+   "moved-tears",
+   "quiet-attention",
+   "warm-smile"
+  ],
+  "actions": [
+   "hand-to-mouth",
+   "hug-to-chest",
+   "lift-out",
+   "receive-from-giver",
+   "rest-on-lap",
+   "speak",
+   "touch-gently",
+   "turn-inspect"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-CB5-r2",
+    "model": "sd25hd",
+    "motion": "She turns the figure slowly in her hands, looking at it, lips pressed; a family member's hand reaches in from the left for a moment and pulls back; she lifts the figure a little to look closer, then her free hand rises and presses over her mouth, eyes wet, the figure held in her other hand on her lap.",
+    "full_prompt": false,
+    "setup": "she sits in the armchair with the figure, looking down at it",
+    "used": false
+   },
+   {
+    "job": "CLIP-CB5-r3",
+    "model": "sd25hd",
+    "motion": "She turns the figure slowly in her hands, looking at it, lips pressed; a family member's hand reaches in from the left for a moment and pulls back; she lifts the figure a little to look closer, then her free hand rises and presses over her mouth, eyes wet, the figure held in her other hand on her lap.",
+    "full_prompt": false,
+    "setup": "she sits in the armchair with the figure, looking down at it",
+    "used": false
+   },
+   {
+    "job": "CLIP-CB5-r4",
+    "model": "sd25hd",
+    "motion": "She turns the figure slowly in her hands, looking at it, lips pressed; a family member's hand reaches in from the left for a moment and pulls back; she lifts the figure a little to look closer, then her free hand rises and presses over her mouth, eyes wet, the figure held in her other hand on her lap.",
+    "full_prompt": false,
+    "setup": "she sits in the armchair with the figure, looking down at it",
+    "used": true
+   },
+   {
+    "job": "CLIP-CB5",
+    "model": "sd25hd",
+    "motion": "Shot 1: handheld phone, slight natural drift. She sits in the armchair with the figure, looking down at it. She turns the figure slowly in her hands, looking at it, lips pressed; a family member's hand reaches in from the left for a moment and pulls back; she lifts the figure a little to look closer, then her free hand rises and presses over her mouth, eyes wet, the figure held in her other hand on her lap. No sobbing, no open mouth beyond speaking. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. Her face, the room and the soft phone-video look remain exactly as in @image1.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   }
+  ],
+  "verdict": "real read only (no clip used)",
+  "owner_review": "approve (owner 2026-12-28, on the PFN-C02 grandma finals 9x16 and 4x5)",
+  "issues": [
+   {
+    "at": "2026-12-27 22:17",
+    "what": "went back to frames: owner: 'quality too low' -> 'do it': 1080 px clip frames for B5",
+    "rule": "(back)"
+   },
+   {
+    "at": "2026-12-27 22:20",
+    "what": "went back to frames: owner: 'do it' (split B5 into 43.0-47.0 and 47.0-51.2 with a key frame at 47.0)",
+    "rule": "(back)"
+   }
+  ]
+ },
+ {
+  "id": "PFN-C02-GM-EVERYDAY/END",
+  "build": "PFN-C02-GM-EVERYDAY",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-C02-GM-EVERYDAY",
+  "shot": "END",
+  "what": "v1 ending: a hand holds the figure in front of the printed old photo, camera arcs about 15 degrees (v1 PFN-DL-C0 S4)",
+  "source_video": null,
+  "source_time": null,
+  "cast": [],
+  "beats": [],
+  "emotions": [],
+  "actions": [
+   "lift-out",
+   "receive-from-giver"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-PROOF",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow arc of the camera about 15 degrees to the right around the held figure, the figure keeps the same size against the hand, the photo behind stays still. The hand holds steady with a faint natural tremble. Staging: his hand lifts the figure up in front of the printed photo the way a person compares the two, the figure facing his own eyes, not held out for the lens. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it. Five fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "approve (owner 2026-12-28, on the PFN-C02 grandma finals 9x16 and 4x5)",
+  "issues": []
+ },
+ {
+  "id": "PFN-DL-C0/S1",
+  "build": "PFN-DL-C0",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-DL-C0",
+  "shot": "S1",
+  "what": "Reference shot 1, starting half peeled: head and dog already free, the gloved hands peel the rest of the amber gel off the lower half and base in one continuous pull until the figure stands free",
+  "source_video": null,
+  "source_time": null,
+  "cast": [],
+  "beats": [],
+  "emotions": [
+   "moved-tears",
+   "quiet-attention"
+  ],
+  "actions": [],
+  "takes": [
+   {
+    "job": "CLIP-S1-r2",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow push-in toward the gel block, keeping the whole block and the whole figurine in view, never a close-up. The two gloved hands pull the amber gel apart from the torn top corner, tearing off soft wobbly chunks that drop onto the slate table and bounce, until the front of the figurine is free of gel. The figurine is the one in @image2: a small hand-painted resin statue with a matte painted finish, the man on the wooden bench and the German Shepherd beside him on the white base. It remains exactly as in @image2, unchanged throughout, never turning into real people or a real dog, no deformation. Ten fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   },
+   {
+    "job": "CLIP-S1-v4",
+    "model": "sd25hd",
+    "motion": "Shot 1: locked camera, no zoom, keep the whole figure in view. From the very first frame the gloved fingers are already pulling: they peel the soft amber gel off the lower half and the base in thick slabs that stretch, wobble and tear, wet glossy edges, one continuous unhurried pull after another, until the figure stands free and dry as in @image2. Torn pieces drop and bounce on the table. Staging: same hands and table: the hands peel the last gel off while the figure stays on the table facing the maker; the maker looks down at it. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. Ten fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   },
+   {
+    "job": "CLIP-S1-v5",
+    "model": "sd25hd",
+    "motion": "Shot 1: locked camera, no zoom, keep the whole figure in view. From the very first frame the gloved fingers are already pulling: they peel the soft amber gel off the lower half and the base in thick slabs that stretch, wobble and tear, wet glossy edges, one continuous unhurried pull after another, until the figure stands free and dry. The figure keeps exactly the same size and position on the table the whole time; it never grows, rises or moves. Torn pieces drop and bounce on the table. Staging: same hands and table: the hands peel the last gel off while the figure stays on the table facing the maker; the maker looks down at it. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. Ten fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   },
+   {
+    "job": "CLIP-S1-v6",
+    "model": "sd25hd",
+    "motion": "Shot 1: locked camera, no zoom, keep the whole figure in view. From the very first frame the gloved fingers are already pulling: they peel the soft amber gel off the lower half and the base in thick slabs that stretch, wobble and tear, wet glossy edges, one continuous unhurried pull after another, until the figure stands free and dry. The figure itself stays exactly still and the same size the whole time: no moving, no growing, no expanding. Only the gel and the hands move. Torn pieces drop and bounce on the table. Staging: same hands and table: the hands peel the last gel off while the figure stays on the table facing the maker; the maker looks down at it. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. Ten fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   },
+   {
+    "job": "CLIP-S1-v7-edit",
+    "model": "sd26hd",
+    "motion": "【Editing Goal】\nEdit the video @image1. Replace the figurine inside the jelly with the figurine from @image2: a grey-haired man in a navy cardigan sitting on a small wooden bench with his arm around a German Shepherd, on a round white base. Keep the gloved hands as they are.\n\n【Role of the Source Video】\n@image1 is the sole editing master and governs the scene, camera position, light, hand actions, the way the jelly stretches, tears and comes away, occlusion relationships, the cut between the two shots, and event order.\n\n【Role of the Target Material】\n@image2 is used for the figurine's front view, its painted colours, the bench, the dog, the round white base and its size in a hand.\n\n【Edit Objects and Scope】\nFigurine: remove the original figurine completely. There is exactly one figurine in the whole video: the man on the bench with the German Shepherd on its round white base. It is a rigid hand-painted resin figurine with a matte painted finish, about 12 cm tall, fitting inside the jelly block with jelly all around it, never real people or a real dog. Through the jelly it has a warm amber tint; once it is out, it shows its true colours. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it.\nStaging: the maker holds the jelly block in both hands above the table and peels the jelly off, the figure facing the maker; torn jelly drops onto the table.\nThe jelly keeps the same amber colour, thickness, bubbles and wet highlights as in @image1, clear and sharp over its whole surface.\nExcept for the objects explicitly modified above, all other visible props and background elements in @image1 remain unchanged and are not to be replaced or removed: the plant, the table and the wall.\n\n【Timeline Inheritance】\nThe new figurine fills the original figurine's place with the same timing, path, tilt and turns, and is covered and uncovered by the fingers and the jelly at the same moments. All hand movements, jelly movement, the camera and the cut remain as in @image1. No subtitles. No music, no narration.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   },
+   {
+    "job": "CLIP-S1",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow push-in toward the gel block. The two gloved hands pull the amber gel apart from the torn top corner, tearing off soft wobbly chunks that drop onto the slate table and bounce. Shot 2: locked camera, close-up. The gloved fingers peel the last gel from the front of the figurine, freeing it. The figurine is the one in @image2 and stays exactly as in @image2: the man on the wooden bench, the German Shepherd beside him, the white base; it remains unchanged throughout, no deformation, no morphing. Ten fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   }
+  ],
+  "verdict": "prompt only",
+  "owner_review": "jelly peeling and water lifting both ok",
+  "issues": []
+ },
+ {
+  "id": "PFN-DL-C0/S2",
+  "build": "PFN-DL-C0",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-DL-C0",
+  "shot": "S2",
+  "what": "Reference shot 2, gift box version: dad at the granite kitchen counter swings open the front flap of the red photofigure window gift box (about 20 cm tall, blank ivory band), sees the figure through the window, his hand rises to his mouth",
+  "source_video": null,
+  "source_time": null,
+  "cast": [],
+  "beats": [],
+  "emotions": [
+   "moved-tears",
+   "surprise"
+  ],
+  "actions": [
+   "hand-to-mouth",
+   "lift-out",
+   "look-to-giver",
+   "open-box"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-S2-v2",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow push-in toward the box, keeping the box and his face in view. He lifts the lid fully back and leans a little closer, then his right hand rises slowly to his mouth, eyes filling. Staging: a small red gift box sits flat on the counter beside the blue mug, lid open toward the back; the figure lies on its back in white tissue, its base toward him, so its face looks up at him as he leans over and lifts the lid; the camera sees it from the side. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. The white script lettering on the box side stays sharp and unchanged. Five fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   },
+   {
+    "job": "CLIP-S2",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow push-in toward the man. He lifts the tissue paper and looks down into the box; he goes still, his eyes widen, then he slowly brings his right hand up to cover his mouth, eyes filling with tears, brows drawn up. The box stays on the counter. His face, grey hair, stubble and grey sweatshirt remain exactly as in @image1; five fingers per hand; natural phone video, visible skin texture.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "jelly peeling and water lifting both ok",
+  "issues": [
+   {
+    "at": "2026-12-22 15:29",
+    "what": "BOTSD gpt-image-2.5-flare ignored image 2 and 3 when refs were 4-6 MB PNGs: drew a different figure (S2, S5 t1)",
+    "rule": "pass BOTSD image refs as <=1280 px JPEG copies (under ~1 MB), listed in shotlist refs"
+   },
+   {
+    "at": "2026-12-22 15:33",
+    "what": "S2/S3 gift box stood upright facing the camera like a display while he cried at it: unnatural staging (owner: 'make the box lying down and man looking at it. Every thing must look natural')",
+    "rule": "stage every product the way a real person handles it: a gift box lies flat on the table, lid open, the person looks down into it; nothing posed toward the camera"
+   },
+   {
+    "at": "2026-12-22 15:45",
+    "what": "S2/S3 rebuilt as an edit of the old scene: box opening looked fake and the figure was missing (owner: 'generate a box with figure inside it, and use it and reference to create human around it, then animate')",
+    "rule": "product scene order: 1) generate a plate of the product in its scene with no people (product = Image 1), check it on the compare sheet; 2) add the people as an edit of that plate; 3) animate"
+   }
+  ]
+ },
+ {
+  "id": "PFN-DL-C0/S3",
+  "build": "PFN-DL-C0",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-DL-C0",
+  "shot": "S3",
+  "what": "Reference shot 3, gift box version: dad cries, his daughter steps in from the right and holds him; the open red gift box with the figure stands on the counter in front of him",
+  "source_video": null,
+  "source_time": null,
+  "cast": [],
+  "beats": [],
+  "emotions": [
+   "quiet-attention"
+  ],
+  "actions": [
+   "hand-to-mouth",
+   "look-to-giver",
+   "open-box"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-S3-v2",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow lateral tracking to the right, steady. His shoulders shake quietly, his hand stays over his mouth; his daughter pulls him closer and rests her cheek on his shoulder. Staging: the same small open box flat on the counter beside the mug, the figure lying on its back facing up at him; he and his daughter stand behind it looking down into it, his hand over his mouth, her arm around him. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. The white script lettering on the box side stays sharp and unchanged. Five fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   },
+   {
+    "job": "CLIP-S3",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow push-in toward the two of them. The daughter pulls her father into a hug, both arms around his shoulders; he turns toward her and rests his forehead on her shoulder, his hand dropping from his mouth, his shoulders shaking as he cries. She closes her eyes and holds him tight, rubbing his back once. Their faces, hair and clothes remain exactly as in @image1, unchanged; the box stays on the counter; five fingers per hand; natural phone video, visible skin texture.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "jelly peeling and water lifting both ok",
+  "issues": [
+   {
+    "at": "2026-12-22 15:33",
+    "what": "S2/S3 gift box stood upright facing the camera like a display while he cried at it: unnatural staging (owner: 'make the box lying down and man looking at it. Every thing must look natural')",
+    "rule": "stage every product the way a real person handles it: a gift box lies flat on the table, lid open, the person looks down into it; nothing posed toward the camera"
+   },
+   {
+    "at": "2026-12-22 15:45",
+    "what": "S2/S3 rebuilt as an edit of the old scene: box opening looked fake and the figure was missing (owner: 'generate a box with figure inside it, and use it and reference to create human around it, then animate')",
+    "rule": "product scene order: 1) generate a plate of the product in its scene with no people (product = Image 1), check it on the compare sheet; 2) add the people as an edit of that plate; 3) animate"
+   }
+  ]
+ },
+ {
+  "id": "PFN-DL-C0/S4",
+  "build": "PFN-DL-C0",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-DL-C0",
+  "shot": "S4",
+  "what": "Reference shot 4: a hand holds the figure up in front of the printed source photo of dad and Henry (approved v01 clip reused)",
+  "source_video": null,
+  "source_time": null,
+  "cast": [],
+  "beats": [],
+  "emotions": [],
+  "actions": [
+   "lift-out",
+   "receive-from-giver"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-S4-v2",
+    "model": "sd25hd",
+    "motion": "Shot 1: slow arc of the camera about 15 degrees to the right around the held figure, the figure keeps the same size against the hand, the photo behind stays still. The hand holds steady with a faint natural tremble. Staging: his hand lifts the figure up in front of the printed photo the way a person compares the two, the figure facing his own eyes, not held out for the lens. the figurine is a small hand-painted resin statue with a matte painted finish, exactly as in the reference, unchanged throughout, never turning into real people or a real dog, no deformation. Five fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   },
+   {
+    "job": "CLIP-S4",
+    "model": "sd25hd",
+    "motion": "Shot 1: locked camera, no zoom; keep the starting framing with the whole figurine and the photo in view. The hand slowly lifts the figurine a little closer to the camera, then holds it still beside the photo, a faint natural tremble in the fingers. The figurine is the one in @image2: it stays facing the camera, front view, and remains exactly as in @image2, unchanged throughout, no turning, no deformation. The photo behind does not change. Five fingers.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   }
+  ],
+  "verdict": "in an owner-approved cut",
+  "owner_review": "jelly peeling and water lifting both ok",
+  "issues": []
+ },
+ {
+  "id": "PFN-FS-V2V/S1",
+  "build": "PFN-FS-V2V",
+  "build_path": "/Users/neovh34/Desktop/projects-restored/photofigure/ads/builds/PFN-FS-V2V",
+  "shot": "S1",
+  "what": "Reference shot 1: a black-gloved hand lifts the figure slowly up out of the opaque water by its head, water streaming off it",
+  "source_video": null,
+  "source_time": null,
+  "cast": [],
+  "beats": [],
+  "emotions": [],
+  "actions": [
+   "lift-out"
+  ],
+  "takes": [
+   {
+    "job": "CLIP-S1-muse",
+    "model": null,
+    "motion": "【Editing Goal】\nEdit the video @Video1. Replace the figurine lifted out of the water with the figurine from @Image1: a grey-haired man in a navy cardigan sitting on a small wooden bench with his arm around a German Shepherd, on a round white base. Keep the black-gloved hand as it is.\n\n【Role of the Source Video】\n@Video1 is the sole editing master and governs the scene, camera position, light, the hand's grip and lift, the way the water streams and drips off the figurine, the water surface, occlusion relationships and event order.\n\n【Role of the Target Material】\n@Image1 is used for the figurine's front view, its painted colours, the bench, the dog, the round white base and its size against the hand.\n\n【Edit Objects and Scope】\nFigurine: remove the original man and dog figurine completely. There is exactly one figurine in the whole video: the man on the bench with the German Shepherd on its round white base. It is a rigid hand-painted resin figurine with a matte painted finish, wet and glossy as it comes out of the water, never real people or a real dog. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it.\nStaging: the gloved hand lifts the figure straight up out of the water by the top of its head, the figure facing the maker and the camera behind him.\nThe water keeps the same murky colour, ripples, streams and drops as in @Video1.\nExcept for the objects explicitly modified above, all other visible props and background elements in @Video1 remain unchanged and are not to be replaced or removed: the plastic tub, the shelves, the paint bottles and the figures on the shelf.\n\n【Timeline Inheritance】\nThe new figurine fills the original figurine's place with the same timing, path, tilt and lift, rising out of the water at the same moments. The hand movement, water movement and the camera remain as in @Video1. No subtitles. No music, no narration.",
+    "full_prompt": true,
+    "setup": null,
+    "used": false
+   },
+   {
+    "job": "CLIP-S1-v2v",
+    "model": "sd26hd",
+    "motion": "【Editing Goal】\nEdit the video @image1. Replace the figurine lifted out of the water with the figurine from @image2: a grey-haired man in a navy cardigan sitting on a small wooden bench with his arm around a German Shepherd, on a round white base. Keep the black-gloved hand as it is.\n\n【Role of the Source Video】\n@image1 is the sole editing master and governs the scene, camera position, light, the hand's grip and lift, the way the water streams and drips off the figurine, the water surface, occlusion relationships and event order.\n\n【Role of the Target Material】\n@image2 is used for the figurine's front view, its painted colours, the bench, the dog, the round white base and its size against the hand.\n\n【Edit Objects and Scope】\nFigurine: remove the original man and dog figurine completely. There is exactly one figurine in the whole video: the man on the bench with the German Shepherd on its round white base. It is a rigid hand-painted resin figurine with a matte painted finish, wet and glossy as it comes out of the water, never real people or a real dog. The figure itself keeps exactly the same shape and size the whole time: no growing, no expanding, no morphing; it never moves by itself, only where the hands move it.\nStaging: the gloved hand lifts the figure straight up out of the water by the top of its head, the figure facing the maker and the camera behind him.\nThe water keeps the same murky colour, ripples, streams and drops as in @image1.\nExcept for the objects explicitly modified above, all other visible props and background elements in @image1 remain unchanged and are not to be replaced or removed: the plastic tub, the shelves, the paint bottles and the figures on the shelf.\n\n【Timeline Inheritance】\nThe new figurine fills the original figurine's place with the same timing, path, tilt and lift, rising out of the water at the same moments. The hand movement, water movement and the camera remain as in @image1. No subtitles. No music, no narration.",
+    "full_prompt": true,
+    "setup": null,
+    "used": true
+   }
+  ],
+  "verdict": "used, cut not approved yet",
+  "owner_review": null,
+  "issues": []
+ }
+]

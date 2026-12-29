@@ -1,0 +1,265 @@
+{
+  "_why": "Owner 2026-12-29: 'For all reactions we learnt from sample videos, we should build a library for it, so if we build a video independently we know what to prompt models to best realistic emotion/actions.' Tags used by scripts/reactions/reactions.py to file every real 0.5 s motion-read beat and every clip prompt. A beat gets a tag when any of its 'match' phrases appears in the text (lower case). Emotion rules ('do', 'avoid', frame and clip prompt examples) come from research/reference/real-face-reactions-2026-12.md; add a tag here, then run reactions.py build.",
+  "emotions": {
+    "surprise": {
+      "label": "Surprise (brief, small)",
+      "match": [
+        "surprise",
+        "brows lift",
+        "brows lifting",
+        "eyes widen",
+        "mouth open",
+        "stops",
+        "freezes"
+      ],
+      "do": "Brows lift a little, lips part a few millimetres, gone within 1-2 s, then it turns into something else.",
+      "avoid": [
+        "shocked",
+        "gasps",
+        "jaw drops",
+        "stunned",
+        "eyes wide",
+        "amazed",
+        "cannot believe"
+      ],
+      "doc": "real-face-reactions-2026-12.md (b)2"
+    },
+    "moved-tears": {
+      "label": "Quiet moved tears",
+      "match": [
+        "eyes wet",
+        "wet eyes",
+        "glassy",
+        "tear",
+        "emotion rising",
+        "smile fading to emotion",
+        "eyes closing"
+      ],
+      "do": "Eyes slowly grow wet along the lower lids, lips pressed, chin tightens for a moment, blinks, swallows, then a small closed-mouth smile. Head nearly still.",
+      "avoid": [
+        "crying",
+        "sobbing",
+        "tears streaming",
+        "devastated",
+        "heartbroken",
+        "overwhelmed",
+        "breaks down",
+        "sigh",
+        "breath out",
+        "mouth open"
+      ],
+      "doc": "real-face-reactions-2026-12.md (b)1"
+    },
+    "holding-back": {
+      "label": "Holding back tears",
+      "match": [
+        "lips pressed",
+        "presses her lips",
+        "presses his lips",
+        "chin",
+        "swallow",
+        "blinks",
+        "looks away",
+        "looks up toward"
+      ],
+      "do": "Waves of control: lips press, chin trembles briefly, quick blinks, a look up or away, a swallow. Mouth stays closed.",
+      "avoid": [
+        "crying hard",
+        "sobbing",
+        "wailing",
+        "tears pouring",
+        "face crumples",
+        "shaking with sobs",
+        "sigh"
+      ],
+      "doc": "real-face-reactions-2026-12.md (b)4"
+    },
+    "warm-smile": {
+      "label": "Warm smile / joy",
+      "match": [
+        "smile",
+        "smiling",
+        "delighted",
+        "laugh",
+        "grin",
+        "beaming",
+        "lights up"
+      ],
+      "do": "A smile grows over about a second, cheeks lift and narrow the eyes from below, slightly uneven, lips mostly closed; comes and goes in 2-5 s waves.",
+      "avoid": [
+        "big smile",
+        "beaming",
+        "grinning",
+        "laughing joyfully",
+        "teeth showing",
+        "radiant",
+        "ecstatic",
+        "overjoyed"
+      ],
+      "doc": "real-face-reactions-2026-12.md (b)3, (b)6"
+    },
+    "quiet-attention": {
+      "label": "Quiet attention (studying the gift)",
+      "match": [
+        "studying",
+        "looks closely",
+        "looking closely",
+        "eyes on it",
+        "quiet",
+        "looking at it",
+        "looks down at it",
+        "looks at the figure"
+      ],
+      "do": "Still body, eyes on the object, small changes only: lips part, a slow blink, head tilts a touch.",
+      "avoid": [
+        "stares intensely",
+        "mesmerized",
+        "in awe"
+      ],
+      "doc": "real-face-reactions-2026-12.md rule 6"
+    },
+    "grief": {
+      "label": "Grief (only before the gift)",
+      "match": [
+        "grief",
+        "empty seat",
+        "eyelids heavy",
+        "gaze drops",
+        "mourning"
+      ],
+      "do": "Inner brows up and together, mouth corners down a little, gaze down, long still hold. Often no tears.",
+      "avoid": [
+        "crying",
+        "sobbing",
+        "devastated",
+        "grief-stricken",
+        "despair",
+        "hand on forehead",
+        "head in hands"
+      ],
+      "doc": "real-face-reactions-2026-12.md (b)5"
+    }
+  },
+  "actions": {
+    "receive-from-giver": {
+      "label": "Family hand in frame (gives, holds out or takes)",
+      "match": [
+        "holding the gift out",
+        "held out",
+        "holds it out",
+        "hands it",
+        "family hand",
+        "gives her",
+        "gives him"
+      ]
+    },
+    "open-box": {
+      "label": "Opens or looks into the box",
+      "match": [
+        "into the box",
+        "open box",
+        "lid",
+        "unwrap",
+        "wrapping",
+        "tissue"
+      ]
+    },
+    "lift-out": {
+      "label": "Lifts the gift out",
+      "match": [
+        "lifts",
+        "lifting",
+        "out of the box",
+        "takes it out"
+      ]
+    },
+    "hold-up-look": {
+      "label": "Holds it up to look",
+      "match": [
+        "raises",
+        "raised",
+        "higher",
+        "near her face",
+        "near his face",
+        "chest height",
+        "brings the figure up"
+      ]
+    },
+    "turn-inspect": {
+      "label": "Turns or tilts it to inspect",
+      "match": [
+        "turns the figure",
+        "turns it",
+        "tilts",
+        "rotates"
+      ]
+    },
+    "touch-gently": {
+      "label": "Touches it gently",
+      "match": [
+        "touches",
+        "fingers on it",
+        "strokes",
+        "adjust",
+        "sets it upright"
+      ]
+    },
+    "hand-to-mouth": {
+      "label": "Hand to mouth (brief cover)",
+      "match": [
+        "hand at her mouth",
+        "hand over her mouth",
+        "hand at his mouth",
+        "hand over his mouth",
+        "to her mouth",
+        "to his mouth",
+        "fingers to her lips",
+        "fingers to his lips"
+      ]
+    },
+    "hug-to-chest": {
+      "label": "Holds it to the chest",
+      "match": [
+        "against her chest",
+        "against his chest",
+        "to her chest",
+        "to his chest",
+        "hugs"
+      ]
+    },
+    "look-to-giver": {
+      "label": "Looks up at the giver",
+      "match": [
+        "looks up",
+        "looks at her daughter",
+        "looks at his",
+        "turns to"
+      ]
+    },
+    "nod": {
+      "label": "Small nod",
+      "match": [
+        "nod"
+      ]
+    },
+    "speak": {
+      "label": "Speaks while looking",
+      "match": [
+        "speak",
+        "speaking",
+        "says"
+      ]
+    },
+    "rest-on-lap": {
+      "label": "Rests it on the lap or knee",
+      "match": [
+        "on her lap",
+        "on his lap",
+        "on her knee",
+        "on his knee",
+        "in her lap",
+        "in his lap"
+      ]
+    }
+  }
+}

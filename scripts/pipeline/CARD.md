@@ -15,6 +15,9 @@ brief -> read -> plan -> frames -> frames-go -> clips -> edit -> review -> done
 - Swapping a real video (new person, figure size or room): scripts/pipeline/V2V-SWAP-PIPELINE.md. Key-frame method:
   motion read every 0.5 s (motion_sheet.py), fig_head on every figure frame, ordinary home, match_quality.py, then
   sd25hd start-to-end frame per beat, assemble_beats.py. The guard checks the motion read, sizes, sharpness and room.
+- No source video to read (a new scene, an independent build)? Write the clip's motion from the reaction library:
+  `python3 scripts/reactions/reactions.py find --emotion <tag> [--action <tag>]` (real 0.5 s beats + the prompt each
+  approved clip used; REACTION-LIBRARY.md by emotion). It rebuilds itself when a build reaches done. Owner 2026-12-29.
 
 ## Step 3 (read): the short rule card
 Check the short rule card (about 5 min); the full read only for a new kind of product or shot; the rules for each step show up at that step. READ.md quotes 2 exact lines each from CLAUDE.md,
