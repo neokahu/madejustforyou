@@ -32,7 +32,7 @@ All other templates keep v1's text, except:
   her and she only looks (PFN-R02, owner 2026-12-28 "keep real action").
 
 ## Several people (one-pass method passed its proof test: PFN-C06 T-SWAP, owner 'approve', 2026-12-28)
-Research: `research/reference/multi-person-swap-research-2026-12-28.md`. Until one proof test is approved by the owner,
+Tested method and lessons: `research/reference/multi-person-swap-method-2026-12-29.md`. Research: `research/reference/multi-person-swap-research-2026-12-28.md`. Until one proof test is approved by the owner,
 treat any multi-person method as untested: one test on a short source part, show the owner, then use.
 - Cast: one `cast` portrait per person (`person` may be woman, man, boy, girl; give a child's age in `who`).
 - Swap: ONE sd26 pass for all people, template `person_edit_multi`: @image1 the source clip, then the portraits
