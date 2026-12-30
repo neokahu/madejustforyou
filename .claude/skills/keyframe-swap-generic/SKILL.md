@@ -23,6 +23,11 @@ change to cloned one. do not change the official one".
 | "the large doll is gone", "cardigan and lap", "the armchair", "the family member's arm", "an ordinary family home" | Blanks: `old_gift`, `around`, `setting`, `others`, `room_kind` (+ `held` in keyframe_noproduct) |
 | Proof shot: hand holds the figure, fixed 15-degree arc (`proof_frame`, `proof_clip`) | `showcase_frame` (figure standing beside the framed photo print on a `surface`, `backdrop`) and `showcase_clip` with `move` from a fixed list (pans, push-in, pull-out, arc, tilt). Pick a different move than the last remakes (owner: "push in or camera pan or other. Keep it various") |
 
+End card: always the shared script `~/Desktop/projects-restored/photofigure/ads/tools/endcard.py <build dir>` (subline
+"Made from one photo. Hand-painted.", US spelling). Never copy `endcard.py` from an older build: that carried "Full colour"
+forward after the owner's hand-painted ruling (2026-12-30: "do not change already built. Update the script for future
+videos only").
+
 All other templates keep v1's text, except:
 - `size_fix` swaps "the armchair" for `setting`.
 - `cast` takes `age` (adult/child): "fine wrinkles and age spots" for adults only (research: kids age up); `person` may be boy/girl.
