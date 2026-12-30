@@ -23,6 +23,36 @@ Parallel sessions this period: video-ads-9b (#02 remakes, T3), video-ads-c6 (#06
    scene_fix are place-neutral, PlenxAI video fallback only with `owner_model_ok`, step order + key-frame template
    table + lessons + untested cases (live pet swap, >3 people, outdoor, walking giftee, non-figurine gift).
 
+## Later on 2026-12-30 (new video method, Meta)
+- **Quick-cut style for the next videos** (owner: "energetic, very quick and short scene"; "Build new rule. This is new test new style new audience").
+  - Style ref: YouTube short NBfewnDyN54 (DIY rose box, 39M views), rea-video breakdown: 56 hard cuts in 38 s, median 0.57 s.
+    Brief hub `ads/research/STYLE-REF-NBfewnDyN54-rosebox.md`; full report `ads/research/downloads/style-refs/rea/NB/report.html`
+    (video file on disk only).
+  - Method research: hub `ads/research/QUICK-CUT-METHOD-2026-12.md` (generate 4-6 s clips per setup and chop them into
+    0.4-0.8 s bits; cut while the hand moves; drop clip heads/tails; screens only from the mock; one held proof shot
+    1.2-2 s; 12 rules; worked example for script 2: 9 clips, about $2.1 first pass).
+  - Pipeline rule set: shotlist `"style": "quick-cut"` (video-ads bb2bec8, `scripts/pipeline/CARD.md`): cut_lengths 0.3-1.0 s,
+    median 0.7 s or less, reveal shots up to 2.0 s in the last 20%, hard cuts only, one title, end card 1.0 s or less.
+    **Open:** the method doc suggests changes not yet applied (one shot = one generated clip grouped by "beat", bits with
+    frame in/out per clip, "source": "mock" for screen beats, a required 1 s+ proof shot, a whole chopped step as the
+    sample, a 130-140 BPM track in the music library). Ask the owner before applying.
+  - Video 1: pass2 #12 figure-making process remake (INDEX item 6). Owner: "Since we do not have real process creating figure.
+    we need to base on video I send you to build the manufacturing process".
+  - Video 2: script hub `ads/research/SCRIPT-QC2-photo-to-doorstep.md` (take photo, web upload, preview + order, door,
+    unbox, reveal). 4 owner questions inside (store, figure images vs real figure, title, door).
+- **T3 Grandpa and T4 ads hit "Ad Processing Error" 2643026**: replaced by v02 ads (owner "replace it and turn them on"),
+  ACTIVE, in review; cause inferred: 6 video features (creative_stickers, ig_video_native_subtitle, replace_media_text,
+  text_translation, translate_voiceover, video_uncrop), now left out of text-option video creatives (`upload_round.py`
+  108c6a7, new `--replace`). Records in the hub T3/T4 READMEs.
+- **End card for future builds**: shared hub `ads/tools/endcard.py`, "Made from one photo. Hand-painted." (built videos unchanged).
+- **keyframe-swap-generic** updated (7d981a4): guard covers generic jobs, place-neutral templates, step order, lessons.
+- **Meta "via" connection**: second ad account "PhotoFigure - 01" (act_2606033733082172, BM GIMC) through a person's user
+  token on our app (keys `META_USER_TOKEN_NAG`, `META_AD_ACCOUNT_ID_NAG`, `META_APP_SECRET_ADVERTISER_AGENT`; expires
+  2027-02-28). Blockers: no pixel on the account, spend cap used up (GIMC admin). Hub `ads/README.md` "Second Meta ad
+  account". Product Lab built 4 changes for it (pinning, no takeover, token expiry/exchange, account health): waiting
+  for the owner's yes in the product-lab window to commit and connect.
+- Ad account time zone (read live): America/Los_Angeles, UTC-8; a day = 15:00-15:00 GMT+7.
+
 ## Achieved
 - **PFN-C02 grandma finals approved** (owner "approve"), pipeline done. Stray "chair C" lesson deleted.
 - **Energetic unboxing / reveal research**: hub `ads/research/ENERGETIC-UNBOXING-REVEAL-2026-12.md` (26 videos,
