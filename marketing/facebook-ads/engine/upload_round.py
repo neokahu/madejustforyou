@@ -99,17 +99,22 @@ def bodies(ad):
 
 def creative_spec(content, ad, vids, thumbs):
     pm = content["placement_map"]
+    # Meta allows ONE body per placement rule (error 1885878, 2026-12-30), so an ad with several texts goes out with
+    # the 9:16 video on every placement and no rules (owner 2026-12-30, option 1: "4 texts in one ad, one video").
+    one_video = len(bodies(ad)) > 1
     rules = []
-    for i, r in enumerate(("916", "45")):
+    for i, r in enumerate(() if one_video else ("916", "45")):
         spec = {"publisher_platforms": [p for p in ("facebook", "instagram") if pm[r].get(f"{p}_positions")]}
         spec.update({k: v for k, v in pm[r].items() if v})
         rules.append({"customization_spec": spec, "video_label": {"name": f"r{r}"}, "priority": i + 1})
-    afs = {"videos": [{"video_id": vids[r], "thumbnail_url": thumbs[r], "adlabels": [{"name": f"r{r}"}]} for r in ("916", "45")],
+    ratios = ("916",) if one_video else ("916", "45")
+    afs = {"videos": [{"video_id": vids[r], "thumbnail_url": thumbs[r], "adlabels": [{"name": f"r{r}"}]} for r in ratios],
            "bodies": [{"text": m} for m in bodies(ad)], "titles": [{"text": t} for t in ad.get("headlines") or [ad["headline"]]],
            "descriptions": [{"text": d} for d in ad.get("descriptions") or [ad.get("description", content["description"])]],
            "link_urls": [{"website_url": ad.get("product_url", content["product_url"])}], "call_to_action_types": [content["cta"]],
-           "ad_formats": ["SINGLE_VIDEO"], "optimization_type": "PLACEMENT", "asset_customization_rules": rules,
-           "audios": []}
+           "ad_formats": ["SINGLE_VIDEO"], "audios": []}
+    if rules:
+        afs.update({"optimization_type": "PLACEMENT", "asset_customization_rules": rules})
     oss = {"page_id": content["page_id"], "instagram_user_id": content["instagram_user_id"]}
     # all enhancements off by default (house rule); "auto_enhancements": true turns them all on (owner-approved tests only)
     enroll = "OPT_IN" if auto_on(content, ad) else "OPT_OUT"

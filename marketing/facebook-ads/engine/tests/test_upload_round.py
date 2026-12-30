@@ -69,11 +69,17 @@ class TestPrimaryTexts(unittest.TestCase):
         ads, _ = R.render({**self.base, "ads": [{"label": "A", "headline": "h", "primary_text": self.T1}]})
         self.assertNotIn("messages", ads[0])
         self.assertEqual(self.spec_bodies(ads[0]), ["\n".join(self.T1)])
+        spec = R.creative_spec(self.base, {"label": "X", "headline": "h", **ads[0]}, {"916": "v1", "45": "v2"}, {"916": "t1", "45": "t2"})
+        self.assertEqual(len(json.loads(spec["asset_feed_spec"])["asset_customization_rules"]), 2)
 
     def test_texts_become_bodies_with_enhancements_off(self):
         ads, _ = R.render({**self.base, "ads": [{"label": "A", "headline": "h", "primary_texts": [self.T1, self.T2]}]})
         self.assertEqual(ads[0]["message"], "\n".join(self.T1))
         self.assertEqual(self.spec_bodies(ads[0]), ["\n".join(self.T1), "\n".join(self.T2)])
+        spec = R.creative_spec(self.base, {"label": "X", "headline": "h", **ads[0]}, {"916": "v1", "45": "v2"}, {"916": "t1", "45": "t2"})
+        afs = json.loads(spec["asset_feed_spec"])   # Meta: one body per placement rule, so several texts = one video, no rules
+        self.assertNotIn("asset_customization_rules", afs)
+        self.assertEqual([v["video_id"] for v in afs["videos"]], ["v1"])
         self.assertEqual(enrolls(self.base, {"messages": ads[0]["messages"]}), {"OPT_OUT"})
 
     def test_each_text_is_checked(self):
