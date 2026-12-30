@@ -35,7 +35,9 @@ Parallel sessions this period: video-ads-9b (#02 remakes, T3), video-ads-c6 (#06
     median 0.7 s or less, reveal shots up to 2.0 s in the last 20%, hard cuts only, one title, end card 1.0 s or less.
     **Open:** the method doc suggests changes not yet applied (one shot = one generated clip grouped by "beat", bits with
     frame in/out per clip, "source": "mock" for screen beats, a required 1 s+ proof shot, a whole chopped step as the
-    sample, a 130-140 BPM track in the music library). Ask the owner before applying.
+    sample, a 130-140 BPM track in the music library). Owner 2026-12-30: "We need to test first. no pipeline change to official
+    current yet": run one test first; no change to the official pipeline until the owner approves it. (The quick-cut rule
+    set above is opt-in: it only runs for a shotlist with "style": "quick-cut", so current builds are untouched.)
   - Video 1: pass2 #12 figure-making process remake (INDEX item 6). Owner: "Since we do not have real process creating figure.
     we need to base on video I send you to build the manufacturing process".
   - Video 2: script hub `ads/research/SCRIPT-QC2-photo-to-doorstep.md` (take photo, web upload, preview + order, door,
