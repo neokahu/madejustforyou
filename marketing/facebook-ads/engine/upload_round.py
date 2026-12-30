@@ -116,6 +116,12 @@ def creative_spec(content, ad, vids, thumbs):
     if rules:
         afs.update({"optimization_type": "PLACEMENT", "asset_customization_rules": rules})
     oss = {"page_id": content["page_id"], "instagram_user_id": content["instagram_user_id"]}
+    if not rules:   # text options in a normal ad set: video, link and button in the story, only the texts in the feed
+        link = ad.get("product_url", content["product_url"])   # (a feed with videos = Dynamic Creative: error 1885998)
+        oss["video_data"] = {"video_id": vids["916"], "image_url": thumbs["916"],
+                             "call_to_action": {"type": content["cta"], "value": {"link": link}}}
+        afs = {k: afs[k] for k in ("bodies", "titles", "descriptions")}
+        afs["optimization_type"] = "DEGREES_OF_FREEDOM"
     # all enhancements off by default (house rule); "auto_enhancements": true turns them all on (owner-approved tests only)
     enroll = "OPT_IN" if auto_on(content, ad) else "OPT_OUT"
     dof = {"creative_features_spec": {k: {"enroll_status": enroll} for k in OPTOUT if k not in content.get("enhancements_unsupported", [])}}

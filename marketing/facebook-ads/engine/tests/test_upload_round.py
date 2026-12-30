@@ -79,7 +79,8 @@ class TestPrimaryTexts(unittest.TestCase):
         spec = R.creative_spec(self.base, {"label": "X", "headline": "h", **ads[0]}, {"916": "v1", "45": "v2"}, {"916": "t1", "45": "t2"})
         afs = json.loads(spec["asset_feed_spec"])   # Meta: one body per placement rule, so several texts = one video, no rules
         self.assertNotIn("asset_customization_rules", afs)
-        self.assertEqual([v["video_id"] for v in afs["videos"]], ["v1"])
+        self.assertEqual(json.loads(spec["object_story_spec"])["video_data"]["video_id"], "v1")
+        self.assertEqual(afs["optimization_type"], "DEGREES_OF_FREEDOM")
         self.assertEqual(enrolls(self.base, {"messages": ads[0]["messages"]}), {"OPT_OUT"})
 
     def test_each_text_is_checked(self):
