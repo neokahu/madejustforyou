@@ -54,3 +54,31 @@ class TestTargeting(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPrimaryTexts(unittest.TestCase):
+    base = {"placement_map": PM, "description": "d", "product_url": "u", "cta": "SHOP_NOW", "page_id": "p", "instagram_user_id": "i"}
+    T1, T2 = ["Line one here.", "", "Line two here."], ["Another first line.", "", "Another second line."]
+
+    def spec_bodies(self, ad, content=None):
+        spec = R.creative_spec(content or self.base, {"label": "X", "headline": "h", **ad}, {"916": "v1", "45": "v2"},
+                               {"916": "t1", "45": "t2"})
+        return [b["text"] for b in json.loads(spec["asset_feed_spec"])["bodies"]]
+
+    def test_single_text_unchanged(self):
+        ads, _ = R.render({**self.base, "ads": [{"label": "A", "headline": "h", "primary_text": self.T1}]})
+        self.assertNotIn("messages", ads[0])
+        self.assertEqual(self.spec_bodies(ads[0]), ["\n".join(self.T1)])
+
+    def test_texts_become_bodies_with_enhancements_off(self):
+        ads, _ = R.render({**self.base, "ads": [{"label": "A", "headline": "h", "primary_texts": [self.T1, self.T2]}]})
+        self.assertEqual(ads[0]["message"], "\n".join(self.T1))
+        self.assertEqual(self.spec_bodies(ads[0]), ["\n".join(self.T1), "\n".join(self.T2)])
+        self.assertEqual(enrolls(self.base, {"messages": ads[0]["messages"]}), {"OPT_OUT"})
+
+    def test_each_text_is_checked(self):
+        bad = ["x" * 41, "", "second line"]   # line 1 over 40 characters
+        with self.assertRaises(SystemExit):
+            R.render({**self.base, "ads": [{"label": "A", "headline": "h", "primary_texts": [self.T1, bad]}]})
+        with self.assertRaises(SystemExit):
+            R.render({**self.base, "ads": [{"label": "A", "headline": "h", "primary_texts": [self.T1] * 6}]})

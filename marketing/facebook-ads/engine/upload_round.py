@@ -9,6 +9,9 @@ holds the budget and the bid strategy; ad sets get none). Each ad carries both r
 Reads the same ad-content.json as upload_draft.py (copy format enforced by its validate_and_render), plus per ad:
   label = ad key, video_916, video_45, optional product_url (else the top-level one)
   and top-level: test_id, instagram_user_id, placement_map, adset.placements.
+Optional ad.primary_texts (owner 2026-12-30, #02/#06): 2-5 primary texts as text options in ONE ad (list of line arrays,
+each checked like primary_text; they go out as asset_feed_spec bodies, with Advantage+ creative on or off). Without it
+the single primary_text is sent as before.
 Optional per-ad overrides (one campaign mixing a control with auto-on cells): ad.auto_enhancements (true/false, else the
 top-level value) and ad.advantage_audience (true/false, else adset.advantage_audience). No adset.placements = Advantage+
 (automatic) placements; the 9:16 / 4:5 asset customization rules still apply to whatever placements Meta picks.
@@ -65,6 +68,35 @@ def targeting_for(aset, ad):
             "targeting_automation": {"advantage_audience": 1 if ad.get("advantage_audience", aset.get("advantage_audience")) else 0}}
 
 
+MAX_TEXTS = 5  # Meta's limit on asset_feed_spec bodies
+
+
+def render(content):
+    """validate_and_render, plus ad.primary_texts: every text passes the same copy check, and the ad carries all of
+    them as "messages" (its "message" stays the first, so old single-text files behave exactly as before)."""
+    for ad in content["ads"]:
+        pts = ad.get("primary_texts")
+        if pts is None:
+            continue
+        if not isinstance(pts, list) or not 2 <= len(pts) <= MAX_TEXTS:
+            sys.exit(f"FORMAT ERROR [{ad.get('label', '?')}]: primary_texts needs 2-{MAX_TEXTS} texts (each an array of lines)")
+        ad["primary_text"] = pts[0]
+    ads, warns = U.validate_and_render(content)
+    for ad in ads:
+        if ad.get("primary_texts"):
+            msgs = []
+            for pt in ad["primary_texts"]:
+                r, w = U.validate_and_render({**content, "ads": [{**ad, "primary_text": pt}]})
+                msgs.append(r[0]["message"])
+                warns += [x for x in w if x not in warns]
+            ad["messages"] = msgs
+    return ads, warns
+
+
+def bodies(ad):
+    return ad.get("messages") or [ad["message"]]
+
+
 def creative_spec(content, ad, vids, thumbs):
     pm = content["placement_map"]
     rules = []
@@ -73,7 +105,7 @@ def creative_spec(content, ad, vids, thumbs):
         spec.update({k: v for k, v in pm[r].items() if v})
         rules.append({"customization_spec": spec, "video_label": {"name": f"r{r}"}, "priority": i + 1})
     afs = {"videos": [{"video_id": vids[r], "thumbnail_url": thumbs[r], "adlabels": [{"name": f"r{r}"}]} for r in ("916", "45")],
-           "bodies": [{"text": ad["message"]}], "titles": [{"text": t} for t in ad.get("headlines") or [ad["headline"]]],
+           "bodies": [{"text": m} for m in bodies(ad)], "titles": [{"text": t} for t in ad.get("headlines") or [ad["headline"]]],
            "descriptions": [{"text": d} for d in ad.get("descriptions") or [ad.get("description", content["description"])]],
            "link_urls": [{"website_url": ad.get("product_url", content["product_url"])}], "call_to_action_types": [content["cta"]],
            "ad_formats": ["SINGLE_VIDEO"], "optimization_type": "PLACEMENT", "asset_customization_rules": rules,
@@ -107,7 +139,7 @@ def main():
                     help="give built ads a new creative (same videos, current copy and link) and switch each ad to it; ad ids stay")
     a = ap.parse_args()
     content = json.loads(Path(a.content).read_text())
-    ads, warns = U.validate_and_render(content)
+    ads, warns = render(content)
     check(content, ads)
     aset, tid, pid = content["adset"], content["test_id"], content["product_id"]
     cbo = content["campaign"].get("daily_budget_usd")
@@ -117,7 +149,7 @@ def main():
           f"{aset['optimization_goal']} {aset.get('custom_event_type', '')} · placements {aset.get('placements') or 'Advantage+ (automatic)'}")
     for ad in ads:
         print(f"  {ad['label']} | {ad.get('adset_name') or ad['label']} | {ad['headline']} | {ad.get('product_url', content['product_url'])} | "
-              f"9:16 {Path(ad['video_916']).name} · 4:5 {Path(ad['video_45']).name} | Advantage+ creative {'ON' if auto_on(content, ad) else 'OFF'} · "
+              f"{len(bodies(ad))} text(s) · 9:16 {Path(ad['video_916']).name} · 4:5 {Path(ad['video_45']).name} | Advantage+ creative {'ON' if auto_on(content, ad) else 'OFF'} · "
               f"Advantage+ audience {'ON' if targeting_for(aset, ad)['targeting_automation']['advantage_audience'] else 'OFF'}")
     for w in warns:
         print("  warn:", w)
@@ -148,7 +180,7 @@ def main():
                 sys.exit(f"{key}: not built yet; run without --update-copy first")
             cur = up.get(rec["creative_id"], {"fields": "asset_feed_spec{bodies,titles,descriptions,link_urls}"}).get("asset_feed_spec", {})
             link = ad.get("product_url", content["product_url"])
-            if ([b["text"] for b in cur.get("bodies", [])] == [ad["message"]] and [t["text"] for t in cur.get("titles", [])] == [ad["headline"]]
+            if ([b["text"] for b in cur.get("bodies", [])] == bodies(ad) and [t["text"] for t in cur.get("titles", [])] == [ad["headline"]]
                     and [u.get("website_url") for u in cur.get("link_urls", [])] == [link]):
                 continue                     # already on this copy and link
             if a.limit is not None and made >= a.limit:
