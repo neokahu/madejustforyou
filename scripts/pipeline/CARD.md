@@ -19,6 +19,14 @@ brief -> read -> plan -> frames -> frames-go -> clips -> edit -> review -> done
   `python3 scripts/reactions/reactions.py find --emotion <tag> [--action <tag>]` (real 0.5 s beats + the prompt each
   approved clip used; REACTION-LIBRARY.md by emotion). It rebuilds itself when a build reaches done. Owner 2026-12-29.
 
+## New style: quick-cut (owner 2026-12-30: "Build new rule. This is new test new style new audience")
+Energetic hands-only process ads in the style of YouTube short NBfewnDyN54 (hub `ads/research/STYLE-REF-NBfewnDyN54-rosebox.md`).
+Set shotlist `"style": "quick-cut"`; the plan stage then checks: each shot's `"cut_lengths"` (jump cuts in the edit, each
+0.3-1.0 s, median 0.7 s or less; `"reveal": true` shots up to 2.0 s, the reveal in the last 20%), hard cuts only, ONE
+`"title"` (2-4 words + emoji, top centre, from frame 1) instead of captions per shot, `"end_card_s"` 1.0 s or less, and
+`"handheld: ..."` allowed as the reveal camera. Everything else (size, staging, light, refs, frames gate) stays. It is its
+own test with its own audience: never mix it into a slow-ad test.
+
 ## Step 3 (read): the short rule card
 Check the short rule card (about 5 min); the full read only for a new kind of product or shot; the rules for each step show up at that step. READ.md quotes 2 exact lines each from CLAUDE.md,
 research/reference/PIPELINE-LESSONS.md and this card. For a new kind of product or shot, set

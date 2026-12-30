@@ -84,6 +84,10 @@ REF_MAX_BYTES = 1_500_000  # BOTSD ignored 4-6 MB references (PFN-DL-C0 S2/S5 t1
 # video-team/README.md §2a caption rules
 CAP_MAX_WORDS, CAP_MAX_WPS, CAP_MIN_S, CAP_BASE_S, CAP_PER_WORD_S, AD_MAX_WPS = 8, 2.5, 1.5, 0.5, 0.33, 2.2
 LAST_JOINS = ("dissolve", "cut-on-action")
+# Quick-cut style (owner 2026-12-30: "Build new rule. This is new test new style new audience"; style ref YouTube short
+# NBfewnDyN54, hub ads/research/STYLE-REF-NBfewnDyN54-rosebox.md: 56 hard cuts in 38 s, median 0.57 s). A shotlist with
+# "style": "quick-cut" is checked against these numbers instead of the slow-ad caption, dissolve and last-shot rules.
+QC_MAX_CUT_S, QC_MAX_REVEAL_CUT_S, QC_MIN_CUT_S, QC_MAX_MEDIAN_S, QC_REVEAL_SHARE, QC_MAX_ENDCARD_S = 1.0, 2.0, 0.3, 0.7, 0.20, 1.0
 CAMERA_RE = re.compile(r"^#\d{3}\b")
 LOCKED_RE = re.compile(r"^locked:\s*\S.{2,}")
 
@@ -255,11 +259,63 @@ def _read_errs(sections, docs):
     return errs
 
 
+def check_quick_cut(sl, shots):
+    """Rules for a "style": "quick-cut" ad (see QC_* above). Each shot lists its jump cuts in the edit ("cut_lengths",
+    seconds, summing to the shot's time span); "reveal": true marks the slower payoff shots at the end."""
+    errs, cuts, reveal_t, runtime = [], [], 0.0, 0.0
+    for i, s_ in enumerate(shots):
+        sid, sp = s_.get("id", i + 1), span(s_)
+        if not sp:
+            continue
+        dur = sp[1] - sp[0]
+        runtime = max(runtime, sp[1])
+        cl = s_.get("cut_lengths")
+        if not isinstance(cl, list) or not cl or not all(isinstance(x, (int, float)) for x in cl):
+            errs.append(f"shot {sid}: quick-cut needs \"cut_lengths\": [seconds of each jump cut in the edit], e.g. [0.6, 0.5, 0.7]")
+            continue
+        if abs(sum(cl) - dur) > 0.05:
+            errs.append(f"shot {sid}: cut_lengths add up to {sum(cl):.2f} s but the shot runs {dur:.2f} s")
+        top = QC_MAX_REVEAL_CUT_S if s_.get("reveal") else QC_MAX_CUT_S
+        for x in cl:
+            if x > top + 1e-6:
+                errs.append(f"shot {sid}: a {x:.2f} s cut; quick-cut allows {top:.1f} s at most "
+                            f"({'reveal' if s_.get('reveal') else 'before the reveal'}; style ref median 0.57 s)")
+            if x < QC_MIN_CUT_S - 1e-6:
+                errs.append(f"shot {sid}: a {x:.2f} s cut is under {QC_MIN_CUT_S} s (unreadable)")
+        if s_.get("reveal"):
+            reveal_t += dur
+        else:
+            cuts += cl
+        if "dissolve" in str(s_.get("join_out", "")).lower() or "dissolve" in str(s_.get("join_in", "")).lower():
+            errs.append(f"shot {sid}: quick-cut uses hard cuts only, no dissolve")
+        if captions(s_):
+            errs.append(f"shot {sid}: quick-cut has one title for the whole ad (shotlist \"title\"), no captions per shot")
+    if cuts:
+        med = sorted(cuts)[len(cuts) // 2]
+        if med > QC_MAX_MEDIAN_S + 1e-6:
+            errs.append(f"median cut before the reveal is {med:.2f} s; quick-cut wants {QC_MAX_MEDIAN_S} s or less (ref 0.57 s)")
+    if not any(s_.get("reveal") for s_ in shots):
+        errs.append("quick-cut needs the payoff marked: \"reveal\": true on the last shot(s)")
+    elif runtime and reveal_t / runtime > QC_REVEAL_SHARE + 1e-6:
+        errs.append(f"reveal runs {reveal_t:.1f} s of {runtime:.1f} s; keep it to the last {int(QC_REVEAL_SHARE * 100)}% (ref: last 4.5 of 38 s)")
+    t = sl.get("title") or {}
+    if not str(t.get("text", "")).strip():
+        errs.append("quick-cut needs \"title\": {\"text\": \"<2-4 words + emoji>\", \"place\": \"top centre\"} on screen from frame 1")
+    elif len(str(t["text"]).split()) > 5:
+        errs.append(f"title has {len(str(t['text']).split())} words; quick-cut title is 2-4 words plus an emoji")
+    ec = sl.get("end_card_s")
+    if not isinstance(ec, (int, float)) or ec <= 0 or ec > QC_MAX_ENDCARD_S + 1e-6:
+        errs.append(f"quick-cut needs \"end_card_s\": the brand end card length, at most {QC_MAX_ENDCARD_S} s "
+                    "(brand rule keeps the card; the style ref has none, so it stays short)")
+    return errs
+
+
 def check_plan(build, st):
     sl, e = shotlist(build)
     if e:
         return e
     shots = sl.get("shots") or []
+    quick = str(sl.get("style", "")).strip() == "quick-cut"
     errs, words_total, prev_end = [], 0, None
     for i, s in enumerate(shots):
         sid = s.get("id", i + 1)
@@ -273,7 +329,7 @@ def check_plan(build, st):
         if not str(s.get("what", "")).strip():
             errs.append(f"shot {sid}: \"what\" is empty")
         cam = str(s.get("camera", "")).strip()
-        if not (CAMERA_RE.match(cam) or LOCKED_RE.match(cam)):
+        if not (CAMERA_RE.match(cam) or LOCKED_RE.match(cam) or (quick and cam.lower().startswith("handheld"))):
             errs.append(f"shot {sid}: camera must be a motion-prompt id \"#NNN ...\" or \"locked: <reason>\", got \"{cam}\"")
         if not LIGHT_ID_RE.search(str(s.get("light", ""))):
             errs.append(f"shot {sid}: \"light\" must name a setup from cinematography-for-ai-ads 1.3 (L1-L7) or a #NNN "
@@ -324,6 +380,8 @@ def check_plan(build, st):
                 errs.append(f"shot {sid}: caption reads at {n/d:.2f} words/s (max {CAP_MAX_WPS}): \"{text}\"")
     if not shots:
         return ["shotlist.json has no shots"]
+    if quick:
+        errs += check_quick_cut(sl, shots)
     # camera-and-transitions 2026-12: "one dissolve per ad, only at a time or memory jump".
     nd = sum("dissolve" in str(x.get("join_out", "")).lower() for x in shots[:-1])
     if nd > 1:
@@ -333,12 +391,13 @@ def check_plan(build, st):
         errs.append(f"whole ad: {words_total} caption words in {runtime:.1f} s = {words_total/runtime:.2f} words/s (max {AD_MAX_WPS})")
     last = shots[-1]
     lj = str(last.get("join_in", "")).strip().lower()
-    if len(shots) > 1 and not any(lj.startswith(j) for j in LAST_JOINS):
+    if not quick and len(shots) > 1 and not any(lj.startswith(j) for j in LAST_JOINS):
         errs.append(f"last shot: join_in must be a dissolve or cut-on-action, never \"{last.get('join_in')}\"")
     if str(last.get("kind", "clip")).lower() != "clip":
         errs.append("last shot: must be a generated clip (\"kind\": \"clip\"), never a still")
-    if not CAMERA_RE.match(str(last.get("camera", "")).strip()):
-        errs.append("last shot: needs a camera move (#NNN), not locked: the end card is a lit scene with a move")
+    if not CAMERA_RE.match(str(last.get("camera", "")).strip()) and not (quick and str(last.get("camera", "")).lower().startswith("handheld")):
+        errs.append("last shot: needs a camera move (#NNN), not locked: the end card is a lit scene with a move"
+                    + (" (quick-cut: or \"handheld: ...\" for the reveal)" if quick else ""))
     refs = sl.get("refs")
     if not isinstance(refs, list) or not refs:
         errs.append("shotlist.json needs \"refs\": [{\"file\": ..., \"shows\": ...}] (every image a job may pass)")
@@ -1538,6 +1597,15 @@ def cmd_selftest():
         "template: a clip between two figure angles passed"
     assert "must be a" in (template_gate(tsl, dict(tjob, images=["@file:k.png", "@file:e.jpg"]), "C", tme, True) or ""), \
         "template: a wrong image role passed"
+    # Quick-cut style (owner 2026-12-30): jump-cut lengths, hard cuts, one title, short end card, reveal at the end.
+    qs = [{"id": "A", "time": [0, 3.0], "cut_lengths": [0.6, 0.5, 0.7, 0.6, 0.6], "join_in": "open", "join_out": "hard"},
+          {"id": "R", "time": [3.0, 3.6], "cut_lengths": [0.6], "reveal": True, "join_in": "hard", "join_out": "end"}]
+    qsl = {"style": "quick-cut", "title": {"text": "Gift idea ❤️", "place": "top centre"}, "end_card_s": 1.0}
+    assert check_quick_cut(qsl, qs) == [], f"quick-cut: a good plan was refused: {check_quick_cut(qsl, qs)}"
+    bad = [dict(qs[0], cut_lengths=[1.5, 1.5], join_out="dissolve"), dict(qs[1], join_in="dissolve")]
+    qe = " | ".join(check_quick_cut(dict(qsl, end_card_s=3), bad))
+    for want in ("1.50 s cut", "no dissolve", "median cut", "end_card_s"):
+        assert want in qe, f"quick-cut: missed {want!r}: {qe}"
     # The generic clone's book gets the same gate (owner 2026-12-30).
     import kf_job_generic
     gsl = dict(tsl, keyframe_swap=False, keyframe_swap_generic=True)
