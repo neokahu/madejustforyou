@@ -2,8 +2,8 @@
 """GENERIC CLONE of kf_job.py (owner 2026-12-28, PFN-C06: "make a copy of skill and if anything change change to cloned one.
 do not change the official one"). Same rules, reads kf_templates_generic.json, adds optional extra people (noun2/look2,
 noun3/look3 with images person2/person3) and the showcase_frame / showcase_clip templates. Jobs carry "template_book": "generic".
-The official pipeline guard checks only the official book, so builds using this set shotlist "keyframe_swap_generic": true
-(not "keyframe_swap") and this script checks the images itself.
+Builds using this set shotlist "keyframe_swap_generic": true (not "keyframe_swap"); since 2026-12-30 the pipeline guard
+checks their jobs with check_job() below (prompt word for word, model, locked lines, image roles, size owner_ok, clip angle).
 
 Write a key-frame swap job from v1's fixed templates: the only way to make a job in a build marked
 shotlist "keyframe_swap": true. The prompt is never written by hand.
@@ -87,6 +87,53 @@ def render(tid, slots):
     return t["text"].format(**vals)
 
 
+def wanted_images(t, slots):
+    """The image roles a job of template t takes: optional personN/castN only when that person is in the prompt."""
+    return [r.rstrip("?") for r in t["images"] if not r.endswith("?")
+            or slots.get(("p" if r.startswith("cast") else "noun") + r.rstrip("?")[-1])]
+
+
+def check_job(sl, job, me):
+    """None, or why this generic-book job breaks the rules. Used by main() and by the pipeline guard
+    (pipeline.py template_gate for shotlist "keyframe_swap_generic": true), so generic builds get the same gate as
+    official ones (owner 2026-12-30: "update accordingly for more generic cases")."""
+    tid = str(job.get("template", "")).strip()
+    slots = job.get("slots") or {}
+    try:
+        want_prompt = render(tid, slots)
+    except (ValueError, KeyError) as e:
+        return f"{e}. Write the job with scripts/pipeline/kf_job_generic.py (never by hand)"
+    t = book()["templates"][tid]
+    if str(job.get("prompt", "")) != want_prompt:
+        return f"the prompt is not template {tid!r} rendered from its blanks; write the job with kf_job_generic.py"
+    if str(job.get("model", "")) != t["model"]:
+        alt = str(job.get("model", "")) in t.get("alt_models", []) and str(job.get("owner_model_ok", "")).strip()
+        if not alt:
+            return (f"template {tid!r} runs on {t['model']}, not {job.get('model')} (an alt model {t.get('alt_models', [])} only "
+                    "after BOTSD refuses, with \"owner_model_ok\": \"<owner's words>\" on the job)")
+    norm = lambda x: re.sub(r"\s+", " ", str(x)).strip().rstrip(".").lower()
+    for k, rule in t["slots"].items():
+        if "locked" in rule and slots.get(k) and norm(slots.get(k)) != norm((me or {}).get(rule["locked"], "")):
+            return f"blank {k!r} must be the shot's own {rule['locked']!r} line word for word; change it in shotlist.json"
+    imgs = [os.path.basename(str(x).replace("@file:", "")) for x in list(job.get("images") or []) + list(job.get("reference_images") or [])]
+    want = wanted_images(t, slots)
+    if len(imgs) != len(want):
+        return f"template {tid} takes {len(want)} images in this order: {want}; the job has {len(imgs)}"
+    refs = {os.path.basename(str(r.get("file", ""))): r for r in (sl or {}).get("refs") or [] if isinstance(r, dict)}
+    for n_, (f, role) in enumerate(zip(imgs, want), 1):
+        r = refs.get(f, {})
+        if str(r.get("role", "")) not in ROLE_OK[role]:
+            return f"Image {n_} of {tid} must be a {role}; {f} has role {r.get('role')!r} in shotlist refs"
+        if role == "size_ref" and not str(r.get("owner_ok", "")).strip():
+            return f"the size reference {f} needs owner_ok on its refs entry"
+    if tid == "clip":
+        a, b = refs.get(imgs[0], {}), refs.get(imgs[1], {})
+        if a.get("product") and b.get("product") and (not a.get("figure_angle") or a.get("figure_angle") != b.get("figure_angle")):
+            return (f"start and end frames must show the figure at the same angle (refs figure_angle {a.get('figure_angle')!r} vs "
+                    f"{b.get('figure_angle')!r}): a turned end frame makes it rotate and melt (owner 2026-12-27: 'has 2 heads')")
+    return None
+
+
 def main():
     a = sys.argv[1:]
     if a[:1] == ["list"]:
@@ -122,8 +169,7 @@ def main():
                 sys.exit(f"blank {k!r} is locked to the shot's {rule['locked']!r} line: do not pass it")
             slots[k] = me.get(rule["locked"], "")
     prompt = render(tid, slots)
-    want = [r.rstrip("?") for r in t["images"] if not r.endswith("?")
-            or slots.get(("p" if r.startswith("cast") else "noun") + r.rstrip("?")[-1])]  # optional personN only when that person is in the prompt
+    want = wanted_images(t, slots)
     if len(images) != len(want):
         sys.exit(f"template {tid} takes {len(want)} images in this order: {want}; got {len(images)}")
     refs = {os.path.basename(str(r.get("file", ""))): r for r in sl.get("refs") or [] if isinstance(r, dict)}
@@ -142,6 +188,9 @@ def main():
         job.update(seconds=seconds or 4, ratio="9:16", resolution="original", images=["@file:" + os.path.abspath(p) for p in images])
         if pss:
             job["pass"] = pss
+    why = check_job(sl, dict(job, reference_images=job.get("reference_images"), images=job.get("images")), me)
+    if why:
+        sys.exit(why)
     json.dump(job, open(out, "w"), indent=1, ensure_ascii=False)
     print(f"wrote {out} ({tid}, {len(prompt.split())} words)")
 

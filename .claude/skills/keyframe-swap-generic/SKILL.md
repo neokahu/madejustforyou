@@ -17,7 +17,7 @@ change to cloned one. do not change the official one".
 | Official (v1) | Generic clone |
 |---|---|
 | `kf_job.py` + `kf_templates.json` | `kf_job_generic.py` + `kf_templates_generic.json` (jobs carry `"template_book": "generic"`) |
-| shotlist `"keyframe_swap": true` (the pipeline guard re-renders from the official book) | shotlist `"keyframe_swap_generic": true`. The pipeline guard does not know this book: `kf_job_generic.py` checks image order, roles and `owner_ok` itself. Never write a job by hand |
+| shotlist `"keyframe_swap": true` (the pipeline guard re-renders from the official book) | shotlist `"keyframe_swap_generic": true`. Since 2026-12-30 the pipeline guard checks these jobs too (`kf_job_generic.check_job`: prompt word for word, model, locked lines, image roles, size `owner_ok`, same `figure_angle` at both clip ends). Never write a job by hand |
 | Full source length, beats 1:1 | **Open, React, Showcase, End card, 20-30 s** (owner 2026-12-28: "Our template is: Open -reacct - showcase product (figure next to image plust simple camera action (pan/ zoom/ etc.) - endcard. total like 20-30s"). Pick source moments for Open and React only; propose the timed beat list before any spend |
 | One person (one cast, one person_edit, one `person` image) | Up to 3 people: one cast portrait per person, `noun2`/`look2`, `noun3`/`look3` blanks and images `person2`, `person3` (roles in shotlist refs). Multi-person method: see "Several people" below |
 | "the large doll is gone", "cardigan and lap", "the armchair", "the family member's arm", "an ordinary family home" | Blanks: `old_gift`, `around`, `setting`, `others`, `room_kind` (+ `held` in keyframe_noproduct) |
@@ -30,11 +30,55 @@ videos only").
 
 All other templates keep v1's text, except:
 - `size_fix` swaps "the armchair" for `setting`.
+- `room_copy=yes` (key frames) and `scene_fix` describe any place: "the background behind her and the furniture and
+  surfaces around her" come from the approved swap frame; `scene_fix` takes free blanks `behind` and `surface` (what
+  Image 2 shows) instead of PFN-C06's hard-coded booth and table (generalised 2026-12-30).
+- `clip` and `showcase_clip` may run on PlenxAI `seedance-2.5` only after BOTSD refuses the job and with
+  `"owner_model_ok": "<owner's words>"` on the job (PF-RM-TT08190477-2: BOTSD refused a showcase with a large realistic
+  person photo twice).
 - `cast` takes `age` (adult/child): "fine wrinkles and age spots" for adults only (research: kids age up); `person` may be boy/girl.
 - `person_edit` and `person_edit_multi` take optional `room` + `room_kind`: the keyframe room sentence, and "the room" leaves
   the keep list, so the swapped Open clip shows the same new room as the key frames (never a separate room pass).
 - `keyframe_offered`: the generic `keyframe` with one change, a family member's hand (`others`) holds the figure out toward
   her and she only looks (PFN-R02, owner 2026-12-28 "keep real action").
+
+## The generic remake, step by step (each step stops at the owner gate shown)
+| # | Step | Template / tool | Gate |
+|---|---|---|---|
+| 1 | Register the remake code; pick Open and React moments from the source; propose the timed beat list (Open, React, Showcase, End card, 20-30 s) | `ref_videos.py`, `v2v_cuts.py` | beat list ok |
+| 2 | One cast portrait per person (`age` adult/child) | `cast` | portraits sheet |
+| 3 | Swap the people (and the room, if asked) in each source part: one pass for all people | `person_edit` / `person_edit_multi` | each swap clip |
+| 4 | Last frame of each approved swap clip = the `person` image (holds faces and the new room) | ffmpeg `-sseof -0.1` | |
+| 5 | Motion read every 0.5 s of each React beat (`motion_sheet.py`); no source moment to read? take the motion from the reaction library (`scripts/reactions/reactions.py find --emotion ...`) | | |
+| 6 | First figure frame of a new figure, then the rest with that frame as `size_ref` | key frame template from the table below, `room_copy=yes` once a swap clip exists | frames sheet |
+| 7 | Fix only frames the owner names: size or place, always on the frame as first made | `size_fix`, `scene_fix` | frames sheet |
+| 8 | Clip frames at 1080 px with light noise; animate each beat start to end (same `figure_angle`) | `clip` | frames-go, then clips |
+| 9 | Showcase: figure beside the framed photo print, a camera move not used in the last remakes | `showcase_frame`, `showcase_clip` | |
+| 10 | Captions (look at one frame per card: copied scripts burned invisible cards), music from hub `ads/music-library/`, end card from `ads/tools/endcard.py` | | cut |
+
+## Which key frame template
+| The gift in the source moment | Template |
+|---|---|
+| Not seen yet (before the box opens) | `keyframe_noproduct` (`held` = what she holds) |
+| First frame of a new figure (no approved size frame yet) | `keyframe_first`; the approved result becomes `size_ref` (`owner_ok`) |
+| In her hands | `keyframe` |
+| Held out to her by family, she only looks | `keyframe_offered` |
+| Standing on a table or shelf near her | `keyframe_placed` |
+
+## Rules learnt on PF-RM-TT87998990-1 and PF-RM-TT08190477-1/-2 (2026-12-28..30)
+- Portrait order = order of first appearance in that clip; it changes per clip. Max 6 images per Nano Banana Pro job.
+- Room from an image, never words, once a swap clip exists; one room per ad (build wide shots from the approved close room).
+- Memorial videos: room blanks never name an object that implies a person or animal ("a dog bed" made sd26 add a live dog).
+- End a person-swap part before any reach toward a gift the swap removes (it read as reaching into nothing).
+- End a beat before a cry on the smile breaking (eyes filling, hand rising); never cut from smiling to crying.
+- Crossfade only between similar framings; otherwise a clean cut (two framings at once read as flashing).
+- BOTSD runs at most 5 jobs per account across all sessions; a 6th fails (USER_TASK_LIMIT). Queue, don't retry blindly.
+- Several ad texts go in one ad as text options (`upload_round.py` `primary_texts`); all Advantage+ on.
+
+## Not tested yet: one proof test, owner approves, then use
+A live pet that must be swapped (cast has no animal portrait), more than 3 people, outdoor scenes, a giftee standing or
+walking with the figure, a figure that is not a figurine. Name the case to the owner, run one short test, and only then
+add a template here (never stretch an existing template's blanks to cover it).
 
 ## Several people (one-pass method passed its proof test: PFN-C06 T-SWAP, owner 'approve', 2026-12-28)
 Tested method and lessons: `research/reference/multi-person-swap-method-2026-12-29.md`. Research: `research/reference/multi-person-swap-research-2026-12-28.md`. Until one proof test is approved by the owner,

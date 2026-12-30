@@ -367,6 +367,9 @@
      "what": "added 'The figurine and its white base are one solid piece and never come apart.'",
      "why": "PFN-C02 B5: v1's 'lifts the figure a little' made her lift the people off the base; owner: 'now she just fucking lift the fucking figure off the fucking base?', then 'test it'"
     }
+   ],
+   "alt_models": [
+    "seedance-2.5"
    ]
   },
   "proof_frame": {
@@ -464,6 +467,9 @@
    "images": [
     "proof_start",
     "product"
+   ],
+   "alt_models": [
+    "seedance-2.5"
    ]
   },
   "person_edit_multi": {
@@ -809,20 +815,18 @@
    "kind": "image",
    "model": "nano-banana-pro",
    "aspect_ratio": "9:16",
-   "source": "GENERIC, new 2026-12-28 (owner PFN-C06: '25.5 and 29, suddenly have a wood panel behind her' -> 'fix it', after two retakes): built like size_fix, edits the frame as first made toward an approved frame of the same restaurant; only the named fixes, everything else kept",
-   "text": "Using Image 1 as the base image to edit and Image 2 as the reference for the restaurant, edit Image 1.{booth_sentence}{table_sentence}{figure_sentence} Keep {pos} face, pose, hands, clothes and the framing exactly as they are. {size_sentence}Staging: {staging}. Light: {light}. natural skin texture. No text.",
+   "source": "GENERIC, new 2026-12-28 (owner PFN-C06: '25.5 and 29, suddenly have a wood panel behind her' -> 'fix it', after two retakes): built like size_fix, edits the frame as first made toward an approved frame of the same restaurant; only the named fixes, everything else kept GENERALISED 2026-12-30 (owner: 'update accordingly for more generic cases'): the restaurant's booth and table sentences became the free blanks {behind} and {surface}; output for PFN-C06 unchanged in meaning.",
+   "text": "Using Image 1 as the base image to edit and Image 2 as the reference for the place, edit Image 1.{behind_sentence}{surface_sentence}{figure_sentence} Keep {pos} face, pose, hands, clothes and the framing exactly as they are. {size_sentence}Staging: {staging}. Light: {light}. natural skin texture. No text.",
    "slots": {
-    "booth": {
-     "enum": [
-      "yes"
-     ],
-     "optional": true
+    "behind": {
+     "max_words": 35,
+     "optional": true,
+     "note": "what is behind them, as Image 2 shows it (PFN-C06: 'the red seat back with only a thin wood ledge on top and the cream wall with framed photos above it, no wide wood panel')"
     },
-    "table": {
-     "enum": [
-      "yes"
-     ],
-     "optional": true
+    "surface": {
+     "max_words": 35,
+     "optional": true,
+     "note": "the table, shelf or floor in front of them, as Image 2 shows it (PFN-C06: 'the table is empty light wood: no food, no tray, no napkin, no phones, only the shiny gift box and the red tissue')"
     },
     "figure": {
      "enum": [
@@ -833,7 +837,8 @@
     "pos": {
      "enum": [
       "her",
-      "his"
+      "his",
+      "their"
      ]
     },
     "size": {
@@ -848,8 +853,8 @@
     }
    },
    "derived": {
-    "booth_sentence": "booth",
-    "table_sentence": "table",
+    "behind_sentence": "behind",
+    "surface_sentence": "surface",
     "figure_sentence": "figure",
     "size_sentence": "size"
    },
@@ -878,15 +883,15 @@
   "keep_room": "",
   "keep_room_default": "the room, ",
   "room_sentence_them": " Replace the room behind them with {room_kind} filmed on a cheap phone: {room}.",
-  "room_copy_sentence": " The booth, the wall behind {pos} and the table are exactly as in Image {pimg}: the same restaurant.",
-  "booth_sentence": " The booth behind {pos} is exactly as in Image 2: the red seat back with only a thin wood ledge on top and the cream wall with framed photos above it, no wide wood panel.",
-  "booth_sentence_default": "",
-  "table_sentence": " The table is empty light wood as in Image 2: no food, no tray, no napkin, no phones, only the shiny gift box and the red tissue.",
-  "table_sentence_default": "",
+  "room_copy_sentence": " The background behind {pos} and the furniture and surfaces around {pos} are exactly as in Image {pimg}: the same place.",
   "figure_sentence": " The figurine keeps its look, its size, its angle and where it sits exactly as in Image 1, fingers around its base, same light on hand and figurine.",
   "figure_sentence_default": "",
   "size_sentence": "Size: {size}. ",
-  "size_sentence_default": ""
+  "size_sentence_default": "",
+  "behind_sentence": " The background behind {pos} is exactly as in Image 2: {behind}.",
+  "behind_sentence_default": "",
+  "surface_sentence": " In front of {pos}, as in Image 2: {surface}.",
+  "surface_sentence_default": ""
  },
  "roles": {
   "product": "the real product photo (refs product: true, role product)",
@@ -905,5 +910,6 @@
   "person3": "a frame of the third person already swapped into this video (refs role person3)",
   "cast2": "the owner-approved cast portrait of the second person (refs role cast2)",
   "cast3": "the owner-approved cast portrait of the third person (refs role cast3)"
- }
+ },
+ "_alt_models_why": "A video template may run on an alt model (PlenxAI Seedance 2.5) only when BOTSD refuses the job (moderation, e.g. a large realistic person photo in the showcase, PF-RM-TT08190477-2 2026-12-29) and the job carries \"owner_model_ok\": \"<owner's words>\" (CLAUDE.md: PlenxAI video only if the owner asks)."
 }

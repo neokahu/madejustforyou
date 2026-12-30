@@ -1097,6 +1097,14 @@ def _guard_job(job_path, job):
 # "keyframe_swap": true runs only jobs written by scripts/pipeline/kf_job.py from scripts/pipeline/kf_templates.json.
 def template_gate(sl, job, sid, me, is_video):
     """None, or the refusal for a keyframe_swap job that is not v1's template word for word with the right images."""
+    if (sl or {}).get("keyframe_swap_generic"):  # the generic clone's book, same gate (owner 2026-12-30)
+        try:
+            import kf_job_generic
+        except ImportError:
+            sys.path.insert(0, HERE)
+            import kf_job_generic
+        why = kf_job_generic.check_job(sl, job, me)
+        return f"[PIPELINE-TEMPLATE] {why} (keyframe-swap-generic)" if why else None
     if not (sl or {}).get("keyframe_swap"):
         return None
     try:
@@ -1530,6 +1538,19 @@ def cmd_selftest():
         "template: a clip between two figure angles passed"
     assert "must be a" in (template_gate(tsl, dict(tjob, images=["@file:k.png", "@file:e.jpg"]), "C", tme, True) or ""), \
         "template: a wrong image role passed"
+    # The generic clone's book gets the same gate (owner 2026-12-30).
+    import kf_job_generic
+    gsl = dict(tsl, keyframe_swap=False, keyframe_swap_generic=True)
+    gjob = dict(tjob, prompt=kf_job_generic.render("clip", tsl_slots), template_book="generic")
+    assert template_gate(gsl, gjob, "C", tme, True) is None, "generic template: a clip job was refused"
+    assert "same angle" in (template_gate(gsl, dict(gjob, images=["@file:s.jpg", "@file:f.jpg"]), "C", tme, True) or ""), \
+        "generic template: a clip between two figure angles passed"
+    assert "rendered" in (template_gate(gsl, dict(gjob, prompt=gjob["prompt"] + " Also turn it."), "C", tme, True) or ""), \
+        "generic template: an edited prompt passed"
+    assert "alt model" in (template_gate(gsl, dict(gjob, model="seedance-2.5"), "C", tme, True) or ""), \
+        "generic template: an alt video model passed without the owner's words"
+    assert template_gate(gsl, dict(gjob, model="seedance-2.5", owner_model_ok="yes, run it on plenx"), "C", tme, True) is None, \
+        "generic template: an owner-approved alt model was refused"
     try:
         kf_job.render("clip", dict(tsl_slots, motion="Keep Image 2 and turn it."))
         raise AssertionError("template: an instruction smuggled into a blank passed")
