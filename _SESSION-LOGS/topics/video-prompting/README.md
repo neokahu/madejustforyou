@@ -29,3 +29,6 @@
 - `research/reference/RESEARCH-REPORT-2026-10-ad-production.md` (consolidated)
 - `research/scripts/motion_qa.py` (motion gate — cannot read text)
 - Sessions: [2026-09-25](../../sessions/2026-09-25-topview-evaluated-seedance-method.md) · [2026-09-26](../../sessions/2026-09-26-testing-complete-both-products.md)
+
+## Reaction library (2026-12-29)
+- Real 0.5 s motion reads from remade sample videos + the exact clip prompt + whether it is in an owner-approved cut, by emotion: `research/reference/reactions/REACTION-LIBRARY.md`; lookup `python3 scripts/reactions/reactions.py find --emotion <tag> [--action <tag>]`. Rebuilt automatically when a pipeline build reaches done. Use it to write a clip's motion when there is no source video to read. Session: [2026-12-30](../../sessions/2026-12-30-preview-mock-reactions-accordions.md).

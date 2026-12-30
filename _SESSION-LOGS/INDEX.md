@@ -14,10 +14,13 @@ _SESSION-LOGS/
 > campaigns, research, brand kit, session logs in `ads/history/`). Paths below that start `products/photofigure-figurine/`
 > now live there (see `ads/README.md` in the hub). PhotoFigure ads are LIVE from 2026-12-26 00:00 GMT-8 on Meta and TikTok.
 
-## ⏸ RESUME HERE (as of 2026-12-28: PFN-C02 finals APPROVED, pipeline done; T2 goes live 15:00 GMT+7 2026-12-28)
-1. T2 campaign 120254257759560556: owner turns it on at 15:00 GMT+7 today; judge on settled days only. 2. DONE research `ENERGETIC-UNBOXING-REVEAL-2026-12.md` (hub ads/research): owner to answer its open questions (real printed figures / maker clips, packaging, voice-over, .net vs .io); 3. Content Lab review closed 2026-12-28 (182d546: clip words match v1; end-frame start ref kept as a marked stopgap until their person + size frames land); 4. next remakes, 5 PhotoFigure videos (pass2 #02, #06, #07, #15, #17), one session each, video-ads worktree, `keyframe-swap` first: list in the session log. 5. dog memorial suncatcher candidate: hub `ads/research/downloads/pass1/TikTok_bellezabandcom_7225725551275805994.mp4`. (Done 2026-12-28: finals approved; stray 'chair C' lesson line deleted.)
-Detail: `sessions/2026-12-27-grandma-rebuild-keyframe-lock-t2.md`. Lessons (incl. failed methods): `research/reference/keyframe-swap-lessons-2026-12-27.md`.
-**Suggested skills:** `keyframe-swap` before any swap/remake video work (load first); `session-handoff` at the end.
+## ⏸ RESUME HERE (as of 2026-12-30: T3 + T4 live from 00:00 PST; hand-painted store copy live)
+1. Store copy: hand-painted text live; help pages + policies go-live tracked in hub `marketing/2026-12-30-help-pages-and-policies.md` (photofigure-cf); **are the 12 reviews real?** still open. 2. End cards say "Full colour" while copy says hand-painted (T3, T4): owner decides rebuild + swap. 3. T3 / T4: check Meta review passed; judge on settled days from 2026-12-31. 4. `SUPABASE_SERVICE_ROLE_KEY` missing: daily sync likely failing (owner). 5. Remake naming/registry "project wise" proposal unanswered. 6. Next remakes pass2 #07, #15, #17 (one session each).
+Detail: `sessions/2026-12-30-preview-mock-reactions-accordions.md`. New tools: reaction library `scripts/reactions/reactions.py` (`research/reference/reactions/REACTION-LIBRARY.md`); preview mock hub `photofigure-io/preview-mock/`.
+**Suggested skills:** `keyframe-swap` or `keyframe-swap-generic` before any remake; `claude-in-chrome` for FireTasks / live-store checks; `session-handoff` at the end.
+
+### Earlier resume block (2026-12-27 late)
+1. Owner review of PFN-C02 finals (DONE 2026-12-28, approved). Earlier detail: `sessions/2026-12-27-grandma-rebuild-keyframe-lock-t2.md`.
 
 ### Earlier resume block
 #### (2026-12-27 earlier) PhotoFigure live; T1 test built paused
