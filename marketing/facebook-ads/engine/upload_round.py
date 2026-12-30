@@ -33,6 +33,11 @@ from db_sync import ad_key_of
 
 HERE = Path(__file__).resolve().parent
 OPTOUT = json.loads((HERE / "config/creative_features_optout.json").read_text())
+# Video features that broke text-option video creatives (several texts, one video): with them opted in, T4 and T3 Grandpa
+# went WITH_ISSUES, "Ad Processing Error" 2643026, and Meta never built the post; T3 Dog, same setup without them, ran
+# (2026-12-30). Left out of every such creative, on or off.
+TEXT_OPTION_VIDEO_UNSUPPORTED = ["creative_stickers", "ig_video_native_subtitle", "replace_media_text", "text_translation",
+                                 "translate_voiceover", "video_uncrop"]
 
 
 def check(content, ads):
@@ -124,7 +129,8 @@ def creative_spec(content, ad, vids, thumbs):
         afs["optimization_type"] = "DEGREES_OF_FREEDOM"
     # all enhancements off by default (house rule); "auto_enhancements": true turns them all on (owner-approved tests only)
     enroll = "OPT_IN" if auto_on(content, ad) else "OPT_OUT"
-    dof = {"creative_features_spec": {k: {"enroll_status": enroll} for k in OPTOUT if k not in content.get("enhancements_unsupported", [])}}
+    skip = set(content.get("enhancements_unsupported", [])) | (set(TEXT_OPTION_VIDEO_UNSUPPORTED) if one_video else set())
+    dof = {"creative_features_spec": {k: {"enroll_status": enroll} for k in OPTOUT if k not in skip}}
     return {"name": ad["label"], "object_story_spec": json.dumps(oss), "asset_feed_spec": json.dumps(afs),
             "degrees_of_freedom_spec": json.dumps(dof)}
 
@@ -148,6 +154,10 @@ def main():
     ap.add_argument("--limit", type=int, default=None, help="build at most N new ads this run")
     ap.add_argument("--update-copy", action="store_true",
                     help="give built ads a new creative (same videos, current copy and link) and switch each ad to it; ad ids stay")
+    ap.add_argument("--replace", metavar="AD_KEY", action="append", default=[],
+                    help="build a NEW ad (next version, e.g. _v01 -> _v02) with a new creative from the current copy in the same "
+                         "ad set, for an ad whose creative Meta cannot process; the old ad stays paused. Repeatable.")
+    ap.add_argument("--activate", action="store_true", help="with --replace: set the new ads ACTIVE (owner's go needed)")
     a = ap.parse_args()
     content = json.loads(Path(a.content).read_text())
     ads, warns = render(content)
@@ -183,6 +193,32 @@ def main():
         save()
         print("campaign", st["campaign_id"])
     made = 0
+    if a.replace:
+        for key in a.replace:
+            ad = next((x for x in ads if x["label"] == key), None)
+            rec = st["ads"].get(key, {})
+            if ad is None or not rec.get("ad_id"):
+                sys.exit(f"{key}: not in this campaign file or not built")
+            stem, _, ver = key.rpartition("_v")
+            new_key = f"{stem}_v{int(ver) + 1:02d}"
+            if new_key in st["ads"] and st["ads"][new_key].get("ad_id"):
+                print(f"  {new_key} already built (ad {st['ads'][new_key]['ad_id']}); skipped")
+                continue
+            thumbs = {r: up.preferred_thumb(rec["video_ids"][r]) for r in ("916", "45")}
+            new_cr = up._req(f"{up.a}/adcreatives", creative_spec(content, dict(ad, label=new_key), rec["video_ids"], thumbs))["id"]
+            new_ad = up._req(f"{up.a}/ads", {"name": new_key, "adset_id": rec["adset_id"], "status": "ACTIVE" if a.activate else "PAUSED",
+                                             "creative": json.dumps({"creative_id": new_cr})})["id"]
+            st["ads"][new_key] = {"adset_id": rec["adset_id"], "video_ids": rec["video_ids"], "creative_id": new_cr, "ad_id": new_ad,
+                                  "replaces": {"ad": key, "ad_id": rec["ad_id"], "creative_id": rec["creative_id"]}}
+            rec["replaced_by"] = new_key
+            save()
+            c = up.get(new_cr, {"fields": "degrees_of_freedom_spec,asset_feed_spec{bodies,titles}"})
+            on = sum(v.get("enroll_status") == "OPT_IN" for v in c.get("degrees_of_freedom_spec", {}).get("creative_features_spec", {}).values())
+            ad_now = up.get(new_ad, {"fields": "status,effective_status"})
+            print(f"  ✓ {new_key} ad={new_ad} {ad_now.get('status')}/{ad_now.get('effective_status')} creative={new_cr} · "
+                  f"{len(c.get('asset_feed_spec', {}).get('bodies', []))} texts · {on} features on · replaces {key} ({rec['ad_id']}, left as is)")
+        print(f"state -> {state_p}")
+        return 0
     if a.update_copy:
         for ad in ads:
             key = ad["label"]
