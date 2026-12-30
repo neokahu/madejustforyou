@@ -17,7 +17,11 @@ Parallel sessions this period: video-ads-9b (#02 remakes, T3), video-ads-c6 (#06
    video-ads-9b, not answered.
 6. Energetic formats (photofigure.io) wait on real figure footage from the sample; P4 "Process / Result" can be
    tested now from store images + the preview mock (owner not yet answered).
-7. Next remakes from pass2: #07, #15, #17 (one session each, `keyframe-swap` or `keyframe-swap-generic` first).
+7. **Next session: pass2 #12 process video** (dasaqi.studio 7609362449673882897, code TT73882897), our figure replacing
+   theirs through every making stage; details and the three owner questions in INDEX item 6. Then #07, #15, #17.
+8. `keyframe-swap-generic` updated 2026-12-30 (7d981a4): guard now checks generic jobs (clip angle too), room_copy and
+   scene_fix are place-neutral, PlenxAI video fallback only with `owner_model_ok`, step order + key-frame template
+   table + lessons + untested cases (live pet swap, >3 people, outdoor, walking giftee, non-figurine gift).
 
 ## Achieved
 - **PFN-C02 grandma finals approved** (owner "approve"), pipeline done. Stray "chair C" lesson deleted.
