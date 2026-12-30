@@ -8,7 +8,7 @@ Parallel sessions this period: video-ads-9b (#02 remakes, T3), video-ads-c6 (#06
 1. **Store copy is with photofigure-cf** (owner answered its confirm list there). Hand-painted wording is LIVE on
    photofigure.net (theme 8ff0eab on anam-theme-1, owner OK 2026-12-30). Help pages, refund/shipping policies and the
    cart lines are built; go-live steps and status in hub `marketing/2026-12-30-help-pages-and-policies.md`.
-   Still open: **are the 12 "Verified buyer" reviews real** (left untouched; FTC fake-review risk).
+   The 12 "Verified buyer" reviews are real (owner 2026-12-30, hub KNOWLEDGE.md): keep them.
 2. **End cards say "Made from one photo. Full colour."** on T3 (both ads) and T4 while copy says hand-painted: owner
    to decide rebuild + video swap (Meta re-review).
 3. **T3 and T4 live from 2026-12-30 00:00 PST**: check both passed Meta review; judge on settled days from 2026-12-31.

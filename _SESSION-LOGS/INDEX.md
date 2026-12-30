@@ -15,7 +15,7 @@ _SESSION-LOGS/
 > now live there (see `ads/README.md` in the hub). PhotoFigure ads are LIVE from 2026-12-26 00:00 GMT-8 on Meta and TikTok.
 
 ## ⏸ RESUME HERE (as of 2026-12-30: T3 + T4 live from 00:00 PST; hand-painted store copy live)
-1. Store copy: hand-painted text live; help pages + policies go-live tracked in hub `marketing/2026-12-30-help-pages-and-policies.md` (photofigure-cf); **are the 12 reviews real?** still open. 2. End cards say "Full colour" while copy says hand-painted (T3, T4): owner decides rebuild + swap. 3. T3 / T4: check Meta review passed; judge on settled days from 2026-12-31. 4. `SUPABASE_SERVICE_ROLE_KEY` missing: daily sync likely failing (owner). 5. Remake naming/registry "project wise" proposal unanswered. 6. Next remakes pass2 #07, #15, #17 (one session each).
+1. Store copy: hand-painted text live; help pages + policies go-live tracked in hub `marketing/2026-12-30-help-pages-and-policies.md` (photofigure-cf); the 12 reviews are real (owner), keep them. 2. End cards say "Full colour" while copy says hand-painted (T3, T4): owner decides rebuild + swap. 3. T3 / T4: check Meta review passed; judge on settled days from 2026-12-31. 4. `SUPABASE_SERVICE_ROLE_KEY` missing: daily sync likely failing (owner). 5. Remake naming/registry "project wise" proposal unanswered. 6. Next remakes pass2 #07, #15, #17 (one session each).
 Detail: `sessions/2026-12-30-preview-mock-reactions-accordions.md`. New tools: reaction library `scripts/reactions/reactions.py` (`research/reference/reactions/REACTION-LIBRARY.md`); preview mock hub `photofigure-io/preview-mock/`.
 **Suggested skills:** `keyframe-swap` or `keyframe-swap-generic` before any remake; `claude-in-chrome` for FireTasks / live-store checks; `session-handoff` at the end.
 
