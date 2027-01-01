@@ -179,7 +179,11 @@ def main():
         return 0
 
     env = U.load_env(U.ENV_PATH)
-    up = U.Uploader(env["META_SYSTEM_USER_TOKEN"], env["META_AD_ACCOUNT_ID"], env.get("META_API_VERSION", "v26.0"))
+    # Owner 2026-12-31: "setup on account PHotofigure - 01". A campaign file may name its account by env keys:
+    # "ad_account": {"token_env": ..., "account_env": ..., "app_secret_env": ...}; default = the main system user.
+    acc = content.get("ad_account") or {}
+    up = U.Uploader(env[acc.get("token_env", "META_SYSTEM_USER_TOKEN")], env[acc.get("account_env", "META_AD_ACCOUNT_ID")],
+                    env.get("META_API_VERSION", "v26.0"), env.get(acc["app_secret_env"]) if acc.get("app_secret_env") else None)
     U.REPORTS.mkdir(exist_ok=True)
     state_p = state_dir(a.content, content) / f"{tid}-draft-ids.json"
     st = json.loads(state_p.read_text()) if state_p.exists() else {"test_id": tid, "ads": {}}

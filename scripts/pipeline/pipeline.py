@@ -88,6 +88,7 @@ LAST_JOINS = ("dissolve", "cut-on-action")
 # NBfewnDyN54, hub ads/research/STYLE-REF-NBfewnDyN54-rosebox.md: 56 hard cuts in 38 s, median 0.57 s). A shotlist with
 # "style": "quick-cut" is checked against these numbers instead of the slow-ad caption, dissolve and last-shot rules.
 QC_MAX_CUT_S, QC_MAX_REVEAL_CUT_S, QC_MIN_CUT_S, QC_MAX_MEDIAN_S, QC_REVEAL_SHARE, QC_MAX_ENDCARD_S = 1.0, 2.0, 0.3, 0.7, 0.20, 1.0
+QC_OVERRIDE_MAX_CUT_S = 4.0  # with an owner-quoted "_cut_override" (one continuous take per step)
 CAMERA_RE = re.compile(r"^#\d{3}\b")
 LOCKED_RE = re.compile(r"^locked:\s*\S.{2,}")
 
@@ -263,7 +264,15 @@ def check_quick_cut(sl, shots):
     """Rules for a "style": "quick-cut" ad (see QC_* above). Each shot lists its jump cuts in the edit ("cut_lengths",
     seconds, summing to the shot's time span); "reveal": true marks the slower payoff shots at the end."""
     errs, cuts, reveal_t, runtime = [], [], 0.0, 0.0
+    # Owner 2026-12-31 on PF-RM-TT73882897-1 v04: "a bit too choppy". A shotlist may lengthen the cuts only by quoting
+    # the owner in "_cut_override" (lowercase "owner" and a quote); then cuts may run to QC_OVERRIDE_MAX_CUT_S.
+    ov = str(sl.get("_cut_override", ""))
+    override = "owner" in ov.lower() and '"' in ov
+    max_cut = QC_OVERRIDE_MAX_CUT_S if override else QC_MAX_CUT_S
+    max_med = QC_OVERRIDE_MAX_CUT_S if override else QC_MAX_MEDIAN_S
     for i, s_ in enumerate(shots):
+        if s_.get("dropped_in_edit"):
+            continue
         sid, sp = s_.get("id", i + 1), span(s_)
         if not sp:
             continue
@@ -275,7 +284,7 @@ def check_quick_cut(sl, shots):
             continue
         if abs(sum(cl) - dur) > 0.05:
             errs.append(f"shot {sid}: cut_lengths add up to {sum(cl):.2f} s but the shot runs {dur:.2f} s")
-        top = QC_MAX_REVEAL_CUT_S if s_.get("reveal") else QC_MAX_CUT_S
+        top = max(QC_MAX_REVEAL_CUT_S, max_cut) if s_.get("reveal") else max_cut
         for x in cl:
             if x > top + 1e-6:
                 errs.append(f"shot {sid}: a {x:.2f} s cut; quick-cut allows {top:.1f} s at most "
@@ -292,7 +301,7 @@ def check_quick_cut(sl, shots):
             errs.append(f"shot {sid}: quick-cut has one title for the whole ad (shotlist \"title\"), no captions per shot")
     if cuts:
         med = sorted(cuts)[len(cuts) // 2]
-        if med > QC_MAX_MEDIAN_S + 1e-6:
+        if med > max_med + 1e-6:
             errs.append(f"median cut before the reveal is {med:.2f} s; quick-cut wants {QC_MAX_MEDIAN_S} s or less (ref 0.57 s)")
     if not any(s_.get("reveal") for s_ in shots):
         errs.append("quick-cut needs the payoff marked: \"reveal\": true on the last shot(s)")
@@ -1060,6 +1069,18 @@ def _guard_job(job_path, job):
             return True, (f"[PIPELINE-KEYBASE] shot {sid}: the job needs a frame of the source take at {stime[0]}-{stime[1]} s "
                           "(or an approved edit of one), its refs entry marked \"source_t\": <seconds>. Pose, framing and held "
                           "size come from it; the product photo stays Image 1")
+    # Owner 2026-12-31 (PF-RM-TT73882897-1v2): "why the fuck after animating the fucking table keep fucking flashing
+    # into different table". Two separately made key frames differ in light and detail, so the clip morphs between them.
+    # Outside the v1/generic template builds (their own gates), an end frame must be an edit of the start frame.
+    if is_video and not turntable and not (sl0 or {}).get("keyframe_swap") and not (sl0 or {}).get("keyframe_swap_generic"):
+        imgs = [os.path.basename(str(x).replace("@file:", "")) for x in list(job.get("images") or [])]
+        # A video-to-video edit (Image 1 is the source clip) keeps the real motion; its other images are references.
+        if len(imgs) >= 2 and not imgs[0].lower().endswith((".mp4", ".mov", ".webm")):
+            rmap = {os.path.basename(str(r.get("file", ""))): r for r in (sl0 or {}).get("refs") or [] if isinstance(r, dict)}
+            if os.path.basename(str(rmap.get(imgs[1], {}).get("edit_of", ""))) != imgs[0]:
+                return True, (f"[PIPELINE-ENDFRAME] the end frame {imgs[1]} must be an edit of the start frame {imgs[0]} "
+                              "(its refs entry: \"edit_of\": \"<start frame>\"), or run the clip from the start frame alone. "
+                              "Two separately made key frames make the room flash (owner 2026-12-31)")
     why = template_gate(sl0, job, sid, shots0[sid], is_video)
     if why:
         return True, why

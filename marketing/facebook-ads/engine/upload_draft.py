@@ -120,9 +120,14 @@ def validate_and_render(content: dict) -> tuple[list[dict], list[str]]:
 
 # ---- Meta write client (upload scope) --------------------------------------
 class Uploader:
-    def __init__(self, token, account, version):
+    def __init__(self, token, account, version, app_secret=None):
         self.t, self.a, self.v = token, account, version
         self.g = f"https://graph.facebook.com/{version}"
+        # A user token from our app (second ad account, owner 2026-12-31) must sign every call with appsecret_proof.
+        self.proof = {}
+        if app_secret:
+            import hashlib, hmac
+            self.proof = {"appsecret_proof": hmac.new(app_secret.encode(), token.encode(), hashlib.sha256).hexdigest()}
 
     def _req(self, node, params, method="POST", files=None):
         url = f"{self.g}/{node}"
@@ -130,7 +135,7 @@ class Uploader:
             import mimetypes, uuid
             boundary = uuid.uuid4().hex
             body = b""
-            for k, val in {**params, "access_token": self.t}.items():
+            for k, val in {**params, "access_token": self.t, **self.proof}.items():
                 body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{val}\r\n").encode()
             for k, fp in files.items():
                 fp = Path(fp); ctype = mimetypes.guess_type(str(fp))[0] or "application/octet-stream"
@@ -140,7 +145,7 @@ class Uploader:
             req = urllib.request.Request(url, data=body, method="POST",
                                          headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
         else:
-            data = urllib.parse.urlencode({**params, "access_token": self.t}).encode()
+            data = urllib.parse.urlencode({**params, "access_token": self.t, **self.proof}).encode()
             req = urllib.request.Request(url, data=data, method=method)
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
@@ -149,7 +154,7 @@ class Uploader:
             sys.exit(f"Meta API error on {node}: {e.read().decode()}")
 
     def get(self, node, params):
-        q = urllib.parse.urlencode({**params, "access_token": self.t})
+        q = urllib.parse.urlencode({**params, "access_token": self.t, **self.proof})
         with urllib.request.urlopen(f"{self.g}/{node}?{q}", timeout=90) as r:
             return json.loads(r.read().decode())
 
