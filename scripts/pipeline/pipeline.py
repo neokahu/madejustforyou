@@ -1025,7 +1025,11 @@ def _guard_job(job_path, job):
         rres = str(rj.get("resolution", "")).lower()
         if rj.get("model") and str(job.get("model", "")) != rj.get("model"):
             return True, f"[PIPELINE-RECIPE] recipe {name} uses model {rj.get('model')}, this job uses {job.get('model')}"
-        if rres in order and jres in order and order.index(jres) < order.index(rres):
+        # Owner 2027-01-02 ("OK 2K", BOTSD nano-banana-pro is fixed at 2K): a build may run a recipe at a lower
+        # resolution only with shotlist "_res_override": {"res": "2k", "owner": "<owner's quoted words>"}.
+        ro = (sl0 or {}).get("_res_override") or {}
+        ro_ok = isinstance(ro, dict) and str(ro.get("res", "")).lower() == jres and '"' in str(ro.get("owner", ""))
+        if rres in order and jres in order and order.index(jres) < order.index(rres) and not ro_ok:
             return True, f"[PIPELINE-RECIPE] recipe {name} runs at {rres}, this job at {jres}"
         if job.get("method") == "red-box" and rec.get("method") != "red-box":
             return True, f"[PIPELINE-RECIPE] recipe {name} is \"{rec.get('method')}\", not a placement pass: placed products read as pasted"
@@ -1072,7 +1076,13 @@ def _guard_job(job_path, job):
     # Owner 2026-12-31 (PF-RM-TT73882897-1v2): "why the fuck after animating the fucking table keep fucking flashing
     # into different table". Two separately made key frames differ in light and detail, so the clip morphs between them.
     # Outside the v1/generic template builds (their own gates), an end frame must be an edit of the start frame.
-    if is_video and not turntable and not (sl0 or {}).get("keyframe_swap") and not (sl0 or {}).get("keyframe_swap_generic"):
+    # Storyboard method (owner 2027-01-02: "Generate a list of images in story and use 1 master command to animate
+    # all"): each image is one named shot's reference ("Shot 2 @image2 ..."), not an end frame. Needs shotlist
+    # "storyboard": {"owner": "<owner's quoted words>"} and a prompt that ties every image to its own shot.
+    sb = (sl0 or {}).get("storyboard") or {}
+    storyboard = (isinstance(sb, dict) and '"' in str(sb.get("owner", ""))
+                  and bool(re.search(r"Shot\s*2\s*@image2\b", str(job.get("prompt", "")), re.I)))
+    if is_video and not turntable and not storyboard and not (sl0 or {}).get("keyframe_swap") and not (sl0 or {}).get("keyframe_swap_generic"):
         imgs = [os.path.basename(str(x).replace("@file:", "")) for x in list(job.get("images") or [])]
         # A video-to-video edit (Image 1 is the source clip) keeps the real motion; its other images are references.
         if len(imgs) >= 2 and not imgs[0].lower().endswith((".mp4", ".mov", ".webm")):

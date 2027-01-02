@@ -20,6 +20,8 @@ Every adapter must keep the principles in §4.2 of the role-05 research: positiv
 
 **Platform override (owner 2026-12-05, video 2026-12-18, images 2026-12-25):** images: Nano Banana Pro on PlenxAI (server `business`, then `vip-01`; `plenx.py run`), fallback BOTSD `nano-banana-pro` (fixed 2K, 6 P), then kie.ai (owner 2026-12-25: "use plenx for images, botsd as fallback"; before that kie.ai, 2026-12-22). Never Seedream, Nano Banana 3 or GPT Image for frames with a person and a product (2026-12-25 tests below). Video: **always BOTSD Seedance 2.5 1080p (`sd25hd`)** (owner 2026-12-18). BOTSD treats the input image as a strong reference, not a pixel-exact first frame. Run BOTSD jobs with the global `botsd` skill (`~/.claude/skills/botsd/`); API notes in `research/reference/botsd-api.md`.
 
+
+**Storyboard master job (owner 2027-01-02, evidence `photofigure/ads/builds/PF-RM-TT73882897-1sb_storyboard-test/`):** one Seedance job animating a list of approved story images (`Shot N @imageN`) runs on BOTSD `sd25` (720p, up to 30 images); `sd25hd` caps at 10 images and `sd25server2` stalled at 30% for 20-30 min. One image per shot, never a grid sheet; look-alike shots and reactions are made separately. Method: hub `ads/research/QUICK-CUT-METHOD-2026-12.md` section 4b.
 Each job type goes to the model that has already passed it. Pick the row, run it, and spend nothing on a fresh comparison. Retest only when a row's model fails on a new product type, then update the row with the evidence. Platform order stays kie.ai → Unifically → AtlasCloud, with AtlasCloud as the last backup only.
 
 | Job | Model (kie.ai) | Settings and cost | Not this | Evidence |
